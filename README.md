@@ -57,7 +57,7 @@ Still Alone, <document id>, <link to the files at the commit you used>, CC BY 4.
 From the repository root:
 
 ```sh
-node --test scripts/
+node --test scripts/verify.test.ts
 cmp CLAUDE.md AGENTS.md
 git -C "$PWD" diff --check
 ```

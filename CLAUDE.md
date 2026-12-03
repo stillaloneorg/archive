@@ -43,7 +43,7 @@ Use dry, exact British English. Preserve original spelling in transcriptions.
 From the repository root, with Node.js 24, run the verifier's tests, compare the instruction files and check the patch for whitespace errors. Verify one document with `node scripts/verify.ts <country>/<project>/<file>/dNNN` (exit 0 match, 1 a failed check, 2 usage or a missing file).
 
 ```sh
-node --test scripts/
+node --test scripts/verify.test.ts
 cmp CLAUDE.md AGENTS.md
 git -C "$PWD" diff --check
 ```
