@@ -54,4 +54,4 @@ Propose the change and obtain approval from @fredestante before implementation. 
 
 ## State
 
-Private and being set up. Nothing has been published. It holds the verifier, its tests and the pull request check. The site opens one pull request per finished document, and @fredestante merges it after the check passes. No deployment.
+Private and being set up. Nothing has been published. It holds the verifier, its tests and the pull request check. A green check on a pull request that changes `.github/` or `scripts/` proves nothing about documents. The site opens one pull request per finished document, and @fredestante merges it after the check passes. Nobody updates or pushes to a `publish/` branch, and "Require branches to be up to date before merging" stays off. No deployment.

@@ -1,5 +1,6 @@
 name: Verify archive
 
+# TODO before this archive is public: judge documents in a separate job that runs no code from the pull request (pull_request_target, base checkout, head files extracted with git archive into a temporary folder, persist-credentials: false), made a required check. Today the pull request's own workflow file and tests run in this job.
 on:
   pull_request:
     branches: [main]
@@ -10,12 +11,14 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
+          persist-credentials: false
           fetch-depth: 0
           ref: ${{ github.event.pull_request.head.sha }}
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 24
       - run: node --test scripts/
@@ -32,7 +35,7 @@ jobs:
           fi
           mkdir -p "$RUNNER_TEMP/base"
           git archive "$BASE" scripts | tar -x -C "$RUNNER_TEMP/base"
-          git diff -z --name-only "$BASE...$HEAD" > "$RUNNER_TEMP/changed-paths"
+          git diff -z --no-renames --name-only "$BASE...$HEAD" > "$RUNNER_TEMP/changed-paths"
           node --input-type=module <<'NODE'
           import { readFileSync, readdirSync } from 'node:fs';
           import { dirname, basename, resolve } from 'node:path';

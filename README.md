@@ -2,7 +2,7 @@
 
 This is the text archive for stillalone.org. It holds the project’s validated transcriptions of public government UAP files, their translations and the evidence needed to check each reading.
 
-The repository is private and being set up. Nothing has been published yet. The site opens one pull request per finished document; @fredestante merges each one after the verifier passes.
+The repository is private and being set up. Nothing has been published yet. The site opens one pull request per finished document; @fredestante merges each one after the verifier passes. Nobody updates or pushes to a `publish/…` branch, and "Require branches to be up to date before merging" stays off: the site counts a merge only when the pull request's head is still its own commit.
 
 ## Layout
 
@@ -22,6 +22,17 @@ A line is cited as `<file>/pNNN/lN`, for example `br-an/ARX.0.0.197/p003/l3`. To
 
 You need Git and Node.js 24. Nothing else is installed.
 
+First try it on the invented test document that ships with the verifier, from the repository root:
+
+```sh
+cd test/fixtures
+node ../../scripts/verify.ts br/br-test/INVENTED.0.0.1/d001
+```
+
+It prints `scan fingerprints not checked` and `OK br/br-test/INVENTED.0.0.1/d001` and exits 0.
+
+Then a published document. While the archive is private, only its members can clone it. `<commit>` is the commit named where you found the document: the landed commit in its citation, or the merge commit of its pull request.
+
 ```sh
 git clone https://github.com/stillaloneorg/archive.git
 cd archive
@@ -33,7 +44,9 @@ The verifier re-runs the comparison that settled the text (`scripts/rules/layout
 
 Exit codes: `0` everything matches; `1` a check failed (the line names the check, the file and the page or block, never text); `2` usage, a missing file or an unknown rule.
 
-Every pull request to `main` runs `.github/workflows/verify.yml`: the scripts’ own tests, the instruction-file comparison, and the base commit’s verifier on every document the pull request touches.
+`OK` proves that a document's files agree with each other: the settled text and the English follow from the raw readings, the decisions and the receipts in the same commit. It does not prove where they came from, since a consistent rewrite of all of them also passes; provenance comes from the SHA-256s the site publishes for each document's files and, later, the nightly stamps.
+
+Every pull request to `main` runs `.github/workflows/verify.yml`: the scripts’ own tests, the instruction-file comparison, and the base commit’s verifier on every document the pull request touches. A green check on a pull request that changes `.github/` or `scripts/` proves nothing about documents.
 
 ## Attribution
 

@@ -77,6 +77,33 @@ for (const [suffix, check] of [[".md", "original"], [".en.md", "english"], [".ra
   });
 }
 
+for (const [suffix, check] of [[".md", "original"], [".en.md", "english"]]) {
+  test(`one byte appended to d001${suffix} fails ${check}`, t => {
+    const dir = copy(t), path = resolve(dir, document + suffix);
+    writeFileSync(path, Buffer.concat([readFileSync(path), Buffer.from("\n")]));
+    rejected(dir, 1, check, document + suffix);
+  });
+}
+
+test("one changed payload byte in d001.raw-1.md fails raw sha256", t => {
+  const dir = copy(t), path = resolve(dir, document + ".raw-1.md");
+  const bytes = readFileSync(path), offset = Buffer.byteLength("=== p001 ===\n");
+  assert.ok(bytes[offset] >= 65 && bytes[offset] <= 90, "first payload byte is a letter");
+  bytes[offset] ^= 1;
+  writeFileSync(path, bytes);
+  const result = rejected(dir, 1, "raw sha256", document + ".raw-1.md");
+  assert.ok(result.stderr.endsWith("p001\n"));
+});
+
+test("only a changed b receipt fails english receipt", t => {
+  const dir = copy(t);
+  editAudit(dir, a => {
+    const block = a.english.blocks[0];
+    block.b_receipt = (block.b_receipt[0] === "0" ? "1" : "0") + block.b_receipt.slice(1);
+  });
+  rejected(dir, 1, "english receipt", auditFile);
+});
+
 test("an unused English draft still needs its receipt", t => {
   const dir = copy(t);
   editAudit(dir, a => { assert.equal(a.english.blocks[0].answer, "text"); a.english.blocks[0].a = "X" + a.english.blocks[0].a.slice(1); });
@@ -117,6 +144,13 @@ test("an English project verifies without English evidence", t => {
   assert.equal(run(dir).status, 0);
 });
 
+test("an english project refuses retained english evidence without an english file", t => {
+  const dir = copy(t);
+  editAudit(dir, a => { a.language = "en"; });
+  unlinkSync(resolve(dir, document + ".en.md"));
+  rejected(dir, 1, "structure", auditFile);
+});
+
 test("extra document files fail the allow-list", t => {
   const dir = copy(t);
   writeFileSync(resolve(dir, document + ".extra.md"), "");
@@ -144,6 +178,12 @@ test("audit pages follow manifest positions in order", t => {
 test("manifest positions cover the whole cut", t => {
   const dir = copy(t);
   editJson(dir, folder + "/file.yaml", a => { a.pages[1].position = 3; });
+  rejected(dir, 1, "structure", folder + "/file.yaml");
+});
+
+test("manifest pages in the document range must publish text", t => {
+  const dir = copy(t);
+  editJson(dir, folder + "/file.yaml", a => { a.pages[0].text = "held"; });
   rejected(dir, 1, "structure", folder + "/file.yaml");
 });
 
@@ -288,6 +328,11 @@ test("bad invocation exits 2", t => {
   for (const args of [[], [document, "--scans"], [document, "--other", "."], ["../d001"]]) {
     rejected(dir, 2, "usage", "-", args);
   }
+});
+
+test("a document path containing a parent segment exits 2", t => {
+  const dir = copy(t);
+  rejected(dir, 2, "usage", "-", ["br/br-test/../br-test/INVENTED.0.0.1/d001"]);
 });
 
 function checkSums(dir: string) {

@@ -15,7 +15,7 @@ type Block = {
   arbiter: string; arbiter_receipt: string;
   question?: string; answer?: "a" | "b" | "arbiter" | "text"; text?: string; by?: string; lang?: string;
 };
-type FilePage = { page: string; position: number; scan: string; sha256: string | null };
+type FilePage = { page: string; position: number; scan: string; sha256: string | null; text: string };
 type Rule = { settledText: typeof settledText };
 const hash = (bytes: string | Buffer) => createHash("sha256").update(bytes).digest("hex");
 const equal = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b);
@@ -72,7 +72,7 @@ async function verify() {
   requireCheck(Number.isSafeInteger(cut.first) && Number.isSafeInteger(cut.last) && cut.first > 0 && cut.last >= cut.first);
   const range = manifest.pages.filter(p => p.position >= cut.first && p.position <= cut.last);
   requireCheck(range.length === cut.last - cut.first + 1
-    && range.every((p, i) => p.position === cut.first + i && /^p\d{3,}$/.test(p.page))
+    && range.every((p, i) => p.position === cut.first + i && /^p\d{3,}$/.test(p.page) && p.text === "publish")
     && new Set(range.map(p => p.page)).size === range.length);
   at("structure", auditPath);
   const audit = JSON.parse(read(auditPath).toString("utf8")) as {
