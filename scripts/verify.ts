@@ -71,6 +71,8 @@ async function verify() {
   const cut = cuts[0];
   requireCheck(Number.isSafeInteger(cut.first) && Number.isSafeInteger(cut.last) && cut.first > 0 && cut.last >= cut.first);
   const range = manifest.pages.filter(p => p.position >= cut.first && p.position <= cut.last);
+  // TODO(site row 13, review F5): require `text === "publish"` only for documents whose own `dNNN.*` files the pull request
+  // changes; today a page held after an earlier document landed turns every later pull request of the same file red.
   requireCheck(range.length === cut.last - cut.first + 1
     && range.every((p, i) => p.position === cut.first + i && /^p\d{3,}$/.test(p.page) && p.text === "publish")
     && new Set(range.map(p => p.page)).size === range.length);

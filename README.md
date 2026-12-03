@@ -46,7 +46,7 @@ Exit codes: `0` everything matches; `1` a check failed (the line names the check
 
 `OK` proves that a document's files agree with each other: the settled text and the English follow from the raw readings, the decisions and the receipts in the same commit. It does not prove where they came from, since a consistent rewrite of all of them also passes; provenance comes from the SHA-256s the site publishes for each document's files and, later, the nightly stamps.
 
-Every pull request to `main` runs `.github/workflows/verify.yml`: the scripts’ own tests, the instruction-file comparison, and the base commit’s verifier on every document the pull request touches. A green check on a pull request that changes `.github/` or `scripts/` proves nothing about documents.
+Every pull request to `main` runs `.github/workflows/verify.yml`: the scripts’ own tests, the instruction-file comparison, and the base commit’s verifier on every document the pull request touches. A green check on a pull request that changes `.github/` or `scripts/` proves nothing about documents. A red check on a document pull request can come from an earlier document of the same holder file, not the new one: a changed `file.yaml` makes the check verify every document in the folder again, and a page held after its document was published fails the page-text check. @fredestante then reads which document the failing line names, and either merges on that red check or has the held text removed first.
 
 ## Attribution
 
