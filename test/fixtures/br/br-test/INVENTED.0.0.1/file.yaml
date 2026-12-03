@@ -1,0 +1,35 @@
+{
+ "file": "br-test/INVENTED.0.0.1",
+ "registry": {
+  "repository": "stillaloneorg/index-staging",
+  "path": "projects/br-test/INVENTED.0.0.1.yaml",
+  "commit": "cccccccccccccccccccccccccccccccccccccccc",
+  "blob": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/br-test/INVENTED.0.0.1/p001",
+   "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "holder_link",
+   "address": "https://example.org/invented.pdf",
+   "sha256": null,
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 2
+  }
+ ],
+ "retired": []
+}

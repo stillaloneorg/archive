@@ -1,0 +1,229 @@
+import { createHash } from "node:crypto";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { basename, dirname, resolve } from "node:path";
+import { pathToFileURL } from "node:url";
+import type { Closed, settledText } from "./rules/layout-2.ts";
+
+type Page = {
+  page: string; settled_at: number; rule: string;
+  raw: { bytes: number; sha256: string }[];
+  choices: { a: [number, number]; b: [number, number]; answer: Closed["answer"]; text?: string }[];
+};
+type Block = {
+  id: string; lines: [number, number]; sha256: string;
+  a: string; a_receipt: string; b: string; b_receipt: string;
+  arbiter: string; arbiter_receipt: string;
+  question?: string; answer?: "a" | "b" | "arbiter" | "text"; text?: string; by?: string; lang?: string;
+};
+type FilePage = { page: string; position: number; scan: string; sha256: string | null };
+type Rule = { settledText: typeof settledText };
+const hash = (bytes: string | Buffer) => createHash("sha256").update(bytes).digest("hex");
+const equal = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b);
+const owns = (value: object, key: string) => Object.hasOwn(value, key);
+let check = "usage", file = "-", item = "-";
+class Failure extends Error { code: number = 1; }
+function fail(code = 1): never {
+  const error = new Failure();
+  error.code = code;
+  throw error;
+}
+function at(name: string, path: string, id = "-") { check = name; file = path; item = id; }
+function requireCheck(value: unknown): asserts value { if (!value) fail(); }
+function read(path: string): Buffer {
+  try { return readFileSync(path); }
+  catch (error) {
+    if (["ENOENT", "ENOTDIR", "EISDIR"].includes((error as NodeJS.ErrnoException).code ?? "")) fail(2);
+    throw error;
+  }
+}
+function checkRendered(name: string, path: string, pages: { page: string; text: string }[]) {
+  at(name, path, pages[0].page);
+  const actual = read(path);
+  let offset = 0;
+  for (const page of pages) {
+    at(name, path, page.page);
+    const expected = Buffer.from(page.text);
+    requireCheck(actual.subarray(offset, offset + expected.length).equals(expected));
+    offset += expected.length;
+  }
+  requireCheck(offset === actual.length);
+}
+
+async function verify() {
+  const args = process.argv.slice(2);
+  if (args.length !== 1 && !(args.length === 3 && args[1] === "--scans" && args[2])) fail(2);
+  const document = args[0];
+  // Keep diagnostics to paths and derived identifiers, even for malformed evidence.
+  if (!/^(?:[^/\x00-\x1f\x7f]+\/){3,}d\d{3,}$/.test(document)
+    || document.split("/").some(part => part === "." || part === "..")) fail(2);
+  const folder = dirname(document), number = basename(document);
+  const path = (suffix: string) => document + suffix;
+  const auditPath = path(".audit.json"), manifestPath = folder + "/file.yaml";
+
+  // D-8.1: the manifest, range and document's complete set of files.
+  at("structure", manifestPath);
+  const manifest = JSON.parse(read(manifestPath).toString("utf8")) as {
+    file: string; pages: FilePage[]; cut: { document: string; first: number; last: number }[];
+  };
+  requireCheck(manifest && Array.isArray(manifest.pages) && Array.isArray(manifest.cut));
+  const cuts = manifest.cut.filter(c => c.document === number);
+  requireCheck(cuts.length === 1);
+  const cut = cuts[0];
+  requireCheck(Number.isSafeInteger(cut.first) && Number.isSafeInteger(cut.last) && cut.first > 0 && cut.last >= cut.first);
+  const range = manifest.pages.filter(p => p.position >= cut.first && p.position <= cut.last);
+  requireCheck(range.length === cut.last - cut.first + 1
+    && range.every((p, i) => p.position === cut.first + i && /^p\d{3,}$/.test(p.page))
+    && new Set(range.map(p => p.page)).size === range.length);
+  at("structure", auditPath);
+  const audit = JSON.parse(read(auditPath).toString("utf8")) as {
+    document: string; language: string; pages: Page[];
+    english?: { source_pages: { page: string; settled_at: number }[]; blocks: Block[]; translators?: string[]; arbiter?: string };
+  };
+  requireCheck(audit && typeof audit.language === "string" && Array.isArray(audit.pages));
+  requireCheck(manifest.file === basename(dirname(folder)) + "/" + basename(folder)
+    && audit.document === manifest.file + "/" + number);
+  requireCheck(equal(audit.pages.map(p => p.page), range.map(p => p.page)));
+  const language = audit.language.toLowerCase();
+  const english = language !== "en" && !language.startsWith("en-");
+  const allowed = [".md", ".raw-1.md", ".raw-2.md", ".audit.json", ...(english ? [".en.md"] : [])];
+  for (const entry of readdirSync(folder)) {
+    if (entry.startsWith(number + ".") && !allowed.includes(entry.slice(number.length))) {
+      at("structure", folder + "/" + entry);
+      fail();
+    }
+  }
+  at("structure", auditPath);
+  requireCheck(english || !owns(audit, "english"));
+  for (const page of audit.pages) {
+    at("structure", auditPath, page.page);
+    requireCheck(Number.isSafeInteger(page.settled_at) && Array.isArray(page.raw) && page.raw.length === 2
+      && page.raw.every(r => Number.isSafeInteger(r.bytes) && r.bytes >= 0 && /^[a-f0-9]{64}$/.test(r.sha256))
+      && Array.isArray(page.choices));
+  }
+
+  // D-8.2: lengths, rather than marker searches, delimit arbitrary raw bytes.
+  const raw: string[][] = [[], []];
+  const decoder = new TextDecoder("utf-8", { fatal: true, ignoreBOM: true });
+  for (let side = 0; side < 2; side++) {
+    const rawPath = path(`.raw-${side + 1}.md`);
+    at("raw framing", rawPath);
+    const bytes = read(rawPath);
+    let offset = 0;
+    for (const page of audit.pages) {
+      at("raw framing", rawPath, page.page);
+      const marker = Buffer.from(`=== ${page.page} ===\n`);
+      requireCheck(bytes.subarray(offset, offset + marker.length).equals(marker));
+      offset += marker.length;
+      const end = offset + page.raw[side].bytes;
+      requireCheck(end < bytes.length && bytes[end] === 10);
+      const text = bytes.subarray(offset, end);
+      at("raw sha256", rawPath, page.page);
+      requireCheck(hash(text) === page.raw[side].sha256);
+      raw[side].push(decoder.decode(text));
+      offset = end + 1;
+    }
+    at("raw framing", rawPath, audit.pages.at(-1)!.page);
+    requireCheck(offset === bytes.length);
+  }
+
+  // D-8.3: import from this verifier's own tree, including when run from a PR base.
+  const rules = new Map<string, Rule>();
+  for (const page of audit.pages) {
+    at("rule", auditPath, page.page);
+    if (typeof page.rule !== "string" || !/^[a-z][a-z0-9-]*$/.test(page.rule)) fail(2);
+    if (!rules.has(page.rule)) {
+      const rulePath = resolve(import.meta.dirname, "rules", page.rule + ".ts");
+      if (!existsSync(rulePath)) fail(2);
+      let module: Rule;
+      try { module = await import(pathToFileURL(rulePath).href); } catch { fail(2); }
+      if (typeof module.settledText !== "function") fail(2);
+      rules.set(page.rule, module);
+    }
+  }
+
+  // D-8.4: the rule enforces a bijection between choices and open items.
+  const texts: { page: string; text: string }[] = [];
+  const original: { page: string; text: string }[] = [];
+  for (const [i, page] of audit.pages.entries()) {
+    at("settlement", auditPath, page.page);
+    const lines: Closed[] = page.choices.map(c => ({ a_start: c.a[0], a_end: c.a[1],
+      b_start: c.b[0], b_end: c.b[1], status: "decided", answer: c.answer, text: c.text ?? null }));
+    const { text } = rules.get(page.rule)!.settledText(raw[0][i], raw[1][i], page.rule, lines);
+    texts.push({ page: page.page, text });
+    original.push({ page: page.page, text: `=== ${page.page} ===\n` + text.split("\n").map((line, n) =>
+      line === "" ? "\n" : line + `  <!-- l${n + 1} -->\n`).join("") });
+  }
+  checkRendered("original", path(".md"), original);
+
+  // D-8.5: derive the English source blocks using translation.ts's blocks rule.
+  if (english) {
+    at("english source", auditPath);
+    const evidence = audit.english;
+    requireCheck(evidence && Array.isArray(evidence.source_pages) && evidence.source_pages.length === audit.pages.length
+      && evidence.source_pages.every((p, i) => p.page === audit.pages[i].page && p.settled_at === audit.pages[i].settled_at));
+    const blocks: { id: string; page: string; lines: [number, number]; sha256: string }[] = [];
+    for (const { page, text } of texts) {
+      const lines = text.split("\n");
+      for (let start = 0; start < lines.length;) {
+        if (!lines[start].trim()) { start++; continue; }
+        let end = start + 1;
+        while (end < lines.length && end - start < 4 && lines[end].trim()) end++;
+        blocks.push({ id: manifest.file + "/" + page + "/l" + (start + 1), page,
+          lines: [start + 1, end], sha256: hash(lines.slice(start, end).join("\n")) });
+        start = end;
+      }
+    }
+    at("english blocks", auditPath);
+    requireCheck(Array.isArray(evidence.blocks) && evidence.blocks.length === blocks.length);
+    if (!blocks.length) requireCheck(!owns(evidence, "translators") && !owns(evidence, "arbiter"));
+    const translations: string[] = [];
+    for (const [i, source] of blocks.entries()) {
+      at("english blocks", auditPath, source.id);
+      const block = evidence.blocks[i];
+      requireCheck(block && block.id === source.id && equal(block.lines, source.lines) && block.sha256 === source.sha256);
+      at("english receipt", auditPath, source.id);
+      for (const draft of ["a", "b", "arbiter"] as const) {
+        requireCheck(typeof block[draft] === "string"
+          && block[draft + "_receipt"] === hash(JSON.stringify([block[draft], draft === "arbiter" ? block.question ?? null : null])));
+      }
+      at("english decision", auditPath, source.id);
+      const flags = ["question", "answer", "by", "lang"] as const;
+      const flagged = flags.some(key => owns(block, key));
+      requireCheck(!flagged || flags.every(key => owns(block, key) && typeof block[key] === "string" && block[key]!.length > 0));
+      let text = block.arbiter;
+      if (flagged) {
+        requireCheck(["a", "b", "arbiter", "text"].includes(block.answer!));
+        text = block.answer === "text" ? block.text! : block[block.answer!];
+        requireCheck(typeof text === "string");
+      }
+      const [first, last] = source.lines;
+      translations.push(`<!-- l${first}${first === last ? "" : "-l" + last} -->\n` + text + "\n\n");
+    }
+    const rendered: { page: string; text: string }[] = [];
+    for (const page of audit.pages) {
+      let text = `=== ${page.page} ===\n`;
+      blocks.forEach((block, i) => { if (block.page === page.page) text += translations[i]; });
+      rendered.push({ page: page.page, text });
+    }
+    checkRendered("english", path(".en.md"), rendered);
+  }
+
+  // D-8.6: only the shown pages of this document have local scan fingerprints.
+  if (args.length === 3) {
+    for (const page of range.filter(p => p.scan === "shown")) {
+      const png = resolve(args[2], page.page + ".png"), jpg = resolve(args[2], page.page + ".jpg");
+      const scanPath = existsSync(png) ? png : existsSync(jpg) ? jpg : png;
+      at("scan sha256", scanPath, page.page);
+      requireCheck(hash(read(scanPath)) === page.sha256);
+    }
+  } else process.stdout.write("scan fingerprints not checked\n");
+  process.stdout.write(`OK ${document}\n`);
+}
+
+try { await verify(); }
+catch (error) {
+  // Never forward an exception message: parsers and rules may quote document text.
+  const safe = (value: string) => value.replace(/[\x00-\x1f\x7f]/g, "?");
+  process.stderr.write(`FAIL ${check}: ${safe(file)} ${safe(item)}\n`);
+  process.exitCode = error instanceof Failure ? error.code : 1;
+}

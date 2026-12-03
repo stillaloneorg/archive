@@ -1,0 +1,58 @@
+name: Verify archive
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node --test scripts/
+      - run: cmp CLAUDE.md AGENTS.md
+      - name: Verify touched documents with the base verifier
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! git cat-file -e "$BASE:scripts/verify.ts" 2>/dev/null; then
+            exit 0
+          fi
+          mkdir -p "$RUNNER_TEMP/base"
+          git archive "$BASE" scripts | tar -x -C "$RUNNER_TEMP/base"
+          git diff -z --name-only "$BASE...$HEAD" > "$RUNNER_TEMP/changed-paths"
+          node --input-type=module <<'NODE'
+          import { readFileSync, readdirSync } from 'node:fs';
+          import { dirname, basename, resolve } from 'node:path';
+          import { spawnSync } from 'node:child_process';
+          const documents = new Set();
+          const changed = readFileSync(resolve(process.env.RUNNER_TEMP, 'changed-paths'), 'utf8').split('\0').filter(Boolean);
+          for (const path of changed) {
+            const folder = dirname(path), name = basename(path);
+            const document = /^(d\d{3,})\./.exec(name);
+            if (document) documents.add(folder + '/' + document[1]);
+            if (name === 'file.yaml') {
+              for (const entry of readdirSync(folder)) {
+                const audit = /^(d\d{3,})\.audit\.json$/.exec(entry);
+                if (audit) documents.add(folder + '/' + audit[1]);
+              }
+            }
+          }
+          const verifier = resolve(process.env.RUNNER_TEMP, 'base/scripts/verify.ts');
+          for (const document of [...documents].sort()) {
+            const result = spawnSync(process.execPath, [verifier, document], { stdio: 'inherit' });
+            if (result.error || result.status !== 0) process.exit(1);
+          }
+          NODE

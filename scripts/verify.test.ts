@@ -1,0 +1,314 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
+import { spawnSync } from "node:child_process";
+import { cpSync, mkdtempSync, readFileSync, readdirSync, rmSync, unlinkSync, writeFileSync } from "node:fs";
+import { resolve } from "node:path";
+
+const root = resolve(import.meta.dirname, "..");
+const fixtures = resolve(root, "test/fixtures");
+const verifier = resolve(root, "scripts/verify.ts");
+const document = "br/br-test/INVENTED.0.0.1/d001";
+const folder = "br/br-test/INVENTED.0.0.1";
+const auditFile = document + ".audit.json";
+const hash = (value: string | Buffer) => createHash("sha256").update(value).digest("hex");
+const fixtureAudit = JSON.parse(readFileSync(resolve(fixtures, auditFile), "utf8"));
+const textLines = new Set<string>();
+for (const name of readdirSync(resolve(fixtures, folder)).filter(name => name.endsWith(".md"))) {
+  for (const line of readFileSync(resolve(fixtures, folder, name), "utf8").split(/\r?\n/)) {
+    if (line.trim()) textLines.add(line);
+  }
+}
+for (const block of fixtureAudit.english.blocks) {
+  for (const key of ["a", "b", "arbiter", "question", "text"]) {
+    for (const line of (block[key] ?? "").split("\n")) if (line.trim()) textLines.add(line);
+  }
+}
+for (const page of fixtureAudit.pages) for (const choice of page.choices) {
+  if (choice.text) textLines.add(choice.text);
+}
+
+function copy(t: { after: (fn: () => void) => void }) {
+  // Keep every temporary write inside the archive checkout.
+  const dir = mkdtempSync(resolve(root, "test/.verify-"));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  cpSync(fixtures, dir, { recursive: true });
+  return dir;
+}
+function editJson(dir: string, path: string, change: (value: any) => void) {
+  const target = resolve(dir, path), value = JSON.parse(readFileSync(target, "utf8"));
+  change(value);
+  writeFileSync(target, JSON.stringify(value));
+}
+function editAudit(dir: string, change: (value: any) => void) { editJson(dir, auditFile, change); }
+function run(dir: string, args = [document]) {
+  const result = spawnSync(process.execPath, [verifier, ...args], { cwd: dir, encoding: "utf8" });
+  assert.ifError(result.error);
+  for (const line of (result.stdout + result.stderr).split("\n")) {
+    for (const text of textLines) assert.ok(!line.includes(text), "verifier leaked fixture text");
+  }
+  return result;
+}
+function rejected(dir: string, code: number, check: string, path: string, args?: string[]) {
+  const result = run(dir, args);
+  assert.equal(result.status, code);
+  assert.equal(result.stdout, "");
+  assert.ok(result.stderr.startsWith(`FAIL ${check}: ${path} `), result.stderr);
+  assert.equal(result.stderr.split("\n").length, 2, "one diagnostic line only");
+  return result;
+}
+
+test("shared fixture verifies without local scans", t => {
+  const result = run(copy(t));
+  assert.equal(result.status, 0);
+  assert.equal(result.stderr, "");
+  assert.equal(result.stdout, `scan fingerprints not checked\nOK ${document}\n`);
+});
+
+for (const [suffix, check] of [[".md", "original"], [".en.md", "english"], [".raw-2.md", "raw sha256"]]) {
+  test(`one changed character in d001${suffix} fails ${check}`, t => {
+    const dir = copy(t), target = resolve(dir, document + suffix);
+    const bytes = readFileSync(target);
+    // Change text, keeping markers, lengths and framing intact.
+    bytes[bytes.indexOf(Buffer.from(suffix === ".en.md" ? "Copper" : "Papel"))] ^= 1;
+    writeFileSync(target, bytes);
+    const result = rejected(dir, 1, check, document + suffix);
+    if (suffix === ".raw-2.md") assert.ok(result.stderr.endsWith("p001\n"));
+  });
+}
+
+test("an unused English draft still needs its receipt", t => {
+  const dir = copy(t);
+  editAudit(dir, a => { assert.equal(a.english.blocks[0].answer, "text"); a.english.blocks[0].a = "X" + a.english.blocks[0].a.slice(1); });
+  const result = rejected(dir, 1, "english receipt", auditFile);
+  assert.ok(result.stderr.endsWith("br-test/INVENTED.0.0.1/p001/l1\n"));
+});
+
+test("the arbiter question is included in its receipt", t => {
+  const dir = copy(t);
+  editAudit(dir, a => { const b = a.english.blocks[0]; b.question = "X" + b.question.slice(1); });
+  rejected(dir, 1, "english receipt", auditFile);
+});
+
+test("a missing raw file exits 2", t => {
+  const dir = copy(t);
+  unlinkSync(resolve(dir, document + ".raw-1.md"));
+  rejected(dir, 2, "raw framing", document + ".raw-1.md");
+});
+
+test("an unknown comparison rule exits 2", t => {
+  const dir = copy(t);
+  editAudit(dir, a => { a.pages[0].rule = "layout-9"; });
+  rejected(dir, 2, "rule", auditFile);
+});
+
+for (const language of ["en", "EN-gb"]) {
+  test(`English project ${language} refuses an English file`, t => {
+    const dir = copy(t);
+    editAudit(dir, a => { a.language = language; delete a.english; });
+    rejected(dir, 1, "structure", document + ".en.md");
+  });
+}
+
+test("an English project verifies without English evidence", t => {
+  const dir = copy(t);
+  editAudit(dir, a => { a.language = "EN-gb"; delete a.english; });
+  unlinkSync(resolve(dir, document + ".en.md"));
+  assert.equal(run(dir).status, 0);
+});
+
+test("extra document files fail the allow-list", t => {
+  const dir = copy(t);
+  writeFileSync(resolve(dir, document + ".extra.md"), "");
+  rejected(dir, 1, "structure", document + ".extra.md");
+});
+
+test("invalid manifest JSON fails structure without quoting it", t => {
+  const dir = copy(t);
+  writeFileSync(resolve(dir, folder, "file.yaml"), "{" + fixtureAudit.english.blocks[0].a);
+  rejected(dir, 1, "structure", folder + "/file.yaml");
+});
+
+test("the document must be in the cut", t => {
+  const dir = copy(t);
+  editJson(dir, folder + "/file.yaml", a => { a.cut = []; });
+  rejected(dir, 1, "structure", folder + "/file.yaml");
+});
+
+test("audit pages follow manifest positions in order", t => {
+  const dir = copy(t);
+  editAudit(dir, a => { a.pages.reverse(); });
+  rejected(dir, 1, "structure", auditFile);
+});
+
+test("manifest positions cover the whole cut", t => {
+  const dir = copy(t);
+  editJson(dir, folder + "/file.yaml", a => { a.pages[1].position = 3; });
+  rejected(dir, 1, "structure", folder + "/file.yaml");
+});
+
+test("raw framing rejects trailing bytes", t => {
+  const dir = copy(t), path = resolve(dir, document + ".raw-1.md");
+  writeFileSync(path, Buffer.concat([readFileSync(path), Buffer.from("\n")]));
+  rejected(dir, 1, "raw framing", document + ".raw-1.md");
+});
+
+test("raw framing requires a newline after each page", t => {
+  const dir = copy(t), path = resolve(dir, document + ".raw-1.md");
+  const bytes = readFileSync(path);
+  const offset = Buffer.byteLength("=== p001 ===\n") + fixtureAudit.pages[0].raw[0].bytes;
+  bytes[offset] = 88;
+  writeFileSync(path, bytes);
+  rejected(dir, 1, "raw framing", document + ".raw-1.md");
+});
+
+for (const decision of ["missing", "unmatched", "duplicate"]) {
+  test(`${decision} original decision fails settlement`, t => {
+    const dir = copy(t);
+    editAudit(dir, a => {
+      const choices = a.pages[0].choices;
+      if (decision === "missing") choices.pop();
+      if (decision === "unmatched") choices[0].a[0]++;
+      if (decision === "duplicate") choices.push(choices[0]);
+    });
+    rejected(dir, 1, "settlement", auditFile);
+  });
+}
+
+test("English source pages pin settlement timestamps", t => {
+  const dir = copy(t);
+  editAudit(dir, a => { a.english.source_pages[0].settled_at++; });
+  rejected(dir, 1, "english source", auditFile);
+});
+
+for (const field of ["id", "lines", "sha256", "count"]) {
+  test(`English source block ${field} must match`, t => {
+    const dir = copy(t);
+    editAudit(dir, a => {
+      const b = a.english.blocks[0];
+      if (field === "id") b.id += "x";
+      if (field === "lines") b.lines[1]++;
+      if (field === "sha256") b.sha256 = "0".repeat(64);
+      if (field === "count") a.english.blocks.push(b);
+    });
+    rejected(dir, 1, "english blocks", auditFile);
+  });
+}
+
+test("English flag fields must appear together", t => {
+  const dir = copy(t);
+  editAudit(dir, a => { delete a.english.blocks[0].lang; });
+  rejected(dir, 1, "english decision", auditFile);
+});
+
+test("English selection honours a, b, arbiter and unflagged arbitration", t => {
+  const dir = copy(t);
+  for (const answer of ["a", "b", "arbiter", "unflagged"]) {
+    const block = structuredClone(fixtureAudit.english.blocks[0]);
+    if (answer === "unflagged") {
+      for (const field of ["question", "answer", "by", "lang", "text"]) delete block[field];
+      block.arbiter_receipt = hash(JSON.stringify([block.arbiter, null]));
+    } else block.answer = answer;
+    editAudit(dir, a => { a.english.blocks = [block]; });
+    const text = answer === "unflagged" ? block.arbiter : block[answer];
+    writeFileSync(resolve(dir, document + ".en.md"), `=== p001 ===\n<!-- l1-l3 -->\n${text}\n\n=== p002 ===\n`);
+    assert.equal(run(dir).status, 0, answer);
+  }
+  editAudit(dir, a => {
+    a.english.blocks[0] = structuredClone(fixtureAudit.english.blocks[0]);
+    a.english.blocks[0].answer = "other";
+  });
+  rejected(dir, 1, "english decision", auditFile);
+});
+
+test("English blocks stop at four lines and at blank lines", t => {
+  const dir = copy(t), source = "One\nTwo\nThree\nFour\nFive\n\nSix";
+  const raw = `=== p001 ===\n${source}\n=== p002 ===\n\n`;
+  for (const suffix of [".raw-1.md", ".raw-2.md"]) writeFileSync(resolve(dir, document + suffix), raw);
+  writeFileSync(resolve(dir, document + ".md"), "=== p001 ===\n" + source.split("\n").map((line, i) =>
+    line ? `${line}  <!-- l${i + 1} -->\n` : "\n").join("") + "=== p002 ===\n\n");
+  const specs = [
+    { lines: [1, 4], text: "One\nTwo\nThree\nFour" },
+    { lines: [5, 5], text: "Five" },
+    { lines: [7, 7], text: "Six" },
+  ];
+  editAudit(dir, a => {
+    a.pages[0].choices = [];
+    for (const raw of a.pages[0].raw) { raw.bytes = Buffer.byteLength(source); raw.sha256 = hash(source); }
+    a.english.blocks = specs.map(({ lines, text }) => ({
+      id: `br-test/INVENTED.0.0.1/p001/l${lines[0]}`, lines, sha256: hash(text),
+      a: text, b: text, arbiter: text,
+      a_receipt: hash(JSON.stringify([text, null])), b_receipt: hash(JSON.stringify([text, null])),
+      arbiter_receipt: hash(JSON.stringify([text, null])),
+    }));
+  });
+  writeFileSync(resolve(dir, document + ".en.md"), "=== p001 ===\n" + specs.map(({ lines: [first, last], text }) =>
+    `<!-- l${first}${first === last ? "" : "-l" + last} -->\n${text}\n\n`).join("") + "=== p002 ===\n");
+  assert.equal(run(dir).status, 0);
+});
+
+test("an empty document renders markers and has no translators or arbiter", t => {
+  const dir = copy(t);
+  const raw = "=== p001 ===\n\n=== p002 ===\n\n";
+  for (const suffix of [".raw-1.md", ".raw-2.md", ".md"]) writeFileSync(resolve(dir, document + suffix), raw);
+  writeFileSync(resolve(dir, document + ".en.md"), "=== p001 ===\n=== p002 ===\n");
+  editAudit(dir, a => {
+    for (const page of a.pages) {
+      for (const raw of page.raw) { raw.bytes = 0; raw.sha256 = hash(""); }
+      page.choices = [];
+    }
+    a.english.blocks = [];
+    delete a.english.translators; delete a.english.arbiter;
+  });
+  assert.equal(run(dir).status, 0);
+  for (const field of ["translators", "arbiter"]) {
+    editAudit(dir, a => { a.english[field] = field === "translators" ? [] : "r5"; });
+    rejected(dir, 1, "english blocks", auditFile);
+    editAudit(dir, a => { delete a.english[field]; });
+  }
+});
+
+for (const extension of ["png", "jpg"]) {
+  test(`local ${extension} scan fingerprints are checked`, t => {
+    const dir = copy(t), scanPath = resolve(dir, "p001." + extension);
+    writeFileSync(scanPath, "invented scan bytes");
+    editJson(dir, folder + "/file.yaml", a => { a.pages[0].sha256 = hash(readFileSync(scanPath)); });
+    const args = [document, "--scans", "."], result = run(dir, args);
+    assert.equal(result.status, 0);
+    assert.equal(result.stdout, `OK ${document}\n`);
+    writeFileSync(scanPath, "changed scan bytes");
+    rejected(dir, 1, "scan sha256", scanPath, args);
+    unlinkSync(scanPath);
+    rejected(dir, 2, "scan sha256", resolve(dir, "p001.png"), args);
+  });
+}
+
+test("bad invocation exits 2", t => {
+  const dir = copy(t);
+  for (const args of [[], [document, "--scans"], [document, "--other", "."], ["../d001"]]) {
+    rejected(dir, 2, "usage", "-", args);
+  }
+});
+
+function checkSums(dir: string) {
+  const entries = readFileSync(resolve(dir, "SHA256SUMS"), "utf8").trimEnd().split("\n");
+  const names: string[] = [];
+  for (const entry of entries) {
+    const match = /^([a-f0-9]{64})  (.+)$/.exec(entry);
+    assert.ok(match, "valid SHA256SUMS entry");
+    assert.equal(hash(readFileSync(resolve(dir, match[2]))), match[1], match[2]);
+    names.push(match[2]);
+  }
+  return names;
+}
+test("fixture files match the complete SHA256SUMS manifest", t => {
+  const dir = copy(t);
+  const names = checkSums(dir);
+  assert.deepEqual(names.sort(), readdirSync(resolve(dir, folder)).map(name => folder + "/" + name).sort());
+});
+
+test("layout-2 byte copy matches its pinned SHA256SUMS", () => {
+  const dir = resolve(root, "scripts/rules");
+  assert.deepEqual(checkSums(dir), ["layout-2.ts"]);
+  assert.equal(hash(readFileSync(resolve(dir, "layout-2.ts"))), "6ad09a937185871354b7c7b5386fff75b5ff957f0dc73348c9730ef1b9ca9b26");
+});
