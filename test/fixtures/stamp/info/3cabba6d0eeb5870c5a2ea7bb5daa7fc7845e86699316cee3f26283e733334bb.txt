@@ -1,0 +1,16 @@
+File sha256 hash: e8e3b5b2dc0f3207289bc7fa2027c4ab8f2084af6e0f9fb1d465db379f6daf18
+Timestamp:
+append 000102030405060708090a0b0c0d0e0f
+sha256
+ -> append a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0
+    sha256
+    verify PendingAttestation('https://alice.btc.calendar.opentimestamps.org')
+    prepend b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0
+    sha256
+    sha256
+    verify BitcoinBlockHeaderAttestation(900001)
+    # Bitcoin block merkle root 9be591b5e7b072e9d276b449fa3c88a0d6edcd29e80f4b3600a41d5474f1cc17
+ -> append a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1
+    sha256
+    verify PendingAttestation('https://bob.btc.calendar.opentimestamps.org')
+

@@ -1,0 +1,9 @@
+{
+  "state": "pending",
+  "manifest_sha256": "1d98645c5dfd9d64e41ddfa5765babdf484e13ec9fdbd8e00bd79b1fa09a1962",
+  "submitted_at": 1764900000,
+  "calendars": [
+    "https://alice.btc.calendar.opentimestamps.org",
+    "https://bob.btc.calendar.opentimestamps.org"
+  ]
+}
