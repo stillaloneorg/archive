@@ -12,13 +12,15 @@ jobs:
   stamp:
     # The same file reaches stillaloneorg/archive at launch (site task 7.4).
     if: github.repository == 'stillaloneorg/archive-staging'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           fetch-depth: 0
           ref: main
+          persist-credentials: false
+      - run: echo "DATE=$(date -u +%F)" >> "$GITHUB_ENV"
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 24
@@ -31,24 +33,27 @@ jobs:
           REPOSITORY: ${{ github.repository }}
         run: |
           set -euo pipefail
+          cp -R scripts "$RUNNER_TEMP/scripts"
+          auth_git() { git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)" "$@"; }
+          auth_git fetch origin main
           HEAD_SHA=$(git rev-parse origin/main)
-          DATE=$(date -u +%F)
-          OPEN=$(gh pr list --repo "$REPOSITORY" --head stamp/nightly --state open --json number --jq length)
+          OPEN=$(gh pr list --repo "$REPOSITORY" --head stamp/nightly --state open --json number,isCrossRepository --jq '[.[] | select(.isCrossRepository | not)] | length')
           if [ "$OPEN" -gt 0 ]; then
-            git fetch origin stamp/nightly
+            auth_git fetch origin stamp/nightly
             git checkout -B stamp/nightly origin/stamp/nightly
             LEASE=$(git rev-parse HEAD)
           else
             git checkout -B stamp/nightly origin/main
-            LEASE=$(git ls-remote origin refs/heads/stamp/nightly | awk 'NR == 1 { print $1 }')
+            LEASE=$(auth_git ls-remote origin refs/heads/stamp/nightly | awk 'NR == 1 { print $1 }')
           fi
-          node scripts/stamp-status.ts upgrade
+          node "$RUNNER_TEMP/scripts/stamp-status.ts" upgrade
           STAMP_FAILED=0
-          RESULT=$(node scripts/manifest.ts "$REPOSITORY" "$DATE" "$HEAD_SHA")
+          RESULT=$(node "$RUNNER_TEMP/scripts/manifest.ts" "$REPOSITORY" "$DATE" "$HEAD_SHA") || STAMP_FAILED=1
           printf '%s\n' "$RESULT"
           if [[ "$RESULT" == written\ * ]]; then
-            if ! node scripts/stamp-status.ts stamp "$DATE"; then
+            if ! node "$RUNNER_TEMP/scripts/stamp-status.ts" stamp "$DATE"; then
               STAMP_FAILED=1
+              rm -f "proofs/$DATE/manifest.txt" "proofs/$DATE/manifest.txt.ots"
             fi
           fi
           if [ -d proofs ]; then
@@ -65,8 +70,8 @@ jobs:
           done < <(git diff --cached --name-only -z)
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Stamp proofs $DATE" -m "Signed-off-by: estantef <2853530+fredestante@users.noreply.github.com>"
-            git push --force-with-lease=refs/heads/stamp/nightly:$LEASE origin HEAD:refs/heads/stamp/nightly
-            REMOTE_SHA=$(git ls-remote origin refs/heads/stamp/nightly | awk 'NR == 1 { print $1 }')
+            auth_git push --force-with-lease=refs/heads/stamp/nightly:$LEASE origin HEAD:refs/heads/stamp/nightly
+            REMOTE_SHA=$(auth_git ls-remote origin refs/heads/stamp/nightly | awk 'NR == 1 { print $1 }')
             test "$REMOTE_SHA" = "$(git rev-parse HEAD)"
             if [ "$OPEN" -eq 0 ]; then
               gh pr create --repo "$REPOSITORY" --base main --head stamp/nightly --title "Stamp proofs" --body 'This pull request carries the nightly proofs under proofs/ only. @fredestante merges it.'

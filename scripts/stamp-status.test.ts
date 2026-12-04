@@ -187,6 +187,16 @@ test("A failed upgrade preserves status and removes backups before and after the
   assert.deepEqual(read(n.cwd, n.ots), proof);
 });
 
+test("An upgrade refuses a status digest differing from the manifest and preserves its bytes", async t => {
+  const { upgradeNight } = await import("./stamp-status.ts");
+  const n = night(t);
+  writeFileSync(resolve(n.cwd, n.status), JSON.stringify({ ...n.pending, manifest_sha256: "0".repeat(64) }, null, 2) + "\n");
+  const before = read(n.cwd, n.status), client = upgrade(n.ots, "proofs/2026-12-06/manifest.txt.ots", true);
+  assert.equal(await upgradeNight(n.cwd, n.date, { run: client.run, fetch: noFetch, now }), `${n.date} upgrade failed`);
+  client.done();
+  assert.deepEqual(read(n.cwd, n.status), before);
+});
+
 test("Unsuccessful explorer replies and invalid headers never confirm a night", async t => {
   const { upgradeNight } = await import("./stamp-status.ts");
   for (const variant of ["height unavailable", "header unavailable", "short header", "non-hex header", "wrong hash"]) {

@@ -103,11 +103,14 @@ function checkStamp(folder: string, number: string) {
     const result = spawnSync(client, ["--no-cache", "info", ots], { encoding: "utf8", maxBuffer: 256 * 1024 * 1024 });
     if (result.error) { record(2, "stamp client", ots); continue; }
     const digest = hash(proof.bytes);
+    let info: ReturnType<typeof readInfo> | undefined;
     try {
-      if (result.status !== 0 || readInfo(result.stdout).fileSha256 !== digest) record(1, "stamp proof", ots);
+      info = readInfo(result.stdout);
+      if (result.status !== 0 || info.fileSha256 !== digest) record(1, "stamp proof", ots);
     } catch { record(1, "stamp proof", ots); }
     if (proof.statusInvalid || !proof.status || proof.status.manifest_sha256 !== digest
-      || (proof.status.state === "confirmed" && (!Number.isSafeInteger(proof.status.height) || proof.status.height! < 0))) {
+      || (proof.status.state === "confirmed" && (!Number.isSafeInteger(proof.status.height) || proof.status.height! <= 0
+        || !info?.bitcoin.some(entry => entry.height === proof.status!.height)))) {
       record(1, "stamp status", statusPath);
     }
     else if (proof.status.state !== "confirmed") record(3, "stamp pending", statusPath, "waiting-for-bitcoin");
@@ -117,7 +120,7 @@ function checkStamp(folder: string, number: string) {
     if (first) { at(first.check, first.file, first.item); fail(code); }
   }
   for (const proof of used) {
-    process.stdout.write(`stamp ${proof.path} height ${proof.status!.height}\nots verify ${proof.path}.ots\n`);
+    process.stdout.write(`stamp ${proof.path} height ${proof.status!.height}\n${client === local ? ".ots/bin/ots" : "ots"} verify ${proof.path}.ots\n`);
   }
 }
 

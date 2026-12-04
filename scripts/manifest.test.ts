@@ -115,6 +115,28 @@ test("A path with a control character is refused", async t => {
     { message: "path has a control character" });
 });
 
+for (const separator of ["\u2028", "\u2029"]) {
+  test(`A path with U+${separator.codePointAt(0)!.toString(16).toUpperCase()} is refused`, async t => {
+    const { manifestBytes } = await import("./manifest.ts");
+    const r = repo(t);
+    r.put(`bad${separator}name.md`, "bytes\n"); const head = r.commit("separator path");
+    assert.throws(() => manifestBytes({ cwd: r.cwd, repository, date: "2026-12-04", base: null, head }),
+      { message: "path has a line separator" });
+  });
+}
+
+test("A path with an invalid UTF-8 byte is refused", async t => {
+  const { manifestBytes } = await import("./manifest.ts");
+  const r = repo(t), blob = r.git("hash-object", "-w", "--stdin");
+  const tree = spawnSync("git", ["-C", r.cwd, "mktree", "-z"], { env: r.env, encoding: "utf8",
+    input: Buffer.concat([Buffer.from(`100644 blob ${blob}\tbad`), Buffer.from([0xff]), Buffer.from("name.md\0")]) });
+  assert.ifError(tree.error);
+  assert.equal(tree.status, 0, tree.stderr);
+  const head = r.git("commit-tree", tree.stdout.trim(), "-m", "invalid UTF-8 path");
+  assert.throws(() => manifestBytes({ cwd: r.cwd, repository, date: "2026-12-04", base: null, head }),
+    { message: "path is not valid UTF-8" });
+});
+
 test("The first manifest lists every head path with base none", async t => {
   const { manifestBytes, lastHead } = await import("./manifest.ts");
   const r = repo(t);

@@ -685,7 +685,7 @@ test("The verifier fails on a changed digest and reports pending with its own co
   assert.equal(result.status, 0, result.stderr);
   assert.equal(result.stderr, "");
   assert.equal(result.stdout, `scan fingerprints not checked\nstamp ${stampedManifest} height 900001\n`
-    + `ots verify ${stampedManifest}.ots\nOK ${document}\n`);
+    + `.ots/bin/ots verify ${stampedManifest}.ots\nOK ${document}\n`);
   assert.equal(readFileSync(resolve(dir, ".stamp-client-calls"), "utf8"),
     JSON.stringify(["--no-cache", "info", stampedManifest + ".ots"]) + "\n");
 
@@ -720,6 +720,24 @@ test("A file in no manifest waits for the nightly stamp with exit 3", t => {
   assert.ok(paths.some(path => result.stderr === `FAIL stamp pending: ${path} waiting-for-the-nightly-stamp\n`), result.stderr);
 });
 
+for (const path of [folder + "/file.yaml", document + ".raw-2.md"]) {
+  test(`A confirmed manifest missing ${path.split("/").at(-1)} waits for the nightly stamp`, t => {
+    const dir = stampCopy(t), target = resolve(dir, stampedManifest);
+    const manifest = readFileSync(target, "utf8").split("\n")
+      .filter(line => !line.endsWith(` A ${path}`)).join("\n");
+    assert.equal(manifest.split("\n").filter(line => line.includes(" A ")).length, 5);
+    const proof = Buffer.from(`confirmed partial coverage without ${path}\n`);
+    const info = readFileSync(resolve(stampFixtures, "info", hash(readFileSync(target + ".ots")) + ".txt"), "utf8")
+      .replace(/^File sha256 hash: [a-f0-9]{64}/m, `File sha256 hash: ${hash(manifest)}`);
+    writeFileSync(target, manifest);
+    writeFileSync(target + ".ots", proof);
+    writeFileSync(resolve(dir, "stamp/info", hash(proof) + ".txt"), info);
+    editJson(dir, "proofs/2026-12-05/status.json", status => { status.manifest_sha256 = hash(manifest); });
+    const result = stampRejected(dir, 3, "stamp pending", "waiting-for-the-nightly-stamp");
+    assert.equal(result.stderr, `FAIL stamp pending: ${path} waiting-for-the-nightly-stamp\n`);
+  });
+}
+
 test("An unavailable stamp client exits 2", t => {
   const dir = stampCopy(t);
   rmSync(resolve(dir, ".ots"), { recursive: true });
@@ -741,6 +759,33 @@ test("A status digest differing from its manifest exits 1", t => {
   stampRejected(dir, 1, "stamp status");
 });
 
+test("A confirmed status with a different Bitcoin height is refused", t => {
+  const dir = stampCopy(t);
+  editJson(dir, "proofs/2026-12-05/status.json", status => { status.height = 900002; });
+  const result = stampRejected(dir, 1, "stamp status");
+  assert.equal(result.stderr, "FAIL stamp status: proofs/2026-12-05/status.json -\n");
+});
+
+test("A confirmed status without a Bitcoin attestation is refused", t => {
+  const dir = stampCopy(t, "2026-12-06");
+  const confirmed = JSON.parse(readFileSync(resolve(stampFixtures, "proofs/2026-12-05/status.json"), "utf8"));
+  editJson(dir, "proofs/2026-12-06/status.json", status => {
+    Object.assign(status, { state: "confirmed", height: confirmed.height, block_time: confirmed.block_time,
+      block_time_source: confirmed.block_time_source, confirmed_at: confirmed.confirmed_at });
+  });
+  const result = stampRejected(dir, 1, "stamp status");
+  assert.equal(result.stderr, "FAIL stamp status: proofs/2026-12-06/status.json -\n");
+});
+
+for (const height of [-1, 0]) {
+  test(`A confirmed status with height ${height} is refused`, t => {
+    const dir = stampCopy(t);
+    editJson(dir, "proofs/2026-12-05/status.json", status => { status.height = height; });
+    const result = stampRejected(dir, 1, "stamp status");
+    assert.equal(result.stderr, "FAIL stamp status: proofs/2026-12-05/status.json -\n");
+  });
+}
+
 test("A confirmed manifest is preferred to a newer pending manifest", t => {
   const dir = stampCopy(t);
   copyNight(dir, "2026-12-06");
@@ -748,7 +793,7 @@ test("A confirmed manifest is preferred to a newer pending manifest", t => {
   assert.equal(result.status, 0, result.stderr);
   assert.equal(result.stderr, "");
   assert.equal(result.stdout, `scan fingerprints not checked\nstamp ${stampedManifest} height 900001\n`
-    + `ots verify ${stampedManifest}.ots\nOK ${document}\n`);
+    + `.ots/bin/ots verify ${stampedManifest}.ots\nOK ${document}\n`);
 });
 
 test("Stamp failures prefer missing evidence then invalid proof then pending coverage", t => {

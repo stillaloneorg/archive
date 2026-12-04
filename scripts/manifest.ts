@@ -1,3 +1,4 @@
+import { isUtf8 } from "node:buffer";
 import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
@@ -8,7 +9,7 @@ type Options = { cwd: string; repository: string; date: string; head: string; ba
 type Entry = { path: Buffer; mode: string; oid: string };
 const maxBuffer = 256 * 1024 * 1024;
 const commitId = /^(?:[a-f0-9]{40}|[a-f0-9]{64})$/;
-const refusals = new Set(["bad arguments", "path is not a regular file", "path has a control character", "base is not an ancestor"]);
+const refusals = new Set(["bad arguments", "path is not a regular file", "path has a control character", "path is not valid UTF-8", "path has a line separator", "base is not an ancestor"]);
 
 function validDate(date: string) {
   return /^\d{4}-\d{2}-\d{2}$/.test(date)
@@ -69,6 +70,8 @@ export function manifestBytes(options: Options): Buffer | null {
   const lines = [Buffer.from(`stillalone-manifest 1\nrepository ${repository}\ndate ${date}\nbase ${base ?? "none"}\nhead ${head}\n`)];
   for (const { path, kind } of included) {
     if (path.some(byte => byte < 0x20 || byte === 0x7f)) throw new Error("path has a control character");
+    if (!isUtf8(path)) throw new Error("path is not valid UTF-8");
+    if (/[\u2028\u2029]/.test(path.toString("utf8"))) throw new Error("path has a line separator");
     const entry = (kind === "D" ? before : after).get(path.toString("hex"));
     if (!entry || !["100644", "100755"].includes(entry.mode)) throw new Error("path is not a regular file");
     const digest = createHash("sha256").update(git(cwd, ["cat-file", "blob", entry.oid])).digest("hex");
