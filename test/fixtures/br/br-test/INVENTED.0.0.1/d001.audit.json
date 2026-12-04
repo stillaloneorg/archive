@@ -1,0 +1,140 @@
+{
+ "format": 1,
+ "document": "br-test/INVENTED.0.0.1/d001",
+ "revision": 1,
+ "language": "pt",
+ "readers": {
+  "r1": {
+   "owner": "reed_reader",
+   "family": "grok",
+   "model": "invented-reed",
+   "effort": "high",
+   "project": false
+  },
+  "r2": {
+   "owner": "moss_reader",
+   "family": "gemini",
+   "model": "invented-moss",
+   "effort": null,
+   "project": false
+  },
+  "r3": {
+   "owner": "ochre_translator",
+   "family": "gpt",
+   "model": "invented-translator",
+   "effort": null,
+   "project": false
+  },
+  "r4": {
+   "owner": "pearl_translator",
+   "family": "claude",
+   "model": "invented-translator",
+   "effort": null,
+   "project": true
+  },
+  "r5": {
+   "owner": "slate_arbiter",
+   "family": "gemini",
+   "model": "invented-translator",
+   "effort": null,
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "settled_at": 110,
+   "rule": "layout-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 37,
+     "sha256": "3914ad933c6b3e2e65a5e007e2d6db007f91e7c6a53d186e57ba30d08e3356a4"
+    },
+    {
+     "reader": "r2",
+     "bytes": 35,
+     "sha256": "9ee43e4c2fa3babffff6b3b597280e6f52054d037ef10ea3ffc0bf63f27229ca"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      30,
+      35
+     ],
+     "b": [
+      28,
+      34
+     ],
+     "answer": "text",
+     "text": "prata",
+     "by": "linen_settler"
+    }
+   ]
+  },
+  {
+   "page": "p002",
+   "settled_at": 120,
+   "rule": "layout-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+     "reader": "r2",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "english": {
+  "ready_at": 400,
+  "translators": [
+   "r3",
+   "r4"
+  ],
+  "arbiter": "r5",
+  "source_pages": [
+   {
+    "page": "p001",
+    "settled_at": 110
+   },
+   {
+    "page": "p002",
+    "settled_at": 120
+   }
+  ],
+  "blocks": [
+   {
+    "id": "br-test/INVENTED.0.0.1/p001/l1",
+    "lines": [
+     1,
+     3
+    ],
+    "sha256": "c7b8ab85ddf7d5079b84107008cc2ca4a690f9ef649315557f44c8227741e4cd",
+    "a": "Copper paper, silver colour.",
+    "a_receipt": "5d85eaef5760cdba974c26643dc3eecddf4c3e7eac48b90d5ad98a09b88b3b00",
+    "b": "Copper sheet, silver colour.",
+    "b_receipt": "2cc6d7e5a31148deb866b1d4b1166e896ee8c33de714298841bc45d69ea60c90",
+    "arbiter": "Copper paper. Colour: silver.",
+    "question": "Does the colour describe the paper?",
+    "arbiter_receipt": "4e4e7cca5debcb5ee939fd43b20ac3c3bcabcb08c18f2999a428f4ba01c02ec8",
+    "answer": "text",
+    "text": "Copper paper. Silver colour.",
+    "by": "willow_decider",
+    "lang": "pt"
+   }
+  ]
+ },
+ "settlers": [
+  "linen_settler"
+ ],
+ "deciders": [
+  "willow_decider"
+ ]
+}

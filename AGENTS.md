@@ -12,6 +12,18 @@
 
 Use one folder per country in this single archive. Group documents by the holder’s collection and file references. Keep the validated text, translation, tags, both raw readings and the audit together. Record scan addresses, fingerprints and page order in `file.yaml`. Scans live in object storage.
 
+Each holder file's folder is `<country>/<project>/<holder file>/`: `file.yaml`, and per document `dNNN.md`, `dNNN.en.md` (not for an English project), `dNNN.raw-1.md`, `dNNN.raw-2.md` and `dNNN.audit.json`. The site writes them; nobody edits them by hand.
+
+| Change | File |
+| --- | --- |
+| Verifier | `scripts/verify.ts` |
+| Verifier tests | `scripts/verify.test.ts` |
+| Comparison copies and their sums | `scripts/rules/`, `scripts/rules/SHA256SUMS` |
+| Shared test document | `test/fixtures/` (same bytes as the site's `test/fixtures/archive/`) |
+| Pull request check | `.github/workflows/verify.yml` |
+| Script licence | `LICENSE` (Apache 2.0) |
+| Line ends | `.gitattributes` (`* -text`: Git never converts them) |
+
 Record accepted decisions in `docs/decisions.md`. Use `LICENSE-CONTENT.md` for attribution.
 
 ## Invariants
@@ -20,6 +32,7 @@ Record accepted decisions in `docs/decisions.md`. Use `LICENSE-CONTENT.md` for a
 - Hidden test pages and contest hold-out data are in no repository. Name a test set only by its fingerprint.
 - No secret in the repository.
 - Staging and production never share a database, a bucket or a repository.
+- `scripts/rules/<rule>.ts` is a byte copy of the site's comparison for that rule; a change in behaviour takes a new rule name.
 
 ## Voice of the copy
 
@@ -27,9 +40,10 @@ Use dry, exact British English. Preserve original spelling in transcriptions.
 
 ## Run and verify
 
-From the repository root, compare the instruction files and check the patch for whitespace errors.
+From the repository root, with Node.js 24, run the verifier's tests, compare the instruction files and check the patch for whitespace errors. Verify one document with `node scripts/verify.ts <country>/<project>/<file>/dNNN` (exit 0 match, 1 a failed check, 2 usage or a missing file).
 
 ```sh
+node --test scripts/verify.test.ts
 cmp CLAUDE.md AGENTS.md
 git -C "$PWD" diff --check
 ```
@@ -40,4 +54,4 @@ Propose the change and obtain approval from @fredestante before implementation. 
 
 ## State
 
-Private and being set up. Nothing has been published. This skeleton has no application, test suite or deployment.
+Private and being set up. Nothing has been published. It holds the verifier, its tests and the pull request check. A green check on a pull request that changes `.github/` or `scripts/` proves nothing about documents. The site opens one pull request per finished document, and @fredestante merges it after the check passes. Nobody updates or pushes to a `publish/` branch, and "Require branches to be up to date before merging" stays off. No deployment.
