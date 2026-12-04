@@ -1,8 +1,10 @@
 import { createHash } from "node:crypto";
+import { spawnSync } from "node:child_process";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { basename, dirname, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import type { Closed, settledText } from "./rules/layout-2.ts";
+import { readInfo, type Status } from "./stamp-status.ts";
 
 type Page = {
   page: string; settled_at: number; rule: string;
@@ -50,8 +52,83 @@ function checkRendered(name: string, path: string, pages: { page: string; text: 
   requireCheck(offset === actual.length);
 }
 
+function checkStamp(folder: string, number: string) {
+  type Proof = { path: string; bytes: Buffer; entries: Set<string>; status?: Status; statusInvalid: boolean };
+  const proofs: Proof[] = [];
+  if (existsSync("proofs")) {
+    for (const night of readdirSync("proofs", { withFileTypes: true })
+      .filter(entry => entry.isDirectory() && /^\d{4}-\d{2}-\d{2}$/.test(entry.name))
+      .map(entry => entry.name).sort().reverse()) {
+      const path = `proofs/${night}/manifest.txt`;
+      if (!existsSync(path)) continue;
+      at("stamp proof", path);
+      const bytes = read(path), entries = new Set<string>();
+      let start = 0;
+      for (let end = bytes.indexOf(10); end !== -1; end = bytes.indexOf(10, start)) {
+        entries.add(bytes.subarray(start, end).toString("hex"));
+        start = end + 1;
+      }
+      let status: Status | undefined, statusInvalid = false;
+      const statusPath = `proofs/${night}/status.json`;
+      if (existsSync(statusPath)) {
+        try { status = JSON.parse(readFileSync(statusPath, "utf8")); }
+        catch { statusInvalid = true; }
+      }
+      proofs.push({ path, bytes, entries, status, statusInvalid });
+    }
+  }
+  const used = new Set<Proof>();
+  const failures: { code: number; check: string; file: string; item: string }[] = [];
+  const record = (code: number, check: string, file: string, item = "-") => failures.push({ code, check, file, item });
+  const files = [folder + "/file.yaml", ...readdirSync(folder)
+    .filter(entry => entry.startsWith(number + ".")).map(entry => folder + "/" + entry)];
+  for (const path of files) {
+    at("stamp proof", path);
+    const key = Buffer.from(`${hash(read(path))} A ${path}`).toString("hex");
+    const matches = proofs.filter(proof => proof.entries.has(key));
+    const chosen = matches.find(proof => proof.status?.state === "confirmed") ?? matches[0];
+    if (chosen) used.add(chosen);
+    else record(3, "stamp pending", path, "waiting-for-the-nightly-stamp");
+  }
+  for (const proof of used) {
+    const ots = proof.path + ".ots", statusPath = dirname(proof.path) + "/status.json";
+    if (!existsSync(ots)) record(2, "stamp proof", ots);
+    if (!existsSync(statusPath)) record(2, "stamp proof", statusPath);
+  }
+  // Gather failures so missing evidence always precedes bad evidence and pending coverage.
+  const local = resolve(".ots/bin/ots"), client = existsSync(local) ? local : "ots";
+  for (const proof of used) {
+    const ots = proof.path + ".ots", statusPath = dirname(proof.path) + "/status.json";
+    if (!existsSync(ots) || !existsSync(statusPath)) continue;
+    const result = spawnSync(client, ["--no-cache", "info", ots], { encoding: "utf8", maxBuffer: 256 * 1024 * 1024 });
+    if (result.error) { record(2, "stamp client", ots); continue; }
+    const digest = hash(proof.bytes);
+    try {
+      if (result.status !== 0 || readInfo(result.stdout).fileSha256 !== digest) record(1, "stamp proof", ots);
+    } catch { record(1, "stamp proof", ots); }
+    if (proof.statusInvalid || !proof.status || proof.status.manifest_sha256 !== digest
+      || (proof.status.state === "confirmed" && (!Number.isSafeInteger(proof.status.height) || proof.status.height! < 0))) {
+      record(1, "stamp status", statusPath);
+    }
+    else if (proof.status.state !== "confirmed") record(3, "stamp pending", statusPath, "waiting-for-bitcoin");
+  }
+  for (const code of [2, 1, 3]) {
+    const first = failures.find(failure => failure.code === code);
+    if (first) { at(first.check, first.file, first.item); fail(code); }
+  }
+  for (const proof of used) {
+    process.stdout.write(`stamp ${proof.path} height ${proof.status!.height}\nots verify ${proof.path}.ots\n`);
+  }
+}
+
 async function verify() {
   const args = process.argv.slice(2);
+  let stamp = false;
+  if ((args.length === 2 || args.length === 4) && args[1] === "--stamp") {
+    stamp = true; args.splice(1, 1);
+  } else if (args.length === 4 && args[3] === "--stamp") {
+    stamp = true; args.splice(3, 1);
+  }
   if (args.length !== 1 && !(args.length === 3 && args[1] === "--scans" && args[2])) fail(2);
   const document = args[0];
   // Keep diagnostics to paths and derived identifiers, even for malformed evidence.
@@ -263,6 +340,7 @@ async function verify() {
       requireCheck(hash(read(scanPath)) === page.sha256);
     }
   } else process.stdout.write("scan fingerprints not checked\n");
+  if (stamp) checkStamp(folder, number);
   process.stdout.write(`OK ${document}\n`);
 }
 

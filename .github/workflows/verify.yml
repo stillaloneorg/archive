@@ -23,6 +23,7 @@ jobs:
           node-version: 24
       - run: node --test scripts/verify.test.ts
       - run: node --test scripts/verify-science.test.ts
+      - run: node --test scripts/manifest.test.ts scripts/stamp-status.test.ts
       - run: cmp CLAUDE.md AGENTS.md
       - name: Verify touched documents with the base verifier
         env:
