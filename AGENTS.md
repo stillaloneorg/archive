@@ -23,6 +23,12 @@ Each holder file's folder is `<country>/<project>/<holder file>/`: `file.yaml`, 
 | Comparison copies and their sums | `scripts/rules/`, `scripts/rules/SHA256SUMS` |
 | Shared test document | `test/fixtures/` (same bytes as the site's `test/fixtures/archive/`) |
 | Pull request check | `.github/workflows/verify.yml` |
+| Nightly stamp workflow (`archive-staging` only until launch) | `.github/workflows/stamp.yml` |
+| Nightly manifest of changed files | `scripts/manifest.ts`, `scripts/manifest.test.ts` |
+| Stamp, upgrade and `status.json` | `scripts/stamp-status.ts`, `scripts/stamp-status.test.ts` |
+| Pinned OpenTimestamps client and its dependencies | `scripts/stamp-requirements.txt` |
+| Stamp test fixtures and their offline generator | `test/fixtures/stamp/` (`make-proofs.py`) |
+| Nightly proofs (written only by the stamp workflow) | `proofs/<date>/manifest.txt`, `manifest.txt.ots`, `status.json` |
 | Script licence | `LICENSE` (Apache 2.0) |
 | Line ends | `.gitattributes` (`* -text`: Git never converts them) |
 
@@ -44,10 +50,10 @@ Use dry, exact British English. Preserve original spelling in transcriptions.
 
 ## Run and verify
 
-From the repository root, with Node.js 24, run the verifier's tests, compare the instruction files and check the patch for whitespace errors. Verify one document with `node scripts/verify.ts <country>/<project>/<file>/dNNN` (exit 0 match, 1 a failed check, 2 usage or a missing file).
+From the repository root, with Node.js 24, run the verifier's tests, compare the instruction files and check the patch for whitespace errors. Verify one document with `node scripts/verify.ts <country>/<project>/<file>/dNNN` (exit 0 match, 1 a failed check, 2 usage or a missing file); add `--stamp`, with the pinned client installed in `.ots/`, to check its nightly stamp (exit 3 pending).
 
 ```sh
-node --test scripts/verify-science.test.ts scripts/verify.test.ts
+node --test scripts/verify-science.test.ts scripts/verify.test.ts scripts/manifest.test.ts scripts/stamp-status.test.ts
 cmp CLAUDE.md AGENTS.md
 git -C "$PWD" diff --check
 ```
@@ -60,4 +66,4 @@ Propose the change and obtain approval from @fredestante before implementation. 
 
 ## State
 
-Private and being set up. Nothing has been published. It holds the verifier, its tests and the pull request check. A green check on a pull request that changes `.github/` or `scripts/` proves nothing about documents or science batches. The site opens one pull request per finished document or science batch, and @fredestante merges it after the check passes. Nobody updates or pushes to a `publish/` branch, and "Require branches to be up to date before merging" stays off. No deployment.
+Private and being set up. Nothing has been published. It holds the verifier, its tests, the pull request check and the nightly stamp workflow: each night it lists the files changed on `main` since the previous manifest under `proofs/<date>/`, stamps the list with OpenTimestamps, upgrades pending proofs and opens one pull request touching only `proofs/`, which @fredestante merges. A green check on a pull request that changes `.github/` or `scripts/` proves nothing about documents or science batches. The site opens one pull request per finished document or science batch, and @fredestante merges it after the check passes. Nobody updates or pushes to a `publish/` branch, and "Require branches to be up to date before merging" stays off. No deployment.
