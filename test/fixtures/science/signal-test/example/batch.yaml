@@ -1,0 +1,40 @@
+batch: example
+path: signal
+revision: 'invented-1'
+settings:
+  threshold: 0.5
+  enabled: true
+  offset: -2
+  labels: ["invented", null, false, {"radius": 2}]
+question: "What explains the invented observation?"
+results:
+  - cloud
+  - bird
+tests:
+  - motion
+source:
+  credit: Invented fixture
+  url: https://example.org/source#remark
+  rights: 'CC BY 4.0'
+  copy: true
+parents:
+  - ref: invented-log
+    status: searched
+    units: 1
+    usable: null
+    total: 5
+    unit: entries
+    domain: invented
+items:
+  - id: candidate
+    parent: invented-log
+    ref: Invented candidate
+    date: "2026-12-04"
+    known_objects: []
+    frames:
+      - sha256: b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640
+        caption: Invented marked frame.
+        role: marked
+      - sha256: fce481932ea5d07a91c7991c09fdadb4bf78f9b4cc8f927188384231f9d12679
+        caption: Invented comparison frame.
+        role: comparison

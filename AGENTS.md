@@ -18,11 +18,15 @@ Each holder file's folder is `<country>/<project>/<holder file>/`: `file.yaml`, 
 | --- | --- |
 | Verifier | `scripts/verify.ts` |
 | Verifier tests | `scripts/verify.test.ts` |
+| Science verifier and tests | `scripts/verify-science.ts`, `scripts/verify-science.test.ts` |
+| Invented science batches | `test/fixtures/science/` |
 | Comparison copies and their sums | `scripts/rules/`, `scripts/rules/SHA256SUMS` |
 | Shared test document | `test/fixtures/` (same bytes as the site's `test/fixtures/archive/`) |
 | Pull request check | `.github/workflows/verify.yml` |
 | Script licence | `LICENSE` (Apache 2.0) |
 | Line ends | `.gitattributes` (`* -text`: Git never converts them) |
+
+Science batches live in `science/<project>/<batch>/`: accepted `batch.yaml`, JSON `results.yaml` and, for signals, `frames/<sha256>.<ext>`. The site writes them. The science verifier requires an independent top-tier fourth check to confirm a lead. It keeps its own top-tier model list, changed together with the site's `src/science/rule.ts` by a reviewed pull request.
 
 Record accepted decisions in `docs/decisions.md`. Use `LICENSE-CONTENT.md` for attribution.
 
@@ -43,10 +47,12 @@ Use dry, exact British English. Preserve original spelling in transcriptions.
 From the repository root, with Node.js 24, run the verifier's tests, compare the instruction files and check the patch for whitespace errors. Verify one document with `node scripts/verify.ts <country>/<project>/<file>/dNNN` (exit 0 match, 1 a failed check, 2 usage or a missing file).
 
 ```sh
-node --test scripts/verify.test.ts
+node --test scripts/verify-science.test.ts scripts/verify.test.ts
 cmp CLAUDE.md AGENTS.md
 git -C "$PWD" diff --check
 ```
+
+Verify one science batch with `node scripts/verify-science.ts science/<project>/<batch>` (the same exit codes). The pull request check runs the base commit's verifier on every touched science batch folder.
 
 ## Workflow of a change
 
@@ -54,4 +60,4 @@ Propose the change and obtain approval from @fredestante before implementation. 
 
 ## State
 
-Private and being set up. Nothing has been published. It holds the verifier, its tests and the pull request check. A green check on a pull request that changes `.github/` or `scripts/` proves nothing about documents. The site opens one pull request per finished document, and @fredestante merges it after the check passes. Nobody updates or pushes to a `publish/` branch, and "Require branches to be up to date before merging" stays off. No deployment.
+Private and being set up. Nothing has been published. It holds the verifier, its tests and the pull request check. A green check on a pull request that changes `.github/` or `scripts/` proves nothing about documents or science batches. The site opens one pull request per finished document or science batch, and @fredestante merges it after the check passes. Nobody updates or pushes to a `publish/` branch, and "Require branches to be up to date before merging" stays off. No deployment.
