@@ -163,15 +163,15 @@ function verify() {
   for (const entry of results.items) {
     const id = entry.id;
     at("structure", resultsPath, id);
-    function checkShape(value: unknown, third = false): asserts value is Mapping {
+    function checkShape(value: unknown, later = false): asserts value is Mapping {
       requireCheck(mapping(value) && /^owner-[1-9]\d*$/.test(value.owner) && nonempty(value.family) && nonempty(value.model)
         && (value.effort === null || typeof value.effort === "string") && nonempty(value.reason) && mapping(value.evidence)
         && (batch.path === "text" ? Array.isArray(value.evidence.quotes) && value.evidence.quotes.every(nonempty)
           : mapping(value.evidence.tests))
-        && [...batch.results, "none_fits", ...(third ? ["cannot_tell"] : [])].includes(value.class));
+        && [...batch.results, "none_fits", ...(later ? ["cannot_tell"] : [])].includes(value.class));
     }
     checkShape(entry.A); checkShape(entry.B);
-    const { A, B, C } = entry;
+    const { A, B, C, D } = entry;
     at("independence", resultsPath, id);
     requireCheck(A.owner !== B.owner && A.family !== B.family);
     at("audit", resultsPath, id);
@@ -189,14 +189,26 @@ function verify() {
       at("top tier", resultsPath, id);
       requireCheck(topTierModels.includes(C.model.toLowerCase()));
     }
-    const outcome = !needsThird || (C.class !== "cannot_tell" && (C.class === A.class || C.class === B.class)) ? "closed" : "person";
+    at("fourth", resultsPath, id);
+    const needsFourth = needsThird && C.class === "none_fits" && (A.class === "none_fits" || B.class === "none_fits");
+    requireCheck(owns(entry, "D") === needsFourth);
+    if (needsFourth) {
+      at("structure", resultsPath, id);
+      checkShape(D, true);
+      at("fourth independence", resultsPath, id);
+      requireCheck([A, B, C].every(value => D.owner !== value.owner) && D.family !== C.family);
+      at("top tier", resultsPath, id);
+      requireCheck(topTierModels.includes(D.model.toLowerCase()));
+    }
+    const outcome = needsFourth ? (D.class === "none_fits" ? "closed" : "person")
+      : !needsThird || (C.class !== "cannot_tell" && (C.class === A.class || C.class === B.class)) ? "closed" : "person";
     at("outcome", resultsPath, id);
     requireCheck(entry.outcome === outcome && owns(entry, "decision") === (outcome === "person"));
     let final = needsThird ? C.class : A.class;
     if (outcome === "person") {
       const decision = entry.decision;
       at("person", resultsPath, id);
-      requireCheck(mapping(decision) && [A, B, C].every(value => decision.person !== value.owner));
+      requireCheck(mapping(decision) && [A, B, C, ...(needsFourth ? [D] : [])].every(value => decision.person !== value.owner));
       at("decision", resultsPath, id);
       requireCheck(/^person-[1-9]\d*$/.test(decision.person) && nonempty(decision.choice) && nonempty(decision.reason)
         && [...batch.results, "none_fits", "more_evidence"].includes(decision.final)

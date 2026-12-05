@@ -52,7 +52,7 @@ Every pull request to `main` runs `.github/workflows/verify.yml`: the scripts’
 
 Run `node scripts/verify-science.ts science/<project>/<batch>` from the archive root. The folder holds the accepted `batch.yaml`, `results.yaml` and, for a signal batch, `frames/<sha256>.<ext>`. Try `science/text-test/example` or `science/signal-test/example` from `test/fixtures` with `node ../../scripts/verify-science.ts`.
 
-The verifier checks frame fingerprints, the item list, independent owners and models, the third check's eligibility, the decision rule, final classes and deterministic text audits. It prints only paths and item ids. Exit codes are `0` for a match, `1` for a failed check and `2` for usage or a missing file. The input reader accepts block YAML with plain or quoted scalars, comments and JSON flow values; other YAML syntax fails closed. Results are JSON, a YAML subset.
+The verifier checks frame fingerprints, the item list, independent owners and models, the third check's eligibility, the independent top-tier fourth check required to confirm a lead, the decision rule, final classes and deterministic text audits. It prints only paths and item ids. Exit codes are `0` for a match, `1` for a failed check and `2` for usage or a missing file. The input reader accepts block YAML with plain or quoted scalars, comments and JSON flow values; other YAML syntax fails closed. Results are JSON, a YAML subset.
 
 Every pull request also runs the science verifier's tests and the base commit's science verifier on each science batch folder it touches. The top-tier model list changes together with the site's `src/science/rule.ts` by a reviewed pull request. As with documents, agreement between these files does not prove their provenance.
 

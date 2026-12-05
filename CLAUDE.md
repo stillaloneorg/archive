@@ -26,7 +26,7 @@ Each holder file's folder is `<country>/<project>/<holder file>/`: `file.yaml`, 
 | Script licence | `LICENSE` (Apache 2.0) |
 | Line ends | `.gitattributes` (`* -text`: Git never converts them) |
 
-Science batches live in `science/<project>/<batch>/`: accepted `batch.yaml`, JSON `results.yaml` and, for signals, `frames/<sha256>.<ext>`. The site writes them. The science verifier keeps its own top-tier model list, changed together with the site's `src/science/rule.ts` by a reviewed pull request.
+Science batches live in `science/<project>/<batch>/`: accepted `batch.yaml`, JSON `results.yaml` and, for signals, `frames/<sha256>.<ext>`. The site writes them. The science verifier requires an independent top-tier fourth check to confirm a lead. It keeps its own top-tier model list, changed together with the site's `src/science/rule.ts` by a reviewed pull request.
 
 Record accepted decisions in `docs/decisions.md`. Use `LICENSE-CONTENT.md` for attribution.
 

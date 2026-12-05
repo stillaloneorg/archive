@@ -168,6 +168,19 @@
           ]
         }
       },
+      "D": {
+        "owner": "owner-4",
+        "family": "gpt",
+        "model": "gpt-6.2-astra",
+        "effort": null,
+        "class": "none_fits",
+        "reason": "Invented private judgement reason.",
+        "evidence": {
+          "quotes": [
+            "Invented private remark."
+          ]
+        }
+      },
       "outcome": "closed",
       "audit": false,
       "final": "none_fits",

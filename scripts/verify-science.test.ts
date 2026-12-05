@@ -86,6 +86,19 @@ const changes: [string, string, string, (entry: any) => void][] = [
   ["C shares A's model ignoring case", "disagreement", "third independence", e => { e.C.model = e.A.model.toUpperCase(); }],
   ["C shares B's model ignoring case", "disagreement", "third independence", e => { e.C.model = e.B.model.toUpperCase(); }],
   ["C is not top tier", "disagreement", "top tier", e => { e.C.model = "invented-small-model"; }],
+  ["a lead without D fails fourth", "lead", "fourth", e => { delete e.D; }],
+  ["D on an agreed item fails fourth", "agreed", "fourth", e => { e.D = structuredClone(e.A); }],
+  ["D on an explained item fails fourth", "disagreement", "fourth", e => { e.D = structuredClone(e.C); }],
+  ["D on an abstaining item fails fourth", "person", "fourth", e => { e.D = structuredClone(e.C); }],
+  ["D without a matching first check fails fourth", "person", "fourth", e => { e.C.class = "none_fits"; e.D = structuredClone(e.C); }],
+  ["D with C's family fails fourth independence", "lead", "fourth independence", e => { e.D.family = e.C.family; }],
+  ["D with A's owner fails fourth independence", "lead", "fourth independence", e => { e.D.owner = e.A.owner; }],
+  ["D with B's owner fails fourth independence", "lead", "fourth independence", e => { e.D.owner = e.B.owner; }],
+  ["D with C's owner fails fourth independence", "lead", "fourth independence", e => { e.D.owner = e.C.owner; }],
+  ["D with an unlisted model fails top tier", "lead", "top tier", e => { e.D.model = "invented-small-model"; }],
+  ["D naming an explanation without a decision fails outcome", "lead", "outcome", e => { e.D.class = "bird"; e.outcome = "person"; }],
+  ["D abstaining without a decision fails outcome", "lead", "outcome", e => { e.D.class = "cannot_tell"; e.outcome = "person"; }],
+  ["a confirmed lead cannot have a decision", "lead", "outcome", e => { e.decision = {}; }],
   ["a person is an owner", "person", "person", e => { e.decision.person = e.C.owner; }],
   ["the recorded outcome is wrong", "disagreement", "outcome", e => { e.outcome = "person"; }],
   ["the audit flag is wrong", "audited", "audit", e => { e.audit = false; }],
@@ -106,6 +119,85 @@ for (const [name, prefix, check, change] of changes) {
     rejected(dir, 1, check, text + "/results.yaml", id);
   });
 }
+
+test("a confirmed lead passes", t => {
+  const dir = copy(t);
+  for (const first of ["A", "B", "both"]) {
+    edit(dir, value => {
+      const entry = row(value, "lead");
+      entry.A.class = first === "B" ? "cloud" : "none_fits";
+      entry.B.class = first === "A" ? "cloud" : "none_fits";
+    });
+    const result = run(dir);
+    assert.equal(result.status, 0, result.stderr);
+    assert.equal(result.stderr, "");
+    assert.equal(result.stdout, `OK ${text}\n`);
+  }
+});
+
+test("D with A's model and another family passes", t => {
+  const dir = copy(t);
+  edit(dir, value => {
+    const entry = row(value, "lead");
+    entry.D.model = entry.A.model.toUpperCase();
+    entry.D.family = "invented-family";
+  });
+  const result = run(dir);
+  assert.equal(result.status, 0, result.stderr);
+});
+
+test("D accepts all listed top tier models ignoring case", t => {
+  const dir = copy(t);
+  for (const model of ["CLAUDE-FABLE-5-2", "CLAUDE-OPUS-5-5", "GPT-6.2-ASTRA"]) {
+    edit(dir, value => { row(value, "lead").D.model = model; });
+    const result = run(dir);
+    assert.equal(result.status, 0, result.stderr);
+  }
+});
+
+for (const answer of ["cloud", "bird", "cannot_tell"]) {
+  test(`D naming ${answer} with a decision passes`, t => {
+    const dir = copy(t);
+    edit(dir, value => {
+      const entry = row(value, "lead");
+      entry.D.class = answer; entry.outcome = "person";
+      entry.decision = structuredClone(row(value, "person").decision);
+      entry.final = entry.decision.final; entry.lead = entry.decision.lead;
+    });
+    const result = run(dir);
+    assert.equal(result.status, 0, result.stderr);
+  });
+}
+
+for (const owner of ["A", "B", "C", "D"]) {
+  test(`a decision after D cannot use ${owner}'s owner`, t => {
+    const dir = copy(t);
+    let id = "";
+    edit(dir, value => {
+      const entry = row(value, "lead"); id = entry.id;
+      entry.D.class = "bird"; entry.outcome = "person";
+      entry.decision = { ...structuredClone(row(value, "person").decision), person: entry[owner].owner };
+      entry.final = entry.decision.final; entry.lead = entry.decision.lead;
+    });
+    rejected(dir, 1, "person", text + "/results.yaml", id);
+  });
+}
+
+for (const field of ["owner", "family", "model", "effort", "class", "reason", "evidence"]) {
+  test(`D needs ${field} in its structure`, t => {
+    const dir = copy(t);
+    let id = "";
+    edit(dir, value => { const entry = row(value, "lead"); id = entry.id; delete entry.D[field]; });
+    rejected(dir, 1, "structure", text + "/results.yaml", id);
+  });
+}
+
+test("D cannot name an unlisted class", t => {
+  const dir = copy(t);
+  let id = "";
+  edit(dir, value => { const entry = row(value, "lead"); id = entry.id; entry.D.class = "PRIVATE_ANSWER_SENTINEL"; });
+  rejected(dir, 1, "structure", text + "/results.yaml", id);
+});
 
 test("signal items cannot carry an audit flag", t => {
   const dir = copy(t);
