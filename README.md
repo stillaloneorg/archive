@@ -15,6 +15,7 @@ One folder per country, then one per project and holder file, for example `br/br
 | `dNNN.en.md` | The English, block by block. Only for a document not in English. |
 | `dNNN.raw-1.md`, `dNNN.raw-2.md` | The two independent readings, byte for byte. |
 | `dNNN.audit.json` | The readers, every decision on a line, the English drafts with their receipts and decisions, and the people credited, by handle. |
+| `dNNN.description.md` | The document's description: front matter of `key: <JSON>` lines (the title the site built, the settled facts, the values as printed, which summary is shown and why, the collection's named cases, and every reader's and the check's raw description), then the shown summary. Absent for a document published without a description. The verifier checks its form, its `resource` and its `sources`, not the settled values. |
 
 A line is cited as `<file>/pNNN/lN`, for example `br-an/ARX.0.0.197/p003/l3`. To freeze its wording, give the commit too. Scans live in object storage, never here.
 

@@ -12,7 +12,7 @@
 
 Use one folder per country in this single archive. Group documents by the holder’s collection and file references. Keep the validated text, translation, tags, both raw readings and the audit together. Record scan addresses, fingerprints and page order in `file.yaml`. Scans live in object storage.
 
-Each holder file's folder is `<country>/<project>/<holder file>/`: `file.yaml`, and per document `dNNN.md`, `dNNN.en.md` (not for an English project), `dNNN.raw-1.md`, `dNNN.raw-2.md` and `dNNN.audit.json`. The site writes them; nobody edits them by hand.
+Each holder file's folder is `<country>/<project>/<holder file>/`: `file.yaml`, and per document `dNNN.md`, `dNNN.en.md` (not for an English project), `dNNN.raw-1.md`, `dNNN.raw-2.md`, `dNNN.audit.json` and, for a described document, `dNNN.description.md`. The site writes them; nobody edits them by hand.
 
 | Change | File |
 | --- | --- |

@@ -87,12 +87,30 @@ async function verify() {
   requireCheck(equal(audit.pages.map(p => p.page), range.map(p => p.page)));
   const language = audit.language.toLowerCase();
   const english = language !== "en" && !language.startsWith("en-");
-  const allowed = [".md", ".raw-1.md", ".raw-2.md", ".audit.json", ...(english ? [".en.md"] : [])];
+  const allowed = [".md", ".raw-1.md", ".raw-2.md", ".audit.json", ".description.md", ...(english ? [".en.md"] : [])];
   for (const entry of readdirSync(folder)) {
     if (entry.startsWith(number + ".") && !allowed.includes(entry.slice(number.length))) {
       at("structure", folder + "/" + entry);
       fail();
     }
+  }
+  const descriptionPath = path(".description.md");
+  if (existsSync(descriptionPath)) {
+    at("structure", descriptionPath);
+    const description: Record<string, unknown> = Object.create(null);
+    try {
+      const lines = read(descriptionPath).toString("utf8").split(/\r?\n/), end = lines.indexOf("---", 1);
+      requireCheck(lines[0] === "---" && end > 0);
+      for (const line of lines.slice(1, end)) {
+        const match = /^([a-z][a-z0-9-]*): (.+)$/.exec(line);
+        requireCheck(match);
+        description[match[1]] = JSON.parse(match[2]);
+      }
+    } catch { fail(); }
+    requireCheck(description.type === "Archival document"
+      && typeof description.resource === "string" && description.resource.endsWith("/" + document.split("/").slice(-3).join("/"))
+      && Array.isArray(description.sources) && description.sources.every(source => typeof source === "string")
+      && description.sources.includes(number + ".md"));
   }
   at("structure", auditPath);
   requireCheck(english || !owns(audit, "english"));
