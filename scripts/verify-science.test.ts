@@ -99,7 +99,9 @@ const changes: [string, string, string, (entry: any) => void][] = [
   ["D naming an explanation without a decision fails outcome", "lead", "outcome", e => { e.D.class = "bird"; e.outcome = "person"; }],
   ["D abstaining without a decision fails outcome", "lead", "outcome", e => { e.D.class = "cannot_tell"; e.outcome = "person"; }],
   ["a confirmed lead cannot have a decision", "lead", "outcome", e => { e.decision = {}; }],
-  ["a person is an owner", "person", "person", e => { e.decision.person = e.C.owner; }],
+  ["a person is A's owner under the shared numbering", "person", "person", e => { e.decision.person = e.A.owner.replace("owner-", "person-"); }],
+  ["a person is B's owner under the shared numbering", "person", "person", e => { e.decision.person = e.B.owner.replace("owner-", "person-"); }],
+  ["a person is C's owner under the shared numbering", "person", "person", e => { e.decision.person = e.C.owner.replace("owner-", "person-"); }],
   ["the recorded outcome is wrong", "disagreement", "outcome", e => { e.outcome = "person"; }],
   ["the audit flag is wrong", "audited", "audit", e => { e.audit = false; }],
   ["the final class is wrong", "agreed", "final", e => { e.final = "bird"; }],
@@ -176,7 +178,7 @@ for (const owner of ["A", "B", "C", "D"]) {
     edit(dir, value => {
       const entry = row(value, "lead"); id = entry.id;
       entry.D.class = "bird"; entry.outcome = "person";
-      entry.decision = { ...structuredClone(row(value, "person").decision), person: entry[owner].owner };
+      entry.decision = { ...structuredClone(row(value, "person").decision), person: entry[owner].owner.replace("owner-", "person-") };
       entry.final = entry.decision.final; entry.lead = entry.decision.lead;
     });
     rejected(dir, 1, "person", text + "/results.yaml", id);

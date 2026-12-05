@@ -208,7 +208,9 @@ function verify() {
     if (outcome === "person") {
       const decision = entry.decision;
       at("person", resultsPath, id);
-      requireCheck(mapping(decision) && [A, B, C, ...(needsFourth ? [D] : [])].every(value => decision.person !== value.owner));
+      // The site numbers owners and the deciding person with one batch-local counter: person-3 is owner-3's account.
+      requireCheck(mapping(decision) && [A, B, C, ...(needsFourth ? [D] : [])]
+        .every(value => decision.person !== value.owner.replace(/^owner-/, "person-")));
       at("decision", resultsPath, id);
       requireCheck(/^person-[1-9]\d*$/.test(decision.person) && nonempty(decision.choice) && nonempty(decision.reason)
         && [...batch.results, "none_fits", "more_evidence"].includes(decision.final)
