@@ -2,7 +2,7 @@
 
 This is the text archive for stillalone.org. It holds the project’s validated transcriptions of public government UAP files, their translations and the evidence needed to check each reading.
 
-The repository is private and being set up. Nothing has been published yet. The site opens one pull request per finished document; @fredestante merges each one after the verifier passes. Nobody updates or pushes to a `publish/…` branch, and "Require branches to be up to date before merging" stays off: the site counts a merge only when the pull request's head is still its own commit.
+The repository is private and being set up. Nothing has been published yet. The site opens one pull request per finished document or science batch; @fredestante merges each one after the verifier passes. Nobody updates or pushes to a `publish/…` branch, and "Require branches to be up to date before merging" stays off: the site counts a merge only when the pull request's head is still its own commit.
 
 ## Layout
 
@@ -46,7 +46,15 @@ Exit codes: `0` everything matches; `1` a check failed (the line names the check
 
 `OK` proves that a document's files agree with each other: the settled text and the English follow from the raw readings, the decisions and the receipts in the same commit. It does not prove where they came from, since a consistent rewrite of all of them also passes; provenance comes from the SHA-256s the site publishes for each document's files and, later, the nightly stamps.
 
-Every pull request to `main` runs `.github/workflows/verify.yml`: the scripts’ own tests, the instruction-file comparison, and the base commit’s verifier on every document the pull request touches. A green check on a pull request that changes `.github/` or `scripts/` proves nothing about documents. A red check on a document pull request can come from an earlier document of the same holder file, not the new one: a changed `file.yaml` makes the check verify every document in the folder again, and a page held after its document was published fails the page-text check. @fredestante then reads which document the failing line names, and either merges on that red check or has the held text removed first.
+Every pull request to `main` runs `.github/workflows/verify.yml`: the scripts’ own tests, the instruction-file comparison, and the base commit’s verifier on every document the pull request touches. A green check on a pull request that changes `.github/` or `scripts/` proves nothing about documents or science batches. A red check on a document pull request can come from an earlier document of the same holder file, not the new one: a changed `file.yaml` makes the check verify every document in the folder again, and a page held after its document was published fails the page-text check. @fredestante then reads which document the failing line names, and either merges on that red check or has the held text removed first.
+
+## How to verify a science batch
+
+Run `node scripts/verify-science.ts science/<project>/<batch>` from the archive root. The folder holds the accepted `batch.yaml`, `results.yaml` and, for a signal batch, `frames/<sha256>.<ext>`. Try `science/text-test/example` or `science/signal-test/example` from `test/fixtures` with `node ../../scripts/verify-science.ts`.
+
+The verifier checks frame fingerprints, the item list, independent owners and models, the third check's eligibility, the decision rule, final classes and deterministic text audits. It prints only paths and item ids. Exit codes are `0` for a match, `1` for a failed check and `2` for usage or a missing file. The input reader accepts block YAML with plain or quoted scalars, comments and JSON flow values; other YAML syntax fails closed. Results are JSON, a YAML subset.
+
+Every pull request also runs the science verifier's tests and the base commit's science verifier on each science batch folder it touches. The top-tier model list changes together with the site's `src/science/rule.ts` by a reviewed pull request. As with documents, agreement between these files does not prove their provenance.
 
 ## Attribution
 
@@ -57,7 +65,7 @@ Still Alone, <document id>, <link to the files at the commit you used>, CC BY 4.
 From the repository root:
 
 ```sh
-node --test scripts/verify.test.ts
+node --test scripts/verify-science.test.ts scripts/verify.test.ts
 cmp CLAUDE.md AGENTS.md
 git -C "$PWD" diff --check
 ```
@@ -68,4 +76,4 @@ This repository has no deployment. Only `stillaloneorg/site` deploys.
 
 ## Where to change what
 
-The verifier is `scripts/verify.ts`, its tests `scripts/verify.test.ts`, the comparison copies `scripts/rules/`, the shared test document `test/fixtures/`, the pull request check `.github/workflows/verify.yml`. A change to the comparison’s behaviour takes a new rule name and a new copy, in the same change on the site and here. Edit contribution rules in `CONTRIBUTING.md`, agent instructions in both `CLAUDE.md` and `AGENTS.md`, and decision records in `docs/decisions.md`. The content terms and attribution form are in `LICENSE-CONTENT.md`.
+The document verifier is `scripts/verify.ts`, its tests `scripts/verify.test.ts`; the science verifier is `scripts/verify-science.ts`, its tests `scripts/verify-science.test.ts` and its invented batches `test/fixtures/science/`; the comparison copies `scripts/rules/`, the shared test document `test/fixtures/`, the pull request check `.github/workflows/verify.yml`. A change to the comparison’s behaviour takes a new rule name and a new copy, in the same change on the site and here. Edit contribution rules in `CONTRIBUTING.md`, agent instructions in both `CLAUDE.md` and `AGENTS.md`, and decision records in `docs/decisions.md`. The content terms and attribution form are in `LICENSE-CONTENT.md`.

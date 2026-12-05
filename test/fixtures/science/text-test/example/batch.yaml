@@ -1,0 +1,53 @@
+batch: example
+path: text
+revision: 'invented-1'
+settings: {}
+question: "What explains the invented observation?"
+results:
+  - cloud
+  - bird
+tests: []
+source:
+  credit: Invented fixture
+  url: https://example.org/source#remark
+  rights: 'CC BY 4.0'
+  copy: true
+parents:
+  - ref: invented-log
+    status: searched
+    units: 5
+    usable: null
+    total: 5
+    unit: entries
+    domain: invented
+items:
+  - id: agreed0
+    parent: invented-log
+    ref: 'Invented entry'
+    date: "2026-12-04"
+    text: Invented private remark. # not part of the remark
+    context: 'The ship''s invented context.'
+  - id: disagreement0
+    parent: invented-log
+    ref: 'Invented entry'
+    date: "2026-12-04"
+    text: Invented private remark. # not part of the remark
+    context: 'The ship''s invented context.'
+  - id: audited1
+    parent: invented-log
+    ref: 'Invented entry'
+    date: "2026-12-04"
+    text: Invented private remark. # not part of the remark
+    context: 'The ship''s invented context.'
+  - id: lead0
+    parent: invented-log
+    ref: 'Invented entry'
+    date: "2026-12-04"
+    text: Invented private remark. # not part of the remark
+    context: 'The ship''s invented context.'
+  - id: person0
+    parent: invented-log
+    ref: 'Invented entry'
+    date: "2026-12-04"
+    text: Invented private remark. # not part of the remark
+    context: 'The ship''s invented context.'

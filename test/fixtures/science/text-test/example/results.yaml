@@ -1,0 +1,233 @@
+{
+  "project": "text-test",
+  "batch": "example",
+  "items": [
+    {
+      "id": "agreed0",
+      "A": {
+        "owner": "owner-1",
+        "family": "claude",
+        "model": "claude-fable-5-2",
+        "effort": null,
+        "class": "cloud",
+        "reason": "Invented private judgement reason.",
+        "evidence": {
+          "quotes": [
+            "Invented private remark."
+          ]
+        }
+      },
+      "B": {
+        "owner": "owner-2",
+        "family": "gpt",
+        "model": "gpt-6.2-astra",
+        "effort": null,
+        "class": "cloud",
+        "reason": "Invented private judgement reason.",
+        "evidence": {
+          "quotes": [
+            "Invented private remark."
+          ]
+        }
+      },
+      "outcome": "closed",
+      "audit": false,
+      "final": "cloud",
+      "lead": false
+    },
+    {
+      "id": "disagreement0",
+      "A": {
+        "owner": "owner-1",
+        "family": "claude",
+        "model": "claude-fable-5-2",
+        "effort": null,
+        "class": "cloud",
+        "reason": "Invented private judgement reason.",
+        "evidence": {
+          "quotes": [
+            "Invented private remark."
+          ]
+        }
+      },
+      "B": {
+        "owner": "owner-2",
+        "family": "gpt",
+        "model": "gpt-6.2-astra",
+        "effort": null,
+        "class": "bird",
+        "reason": "Invented private judgement reason.",
+        "evidence": {
+          "quotes": [
+            "Invented private remark."
+          ]
+        }
+      },
+      "C": {
+        "owner": "owner-3",
+        "family": "claude",
+        "model": "claude-opus-5-5",
+        "effort": null,
+        "class": "bird",
+        "reason": "Invented private judgement reason.",
+        "evidence": {
+          "quotes": [
+            "Invented private remark."
+          ]
+        }
+      },
+      "outcome": "closed",
+      "audit": false,
+      "final": "bird",
+      "lead": false
+    },
+    {
+      "id": "audited1",
+      "A": {
+        "owner": "owner-1",
+        "family": "claude",
+        "model": "claude-fable-5-2",
+        "effort": null,
+        "class": "cloud",
+        "reason": "Invented private judgement reason.",
+        "evidence": {
+          "quotes": [
+            "Invented private remark."
+          ]
+        }
+      },
+      "B": {
+        "owner": "owner-2",
+        "family": "gpt",
+        "model": "gpt-6.2-astra",
+        "effort": null,
+        "class": "cloud",
+        "reason": "Invented private judgement reason.",
+        "evidence": {
+          "quotes": [
+            "Invented private remark."
+          ]
+        }
+      },
+      "C": {
+        "owner": "owner-3",
+        "family": "claude",
+        "model": "claude-opus-5-5",
+        "effort": null,
+        "class": "cloud",
+        "reason": "Invented private judgement reason.",
+        "evidence": {
+          "quotes": [
+            "Invented private remark."
+          ]
+        }
+      },
+      "outcome": "closed",
+      "audit": true,
+      "final": "cloud",
+      "lead": false
+    },
+    {
+      "id": "lead0",
+      "A": {
+        "owner": "owner-1",
+        "family": "claude",
+        "model": "claude-fable-5-2",
+        "effort": null,
+        "class": "none_fits",
+        "reason": "Invented private judgement reason.",
+        "evidence": {
+          "quotes": [
+            "Invented private remark."
+          ]
+        }
+      },
+      "B": {
+        "owner": "owner-2",
+        "family": "gpt",
+        "model": "gpt-6.2-astra",
+        "effort": null,
+        "class": "cloud",
+        "reason": "Invented private judgement reason.",
+        "evidence": {
+          "quotes": [
+            "Invented private remark."
+          ]
+        }
+      },
+      "C": {
+        "owner": "owner-3",
+        "family": "claude",
+        "model": "claude-opus-5-5",
+        "effort": null,
+        "class": "none_fits",
+        "reason": "Invented private judgement reason.",
+        "evidence": {
+          "quotes": [
+            "Invented private remark."
+          ]
+        }
+      },
+      "outcome": "closed",
+      "audit": false,
+      "final": "none_fits",
+      "lead": true
+    },
+    {
+      "id": "person0",
+      "A": {
+        "owner": "owner-1",
+        "family": "claude",
+        "model": "claude-fable-5-2",
+        "effort": null,
+        "class": "cloud",
+        "reason": "Invented private judgement reason.",
+        "evidence": {
+          "quotes": [
+            "Invented private remark."
+          ]
+        }
+      },
+      "B": {
+        "owner": "owner-2",
+        "family": "gpt",
+        "model": "gpt-6.2-astra",
+        "effort": null,
+        "class": "bird",
+        "reason": "Invented private judgement reason.",
+        "evidence": {
+          "quotes": [
+            "Invented private remark."
+          ]
+        }
+      },
+      "C": {
+        "owner": "owner-3",
+        "family": "claude",
+        "model": "claude-opus-5-5",
+        "effort": null,
+        "class": "cannot_tell",
+        "reason": "Invented private judgement reason.",
+        "evidence": {
+          "quotes": [
+            "Invented private remark."
+          ]
+        }
+      },
+      "outcome": "person",
+      "audit": false,
+      "decision": {
+        "person": "person-1",
+        "choice": "other",
+        "reason": "Invented private decision reason.",
+        "final": "cloud",
+        "lead": false
+      },
+      "final": "cloud",
+      "lead": false
+    }
+  ],
+  "contributors": [
+    "invented-volunteer"
+  ]
+}

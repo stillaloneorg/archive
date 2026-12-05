@@ -1,6 +1,6 @@
 name: Verify archive
 
-# TODO before this archive is public: judge documents in a separate job that runs no code from the pull request (pull_request_target, base checkout, head files extracted with git archive into a temporary folder, persist-credentials: false), made a required check. Today the pull request's own workflow file and tests run in this job.
+# TODO before this archive is public: judge documents and science batches in a separate job that runs no code from the pull request (pull_request_target, base checkout, head files extracted with git archive into a temporary folder, persist-credentials: false), made a required check. Today the pull request's own workflow file and tests run in this job.
 on:
   pull_request:
     branches: [main]
@@ -22,6 +22,7 @@ jobs:
         with:
           node-version: 24
       - run: node --test scripts/verify.test.ts
+      - run: node --test scripts/verify-science.test.ts
       - run: cmp CLAUDE.md AGENTS.md
       - name: Verify touched documents with the base verifier
         env:
@@ -56,6 +57,35 @@ jobs:
           const verifier = resolve(process.env.RUNNER_TEMP, 'base/scripts/verify.ts');
           for (const document of [...documents].sort()) {
             const result = spawnSync(process.execPath, [verifier, document], { stdio: 'inherit' });
+            if (result.error || result.status !== 0) process.exit(1);
+          }
+          NODE
+      - name: Verify touched science batches with the base verifier
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! git cat-file -e "$BASE:scripts/verify-science.ts" 2>/dev/null; then
+            exit 0
+          fi
+          mkdir -p "$RUNNER_TEMP/base-science"
+          git archive "$BASE" scripts | tar -x -C "$RUNNER_TEMP/base-science"
+          git diff -z --no-renames --name-only "$BASE...$HEAD" > "$RUNNER_TEMP/science-changed-paths"
+          node --input-type=module <<'NODE'
+          import { readFileSync } from 'node:fs';
+          import { resolve } from 'node:path';
+          import { spawnSync } from 'node:child_process';
+          const batches = new Set();
+          const changed = readFileSync(resolve(process.env.RUNNER_TEMP, 'science-changed-paths'), 'utf8').split('\0').filter(Boolean);
+          for (const path of changed) {
+            const batch = /^(science\/[^/]+\/[^/]+)\//.exec(path);
+            if (batch) batches.add(batch[1]);
+          }
+          const verifier = resolve(process.env.RUNNER_TEMP, 'base-science/scripts/verify-science.ts');
+          for (const batch of [...batches].sort()) {
+            const result = spawnSync(process.execPath, [verifier, batch], { stdio: 'inherit' });
             if (result.error || result.status !== 0) process.exit(1);
           }
           NODE

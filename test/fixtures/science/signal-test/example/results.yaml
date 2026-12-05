@@ -1,0 +1,42 @@
+{
+  "project": "signal-test",
+  "batch": "example",
+  "items": [
+    {
+      "id": "candidate",
+      "A": {
+        "owner": "owner-1",
+        "family": "claude",
+        "model": "claude-fable-5-2",
+        "effort": null,
+        "class": "cloud",
+        "reason": "Invented private judgement reason.",
+        "evidence": {
+          "tests": {
+            "motion": "done"
+          }
+        }
+      },
+      "B": {
+        "owner": "owner-2",
+        "family": "gpt",
+        "model": "gpt-6.2-astra",
+        "effort": null,
+        "class": "cloud",
+        "reason": "Invented private judgement reason.",
+        "evidence": {
+          "tests": {
+            "motion": "done"
+          }
+        }
+      },
+      "outcome": "closed",
+      "audit": false,
+      "final": "cloud",
+      "lead": false
+    }
+  ],
+  "contributors": [
+    "invented-volunteer"
+  ]
+}
