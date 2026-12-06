@@ -65,6 +65,47 @@ test("shared fixture verifies without local scans", t => {
   assert.equal(result.stdout, `scan fingerprints not checked\nOK ${document}\n`);
 });
 
+test("a document without a description still verifies", t => {
+  const dir = copy(t);
+  unlinkSync(resolve(dir, document + ".description.md"));
+  assert.equal(run(dir).status, 0);
+});
+
+for (const [name, pattern, replacement] of [
+  ["a description resource naming another document fails structure", /^(resource: .*\/)d001"$/m, '$1d002"'],
+  ["a changed description type fails structure", /^type: .*$/m, 'type: "Other"'],
+  ["description sources without the document text fail structure", /^sources: .*$/m, 'sources: ["file.yaml"]'],
+] as const) {
+  test(name, t => {
+    const dir = copy(t), path = resolve(dir, document + ".description.md");
+    const original = readFileSync(path, "utf8"), changed = original.replace(pattern, replacement);
+    assert.notEqual(changed, original);
+    writeFileSync(path, changed);
+    rejected(dir, 1, "structure", document + ".description.md");
+  });
+}
+
+test("invalid description front matter fails structure", t => {
+  const dir = copy(t), path = resolve(dir, document + ".description.md");
+  const original = readFileSync(path, "utf8");
+  for (const changed of [
+    original.replace(/^title: .*$/m, "invalid front matter"),
+    original.replace(/^title: .*$/m, "title: unquoted"),
+    original.replace(/^---\n/, ""),
+    original.replace(/\n---\n/, "\n"),
+  ]) {
+    assert.notEqual(changed, original);
+    writeFileSync(path, changed);
+    rejected(dir, 1, "structure", document + ".description.md");
+  }
+});
+
+test("d001.other.md still fails the allow-list", t => {
+  const dir = copy(t);
+  writeFileSync(resolve(dir, document + ".other.md"), "");
+  rejected(dir, 1, "structure", document + ".other.md");
+});
+
 for (const [suffix, check] of [[".md", "original"], [".en.md", "english"], [".raw-2.md", "raw sha256"]]) {
   test(`one changed character in d001${suffix} fails ${check}`, t => {
     const dir = copy(t), target = resolve(dir, document + suffix);
