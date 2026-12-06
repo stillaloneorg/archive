@@ -6,7 +6,7 @@ import type { Closed, settledText } from "./rules/layout-2.ts";
 
 type Page = {
   page: string; settled_at: number; rule: string;
-  raw: { bytes: number; sha256: string }[];
+  raw: { reader?: string; bytes: number; sha256: string }[];
   choices: { a: [number, number]; b: [number, number]; answer: Closed["answer"]; text?: string; by?: string; reader?: string }[];
 };
 type Block = {
@@ -79,7 +79,7 @@ async function verify() {
     && new Set(range.map(p => p.page)).size === range.length);
   at("structure", auditPath);
   const audit = JSON.parse(read(auditPath).toString("utf8")) as {
-    document: string; language: string; pages: Page[];
+    document: string; language: string; pages: Page[]; readers?: Record<string, unknown>;
     english?: { source_pages: { page: string; settled_at: number }[]; blocks: Block[]; translators?: string[]; arbiter?: string };
   };
   requireCheck(audit && typeof audit.language === "string" && Array.isArray(audit.pages));
@@ -87,6 +87,9 @@ async function verify() {
     && audit.document === manifest.file + "/" + number);
   requireCheck(equal(audit.pages.map(p => p.page), range.map(p => p.page)));
   const language = audit.language.toLowerCase();
+  const listed = (id: unknown) => typeof id === "string" && typeof audit.readers === "object" && audit.readers !== null
+    && !Array.isArray(audit.readers)
+    && owns(audit.readers, id);
   const english = language !== "en" && !language.startsWith("en-");
   const allowed = [".md", ".raw-1.md", ".raw-2.md", ".raw-3.md", ".audit.json", ".description.md", ...(english ? [".en.md"] : [])];
   for (const entry of readdirSync(folder)) {
@@ -173,7 +176,8 @@ async function verify() {
     at("settlement", auditPath, page.page);
     for (const choice of page.choices) {
       if (owns(choice, "reader")) requireCheck(typeof choice.reader === "string" && choice.reader.length > 0
-        && !owns(choice, "by") && ["a", "b"].includes(choice.answer) && !owns(choice, "text"));
+        && !owns(choice, "by") && ["a", "b"].includes(choice.answer) && !owns(choice, "text")
+        && choice.reader === page.raw[2]?.reader);
     }
     const lines: Closed[] = page.choices.map(c => ({ a_start: c.a[0], a_end: c.a[1],
       b_start: c.b[0], b_end: c.b[1], status: "decided", answer: c.answer, text: c.text ?? null }));
@@ -225,12 +229,14 @@ async function verify() {
           && owns(block, "by") !== owns(block, "reader"));
         const decider = owns(block, "reader") ? block.reader : block.by;
         requireCheck(typeof decider === "string" && decider.length > 0);
-        if (owns(block, "reader")) requireCheck(["a", "b", "arbiter"].includes(block.answer!) && !owns(block, "check"));
+        if (owns(block, "reader")) requireCheck(["a", "b", "arbiter"].includes(block.answer!) && !owns(block, "check")
+          && listed(block.reader));
         if (owns(block, "check")) {
           const checked = block.check;
           requireCheck(owns(block, "by") && checked && Object.keys(checked).length === 3
             && typeof checked.reader === "string" && checked.reader.length > 0 && checked.answer === "cannot_tell"
-            && typeof checked.reason === "string" && Array.from(checked.reason).length >= 1 && Array.from(checked.reason).length <= 500);
+            && typeof checked.reason === "string" && Array.from(checked.reason).length >= 1 && Array.from(checked.reason).length <= 500
+            && listed(checked.reader));
         }
         requireCheck(["a", "b", "arbiter", "text"].includes(block.answer!));
         text = block.answer === "text" ? block.text! : block[block.answer!];

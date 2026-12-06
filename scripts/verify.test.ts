@@ -60,13 +60,14 @@ function rejected(dir: string, code: number, check: string, path: string, args?:
 function thirdReading(dir: string, page = 0) {
   const text = "Third reading: é\n=== p002 ===\nEvidence only.";
   editAudit(dir, a => {
+    a.readers.r6 = { ...a.readers.r1, model: "third-model" };
     a.pages[page].raw.push({ reader: "r6", bytes: Buffer.byteLength(text), sha256: hash(text) });
   });
   writeFileSync(resolve(dir, document + ".raw-3.md"), `=== p00${page + 1} ===\n${text}\n`);
 }
 
 test("a partial third reading is evidence only for reader settlement", t => {
-  for (const page of [0, 1]) for (const answer of ["a", "b"]) {
+  for (const page of [0]) for (const answer of ["a", "b"]) {
     const dir = copy(t), colour = answer === "a" ? "azul" : "verde";
     thirdReading(dir, page);
     editAudit(dir, a => {
@@ -80,6 +81,34 @@ test("a partial third reading is evidence only for reader settlement", t => {
     const result = run(dir);
     assert.equal(result.status, 0, result.stderr);
     assert.equal(result.stderr, "");
+  }
+});
+
+test("a choice reader must be its page's third reader", t => {
+  for (const invalid of ["no third reading", "third reading on another page", "first reader"]) {
+    const dir = copy(t);
+    if (invalid === "third reading on another page") thirdReading(dir, 1);
+    if (invalid === "first reader") thirdReading(dir, 0);
+    editAudit(dir, a => {
+      const choice = a.pages[0].choices[0];
+      delete choice.by; delete choice.text;
+      choice.reader = invalid === "first reader" ? "r1" : "r6"; choice.answer = "a";
+      if (invalid === "no third reading") a.readers.r6 = { ...a.readers.r1, model: "third-model" };
+    });
+    rejected(dir, 1, "settlement", auditFile);
+  }
+});
+
+test("English readers must be listed in the audit's readers", t => {
+  for (const field of ["reader", "check", "array"]) {
+    const dir = copy(t);
+    editAudit(dir, a => {
+      const block = a.english.blocks[0];
+      if (field === "reader") { delete block.by; delete block.text; block.reader = "r9"; block.answer = "a"; }
+      else if (field === "check") block.check = { reader: "r9", answer: "cannot_tell", reason: "Unclear." };
+      else { a.readers = []; block.check = { reader: "length", answer: "cannot_tell", reason: "Unclear." }; }
+    });
+    rejected(dir, 1, "english decision", auditFile);
   }
 });
 
@@ -132,6 +161,7 @@ test("third reading bytes require fatal UTF-8 decoding", t => {
 test("reader settlement rejects invalid decision fields", t => {
   for (const invalid of ["by", "text answer", "text field", "empty reader", "non-string reader"]) {
     const dir = copy(t);
+    thirdReading(dir);
     editAudit(dir, a => {
       const choice = a.pages[0].choices[0];
       choice.reader = "r6";
@@ -154,7 +184,7 @@ test("English reader decisions select a, b or arbiter", t => {
     editAudit(dir, a => {
       const block = a.english.blocks[0];
       delete block.by; delete block.text;
-      block.reader = "r6"; block.answer = answer;
+      block.reader = "r5"; block.answer = answer;
     });
     const text = fixtureAudit.english.blocks[0][answer];
     writeFileSync(resolve(dir, document + ".en.md"), `=== p001 ===\n<!-- l1-l3 -->\n${text}\n\n=== p002 ===\n`);
@@ -169,10 +199,10 @@ test("English reader decisions reject text answers and checks", t => {
     editAudit(dir, a => {
       const block = a.english.blocks[0];
       delete block.by;
-      block.reader = "r6";
+      block.reader = "r5";
       if (invalid === "check") {
         block.answer = "a";
-        block.check = { reader: "r7", answer: "cannot_tell", reason: "Unclear." };
+        block.check = { reader: "r4", answer: "cannot_tell", reason: "Unclear." };
       }
     });
     rejected(dir, 1, "english decision", auditFile);
@@ -185,7 +215,7 @@ test("English flagged decisions require fields and exactly one person or reader"
     editAudit(dir, a => {
       const block = a.english.blocks[0];
       block.answer = "a"; delete block.text;
-      if (invalid === "both") block.reader = "r6";
+      if (invalid === "both") block.reader = "r5";
       else if (invalid === "neither") delete block.by;
       else if (invalid.endsWith("reader")) {
         delete block.by;
@@ -201,7 +231,7 @@ test("English person decisions accept cannot-tell checks counted in code points"
   for (const reason of ["?", "😀".repeat(500)]) {
     const dir = copy(t);
     editAudit(dir, a => {
-      a.english.blocks[0].check = { reader: "r6", answer: "cannot_tell", reason };
+      a.english.blocks[0].check = { reader: "r5", answer: "cannot_tell", reason };
     });
     const result = run(dir);
     assert.equal(result.status, 0, result.stderr);
@@ -212,7 +242,7 @@ test("English person decisions reject malformed cannot-tell checks", t => {
   for (const invalid of ["long reason", "empty reason", "non-string reason", "answer", "reader", "extra", "missing", "null"]) {
     const dir = copy(t);
     editAudit(dir, a => {
-      const check: any = { reader: "r6", answer: "cannot_tell", reason: "Unclear." };
+      const check: any = { reader: "r5", answer: "cannot_tell", reason: "Unclear." };
       if (invalid === "long reason") check.reason = "😀".repeat(501);
       if (invalid === "empty reason") check.reason = "";
       if (invalid === "non-string reason") check.reason = 6;
@@ -230,7 +260,7 @@ test("unflagged English blocks refuse all decision fields", t => {
   for (const field of ["question", "answer", "by", "reader", "lang", "check", "text"]) {
     const dir = copy(t);
     editAudit(dir, a => {
-      const block = a.english.blocks[0], value = block[field] ?? "r6";
+      const block = a.english.blocks[0], value = block[field] ?? "r5";
       for (const key of ["question", "answer", "by", "reader", "lang", "check", "text"]) delete block[key];
       block[field] = value;
       block.arbiter_receipt = hash(JSON.stringify([block.arbiter, block.question ?? null]));
