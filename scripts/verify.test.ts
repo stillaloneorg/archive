@@ -604,12 +604,13 @@ test("fixture files match the complete SHA256SUMS manifest", t => {
   assert.deepEqual(names.sort(), readdirSync(resolve(dir, folder)).map(name => folder + "/" + name).sort());
 });
 
-test("layout-2, layout-3 and layout-4 byte copies match their pinned SHA256SUMS", () => {
+test("layout-2, layout-3, layout-4 and layout-5 byte copies match their pinned SHA256SUMS", () => {
   const dir = resolve(root, "scripts/rules");
-  assert.deepEqual(checkSums(dir), ["layout-2.ts", "layout-3.ts", "layout-4.ts"]);
+  assert.deepEqual(checkSums(dir), ["layout-2.ts", "layout-3.ts", "layout-4.ts", "layout-5.ts"]);
   assert.equal(hash(readFileSync(resolve(dir, "layout-2.ts"))), "6ad09a937185871354b7c7b5386fff75b5ff957f0dc73348c9730ef1b9ca9b26");
   assert.equal(hash(readFileSync(resolve(dir, "layout-3.ts"))), "062fee486964391e178eb6f2f1e98a3e708ce82730439d8ee465fb582ba62c97");
   assert.equal(hash(readFileSync(resolve(dir, "layout-4.ts"))), "a2a6a942b0fa19b24204d205737028922c70514beec341338be7f1eed3effd31");
+  assert.equal(hash(readFileSync(resolve(dir, "layout-5.ts"))), "2647f76ebc18b55c5e4ae0909b128bbc38b3f439ff77ea31ba4289c60e050416");
 });
 
 test("a page compared under layout-3 verifies with its byte copy", t => {
@@ -621,5 +622,11 @@ test("a page compared under layout-3 verifies with its byte copy", t => {
 test("a page compared under layout-4 verifies with its byte copy", t => {
   const dir = copy(t);
   editAudit(dir, a => { for (const page of a.pages) page.rule = "layout-4"; });
+  assert.equal(run(dir).status, 0);
+});
+
+test("a page compared under layout-5 verifies with its byte copy", t => {
+  const dir = copy(t);
+  editAudit(dir, a => { for (const page of a.pages) page.rule = "layout-5"; });
   assert.equal(run(dir).status, 0);
 });
