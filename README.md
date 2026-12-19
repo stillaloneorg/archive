@@ -44,7 +44,7 @@ git checkout <commit>
 node scripts/verify.ts br/br-an/ARX.0.0.197/d001
 ```
 
-The verifier re-runs the comparison that settled the text (`scripts/rules/<rule>.ts` for the rule each page’s audit names, `layout-2`, `layout-3`, `layout-4` or `layout-5`, each a byte copy of the site’s code, pinned in `scripts/rules/SHA256SUMS`) on the two raw readings, applies the recorded decisions and requires the result to equal `dNNN.md` byte for byte. For a document not in English it also checks each translation receipt and rebuilds `dNNN.en.md`. Add `--scans <dir>` with the page images named `pNNN.png` or `pNNN.jpg` to check their fingerprints.
+The verifier re-runs the comparison that settled the text (`scripts/rules/<rule>.ts` for the rule each page’s audit names, `layout-2`, `layout-3`, `layout-4`, `layout-5` or `layout-6`, each a byte copy of the site’s code, pinned in `scripts/rules/SHA256SUMS`) on the two raw readings, applies the recorded decisions and requires the result to equal `dNNN.md` byte for byte. For a document not in English it also checks each translation receipt and rebuilds `dNNN.en.md`. Add `--scans <dir>` with the page images named `pNNN.png` or `pNNN.jpg` to check their fingerprints.
 
 Exit codes: `0` everything matches; `1` a check failed (the line names the check, the file and the page or block, never text); `2` usage, a missing file or an unknown rule.
 
