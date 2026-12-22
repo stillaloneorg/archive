@@ -637,3 +637,173 @@ test("a page compared under layout-6 verifies with its byte copy", t => {
   editAudit(dir, a => { for (const page of a.pages) page.rule = "layout-6"; });
   assert.equal(run(dir).status, 0);
 });
+
+// Stamp runs use the existing run() helper, including its no-leak assertion.
+import { mkdirSync } from "node:fs";
+
+const stampFixtures = resolve(fixtures, "stamp");
+const stampedManifest = "proofs/2026-12-05/manifest.txt";
+const stampArgs = [document, "--stamp"];
+
+function installStampClient(dir: string) {
+  mkdirSync(resolve(dir, ".ots/bin"), { recursive: true });
+  writeFileSync(resolve(dir, ".ots/bin/ots"), `#!/usr/bin/env node
+const assert = require("node:assert/strict");
+const { createHash } = require("node:crypto");
+const { readFileSync, writeFileSync } = require("node:fs");
+const { resolve } = require("node:path");
+const args = process.argv.slice(2);
+assert.equal(args.length, 3);
+assert.deepEqual(args.slice(0, 2), ["--no-cache", "info"]);
+assert.match(args[2], /^proofs\\/\\d{4}-\\d{2}-\\d{2}\\/manifest\\.txt\\.ots$/);
+writeFileSync(".stamp-client-calls", JSON.stringify(args) + "\\n", { flag: "a" });
+const digest = createHash("sha256").update(readFileSync(args[2])).digest("hex");
+process.stdout.write(readFileSync(resolve("stamp/info", digest + ".txt")));
+`, { mode: 0o755 });
+}
+function copyNight(dir: string, date: string) {
+  mkdirSync(resolve(dir, "proofs"), { recursive: true });
+  cpSync(resolve(stampFixtures, "proofs", date), resolve(dir, "proofs", date), { recursive: true });
+}
+function stampCopy(t: { after: (fn: () => void) => void }, date = "2026-12-05") {
+  const dir = copy(t);
+  copyNight(dir, date);
+  installStampClient(dir);
+  return dir;
+}
+function stampRejected(dir: string, code: number, check: string, item?: string) {
+  const result = run(dir, stampArgs);
+  assert.equal(result.status, code, result.stderr);
+  assert.ok(result.stderr.startsWith(`FAIL ${check}: `), result.stderr);
+  assert.equal(result.stderr.split("\n").length, 2, "one diagnostic line only");
+  if (item) assert.ok(result.stderr.endsWith(` ${item}\n`), result.stderr);
+  return result;
+}
+
+test("The verifier fails on a changed digest and reports pending with its own code", t => {
+  const dir = stampCopy(t), result = run(dir, stampArgs);
+  assert.equal(result.status, 0, result.stderr);
+  assert.equal(result.stderr, "");
+  assert.equal(result.stdout, `scan fingerprints not checked\nstamp ${stampedManifest} height 900001\n`
+    + `.ots/bin/ots verify ${stampedManifest}.ots\nOK ${document}\n`);
+  assert.equal(readFileSync(resolve(dir, ".stamp-client-calls"), "utf8"),
+    JSON.stringify(["--no-cache", "info", stampedManifest + ".ots"]) + "\n");
+
+  const changed = stampCopy(t), target = resolve(changed, stampedManifest);
+  const manifest = readFileSync(target, "utf8");
+  const line = manifest.split("\n").find(line => line.endsWith(` A ${document}.md`))!;
+  assert.ok(line);
+  const different = (line[0] === "0" ? "1" : "0") + line.slice(1);
+  writeFileSync(target, manifest.replace(line, different));
+  stampRejected(changed, 1, "stamp proof");
+
+  const wrongProof = stampCopy(t);
+  cpSync(resolve(stampFixtures, "proofs/2026-12-06/manifest.txt.ots"), resolve(wrongProof, stampedManifest + ".ots"));
+  stampRejected(wrongProof, 1, "stamp proof");
+
+  stampRejected(stampCopy(t, "2026-12-06"), 3, "stamp pending", "waiting-for-bitcoin");
+});
+
+test("Missing stamp proof files exit 2", t => {
+  for (const path of [stampedManifest + ".ots", "proofs/2026-12-05/status.json"]) {
+    const dir = stampCopy(t);
+    unlinkSync(resolve(dir, path));
+    stampRejected(dir, 2, "stamp proof");
+  }
+});
+
+test("A file in no manifest waits for the nightly stamp with exit 3", t => {
+  const dir = stampCopy(t);
+  rmSync(resolve(dir, "proofs"), { recursive: true });
+  const result = stampRejected(dir, 3, "stamp pending", "waiting-for-the-nightly-stamp");
+  const paths = readdirSync(resolve(fixtures, folder)).map(name => `${folder}/${name}`);
+  assert.ok(paths.some(path => result.stderr === `FAIL stamp pending: ${path} waiting-for-the-nightly-stamp\n`), result.stderr);
+});
+
+for (const path of [folder + "/file.yaml", document + ".raw-2.md"]) {
+  test(`A confirmed manifest missing ${path.split("/").at(-1)} waits for the nightly stamp`, t => {
+    const dir = stampCopy(t), target = resolve(dir, stampedManifest);
+    const manifest = readFileSync(target, "utf8").split("\n")
+      .filter(line => !line.endsWith(` A ${path}`)).join("\n");
+    assert.equal(manifest.split("\n").filter(line => line.includes(" A ")).length, 6);
+    const proof = Buffer.from(`confirmed partial coverage without ${path}\n`);
+    const info = readFileSync(resolve(stampFixtures, "info", hash(readFileSync(target + ".ots")) + ".txt"), "utf8")
+      .replace(/^File sha256 hash: [a-f0-9]{64}/m, `File sha256 hash: ${hash(manifest)}`);
+    writeFileSync(target, manifest);
+    writeFileSync(target + ".ots", proof);
+    writeFileSync(resolve(dir, "stamp/info", hash(proof) + ".txt"), info);
+    editJson(dir, "proofs/2026-12-05/status.json", status => { status.manifest_sha256 = hash(manifest); });
+    const result = stampRejected(dir, 3, "stamp pending", "waiting-for-the-nightly-stamp");
+    assert.equal(result.stderr, `FAIL stamp pending: ${path} waiting-for-the-nightly-stamp\n`);
+  });
+}
+
+test("An unavailable stamp client exits 2", t => {
+  const dir = stampCopy(t);
+  rmSync(resolve(dir, ".ots"), { recursive: true });
+  mkdirSync(resolve(dir, "empty-bin"));
+  // Isolate PATH so a developer's installed ots cannot satisfy this case.
+  const saved = process.env.PATH;
+  try {
+    process.env.PATH = resolve(dir, "empty-bin");
+    stampRejected(dir, 2, "stamp client");
+  } finally {
+    if (saved === undefined) delete process.env.PATH;
+    else process.env.PATH = saved;
+  }
+});
+
+test("A status digest differing from its manifest exits 1", t => {
+  const dir = stampCopy(t);
+  editJson(dir, "proofs/2026-12-05/status.json", status => { status.manifest_sha256 = "0".repeat(64); });
+  stampRejected(dir, 1, "stamp status");
+});
+
+test("A confirmed status with a different Bitcoin height is refused", t => {
+  const dir = stampCopy(t);
+  editJson(dir, "proofs/2026-12-05/status.json", status => { status.height = 900002; });
+  const result = stampRejected(dir, 1, "stamp status");
+  assert.equal(result.stderr, "FAIL stamp status: proofs/2026-12-05/status.json -\n");
+});
+
+test("A confirmed status without a Bitcoin attestation is refused", t => {
+  const dir = stampCopy(t, "2026-12-06");
+  const confirmed = JSON.parse(readFileSync(resolve(stampFixtures, "proofs/2026-12-05/status.json"), "utf8"));
+  editJson(dir, "proofs/2026-12-06/status.json", status => {
+    Object.assign(status, { state: "confirmed", height: confirmed.height, block_time: confirmed.block_time,
+      block_time_source: confirmed.block_time_source, confirmed_at: confirmed.confirmed_at });
+  });
+  const result = stampRejected(dir, 1, "stamp status");
+  assert.equal(result.stderr, "FAIL stamp status: proofs/2026-12-06/status.json -\n");
+});
+
+for (const height of [-1, 0]) {
+  test(`A confirmed status with height ${height} is refused`, t => {
+    const dir = stampCopy(t);
+    editJson(dir, "proofs/2026-12-05/status.json", status => { status.height = height; });
+    const result = stampRejected(dir, 1, "stamp status");
+    assert.equal(result.stderr, "FAIL stamp status: proofs/2026-12-05/status.json -\n");
+  });
+}
+
+test("A confirmed manifest is preferred to a newer pending manifest", t => {
+  const dir = stampCopy(t);
+  copyNight(dir, "2026-12-06");
+  const result = run(dir, stampArgs);
+  assert.equal(result.status, 0, result.stderr);
+  assert.equal(result.stderr, "");
+  assert.equal(result.stdout, `scan fingerprints not checked\nstamp ${stampedManifest} height 900001\n`
+    + `.ots/bin/ots verify ${stampedManifest}.ots\nOK ${document}\n`);
+});
+
+test("Stamp failures prefer missing evidence then invalid proof then pending coverage", t => {
+  for (const missing of [false, true]) {
+    const dir = stampCopy(t), target = resolve(dir, stampedManifest);
+    // The remaining five A lines still select this proof, whose digest is now
+    // wrong; the removed line also creates an uncovered file (exit 3).
+    writeFileSync(target, readFileSync(target, "utf8").split("\n")
+      .filter(line => !line.endsWith(` A ${document}.raw-2.md`)).join("\n"));
+    if (missing) unlinkSync(resolve(dir, stampedManifest + ".ots"));
+    stampRejected(dir, missing ? 2 : 1, "stamp proof");
+  }
+});

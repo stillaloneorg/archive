@@ -1,0 +1,11 @@
+File sha256 hash: b41bb293f5f3566d728f3568c65f959d50f16bcb534e990bfb3786041578f9cd
+Timestamp:
+append 000102030405060708090a0b0c0d0e0f
+sha256
+ -> append a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0
+    sha256
+    verify PendingAttestation('https://alice.btc.calendar.opentimestamps.org')
+ -> append a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1
+    sha256
+    verify PendingAttestation('https://bob.btc.calendar.opentimestamps.org')
+

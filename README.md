@@ -48,7 +48,7 @@ The verifier re-runs the comparison that settled the text (`scripts/rules/<rule>
 
 Exit codes: `0` everything matches; `1` a check failed (the line names the check, the file and the page or block, never text); `2` usage, a missing file or an unknown rule.
 
-`OK` proves that a document's files agree with each other: the settled text and the English follow from the raw readings, the decisions and the receipts in the same commit. It does not prove where they came from, since a consistent rewrite of all of them also passes; provenance comes from the SHA-256s the site publishes for each document's files and, later, the nightly stamps.
+`OK` proves that a document's files agree with each other: the settled text and the English follow from the raw readings, the decisions and the receipts in the same commit. It does not prove where they came from, since a consistent rewrite of all of them also passes; provenance comes from the SHA-256s the site publishes for each document's files and the nightly stamps (below).
 
 Every pull request to `main` runs `.github/workflows/verify.yml`: the scripts’ own tests, the instruction-file comparison, and the base commit’s verifier on every document the pull request touches. A green check on a pull request that changes `.github/` or `scripts/` proves nothing about documents or science batches. A red check on a document pull request can come from an earlier document of the same holder file, not the new one: a changed `file.yaml` makes the check verify every document in the folder again, and a page held after its document was published fails the page-text check. @fredestante then reads which document the failing line names, and either merges on that red check or has the held text removed first.
 
@@ -60,6 +60,23 @@ The verifier checks frame fingerprints, the item list, independent owners and mo
 
 Every pull request also runs the science verifier's tests and the base commit's science verifier on each science batch folder it touches. The top-tier model list changes together with the site's `src/science/rule.ts` by a reviewed pull request. As with documents, agreement between these files does not prove their provenance.
 
+## How to check a document's stamp
+
+Once a night, `.github/workflows/stamp.yml` lists every file that changed on `main` since the previous list, with the SHA-256 of its bytes, in `proofs/<date>/manifest.txt`, and stamps that list in Bitcoin through the free OpenTimestamps calendars. The proof is `proofs/<date>/manifest.txt.ots`; `proofs/<date>/status.json` records when it was sent, which calendars answered and, once the proof names a Bitcoin block whose header was checked, its height and time. A stamp proves that the listed bytes existed before that block. The same workflow runs in `archive` and `archive-staging`.
+
+You need Git, Node.js 24, Python 3 and, for the last step, your own Bitcoin node (a pruned one is enough). From a clone, check out `main` or any commit that holds the confirmed proofs:
+
+```sh
+git clone https://github.com/stillaloneorg/archive && cd archive
+python3 -m venv .ots && .ots/bin/pip install --require-hashes -r scripts/stamp-requirements.txt
+node scripts/verify.ts br/br-an/ARX.0.0.197/d001 --stamp
+.ots/bin/ots verify proofs/2026-12-04/manifest.txt.ots
+```
+
+The second line installs the OpenTimestamps reference client and every library it uses, each pinned by its SHA-256. With `--stamp` the verifier finds, for each of the document's files, a manifest listing its exact path and SHA-256, checks with the client's `ots info` that the proof commits to that manifest, that `status.json` names the same manifest and says `confirmed`, and that the proof holds a Bitcoin attestation at the height `status.json` gives, and prints the `ots verify` command for each manifest it used (with the client's path when it is the one in `.ots/bin`). Exit codes: `0` every file is in a confirmed manifest whose proof names that block; `1` a hash or digest differs; `2` usage or a missing file (a missing proof or client included); `3` pending: a file is in no manifest yet (`waiting-for-the-nightly-stamp`) or its manifest's proof is not yet in Bitcoin (`waiting-for-bitcoin`). `ots verify` then checks the proof against your own node and prints the block's time; without a node it can only say that one is needed. The block time the site shows comes from Blockstream Explorer and says so; your node is the check.
+
+The stamp pull request touches only `proofs/` and carries every night not yet merged; @fredestante merges it. Because the workflow opens it with its own token, `verify.yml` does not run on it; `stamp.yml` runs the scripts' tests before it commits, then copies those tested scripts out of the checkout and runs only the copies, so a commit on `stamp/nightly` runs no code. A night whose stamp fails leaves no manifest behind. If a proof names a block whose header the explorer contradicts (a lying calendar or a reorganisation), the upgrade leaves the night pending for good and the site reports `proof overdue` after 72 hours; recovery is by hand, on a branch: remove that night's `manifest.txt.ots` and `status.json`, run `node scripts/stamp-status.ts stamp <date>` to stamp the same manifest again, and merge the result.
+
 ## Attribution
 
 Still Alone, <document id>, <link to the files at the commit you used>, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), <describe any changes>. Source documents keep their own terms (`LICENSE-CONTENT.md`). The scripts are under the Apache License 2.0 (`LICENSE`).
@@ -69,7 +86,7 @@ Still Alone, <document id>, <link to the files at the commit you used>, CC BY 4.
 From the repository root:
 
 ```sh
-node --test scripts/verify-science.test.ts scripts/verify.test.ts
+node --test scripts/verify-science.test.ts scripts/verify.test.ts scripts/manifest.test.ts scripts/stamp-status.test.ts
 cmp CLAUDE.md AGENTS.md
 git -C "$PWD" diff --check
 ```
@@ -80,4 +97,4 @@ This repository has no deployment. Only `stillaloneorg/site` deploys.
 
 ## Where to change what
 
-The document verifier is `scripts/verify.ts`, its tests `scripts/verify.test.ts`; the science verifier is `scripts/verify-science.ts`, its tests `scripts/verify-science.test.ts` and its invented batches `test/fixtures/science/`; the comparison copies `scripts/rules/`, the shared test document `test/fixtures/`, the pull request check `.github/workflows/verify.yml`. A change to the comparison’s behaviour takes a new rule name and a new copy, in the same change on the site and here. Edit contribution rules in `CONTRIBUTING.md`, agent instructions in both `CLAUDE.md` and `AGENTS.md`, and decision records in `docs/decisions.md`. The content terms and attribution form are in `LICENSE-CONTENT.md`.
+The document verifier is `scripts/verify.ts`, its tests `scripts/verify.test.ts`; the science verifier is `scripts/verify-science.ts`, its tests `scripts/verify-science.test.ts` and its invented batches `test/fixtures/science/`; the comparison copies `scripts/rules/`, the shared test document `test/fixtures/`, the pull request check `.github/workflows/verify.yml`. The nightly stamp is `.github/workflows/stamp.yml`, with `scripts/manifest.ts` (the list of changed files), `scripts/stamp-status.ts` (stamp, upgrade and `status.json`), the pinned client `scripts/stamp-requirements.txt`, their tests and the fixtures in `test/fixtures/stamp/` (built offline by `make-proofs.py`). A change to the comparison’s behaviour takes a new rule name and a new copy, in the same change on the site and here. Edit contribution rules in `CONTRIBUTING.md`, agent instructions in both `CLAUDE.md` and `AGENTS.md`, and decision records in `docs/decisions.md`. The content terms and attribution form are in `LICENSE-CONTENT.md`.

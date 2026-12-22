@@ -1,0 +1,13 @@
+{
+  "state": "confirmed",
+  "manifest_sha256": "829fa12cd4f39469453f866c3bec26462090639d734bba4c9124b5c49bb3b70e",
+  "submitted_at": 1764900000,
+  "calendars": [
+    "https://alice.btc.calendar.opentimestamps.org",
+    "https://bob.btc.calendar.opentimestamps.org"
+  ],
+  "height": 900001,
+  "block_time": 1765000000,
+  "block_time_source": "Blockstream Explorer",
+  "confirmed_at": 1765100000
+}

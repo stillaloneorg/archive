@@ -1,0 +1,3 @@
+Ignoring attestation from calendar https://alice.btc.calendar.opentimestamps.org: Calendar not in whitelist
+Ignoring attestation from calendar https://bob.btc.calendar.opentimestamps.org: Calendar not in whitelist
+Failed! Timestamp not complete
