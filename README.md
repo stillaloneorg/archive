@@ -62,7 +62,7 @@ Every pull request also runs the science verifier's tests and the base commit's 
 
 ## How to check a document's stamp
 
-Once a night, `.github/workflows/stamp.yml` lists every file that changed on `main` since the previous list, with the SHA-256 of its bytes, in `proofs/<date>/manifest.txt`, and stamps that list in Bitcoin through the free OpenTimestamps calendars. The proof is `proofs/<date>/manifest.txt.ots`; `proofs/<date>/status.json` records when it was sent, which calendars answered and, once the proof names a Bitcoin block whose header was checked, its height and time. A stamp proves that the listed bytes existed before that block. It runs only in `archive-staging` until launch.
+Once a night, `.github/workflows/stamp.yml` lists every file that changed on `main` since the previous list, with the SHA-256 of its bytes, in `proofs/<date>/manifest.txt`, and stamps that list in Bitcoin through the free OpenTimestamps calendars. The proof is `proofs/<date>/manifest.txt.ots`; `proofs/<date>/status.json` records when it was sent, which calendars answered and, once the proof names a Bitcoin block whose header was checked, its height and time. A stamp proves that the listed bytes existed before that block. The same workflow runs in `archive` and `archive-staging`.
 
 You need Git, Node.js 24, Python 3 and, for the last step, your own Bitcoin node (a pruned one is enough). From a clone, check out `main` or any commit that holds the confirmed proofs:
 

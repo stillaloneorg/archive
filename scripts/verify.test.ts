@@ -725,7 +725,7 @@ for (const path of [folder + "/file.yaml", document + ".raw-2.md"]) {
     const dir = stampCopy(t), target = resolve(dir, stampedManifest);
     const manifest = readFileSync(target, "utf8").split("\n")
       .filter(line => !line.endsWith(` A ${path}`)).join("\n");
-    assert.equal(manifest.split("\n").filter(line => line.includes(" A ")).length, 5);
+    assert.equal(manifest.split("\n").filter(line => line.includes(" A ")).length, 6);
     const proof = Buffer.from(`confirmed partial coverage without ${path}\n`);
     const info = readFileSync(resolve(stampFixtures, "info", hash(readFileSync(target + ".ots")) + ".txt"), "utf8")
       .replace(/^File sha256 hash: [a-f0-9]{64}/m, `File sha256 hash: ${hash(manifest)}`);

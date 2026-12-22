@@ -23,7 +23,7 @@ Each holder file's folder is `<country>/<project>/<holder file>/`: `file.yaml`, 
 | Comparison copies and their sums | `scripts/rules/`, `scripts/rules/SHA256SUMS` |
 | Shared test document | `test/fixtures/` (same bytes as the site's `test/fixtures/archive/`) |
 | Pull request check | `.github/workflows/verify.yml` |
-| Nightly stamp workflow (`archive-staging` only until launch) | `.github/workflows/stamp.yml` |
+| Nightly stamp workflow (the same file in `archive` and `archive-staging`) | `.github/workflows/stamp.yml` |
 | Nightly manifest of changed files | `scripts/manifest.ts`, `scripts/manifest.test.ts` |
 | Stamp, upgrade and `status.json` | `scripts/stamp-status.ts`, `scripts/stamp-status.test.ts` |
 | Pinned OpenTimestamps client and its dependencies | `scripts/stamp-requirements.txt` |

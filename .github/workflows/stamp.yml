@@ -10,8 +10,8 @@ permissions: { contents: write, pull-requests: write }
 
 jobs:
   stamp:
-    # The same file reaches stillaloneorg/archive at launch (site task 7.4).
-    if: github.repository == 'stillaloneorg/archive-staging'
+    # The same file serves both archives; a fork or copy never stamps.
+    if: github.repository == 'stillaloneorg/archive' || github.repository == 'stillaloneorg/archive-staging'
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:

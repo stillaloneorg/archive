@@ -44,7 +44,7 @@ def manifest(date, base, head):
         digest, path = line.split("  ", 1)
         assert hashlib.sha256((ROOT / "test/fixtures" / path).read_bytes()).hexdigest() == digest
         entries.append((path.encode(), f"{digest} A {path}\n"))
-    assert len(entries) == 6
+    assert len(entries) == 7
     framing = (f"stillalone-manifest 1\nrepository stillaloneorg/archive-staging\n"
                f"date {date}\nbase {base}\nhead {head}\n")
     return (framing + "".join(line for _, line in sorted(entries))).encode()
