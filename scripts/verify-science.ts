@@ -7,7 +7,7 @@ const owns = (value: object, key: string) => Object.hasOwn(value, key);
 const mapping = (value: unknown): value is Mapping => typeof value === "object" && value !== null && !Array.isArray(value);
 const nonempty = (value: unknown): value is string => typeof value === "string" && value.trim().length > 0;
 // Change this list together with the site's src/science/rule.ts by a reviewed pull request.
-const topTierModels = ["claude-fable-5-2", "claude-opus-5-5", "gpt-6.2-astra"];
+const topTierModels = ["claude-fable-5-2", "claude-opus-5-5", "claude-opus-5-6", "gpt-6.2-astra", "gpt-6.3-astra"];
 let check = "usage", file = "-", item = "-";
 class Failure extends Error { code: number = 1; }
 function fail(code = 1): never {
