@@ -2,7 +2,7 @@
 
 This is the text archive for stillalone.org. It holds the project’s validated transcriptions of public government UAP files, their translations and the evidence needed to check each reading.
 
-The repository is private and being set up. Nothing has been published yet. The site opens one pull request per finished document or science batch; @fredestante merges each one after the verifier passes. Nobody updates or pushes to a `publish/…` branch, and "Require branches to be up to date before merging" stays off: the site counts a merge only when the pull request's head is still its own commit.
+No document has been published yet. The site opens one pull request per finished document or science batch and merges it itself once the verifier passes. Nobody updates or pushes to a `publish/…` branch, and "Require branches to be up to date before merging" stays off: the site counts a merge only when the pull request's head is still its own commit.
 
 ## Layout
 
@@ -35,7 +35,7 @@ node ../../scripts/verify.ts br/br-test/INVENTED.0.0.1/d001
 
 It prints `scan fingerprints not checked` and `OK br/br-test/INVENTED.0.0.1/d001` and exits 0.
 
-Then a published document. While the archive is private, only its members can clone it. `<commit>` is the commit named where you found the document: the landed commit in its citation, or the merge commit of its pull request.
+Then a published document. `<commit>` is the commit named where you found the document: the landed commit in its citation, or the merge commit of its pull request.
 
 ```sh
 git clone https://github.com/stillaloneorg/archive.git

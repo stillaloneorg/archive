@@ -296,6 +296,25 @@ for (const [name, pattern, replacement] of [
   });
 }
 
+test("description sources and dates in the OKF 0.2 form verify, and a broken entry fails structure", t => {
+  const dir = copy(t), path = resolve(dir, document + ".description.md"), original = readFileSync(path, "utf8");
+  const form = (sources: unknown, generated: unknown) => original.replace(/^sources: .*$/m, "sources: " + JSON.stringify(sources))
+    .replace(/^generated: .*$/m, "generated: " + JSON.stringify(generated));
+  const sources = [{ resource: "d001.md" }, { resource: "file.yaml" }];
+  const generated = { by: "process:stillalone-desk", at: "2026-12-23T12:00:00Z" };
+  writeFileSync(path, form(sources, generated));
+  assert.equal(run(dir).status, 0);
+  for (const [s, g] of [
+    [[], generated], [[{ resource: "file.yaml" }], generated], [[...sources, { title: "No resource" }], generated],
+    [[...sources, null], generated], [["d001.md", { resource: "file.yaml" }], generated],
+    [sources, { by: "process:stillalone-desk" }], [sources, { at: generated.at }], [sources, null],
+    [sources, { ...generated, at: "23 December 2026" }], [sources, { ...generated, at: "2026-13-45T12:00:00Z" }],
+  ]) {
+    writeFileSync(path, form(s, g));
+    rejected(dir, 1, "structure", document + ".description.md");
+  }
+});
+
 test("invalid description front matter fails structure", t => {
   const dir = copy(t), path = resolve(dir, document + ".description.md");
   const original = readFileSync(path, "utf8");

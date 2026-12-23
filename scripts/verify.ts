@@ -191,10 +191,17 @@ async function verify() {
         description[match[1]] = JSON.parse(match[2]);
       }
     } catch { fail(); }
+    // OKF 0.2: a source is an entry with its `resource`, and `generated` says when. The older form, a list of paths, stays
+    // valid until the shared fixture moves to the new one.
+    const sources = Array.isArray(description.sources) ? description.sources as unknown[] : [];
+    const older = sources.every(source => typeof source === "string");
+    const resources = older ? sources : sources.map(source => (source as { resource?: unknown } | null)?.resource);
+    const generated = description.generated as { by?: unknown; at?: unknown } | null | undefined;
     requireCheck(description.type === "Archival document"
       && typeof description.resource === "string" && description.resource.endsWith("/" + document.split("/").slice(-3).join("/"))
-      && Array.isArray(description.sources) && description.sources.every(source => typeof source === "string")
-      && description.sources.includes(number + ".md"));
+      && resources.every(resource => typeof resource === "string" && resource) && resources.includes(number + ".md")
+      && (older || typeof generated?.by === "string" && generated.by !== "" && typeof generated.at === "string"
+        && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(generated.at) && !Number.isNaN(Date.parse(generated.at))));
   }
   at("structure", auditPath);
   requireCheck(english || !owns(audit, "english"));
