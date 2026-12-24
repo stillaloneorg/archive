@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929125/d003",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "drolha",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p003",
+   "settled_at": 1798111028,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 500,
+     "sha256": "d020ed54430df95161df92d8ccbdb1ebf8946e920edb7b04f6eba33eb0334388"
+    },
+    {
+     "reader": "r2",
+     "bytes": 498,
+     "sha256": "c03c8a30f889e785c514e5c2c990868d2f5ad4934a3990abd37927d7b7c9a005"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
