@@ -1,0 +1,37 @@
+name: Judge pull request
+
+# Runs from main, never from the pull request: the head commit is fetched as data and only main's scripts read it.
+on:
+  pull_request_target:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  judge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # github.sha is the latest commit of the base branch for this event.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+          ref: ${{ github.sha }}
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 24
+      - name: Judge the head commit with the base verifiers
+        env:
+          NUMBER: ${{ github.event.pull_request.number }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --no-recurse-submodules origin "+refs/pull/$NUMBER/head:refs/judge/head"
+          if [ "$(git rev-parse refs/judge/head)" != "$HEAD" ]; then
+            echo "REFUSED the pull request's head has moved since this run was asked for"
+            exit 1
+          fi
+          node scripts/judge.ts "$HEAD"
