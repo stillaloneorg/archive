@@ -2,7 +2,7 @@
 
 This is the text archive for stillalone.org. It holds the project’s validated transcriptions of public government UAP files, their translations and the evidence needed to check each reading.
 
-No document has been published yet. The site opens one pull request per finished document or science batch and merges it itself once the verifier passes. Nobody updates or pushes to a `publish/…` branch, and "Require branches to be up to date before merging" stays off: the site counts a merge only when the pull request's head is still its own commit.
+The first document was published on 23 December 2026: `us/us-bluebook/28921348/d009.md`. The site opens one pull request per finished document or science batch and merges it itself once the verifier passes. Nobody updates or pushes to a `publish/…` branch, and "Require branches to be up to date before merging" stays off: the site counts a merge only when the pull request's head is still its own commit.
 
 ## Layout
 
