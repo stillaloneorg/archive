@@ -139,8 +139,13 @@
    "last": 5
   },
   {
-   "document": "d012",
+   "document": "d014",
    "first": 6,
+   "last": 7
+  },
+  {
+   "document": "d015",
+   "first": 8,
    "last": 9
   },
   {
@@ -149,8 +154,13 @@
    "last": 10
   },
   {
-   "document": "d013",
+   "document": "d016",
    "first": 11,
+   "last": 12
+  },
+  {
+   "document": "d017",
+   "first": 13,
    "last": 13
   }
  ],
@@ -159,6 +169,8 @@
   "d007",
   "d009",
   "d010",
-  "d011"
+  "d011",
+  "d012",
+  "d013"
  ]
 }
