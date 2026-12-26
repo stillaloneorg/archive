@@ -1,0 +1,168 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929539/d023",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p033",
+   "settled_at": 1798323927,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 660,
+     "sha256": "b9e988d91e3efb5d1cea07c485281de58be75d0fd1c549384e0c3c2af8dcd0c2"
+    },
+    {
+     "reader": "r2",
+     "bytes": 676,
+     "sha256": "31e673ad553c672037ed3020e84d78eefbf501f700215320a9fb68c6e185a658"
+    },
+    {
+     "reader": "r3",
+     "bytes": 184,
+     "sha256": "cfc4faf7eee34031717fac2b3abb9c02ac5addce90ade6cf55be27c40cbbcbc4"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      9
+     ],
+     "b": [
+      0,
+      9
+     ],
+     "answer": "text",
+     "text": "[?ASC-257-D?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      30,
+      42
+     ],
+     "b": [
+      30,
+      42
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      122,
+      137
+     ],
+     "b": [
+      122,
+      145
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      166,
+      166
+     ],
+     "b": [
+      174,
+      221
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      250,
+      297
+     ],
+     "b": [
+      305,
+      305
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      312,
+      312
+     ],
+     "b": [
+      320,
+      331
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      448,
+      452
+     ],
+     "b": [
+      471,
+      475
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      563,
+      632
+     ],
+     "b": [
+      590,
+      647
+     ],
+     "answer": "text",
+     "text": "CONTROL OFFICE\nMAINTENANCE\nP & T\nSUPPLY\nBUDGET & FISCAL",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      656,
+      660
+     ],
+     "b": [
+      671,
+      676
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
