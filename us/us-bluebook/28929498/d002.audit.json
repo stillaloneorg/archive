@@ -1,0 +1,97 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929498/d002",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.2-sol",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p002",
+   "settled_at": 1798322928,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1033,
+     "sha256": "2537494d283e7fd1a0447a513bd15a5be8628beecee53029273fc8c5df4e9495"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1025,
+     "sha256": "0880987888c79e902af8860394e00f522a6b1f55619753a1e37ffef45093d130"
+    },
+    {
+     "reader": "r3",
+     "bytes": 116,
+     "sha256": "ce47211cf59cd4017adf8511722344b879b1bf1cdab83f8924d63e6e9f537286"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      36
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "answer": "text",
+     "text": "[folio: [?7-3712-2?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      886,
+      912
+     ],
+     "b": [
+      850,
+      874
+     ],
+     "answer": "text",
+     "text": "3D-1066 EXT. [?72332-3?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      964,
+      1033
+     ],
+     "b": [
+      926,
+      1025
+     ],
+     "answer": "text",
+     "text": "[?Text?] of above given to Maj. [?Carlan?]. (ID [?WDGS?]) 24 July 47]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
