@@ -1,0 +1,95 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929498/d004",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.2-sol",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p006",
+   "settled_at": 1798322978,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1621,
+     "sha256": "09189d58bc12e1bd46c0c83ea31808b84ced13029ab1b124a76eb36e2b6f654d"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1613,
+     "sha256": "9f3a4b6fb3b662195fbad64f25c53a603842238eef34edf9a63da9f507c04d1e"
+    },
+    {
+     "reader": "r3",
+     "bytes": 42,
+     "sha256": "1d9360fefdcd16f53665f427f638600e142e9f401846638acf924e78f8dec084"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      344,
+      347
+     ],
+     "b": [
+      345,
+      346
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1387,
+      1390
+     ],
+     "b": [
+      1386,
+      1387
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1550,
+      1597
+     ],
+     "b": [
+      1553,
+      1589
+     ],
+     "answer": "text",
+     "text": "Carlan (US Br. of ID) says FBI",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
