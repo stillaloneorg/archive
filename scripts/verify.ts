@@ -265,6 +265,7 @@ async function verify() {
       if (owns(choice, "reader")) requireCheck(typeof choice.reader === "string" && choice.reader.length > 0
         && !owns(choice, "by") && ["a", "b"].includes(choice.answer) && !owns(choice, "text")
         && choice.reader === page.raw[2]?.reader);
+      else requireCheck(typeof choice.by === "string" && choice.by.length > 0);
     }
     const lines: Closed[] = page.choices.map(c => ({ a_start: c.a[0], a_end: c.a[1],
       b_start: c.b[0], b_end: c.b[1], status: "decided", answer: c.answer, text: c.text ?? null }));
@@ -329,6 +330,7 @@ async function verify() {
         text = block.answer === "text" ? block.text! : block[block.answer!];
         requireCheck(typeof text === "string");
       }
+      requireCheck(text.trim());
       const [first, last] = source.lines;
       translations.push(`<!-- l${first}${first === last ? "" : "-l" + last} -->\n` + text + "\n\n");
     }

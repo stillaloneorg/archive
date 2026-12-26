@@ -486,6 +486,29 @@ for (const decision of ["missing", "unmatched", "duplicate"]) {
   });
 }
 
+test("an original decision without a person or a reader fails settlement", t => {
+  for (const by of [undefined, ""]) {
+    const dir = copy(t);
+    editAudit(dir, a => { a.pages[0].choices[0].by = by; });
+    rejected(dir, 1, "settlement", auditFile);
+  }
+});
+
+test("an empty English translation fails its decision", t => {
+  for (const flagged of [true, false]) {
+    const dir = copy(t);
+    editAudit(dir, a => {
+      const block = a.english.blocks[0];
+      if (flagged) { block.text = ""; return; }
+      for (const field of ["question", "answer", "by", "lang", "text"]) delete block[field];
+      block.arbiter = "";
+      block.arbiter_receipt = hash(JSON.stringify(["", null]));
+    });
+    writeFileSync(resolve(dir, document + ".en.md"), "=== p001 ===\n<!-- l1-l3 -->\n\n\n=== p002 ===\n");
+    rejected(dir, 1, "english decision", auditFile);
+  }
+});
+
 test("English source pages pin settlement timestamps", t => {
   const dir = copy(t);
   editAudit(dir, a => { a.english.source_pages[0].settled_at++; });
