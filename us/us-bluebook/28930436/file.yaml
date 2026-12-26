@@ -1,0 +1,108 @@
+{
+ "file": "us-bluebook/28930436",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-bluebook/28930436.yaml",
+  "commit": "a5e35c31a07d41d62b89d1a173f549a4bdda6720",
+  "blob": "adc324cace0aea6881b1a4ccfa67b245923d5cbf"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28930436/p001",
+   "sha256": "c70d170257d14f7f93b465f43bb0e41f67ba3b3a4caf5c1c3cd442de8127eb0c",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28930436/p002",
+   "sha256": "51d9ea0201069f517320328c0813eefb80e3a4abbeb73b11b0d42cc1e0a98f77",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28930436/p003",
+   "sha256": "73dedc45f0fecd8bd19cf474101f9fc9ba1a14d7d03d6a85fe2823c94dc0bde1",
+   "text": "publish"
+  },
+  {
+   "page": "p004",
+   "position": 4,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28930436/p004",
+   "sha256": "357bd4be1b815f73267568ce1626f4c625d27a4573dbbc31b146b707eadbd646",
+   "text": "publish"
+  },
+  {
+   "page": "p005",
+   "position": 5,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28930436/p005",
+   "sha256": "e4cf9b12ed2065fd7c3917e480688520a2ea8e5b32146049526decac4c502181",
+   "text": "publish"
+  },
+  {
+   "page": "p006",
+   "position": 6,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28930436/p006",
+   "sha256": "1ead430a8e127190ecf26d17bc9ed52c9c99994c3a75eff057f6fd5caa5eb2aa",
+   "text": "publish"
+  },
+  {
+   "page": "p007",
+   "position": 7,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28930436/p007",
+   "sha256": "4079989b2862f7e4c1e67789aaa2728bd4c0c43ab299c1f977ac22dc94bfd32e",
+   "text": "publish"
+  },
+  {
+   "page": "p008",
+   "position": 8,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28930436/p008",
+   "sha256": "7199d975706385c5cea362ce0af6a91c7260abce405948dd064aa582c62e594d",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 1
+  },
+  {
+   "document": "d002",
+   "first": 2,
+   "last": 2
+  },
+  {
+   "document": "d003",
+   "first": 3,
+   "last": 3
+  },
+  {
+   "document": "d004",
+   "first": 4,
+   "last": 4
+  },
+  {
+   "document": "d005",
+   "first": 5,
+   "last": 7
+  },
+  {
+   "document": "d006",
+   "first": 8,
+   "last": 8
+  }
+ ],
+ "retired": []
+}
