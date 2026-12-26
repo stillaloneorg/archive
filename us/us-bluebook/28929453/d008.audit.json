@@ -1,0 +1,143 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929453/d008",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.2-sol",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p007",
+   "settled_at": 1798322572,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1942,
+     "sha256": "8e13eccc9fcf8795146f82adfdcf61db2a31353f8e6e5eeed22c9b0f034c282c"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1970,
+     "sha256": "6b684640b677de5190969179fdd1beb9b2cab038c838bb7952b5e1be26ed2504"
+    },
+    {
+     "reader": "r3",
+     "bytes": 49,
+     "sha256": "754fb61c3bfac7c32feae7f2b6029b77305c5c4eb981ad8ad1c5182f301be205"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      79,
+      94
+     ],
+     "b": [
+      79,
+      98
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1192,
+      1203
+     ],
+     "b": [
+      1201,
+      1213
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1605,
+      1610
+     ],
+     "b": [
+      1616,
+      1620
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1932,
+      1932
+     ],
+     "b": [
+      1943,
+      1955
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p008",
+   "settled_at": 1798322572,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 709,
+     "sha256": "6f3413fc1cff540d035379f03b31cee1fc707c5f9b3dfea9e64abcee5e684b8b"
+    },
+    {
+     "reader": "r2",
+     "bytes": 725,
+     "sha256": "a5be3caff439819c8c5cf9da3e89de1e7742e5091e450f89c22f794657c0401f"
+    },
+    {
+     "reader": "r3",
+     "bytes": 10,
+     "sha256": "cf82bddb71ccb575fbf49ae5a12a89a4f9b197927bf355b7ae66da65e0d20cfe"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      671,
+      678
+     ],
+     "b": [
+      678,
+      689
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
