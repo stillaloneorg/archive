@@ -1,0 +1,233 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929512/d012",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.2-sol",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p008",
+   "settled_at": 1798323143,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2327,
+     "sha256": "be42c5115334149727754aaaf21231567753fedf1fc4da13cdaa12590fe92bb9"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2361,
+     "sha256": "44ef3839f54931cfd83568f9ec3fa366e4bfb7f7e589b7b32694dab051cf3784"
+    },
+    {
+     "reader": "r3",
+     "bytes": 206,
+     "sha256": "95949d3a381577c7d476294b738cc37d3eb43190288079833153ca71f6549910"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      464,
+      473
+     ],
+     "b": [
+      464,
+      479
+     ],
+     "answer": "text",
+     "text": "[?Appendix?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      474,
+      546
+     ],
+     "b": [
+      480,
+      550
+     ],
+     "answer": "text",
+     "text": "\"E\" and \"C\").\nAir Materiel Command Aero-Medical Laboratory (Dr. Paul M.",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      558,
+      584
+     ],
+     "b": [
+      562,
+      593
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1063,
+      1068
+     ],
+     "b": [
+      1073,
+      1077
+     ],
+     "answer": "text",
+     "text": "[?how?]-",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1069,
+      1075
+     ],
+     "b": [
+      1078,
+      1085
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1194,
+      1204
+     ],
+     "b": [
+      1204,
+      1216
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1224,
+      1234
+     ],
+     "b": [
+      1236,
+      1247
+     ],
+     "answer": "text",
+     "text": "APPENDIX [?K?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1549,
+      1556
+     ],
+     "b": [
+      1566,
+      1574
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2117,
+      2129
+     ],
+     "b": [
+      2137,
+      2153
+     ],
+     "answer": "text",
+     "text": "[?categorical?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2244,
+      2247
+     ],
+     "b": [
+      2273,
+      2277
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p009",
+   "settled_at": 1798323143,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 658,
+     "sha256": "f713c4de4e3df7ad72eaad4397a666bdb2796deaf5f9e6595d6db96a0662f443"
+    },
+    {
+     "reader": "r2",
+     "bytes": 670,
+     "sha256": "c65f0ca77d3f8dbf5e9951bf4f5ff725482a8bb3d467bbe960689ec38f63efb4"
+    },
+    {
+     "reader": "r3",
+     "bytes": 18,
+     "sha256": "089f0dfddbda8110fbaca2868a1bf71a6e4481540060e512bcea1a9381578771"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      540,
+      542
+     ],
+     "b": [
+      544,
+      544
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      554,
+      554
+     ],
+     "b": [
+      556,
+      568
+     ],
+     "answer": "text",
+     "text": "[redacted]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
