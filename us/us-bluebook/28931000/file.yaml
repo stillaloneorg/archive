@@ -1,0 +1,137 @@
+{
+ "file": "us-bluebook/28931000",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-bluebook/28931000.yaml",
+  "commit": "a5e35c31a07d41d62b89d1a173f549a4bdda6720",
+  "blob": "20a94c54efab7fff82a6399557df7d67f05676e1"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931000/p001",
+   "sha256": "174318aa72eaa9900b758f23f24660d704f6c961e244341a44800e7d63d547c2",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931000/p002",
+   "sha256": "28fa7ae70c5d9e6b3d0c97fded16212ab37e93ad29669edc9269f9e89dd1cc5b",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931000/p003",
+   "sha256": "eefd2329806b603bbd38e1b1cf3d3ca8751431d906fce61723d8a391b98e1c84",
+   "text": "publish"
+  },
+  {
+   "page": "p004",
+   "position": 4,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931000/p004",
+   "sha256": "7614a7ea5a4ebd9114f44ce57df0b4c1ea8c203cff7c88082e7fcadf55b987f2",
+   "text": "publish"
+  },
+  {
+   "page": "p005",
+   "position": 5,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931000/p005",
+   "sha256": "e49021f70763dd827e2f00c08a54d80ff375970dd117f4e627eac3edeb27df41",
+   "text": "publish"
+  },
+  {
+   "page": "p006",
+   "position": 6,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931000/p006",
+   "sha256": "967a1a637d45138134ef9b6403fd6570997e65d6b7fbfba542a48a29946c1456",
+   "text": "publish"
+  },
+  {
+   "page": "p007",
+   "position": 7,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931000/p007",
+   "sha256": "2be39f2e299955b48b66efca7eb556865d4eb952c0074d881b79f2abb7ba88a0",
+   "text": "publish"
+  },
+  {
+   "page": "p008",
+   "position": 8,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931000/p008",
+   "sha256": "a8c2ba6eca358e0473ee6a823a0a13c7e61d90cc11666a8b476f01a506c899c7",
+   "text": "publish"
+  },
+  {
+   "page": "p009",
+   "position": 9,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931000/p009",
+   "sha256": "571dbf3498b6bbabaeea77202f57778bff5e8090336791ceac075881200f145a",
+   "text": "publish"
+  },
+  {
+   "page": "p010",
+   "position": 10,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931000/p010",
+   "sha256": "814093901f09414f9d97599d763907839227707f14c2a020e44bae840d484fe3",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 1
+  },
+  {
+   "document": "d002",
+   "first": 2,
+   "last": 2
+  },
+  {
+   "document": "d003",
+   "first": 3,
+   "last": 4
+  },
+  {
+   "document": "d009",
+   "first": 5,
+   "last": 5
+  },
+  {
+   "document": "d010",
+   "first": 6,
+   "last": 7
+  },
+  {
+   "document": "d006",
+   "first": 8,
+   "last": 8
+  },
+  {
+   "document": "d007",
+   "first": 9,
+   "last": 9
+  },
+  {
+   "document": "d008",
+   "first": 10,
+   "last": 10
+  }
+ ],
+ "retired": [
+  "d004",
+  "d005"
+ ]
+}
