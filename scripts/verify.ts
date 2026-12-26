@@ -3,11 +3,12 @@ import { spawnSync } from "node:child_process";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { basename, dirname, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
-import type { Closed, settledText } from "./rules/layout-2.ts";
+import type { agreedText, Closed, compare, settledText } from "./rules/layout-2.ts";
+import type { settle } from "./rules/look-1.ts";
 import { readInfo, type Status } from "./stamp-status.ts";
 
 type Page = {
-  page: string; settled_at: number; rule: string;
+  page: string; settled_at: number; rule: string; look?: string;
   raw: { reader?: string; bytes: number; sha256: string }[];
   choices: { a: [number, number]; b: [number, number]; answer: Closed["answer"]; text?: string; by?: string; reader?: string }[];
 };
@@ -19,7 +20,8 @@ type Block = {
   reader?: string; check?: { reader: string; answer: "cannot_tell"; reason: string };
 };
 type FilePage = { page: string; position: number; scan: string; sha256: string | null; text: string };
-type Rule = { settledText: typeof settledText };
+type Rule = { settledText: typeof settledText; compare?: typeof compare; agreedText?: typeof agreedText };
+type Look = { settle: typeof settle };
 const hash = (bytes: string | Buffer) => createHash("sha256").update(bytes).digest("hex");
 const equal = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b);
 const owns = (value: object, key: string) => Object.hasOwn(value, key);
@@ -121,6 +123,25 @@ function checkStamp(folder: string, number: string) {
   }
   for (const proof of used) {
     process.stdout.write(`stamp ${proof.path} height ${proof.status!.height}\n${client === local ? ".ots/bin/ots" : "ots"} verify ${proof.path}.ots\n`);
+  }
+}
+
+// The third reading of a page with a look is the JSON of one answer for each place where the readings differ.
+function replayLook(page: Page, a: string, b: string, third: string | undefined, layout: Rule, look: Look) {
+  requireCheck(third !== undefined && layout.compare && layout.agreedText);
+  const places = [...page.choices].sort((x, y) => x.a[0] - y.a[0] || x.b[0] - y.b[0]);
+  const answers = JSON.parse(third);
+  requireCheck(Array.isArray(answers) && JSON.stringify(answers) === third && answers.length === places.length
+    && answers.every(answer => answer === null || typeof answer === "string"));
+  const span = ({ a, b }: Page["choices"][number]) => ({ a_start: a[0], a_end: a[1], b_start: b[0], b_end: b[1] });
+  const text = layout.agreedText(a, b, [...layout.compare(a, b).fromB.map(span => ({ span, side: "B" as const })),
+    ...places.map((place, n) => ({ span: span(place), text: `⟦${n + 1}⟧` }))]);
+  const bytesA = Buffer.from(a), bytesB = Buffer.from(b);
+  const sides = places.map(place => ({ a: bytesA.subarray(...place.a).toString(), b: bytesB.subarray(...place.b).toString() }));
+  for (const [n, outcome] of look.settle(text, sides, answers, { a, b }).entries()) {
+    const choice = places[n];
+    requireCheck(outcome ? owns(choice, "reader") && choice.answer === outcome.answer
+      && (outcome.answer !== "text" || choice.text === outcome.text) : !owns(choice, "reader"));
   }
 }
 
@@ -242,34 +263,42 @@ async function verify() {
   }
 
   // D-8.3: import from this verifier's own tree, including when run from a PR base.
-  const rules = new Map<string, Rule>();
+  // Layout and look rules share the folder, so each name must be of its own kind.
+  const rules = new Map<string, Rule>(), looks = new Map<string, Look>();
+  async function load<T>(loaded: Map<string, T>, name: unknown, kind: RegExp, entry: keyof T) {
+    if (typeof name !== "string" || !kind.test(name)) fail(2);
+    if (loaded.has(name)) return;
+    const rulePath = resolve(import.meta.dirname, "rules", name + ".ts");
+    if (!existsSync(rulePath)) fail(2);
+    let module: T;
+    try { module = await import(pathToFileURL(rulePath).href); } catch { fail(2); }
+    if (typeof module[entry] !== "function") fail(2);
+    loaded.set(name, module);
+  }
   for (const page of audit.pages) {
     at("rule", auditPath, page.page);
-    if (typeof page.rule !== "string" || !/^[a-z][a-z0-9-]*$/.test(page.rule)) fail(2);
-    if (!rules.has(page.rule)) {
-      const rulePath = resolve(import.meta.dirname, "rules", page.rule + ".ts");
-      if (!existsSync(rulePath)) fail(2);
-      let module: Rule;
-      try { module = await import(pathToFileURL(rulePath).href); } catch { fail(2); }
-      if (typeof module.settledText !== "function") fail(2);
-      rules.set(page.rule, module);
-    }
+    await load(rules, page.rule, /^layout-\d+$/, "settledText");
+    if (owns(page, "look")) await load(looks, page.look, /^look-\d+$/, "settle");
   }
 
   // D-8.4: the rule enforces a bijection between choices and open items.
+  const thirds = audit.pages.filter(page => page.raw.length === 3);
   const texts: { page: string; text: string }[] = [];
   const original: { page: string; text: string }[] = [];
   for (const [i, page] of audit.pages.entries()) {
     at("settlement", auditPath, page.page);
     for (const choice of page.choices) {
       if (owns(choice, "reader")) requireCheck(typeof choice.reader === "string" && choice.reader.length > 0
-        && !owns(choice, "by") && ["a", "b"].includes(choice.answer) && !owns(choice, "text")
+        && !owns(choice, "by") && (["a", "b"].includes(choice.answer) ? !owns(choice, "text")
+          : choice.answer === "text" && owns(page, "look"))
         && choice.reader === page.raw[2]?.reader);
       else requireCheck(typeof choice.by === "string" && choice.by.length > 0);
     }
     const lines: Closed[] = page.choices.map(c => ({ a_start: c.a[0], a_end: c.a[1],
       b_start: c.b[0], b_end: c.b[1], status: "decided", answer: c.answer, text: c.text ?? null }));
     const { text } = rules.get(page.rule)!.settledText(raw[0][i], raw[1][i], page.rule, lines);
+    if (owns(page, "look")) replayLook(page, raw[0][i], raw[1][i], raw[2][thirds.indexOf(page)],
+      rules.get(page.rule)!, looks.get(page.look!)!);
     texts.push({ page: page.page, text });
     original.push({ page: page.page, text: `=== ${page.page} ===\n` + text.split("\n").map((line, n) =>
       line === "" ? "\n" : line + `  <!-- l${n + 1} -->\n`).join("") });

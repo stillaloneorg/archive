@@ -14,7 +14,7 @@ One folder per country, then one per project and holder file, for example `br/br
 | `dNNN.md` | The settled text, page by page, each non-empty line followed by its line id (`<!-- l3 -->`). |
 | `dNNN.en.md` | The English, block by block. Only for a document not in English. |
 | `dNNN.raw-1.md`, `dNNN.raw-2.md` | The two independent readings, byte for byte. |
-| `dNNN.raw-3.md` | The third reading, for the pages a third agent checked; absent when none did. |
+| `dNNN.raw-3.md` | The third reading, for the pages a third agent checked; absent when none did. For a page whose audit names a `look`, it is a JSON array with the third agent’s answer at each place where the two readings differ, in page order (`null`: place not found). |
 | `dNNN.audit.json` | The readers, every decision on a line, the English drafts with their receipts and decisions, and the people credited, by handle. |
 | `dNNN.description.md` | The document's description: front matter of `key: <JSON>` lines (the title the site built, the settled facts, the values as printed, which summary is shown and why, the collection's named cases, and every reader's and the check's raw description), then the shown summary. Absent for a document published without a description. The verifier checks its form, its `resource` and its `sources`, not the settled values. |
 
@@ -44,7 +44,7 @@ git checkout <commit>
 node scripts/verify.ts br/br-an/ARX.0.0.197/d001
 ```
 
-The verifier re-runs the comparison that settled the text (`scripts/rules/<rule>.ts` for the rule each page’s audit names, `layout-2`, `layout-3`, `layout-4`, `layout-5` or `layout-6`, each a byte copy of the site’s code, pinned in `scripts/rules/SHA256SUMS`) on the two raw readings, applies the recorded decisions and requires the result to equal `dNNN.md` byte for byte. For a document not in English it also checks each translation receipt and rebuilds `dNNN.en.md`. Add `--scans <dir>` with the page images named `pNNN.png` or `pNNN.jpg` to check their fingerprints.
+The verifier re-runs the comparison that settled the text (`scripts/rules/<rule>.ts` for the rule each page’s audit names, `layout-2`, `layout-3`, `layout-4`, `layout-5` or `layout-6`, each a byte copy of the site’s code, pinned in `scripts/rules/SHA256SUMS`) on the two raw readings, applies the recorded decisions and requires the result to equal `dNNN.md` byte for byte. For a document not in English it also checks each translation receipt and rebuilds `dNNN.en.md`. On a page whose audit names a `look`, it also replays that rule (`scripts/rules/look-1.ts`, pinned in the same way) on the three raw readings: each place the rule closes must equal the recorded choice, and each place it leaves open must be a person’s. Add `--scans <dir>` with the page images named `pNNN.png` or `pNNN.jpg` to check their fingerprints.
 
 Exit codes: `0` everything matches; `1` a check failed (the line names the check, the file and the page or block, never text); `2` usage, a missing file or an unknown rule.
 
