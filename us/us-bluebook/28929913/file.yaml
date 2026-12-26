@@ -1,0 +1,92 @@
+{
+ "file": "us-bluebook/28929913",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-bluebook/28929913.yaml",
+  "commit": "a5e35c31a07d41d62b89d1a173f549a4bdda6720",
+  "blob": "0ded0d07afc24cda52fcef1fd7c394155a2d6f21"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28929913/p001",
+   "sha256": "9faa623dd211d2a499ff19f3804d547ee32d39d2db892c561cb9c223107ae9ef",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28929913/p002",
+   "sha256": "e0e493bd0106d13e60bfe914751c23d3448cb7ff42b1dd2f08707f25c158562a",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28929913/p003",
+   "sha256": "f177c27236fe1c81a90dced56a1895ae3f106ba63bc448f4691ddfe8e90a5ac4",
+   "text": "publish"
+  },
+  {
+   "page": "p004",
+   "position": 4,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28929913/p004",
+   "sha256": "4d6ca4034355521570c5c51ab86dbb75bdfe91cdc374c7044dffe507f97e6269",
+   "text": "publish"
+  },
+  {
+   "page": "p005",
+   "position": 5,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28929913/p005",
+   "sha256": "f214128fddc2ace05ca2196406983b4435b50b2940f7dfeb76efdcad69983f42",
+   "text": "publish"
+  },
+  {
+   "page": "p006",
+   "position": 6,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28929913/p006",
+   "sha256": "844b2af49c4d628cb878ccc067ad4488aadf99779cd3586f5af4376564cc3fa5",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 1
+  },
+  {
+   "document": "d002",
+   "first": 2,
+   "last": 2
+  },
+  {
+   "document": "d003",
+   "first": 3,
+   "last": 3
+  },
+  {
+   "document": "d004",
+   "first": 4,
+   "last": 4
+  },
+  {
+   "document": "d005",
+   "first": 5,
+   "last": 5
+  },
+  {
+   "document": "d006",
+   "first": 6,
+   "last": 6
+  }
+ ],
+ "retired": []
+}
