@@ -44,7 +44,7 @@ Record accepted decisions in `docs/decisions.md`. Use `LICENSE-CONTENT.md` for a
 - Hidden test pages and contest hold-out data are in no repository. Name a test set only by its fingerprint.
 - No secret in the repository.
 - Staging and production never share a database, a bucket or a repository.
-- `scripts/rules/<rule>.ts` is a byte copy of the site's comparison for that rule; a change in behaviour takes a new rule name.
+- `scripts/rules/<rule>.ts` is a byte copy of the site's code for that rule; a change in behaviour takes a new rule name.
 
 ## Voice of the copy
 

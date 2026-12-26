@@ -486,6 +486,106 @@ for (const decision of ["missing", "unmatched", "duplicate"]) {
   });
 }
 
+test("an original decision without a person or a reader fails settlement", t => {
+  for (const by of [undefined, ""]) {
+    const dir = copy(t);
+    editAudit(dir, a => { a.pages[0].choices[0].by = by; });
+    rejected(dir, 1, "settlement", auditFile);
+  }
+});
+
+test("an empty English translation fails its decision", t => {
+  for (const flagged of [true, false]) {
+    const dir = copy(t);
+    editAudit(dir, a => {
+      const block = a.english.blocks[0];
+      if (flagged) { block.text = ""; return; }
+      for (const field of ["question", "answer", "by", "lang", "text"]) delete block[field];
+      block.arbiter = "";
+      block.arbiter_receipt = hash(JSON.stringify(["", null]));
+    });
+    writeFileSync(resolve(dir, document + ".en.md"), "=== p001 ===\n<!-- l1-l3 -->\n\n\n=== p002 ===\n");
+    rejected(dir, 1, "english decision", auditFile);
+  }
+});
+
+// Page 1 with two places, "cobre" or "cedro" and "azul" or "verde", settled as given; its choices are listed last place first.
+type Settled = { answer: string; text?: string; reader?: string; by?: string };
+const looked: Settled = { answer: "text", text: "[?cobra?]", reader: "r6" };
+const person: Settled = { answer: "text", text: "prata", by: "linen_settler" };
+function lookCopy(t: { after: (fn: () => void) => void }, json = '["cobra",null]', first = looked, second = person) {
+  const dir = copy(t), path = resolve(dir, document + ".raw-2.md");
+  const other = "Papel cedro\n=== p002 ===\nCor verde\n";
+  writeFileSync(path, readFileSync(path, "utf8").replace("cobre", "cedro"));
+  writeFileSync(resolve(dir, document + ".raw-3.md"), `=== p001 ===\n${json}\n`);
+  const words = [first.text ?? (first.answer === "a" ? "cobre" : "cedro"), second.text ?? (second.answer === "a" ? "azul" : "verde")];
+  const original = resolve(dir, document + ".md");
+  writeFileSync(original, readFileSync(original, "utf8").replace("cobre", words[0]).replace("prata", words[1]));
+  editAudit(dir, a => {
+    const page = a.pages[0];
+    a.readers.r6 = { ...a.readers.r1, model: "third-model" };
+    page.look = "look-1";
+    page.raw[1].sha256 = hash(other);
+    page.raw.push({ reader: "r6", bytes: Buffer.byteLength(json), sha256: hash(json) });
+    page.choices = [{ a: page.choices[0].a, b: page.choices[0].b, ...second }, { a: [5, 11], b: [5, 11], ...first }];
+    a.english.blocks[0].sha256 = hash(`Papel ${words[0]}\n=== p002 ===\nCor ${words[1]}`);
+  });
+  return dir;
+}
+
+test("a page with a look replays each place it closes and leaves the others to a person", t => {
+  for (const dir of [
+    lookCopy(t),
+    lookCopy(t, '["cobre","verde"]', { answer: "a", reader: "r6" }, { answer: "b", reader: "r6" }),
+  ]) {
+    const result = run(dir);
+    assert.equal(result.status, 0, result.stderr);
+  }
+});
+
+test("a look is read from its own page's third reading", t => {
+  const dir = copy(t);
+  editAudit(dir, a => {
+    a.readers.r6 = { ...a.readers.r1, model: "third-model" };
+    a.pages[1].look = "look-1";
+    a.pages[1].raw.push({ reader: "r6", bytes: 2, sha256: hash("[]") });
+  });
+  writeFileSync(resolve(dir, document + ".raw-3.md"), "=== p002 ===\n[]\n");
+  const result = run(dir);
+  assert.equal(result.status, 0, result.stderr);
+});
+
+for (const [name, ...args] of [
+  ["one altered letter in a look", '["cobro",null]'],
+  ["one altered letter in a choice's text", undefined, { ...looked, text: "[?cobro?]" }],
+  ["a reader's choice where the look leaves the place open", undefined, undefined, { answer: "a", reader: "r6" }],
+  ["a person's choice where the look closes the place", undefined, { answer: "text", text: "[?cobra?]", by: "linen_settler" }],
+  ["a missing place", '["cobra"]'],
+  ["an extra place", '["cobra",null,null]'],
+  ["a place that is neither a string nor null", '["cobra",0]'],
+  ["JSON that is not canonical", '["cobra", null]'],
+  ["a third reading that is not JSON", "cobra"],
+] as [string, string?, Settled?, Settled?][]) {
+  test(`${name} fails settlement`, t => rejected(lookCopy(t, ...args), 1, "settlement", auditFile));
+}
+
+test("a look needs a third reading, and a reader's text needs a look", t => {
+  const without = lookCopy(t);
+  editAudit(without, a => { delete a.pages[0].look; });
+  rejected(without, 1, "settlement", auditFile);
+  const alone = copy(t);
+  editAudit(alone, a => { a.pages[0].look = "look-1"; });
+  rejected(alone, 1, "settlement", auditFile);
+});
+
+test("an unknown look rule, or a rule of the other kind, exits 2", t => {
+  for (const [field, name] of [["look", "look-9"], ["look", "layout-2"], ["look", null], ["rule", "look-1"]] as const) {
+    const dir = lookCopy(t);
+    editAudit(dir, a => { a.pages[0][field] = name; });
+    rejected(dir, 2, "rule", auditFile);
+  }
+});
+
 test("English source pages pin settlement timestamps", t => {
   const dir = copy(t);
   editAudit(dir, a => { a.english.source_pages[0].settled_at++; });
@@ -623,14 +723,15 @@ test("fixture files match the complete SHA256SUMS manifest", t => {
   assert.deepEqual(names.sort(), readdirSync(resolve(dir, folder)).map(name => folder + "/" + name).sort());
 });
 
-test("layout-2 to layout-6 byte copies match their pinned SHA256SUMS", () => {
+test("layout-2 to layout-6 and look-1 byte copies match their pinned SHA256SUMS", () => {
   const dir = resolve(root, "scripts/rules");
-  assert.deepEqual(checkSums(dir), ["layout-2.ts", "layout-3.ts", "layout-4.ts", "layout-5.ts", "layout-6.ts"]);
+  assert.deepEqual(checkSums(dir), ["layout-2.ts", "layout-3.ts", "layout-4.ts", "layout-5.ts", "layout-6.ts", "look-1.ts"]);
   assert.equal(hash(readFileSync(resolve(dir, "layout-2.ts"))), "6ad09a937185871354b7c7b5386fff75b5ff957f0dc73348c9730ef1b9ca9b26");
   assert.equal(hash(readFileSync(resolve(dir, "layout-3.ts"))), "062fee486964391e178eb6f2f1e98a3e708ce82730439d8ee465fb582ba62c97");
   assert.equal(hash(readFileSync(resolve(dir, "layout-4.ts"))), "a2a6a942b0fa19b24204d205737028922c70514beec341338be7f1eed3effd31");
   assert.equal(hash(readFileSync(resolve(dir, "layout-5.ts"))), "2647f76ebc18b55c5e4ae0909b128bbc38b3f439ff77ea31ba4289c60e050416");
   assert.equal(hash(readFileSync(resolve(dir, "layout-6.ts"))), "ab973e6b7b8a992303e97a204db1a1c21d75043faab16ba0fe4621db424d463b");
+  assert.equal(hash(readFileSync(resolve(dir, "look-1.ts"))), "2f8bf8fa872a3d6f1ae36318ac00971ec9debdd94c6a8d37cc5e19497106a61e");
 });
 
 test("a page compared under layout-3 verifies with its byte copy", t => {
