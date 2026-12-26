@@ -1,0 +1,71 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929539/d035",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p049",
+   "settled_at": 1798324025,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1055,
+     "sha256": "a08ea6e79d49cc170917b75987183ffef303e4c38456371ed9e88f9cb268ee6b"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1074,
+     "sha256": "748eb8611fe935c86feff93730a919ea19abc0242c6f35178ff8ac3dcc8cc6fb"
+    },
+    {
+     "reader": "r3",
+     "bytes": 34,
+     "sha256": "22a1147a679599e278a5f4bede257d5a2ed3add0d711522f51aca9cd3eec6240"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      1027,
+      1038
+     ],
+     "b": [
+      1027,
+      1057
+     ],
+     "answer": "text",
+     "text": "[handwritten: john a. clinton]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
