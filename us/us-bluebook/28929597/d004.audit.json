@@ -1,0 +1,205 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929597/d004",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p004",
+   "settled_at": 1798324165,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 969,
+     "sha256": "8c44deb65316e336684dfa005d0e1b4783663a641328efb780f40859d016bb03"
+    },
+    {
+     "reader": "r2",
+     "bytes": 985,
+     "sha256": "bfdd5bdfd112687e7a269035f164fadf196c90c44e24dd3f69d7208e46f27395"
+    },
+    {
+     "reader": "r3",
+     "bytes": 95,
+     "sha256": "a6260323c566eb0d1b85baab90849908a5b2ed40dd71e72733ce460965813b17"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      7,
+      8
+     ],
+     "b": [
+      7,
+      34
+     ],
+     "answer": "text",
+     "text": "4]\n[folio:",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      13,
+      24
+     ],
+     "b": [
+      39,
+      49
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      79,
+      93
+     ],
+     "b": [
+      104,
+      104
+     ],
+     "answer": "text",
+     "text": "Incident # 80",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      113,
+      113
+     ],
+     "b": [
+      124,
+      138
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      292,
+      303
+     ],
+     "b": [
+      317,
+      329
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      859,
+      870
+     ],
+     "b": [
+      885,
+      895
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      871,
+      889
+     ],
+     "b": [
+      896,
+      904
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      961,
+      969
+     ],
+     "b": [
+      976,
+      985
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p005",
+   "settled_at": 1798324165,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 303,
+     "sha256": "056684a110fdb626c685266eca2d09073ab39b059e28f7beba5a0a9d71293d0c"
+    },
+    {
+     "reader": "r2",
+     "bytes": 301,
+     "sha256": "ced95e0375bc62c1553e2bd2019e374347db6d03b8c18b50d2cab1910cac22ac"
+    },
+    {
+     "reader": "r3",
+     "bytes": 27,
+     "sha256": "b9983c3f8b236e21f756a4f389aeb16d60a09d6dd0244fc3f4de7451a61ebb54"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      13,
+      24
+     ],
+     "b": [
+      13,
+      23
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      292,
+      303
+     ],
+     "b": [
+      291,
+      301
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
