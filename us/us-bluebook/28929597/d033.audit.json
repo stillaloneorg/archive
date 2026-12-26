@@ -1,0 +1,82 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929597/d033",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p047",
+   "settled_at": 1798324295,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 657,
+     "sha256": "6dcff9fca8c87030af42b0d1f8f8aac62f350967b5ad1baeafc5ad619542d754"
+    },
+    {
+     "reader": "r2",
+     "bytes": 659,
+     "sha256": "9afcd7071f9e7704a1b3b96244a395db8c0c184321f4dc29efddbb41005f920e"
+    },
+    {
+     "reader": "r3",
+     "bytes": 29,
+     "sha256": "50662e2e6cd98f3c10205dd6a60bfe898d5598c2afec46f2b1acbbfc2de6e8ce"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      11
+     ],
+     "b": [
+      0,
+      10
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      622,
+      633
+     ],
+     "b": [
+      621,
+      631
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
