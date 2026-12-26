@@ -1,0 +1,196 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929539/d056",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p046",
+   "settled_at": 1798324019,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2396,
+     "sha256": "848b32676bbbabe69f661c26b58a02844c601e18b7455601985b6ace7098d187"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2408,
+     "sha256": "28588d0dc3a64bcc51acb5951a70369621542621788d9181b6818ec169a77e90"
+    },
+    {
+     "reader": "r3",
+     "bytes": 150,
+     "sha256": "17463e2eb03f9e735b9ca4d787a8625287083f7323869c8670b026498d3a545e"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      472,
+      485
+     ],
+     "b": [
+      464,
+      476
+     ],
+     "answer": "text",
+     "text": "[?Appendices?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      562,
+      566
+     ],
+     "b": [
+      553,
+      554
+     ],
+     "answer": "text",
+     "text": "[?M?].",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      671,
+      678
+     ],
+     "b": [
+      659,
+      671
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      744,
+      752
+     ],
+     "b": [
+      737,
+      749
+     ],
+     "answer": "text",
+     "text": "[?re?]-",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      885,
+      893
+     ],
+     "b": [
+      886,
+      898
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1028,
+      1042
+     ],
+     "b": [
+      1033,
+      1046
+     ],
+     "answer": "text",
+     "text": "[?sighting?],",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1094,
+      1116
+     ],
+     "b": [
+      1098,
+      1122
+     ],
+     "answer": "text",
+     "text": "indications, [?how?]-",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1178,
+      1186
+     ],
+     "b": [
+      1184,
+      1196
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1246,
+      1264
+     ],
+     "b": [
+      1256,
+      1268
+     ],
+     "answer": "text",
+     "text": "[?had?] [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1539,
+      1550
+     ],
+     "b": [
+      1539,
+      1553
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1613,
+      1620
+     ],
+     "b": [
+      1616,
+      1628
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
