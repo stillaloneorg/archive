@@ -1,0 +1,83 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929498/d007",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.2-sol",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p007",
+   "settled_at": 1798322992,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 35,
+     "sha256": "b561f5aa7a99e13597b770562828ae913f58b30e786fc884fc83326395b1baee"
+    },
+    {
+     "reader": "r2",
+     "bytes": 65,
+     "sha256": "c9ff02c4befeee003baaba98763955cd895319c0bd08e267e9c56ca96faec0c6"
+    },
+    {
+     "reader": "r3",
+     "bytes": 62,
+     "sha256": "ff5069d0176fab5bf20762e9c4e6cf092d2156efba636904ad86751b5e9ac126"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      19
+     ],
+     "b": [
+      0,
+      48
+     ],
+     "answer": "text",
+     "text": "[handwritten: This CASE INCLUDES]\n[handwritten:",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      28,
+      35
+     ],
+     "b": [
+      57,
+      65
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
