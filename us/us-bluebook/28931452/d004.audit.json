@@ -1,0 +1,101 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28931452/d004",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p004",
+   "settled_at": 1798307057,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 887,
+     "sha256": "674e1757dd363d5b24c71bc9d14ffa7bf496116dd20aa8ee52107bdf0371614a"
+    },
+    {
+     "reader": "r2",
+     "bytes": 891,
+     "sha256": "cb93c9b37aa8f7d9cc78bebed5fa78a15e124fb3606dc62622d38f341f755899"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p005",
+   "settled_at": 1798330039,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 502,
+     "sha256": "6168f2360ae4c6dd3ac5fef0ae25ee41ffba456c556af65c57b8697be6c1b573"
+    },
+    {
+     "reader": "r2",
+     "bytes": 506,
+     "sha256": "fe1d80a28e252dd45ab4d7b35820221aa0744d9cdf61099beedffa370f674947"
+    },
+    {
+     "reader": "r3",
+     "bytes": 75,
+     "sha256": "116546b91b4b81df251dfe15a650f89881c1f766afd24f40744f709ccb047155"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      191,
+      197
+     ],
+     "b": [
+      191,
+      201
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      281,
+      346
+     ],
+     "b": [
+      285,
+      350
+     ],
+     "answer": "text",
+     "text": "diamter. Speed estimated to be well over 700 MPH. and object was",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
