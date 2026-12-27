@@ -1,0 +1,158 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28930445/d004",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p004",
+   "settled_at": 1798378696,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 847,
+     "sha256": "aa58c25bfac4238c0e5b103c9c0bd77e9dc2c7f9c85f744d939c7b666a44a0e4"
+    },
+    {
+     "reader": "r2",
+     "bytes": 808,
+     "sha256": "0248a6e5d96cacdc7ba40942fd1383a387657539b238b7938c350e8f2b304622"
+    },
+    {
+     "reader": "r3",
+     "bytes": 185,
+     "sha256": "0c201d404598890c35177f15b8977babd2d508100db5f738684a0de690d7ce09"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      20
+     ],
+     "b": [
+      0,
+      11
+     ],
+     "answer": "text",
+     "text": "[?CONFIDENTIAL?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      21,
+      42
+     ],
+     "b": [
+      12,
+      24
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      147,
+      175
+     ],
+     "b": [
+      129,
+      129
+     ],
+     "answer": "text",
+     "text": "[handwritten: [?319.1/A-2?]/[?W4?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      176,
+      188
+     ],
+     "b": [
+      130,
+      130
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      384,
+      391
+     ],
+     "b": [
+      326,
+      333
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      712,
+      712
+     ],
+     "b": [
+      654,
+      699
+     ],
+     "answer": "text",
+     "text": "UNCLASSIFIED\n[illegible]\n[stamp: [?14?] [?APR?] [?1948?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      719,
+      759
+     ],
+     "b": [
+      706,
+      763
+     ],
+     "answer": "text",
+     "text": "DOWNGRADED AT 3 YEAR [?INTERVALS?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      787,
+      847
+     ],
+     "b": [
+      791,
+      808
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
