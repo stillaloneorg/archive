@@ -1,0 +1,207 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28943597/d003",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p004",
+   "settled_at": 1798380736,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1542,
+     "sha256": "aea632e5886d9a0eadb4e66c745a115acb897effd6ae315bc4b0fa90dbe3b3e6"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1594,
+     "sha256": "2f6e53658505877329fb46a49577de1e0c9a690c1eb135e1946cba7ec69c263b"
+    },
+    {
+     "reader": "r3",
+     "bytes": 246,
+     "sha256": "dee69606c15338bb4d0714a8b5bccd5a9e4cf8a563312a29d0ba4ee591044077"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      8,
+      8
+     ],
+     "b": [
+      8,
+      20
+     ],
+     "answer": "text",
+     "text": "[handwritten: [illegible]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      13,
+      25
+     ],
+     "b": [
+      25,
+      36
+     ],
+     "answer": "text",
+     "text": "[?MESSAGEFORM?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      152,
+      160
+     ],
+     "b": [
+      163,
+      175
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      192,
+      203
+     ],
+     "b": [
+      207,
+      230
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      251,
+      283
+     ],
+     "b": [
+      278,
+      322
+     ],
+     "answer": "text",
+     "text": "CO 4704TH DEFENSE WING [?MC?] [?CHORD?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1089,
+      1103
+     ],
+     "b": [
+      1128,
+      1142
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1157,
+      1170
+     ],
+     "b": [
+      1196,
+      1209
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1201,
+      1201
+     ],
+     "b": [
+      1240,
+      1271
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1247,
+      1278
+     ],
+     "b": [
+      1317,
+      1317
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1319,
+      1353
+     ],
+     "b": [
+      1358,
+      1392
+     ],
+     "answer": "text",
+     "text": "REPLACES NME FORM 173, 1 MAY [?49?],",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1372,
+      1383
+     ],
+     "b": [
+      1411,
+      1434
+     ],
+     "answer": "text",
+     "text": "[?16—58923-3?] ☆",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1450,
+      1456
+     ],
+     "b": [
+      1501,
+      1508
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
