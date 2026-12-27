@@ -1,0 +1,133 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28930808/d008",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p010",
+   "settled_at": 1798328620,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 845,
+     "sha256": "b553504c424e04d3972e0336eaf935a8326e567dfb102a45db73f3389b5be846"
+    },
+    {
+     "reader": "r2",
+     "bytes": 818,
+     "sha256": "b49b526bb8382098ff0748a50a15a1b76ed8903a08ed2254771b7c43a8fed4ac"
+    },
+    {
+     "reader": "r3",
+     "bytes": 106,
+     "sha256": "58e89c27078d54697ad1651a98694bbd3e2082647db1538de0e7db820e9c4459"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      27
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      38,
+      59
+     ],
+     "b": [
+      11,
+      23
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      89,
+      114
+     ],
+     "b": [
+      53,
+      86
+     ],
+     "answer": "text",
+     "text": "1st Ind [?MCIAXO-3/HWS?]/[?aw?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      314,
+      325
+     ],
+     "b": [
+      286,
+      301
+     ],
+     "answer": "text",
+     "text": "[?E?]. Beckler",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      708,
+      729
+     ],
+     "b": [
+      684,
+      696
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      819,
+      845
+     ],
+     "b": [
+      790,
+      817
+     ],
+     "answer": "text",
+     "text": "[?1949?] FEB 11 15 35]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
