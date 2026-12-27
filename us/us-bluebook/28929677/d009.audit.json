@@ -1,0 +1,96 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929677/d009",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p011",
+   "settled_at": 1798376836,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 392,
+     "sha256": "4a5695d6f237f93b3e1115927a6f0e9283801bb65d9bdf2e894875ff34f624d6"
+    },
+    {
+     "reader": "r2",
+     "bytes": 367,
+     "sha256": "b62fd112e42553aa95c19ac37bffd854145f4ad0e6eb1ec036f6acbbeb10dc46"
+    },
+    {
+     "reader": "r3",
+     "bytes": 123,
+     "sha256": "21c674d3228b5dc4a82376b34cd941f1f433e8296f062d44be9ca7095abb24ec"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      132
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "answer": "text",
+     "text": "[folio: [?7-3712-2?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      154,
+      178
+     ],
+     "b": [
+      22,
+      22
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      392,
+      392
+     ],
+     "b": [
+      240,
+      366
+     ],
+     "answer": "text",
+     "text": "[handwritten: [?INFO?] 10 JULY 1947 JANSSEN]\n[handwritten: 1947]\n[handwritten: Morristown, N.J.]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
