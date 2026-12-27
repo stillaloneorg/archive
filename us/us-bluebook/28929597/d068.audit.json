@@ -1,0 +1,229 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929597/d068",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p025",
+   "settled_at": 1798328115,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1125,
+     "sha256": "7a9a6b3d381459343ec27e8c51581c2668323d6e0660edd305f9044a01df630d"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1122,
+     "sha256": "3c8fe3b47cf1eb0f5e8aa49be4f026865717939d751f2603a3f44f163ae00f8a"
+    },
+    {
+     "reader": "r3",
+     "bytes": 52,
+     "sha256": "136769a3710636c773f79037ca58cbad3c0763986a9c643e20b7cb06b792aba5"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      64,
+      64
+     ],
+     "b": [
+      64,
+      71
+     ],
+     "answer": "text",
+     "text": "[?1e?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      65,
+      68
+     ],
+     "b": [
+      72,
+      72
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      231,
+      231
+     ],
+     "b": [
+      235,
+      246
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1086,
+      1099
+     ],
+     "b": [
+      1101,
+      1101
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1112,
+      1125
+     ],
+     "b": [
+      1114,
+      1122
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p026",
+   "settled_at": 1798328115,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1294,
+     "sha256": "af2e70ea125cfc426255fcfacd0e98dac3087f1b4741b981c310bbfa472e0878"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1299,
+     "sha256": "0e6f4f0b0fda65bbe192e8736c193f6fdddbfb1ab87e8d4e784184fe3ccd2c9a"
+    },
+    {
+     "reader": "r3",
+     "bytes": 167,
+     "sha256": "7b4dcd3612b2e5bf43a402209c1273a1fc03aacc948c6caac4d74f9a6158422e"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      23,
+      86
+     ],
+     "b": [
+      23,
+      84
+     ],
+     "answer": "text",
+     "text": "[?lo?] and S/Sgt. Gerald [?E?]. [?Neuman?] to the front of the B.O.Q. \"A\"",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      191,
+      199
+     ],
+     "b": [
+      193,
+      201
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      268,
+      311
+     ],
+     "b": [
+      270,
+      316
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      417,
+      426
+     ],
+     "b": [
+      422,
+      431
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      799,
+      806
+     ],
+     "b": [
+      803,
+      811
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      861,
+      869
+     ],
+     "b": [
+      866,
+      875
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1167,
+      1174
+     ],
+     "b": [
+      1170,
+      1178
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
