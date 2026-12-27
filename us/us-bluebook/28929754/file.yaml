@@ -1,0 +1,53 @@
+{
+ "file": "us-bluebook/28929754",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-bluebook/28929754.yaml",
+  "commit": "a5e35c31a07d41d62b89d1a173f549a4bdda6720",
+  "blob": "72d172b8607f7d8fc003d5bd536e0797ebe320c1"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28929754/p001",
+   "sha256": "881fe12f57efd487b53ae57e52d0e6913718731c79479fad65bb98e907955678",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28929754/p002",
+   "sha256": "1ee39fe953a8cf8ee3490d0141c4b829bcd4c7f136e109c55afaee4f2047ccaa",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28929754/p003",
+   "sha256": "80d9505c018c5ea4d99c06d20ef881713b3087f2959789dc27b7761c359cc4eb",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 1
+  },
+  {
+   "document": "d002",
+   "first": 2,
+   "last": 2
+  },
+  {
+   "document": "d003",
+   "first": 3,
+   "last": 3
+  }
+ ],
+ "retired": []
+}
