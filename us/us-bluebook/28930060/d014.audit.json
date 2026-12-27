@@ -1,0 +1,283 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28930060/d014",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p016",
+   "settled_at": 1798326743,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2254,
+     "sha256": "c5304118e4cc3f39310452ca598dc89bac5b6f9d07e97bac52a28f41a61283eb"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2252,
+     "sha256": "a7b839c0565696eb64693518a9aa148648c0934f656d7db52565928a266c6462"
+    },
+    {
+     "reader": "r3",
+     "bytes": 109,
+     "sha256": "9a99d99c50815fd2b635ebc7f2315e12ce121d52112f9b887f55ea0040f6db3a"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      17
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1500,
+      1505
+     ],
+     "b": [
+      1517,
+      1522
+     ],
+     "answer": "text",
+     "text": "[?1938?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2080,
+      2121
+     ],
+     "b": [
+      2097,
+      2163
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2210,
+      2254
+     ],
+     "b": [
+      2252,
+      2252
+     ],
+     "answer": "text",
+     "text": "[handwritten: [?#97?]]",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p017",
+   "settled_at": 1798326743,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1452,
+     "sha256": "6947933c620f3472e13b2e73832a0fbe801677dccd66fed9171eea3b4281e02c"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1470,
+     "sha256": "c021a48ef06a80b62f0ca2ad4fd425f60ddd0d120c87c65f8faf0166484707dc"
+    },
+    {
+     "reader": "r3",
+     "bytes": 240,
+     "sha256": "b2f175c6c72a2d59e4340ab586ba945286fec89be516b3eacfa6bbff1f5337d3"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      17
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      422,
+      458
+     ],
+     "b": [
+      439,
+      476
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      571,
+      577
+     ],
+     "b": [
+      589,
+      595
+     ],
+     "answer": "text",
+     "text": "[?1300?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      758,
+      763
+     ],
+     "b": [
+      776,
+      785
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      991,
+      1012
+     ],
+     "b": [
+      1013,
+      1046
+     ],
+     "answer": "text",
+     "text": "STANLEY [?O?]. [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1031,
+      1047
+     ],
+     "b": [
+      1065,
+      1065
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1068,
+      1068
+     ],
+     "b": [
+      1086,
+      1096
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1099,
+      1109
+     ],
+     "b": [
+      1127,
+      1139
+     ],
+     "answer": "text",
+     "text": "[?DA?]/[?JRM?]/[?dt?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1149,
+      1152
+     ],
+     "b": [
+      1179,
+      1182
+     ],
+     "answer": "text",
+     "text": "[?3?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1332,
+      1332
+     ],
+     "b": [
+      1366,
+      1378
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1356,
+      1422
+     ],
+     "b": [
+      1402,
+      1403
+     ],
+     "answer": "text",
+     "text": "[?YEAR?] INTERVALS [illegible] DECLASSIFIED [illegible] [?DIR?] [illegible]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1433,
+      1452
+     ],
+     "b": [
+      1414,
+      1470
+     ],
+     "answer": "text",
+     "text": "[handwritten: [?#97?]]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
