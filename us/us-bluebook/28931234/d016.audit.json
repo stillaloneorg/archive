@@ -1,0 +1,130 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28931234/d016",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "kenzo",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "high",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p013",
+   "settled_at": 1798333939,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 696,
+     "sha256": "22f03194a05646ccf85571b4809df1fe8af4c14825d8e6c4429a50ce0a5a6e9f"
+    },
+    {
+     "reader": "r2",
+     "bytes": 700,
+     "sha256": "667fd12eda7ef4de58e89abf8d7e7252501a9342ae10985f5957f32b7e0a66d2"
+    },
+    {
+     "reader": "r3",
+     "bytes": 110,
+     "sha256": "2873de72f86244c5e04868ff3349c17baf9bd0e3207abd0646ed8a735cf791f3"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      10
+     ],
+     "b": [
+      0,
+      12
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      24,
+      34
+     ],
+     "b": [
+      26,
+      38
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      506,
+      516
+     ],
+     "b": [
+      510,
+      516
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      589,
+      599
+     ],
+     "b": [
+      589,
+      600
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      600,
+      610
+     ],
+     "b": [
+      601,
+      613
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      639,
+      688
+     ],
+     "b": [
+      642,
+      692
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
