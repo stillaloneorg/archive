@@ -3,15 +3,15 @@
 //
 // look-2 = look-1, unchanged, and then a second pass over the places look-1 leaves open. Nothing look-1 settles is touched,
 // so every departure below (D1–D6) applies only to places that would otherwise wait for a person.
-//   D1  "---", "- - -", "—" and "[mark: no answer]" are one thing, the mark of an empty form field. It is not a word and is not counted.
+//   D1  "---", "- - -", "—" and "[mark: no answer]" are one thing, the mark of an empty form field. It is not a word and the page does not count it,
+//       but a mark both readings have at a place stays there.
 //   D2  a [redacted] of the look that no reading shares is published as [illegible]: something is there, what it is stays unsaid.
 //   D3  a [handwritten: …], [stamp: …] or [folio: …] label that no reading shares passes; the words inside it still need a reading.
 //   D4  the open places of one page are settled together: a word may stand at a place more often than its own two sides have it there,
 //       while the count of the whole page allows it. So a line the readings put at different places settles at the one the look gives it.
 //       What both readings have at a place still never leaves it.
-//   D5  a text without words (or an empty look) stands against a sure word of that place only when the page still holds the word
-//       as often as the reading that has it most; in the second pass this holds even when the text equals one reading.
-//       An empty look takes the side that holds nothing but an empty-field or illegible mark, because the page cannot hold an empty text.
+//   D5  a text without words stands against a word one reading is sure of only when the page still holds the word as often as the
+//       reading that has it most, also when the text equals one reading. When both readings are sure of a word there, it never does.
 //   D6  when the page count fails, only the places that themselves differ from their readings in that word open, and the places
 //       of the second pass open before any place look-1 settled.
 export type Side = { a: string; b: string };
@@ -72,7 +72,7 @@ const flat = (text: string) => text.normalize("NFC").replace(/\r\n?/g, "\n").rep
 // What no look may lose or repeat: words, signs and marks, but not punctuation or [illegible]; `all` adds brackets and cells.
 // D1: in the second pass the empty-field mark is not counted either (in look-1 "---" never was, "[mark: no answer]" was).
 const held = (text: string, all = false, two = false) => count(atoms(text, two)
-  .filter(x => x.raw !== "[illegible]" && !(two && x.key === NA) && (x.word || /[\p{S}[]/u.test(x.raw) && x.key !== "[" && x.raw !== "|" || all && /[[\]|]/.test(x.raw)))
+  .filter(x => x.raw !== "[illegible]" && !(two && x.key === NA) && (x.word || (two ? /[\p{S}[%#]/u : /[\p{S}[]/u).test(x.raw) && x.key !== "[" && x.raw !== "|" || all && /[[\]|]/.test(x.raw)))
   .map(x => x.raw.startsWith("[redacted") ? "[redacted]" : x.key));
 const bad = (look: string) => /(?![\t\n\r])[\p{Cc}\p{Cs}]|[⟦⟧]/u.test(look);
 
@@ -157,13 +157,15 @@ export function settle(page: string, sides: Side[], looks: Answer[], full: Side)
       // What both readings have at this place must stay here: "was not seen" never becomes "was seen" because the page has "not" elsewhere.
       const [inA, inB, inText] = [a, b, t].map(x => held(x, true, true));
       for (const [w, n] of inA) if (Math.min(n, at(inB, w)) > at(inText, w)) return null;
+      const blanks = (text: string) => atoms(text, true).filter(x => x.key === NA).length, sureWord = (text: string) => atoms(text, true).some(x => x.word && x.sure);
+      if (Math.min(blanks(a), blanks(b)) > blanks(t) || wordless(t) && sureWord(a) && sureWord(b)) return null;
+      // A new line inside a table row would put what follows in another column.
+      if (t.includes("\n") && !(a + b).includes("\n") && page.split("\n").some(row => row.includes(`⟦${i + 1}⟧`) && row.includes("|"))) return null;
       if (wordless(t)) guard.add(i); // D5, tested with the page count; here it also binds a text that equals one reading
       if (flat(t) === flat(a)) return { answer: "a" };
       if (flat(t) === flat(b)) return { answer: "b" };
-      // D5: the look saw nothing here. The page cannot hold an empty text, so take the side that says no more than "nothing legible".
-      if (t === "") return wordless(b) && !held(b, false, true).size ? { answer: "b" } : wordless(a) && !held(a, false, true).size ? { answer: "a" } : null;
       const edge = loose(t);
-      return edge.includes("?") || ![loose(a), loose(b)].includes(edge) ? null : { answer: "text", text: t };
+      return t === "" || edge.includes("?") || ![loose(a), loose(b)].includes(edge) ? null : { answer: "text", text: t };
     })();
   }
   // From here on every count leaves the empty-field mark out (D1).
