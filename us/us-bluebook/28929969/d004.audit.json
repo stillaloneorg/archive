@@ -1,0 +1,95 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929969/d004",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p004",
+   "settled_at": 1798326292,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1019,
+     "sha256": "4259fa5e2a1885f8851db03a1c870cef426942280b06b7d0e62ad1caf3dcff62"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1041,
+     "sha256": "39da36c7bb5d0e4d1419cb67b8b92b3151a48a665d0e831d84f85a75f0cd1a33"
+    },
+    {
+     "reader": "r3",
+     "bytes": 78,
+     "sha256": "6beb4ded2efd72a207dc2e297bf09c3887f9403b2e0a77eb8e3961a3ae062b27"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      11
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      82,
+      124
+     ],
+     "b": [
+      93,
+      135
+     ],
+     "answer": "text",
+     "text": "(Supercedes interim report of 2/1[illegible]/49)",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1019,
+      1019
+     ],
+     "b": [
+      1030,
+      1041
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
