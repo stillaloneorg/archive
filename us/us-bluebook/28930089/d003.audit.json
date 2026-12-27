@@ -1,0 +1,130 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28930089/d003",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p003",
+   "settled_at": 1798326783,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 655,
+     "sha256": "44c6b831e5192313d1db964b171f8a268da405419fc852ba77fa0a6c28011b50"
+    },
+    {
+     "reader": "r2",
+     "bytes": 638,
+     "sha256": "226cce84636501b2713b51be7713f650f5addb11b2d7836d08e79809f5178141"
+    },
+    {
+     "reader": "r3",
+     "bytes": 160,
+     "sha256": "4656f9d1fe4cbed53693fa5f192fc5505c1943f0bf254c0e78b22c79b3ceed5e"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      11
+     ],
+     "b": [
+      0,
+      10
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      362,
+      451
+     ],
+     "b": [
+      361,
+      373
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      452,
+      473
+     ],
+     "b": [
+      374,
+      384
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      474,
+      486
+     ],
+     "b": [
+      385,
+      385
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      577,
+      604
+     ],
+     "b": [
+      480,
+      492
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      650,
+      655
+     ],
+     "b": [
+      538,
+      637
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
