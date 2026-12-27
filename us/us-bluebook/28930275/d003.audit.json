@@ -1,0 +1,168 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28930275/d003",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p003",
+   "settled_at": 1798327172,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 944,
+     "sha256": "0be8a85dfde08d29ed106554af0fafa0ccba637259b788404134c3b7b5723752"
+    },
+    {
+     "reader": "r2",
+     "bytes": 932,
+     "sha256": "9e16b416bf4a208db9e128a13e0fce690126b2ed604935f5a7e1a788f98fa64d"
+    },
+    {
+     "reader": "r3",
+     "bytes": 135,
+     "sha256": "ef2d60c5a09f915aae5676af326425bd0bb371f796cd90723c7d97ca721432fa"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      101,
+      146
+     ],
+     "b": [
+      101,
+      150
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      166,
+      170
+     ],
+     "b": [
+      170,
+      170
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      171,
+      218
+     ],
+     "b": [
+      171,
+      192
+     ],
+     "answer": "text",
+     "text": "5. Occupation of observer N/S\n) Taken from CMA",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      282,
+      282
+     ],
+     "b": [
+      256,
+      286
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      367,
+      380
+     ],
+     "b": [
+      371,
+      376
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      521,
+      534
+     ],
+     "b": [
+      517,
+      522
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p004",
+   "settled_at": 1798327172,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 555,
+     "sha256": "1ba8cebc0ccfe5fffc1dc5bd27c15c13d6945c15ff295aab461a1bc9699217cc"
+    },
+    {
+     "reader": "r2",
+     "bytes": 555,
+     "sha256": "ae2392f9b7db10305ef5f1b9d48a98444baf0114ede6d0cdc0d269cf04d3d4a7"
+    },
+    {
+     "reader": "r3",
+     "bytes": 34,
+     "sha256": "6776612311e604f890f914113304d89c41c1bbd147b720027723d18b5f7d4b8e"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      164,
+      196
+     ],
+     "b": [
+      164,
+      196
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
