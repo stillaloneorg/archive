@@ -1,0 +1,195 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28930953/d006",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p006",
+   "settled_at": 1798329334,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2504,
+     "sha256": "f891c293b1f6f277987c89913e607099b52192d1d72165fb82fd32ce430ddd61"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2521,
+     "sha256": "9ca580e4779df8ed4d108407361e43a16c7ef5b5b7df35e7029e2ca655badf6b"
+    },
+    {
+     "reader": "r3",
+     "bytes": 189,
+     "sha256": "3ca6314875650c5241bdda17eb1b201d3d61055ffff92e90ccbac16139275f0a"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      11
+     ],
+     "b": [
+      0,
+      12
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      110,
+      110
+     ],
+     "b": [
+      111,
+      124
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      235,
+      246
+     ],
+     "b": [
+      249,
+      258
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1001,
+      1016
+     ],
+     "b": [
+      1013,
+      1023
+     ],
+     "answer": "text",
+     "text": "[?FRAGMENTATI?] [?NS?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1099,
+      1150
+     ],
+     "b": [
+      1110,
+      1179
+     ],
+     "answer": "text",
+     "text": "TELEPH NE COMPANY. RENTGES HAS ADVISED DEAN BUNKER",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1274,
+      1279
+     ],
+     "b": [
+      1303,
+      1308
+     ],
+     "answer": "text",
+     "text": "[?L.H?].",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1280,
+      1288
+     ],
+     "b": [
+      1309,
+      1321
+     ],
+     "answer": "text",
+     "text": "[?DEWALD?],",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1782,
+      1795
+     ],
+     "b": [
+      1815,
+      1838
+     ],
+     "answer": "text",
+     "text": "INFORMATI N.",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2344,
+      2366
+     ],
+     "b": [
+      2391,
+      2417
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2452,
+      2464
+     ],
+     "b": [
+      2503,
+      2503
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2482,
+      2504
+     ],
+     "b": [
+      2521,
+      2521
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
