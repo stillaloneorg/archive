@@ -1,0 +1,278 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929478/d003",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p003",
+   "settled_at": 1798323793,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 981,
+     "sha256": "982deb7ec2c9301b0b052b93c993b6d377cd26303a4b4db5123af3302f450083"
+    },
+    {
+     "reader": "r2",
+     "bytes": 914,
+     "sha256": "67582652d605f4d343d08d00206509455bd427da1af194cf72ed604a3c2e5272"
+    },
+    {
+     "reader": "r3",
+     "bytes": 206,
+     "sha256": "f903ae08a40da0bf7622d074a0f9f312df720c435f038aaf03bc1e4022efb74c"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      13,
+      24
+     ],
+     "b": [
+      13,
+      24
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      54,
+      68
+     ],
+     "b": [
+      54,
+      54
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      88,
+      88
+     ],
+     "b": [
+      74,
+      96
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      96,
+      106
+     ],
+     "b": [
+      104,
+      117
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      182,
+      205
+     ],
+     "b": [
+      193,
+      215
+     ],
+     "answer": "text",
+     "text": "Archie [?B?]. Browning",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      420,
+      427
+     ],
+     "b": [
+      430,
+      437
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      811,
+      844
+     ],
+     "b": [
+      833,
+      862
+     ],
+     "answer": "text",
+     "text": "[illegible] Disappeared when pilot started to",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      845,
+      858
+     ],
+     "b": [
+      863,
+      874
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      886,
+      981
+     ],
+     "b": [
+      901,
+      914
+     ],
+     "answer": "text",
+     "text": "[?DOWNGRADED?] [illegible] NOT [illegible] DOD [illegible]]",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p004",
+   "settled_at": 1798323793,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 887,
+     "sha256": "2d2fcc86279dd4628e402d5cc65dd83332bb16efc5863753980d79837fe1749d"
+    },
+    {
+     "reader": "r2",
+     "bytes": 921,
+     "sha256": "5af606a0a2473a0d4acd481039034dca15e416cb7a76ed0a5f43d47707ed72f9"
+    },
+    {
+     "reader": "r3",
+     "bytes": 138,
+     "sha256": "565d853b0912826a71a2088ac9297fab8c16793408cc993edb0e3e0a7115684f"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      101,
+      148
+     ],
+     "b": [
+      102,
+      159
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      195,
+      207
+     ],
+     "b": [
+      206,
+      221
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      358,
+      361
+     ],
+     "b": [
+      372,
+      384
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      400,
+      433
+     ],
+     "b": [
+      423,
+      466
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      563,
+      571
+     ],
+     "b": [
+      596,
+      604
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      619,
+      632
+     ],
+     "b": [
+      652,
+      665
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      678,
+      689
+     ],
+     "b": [
+      711,
+      723
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
