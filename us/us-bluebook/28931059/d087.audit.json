@@ -1,0 +1,145 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28931059/d087",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "kenzo",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "high",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p130",
+   "settled_at": 1798333736,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1113,
+     "sha256": "455018de48e29e3192fa3b18a0b47b717852cc31f2b14f376994a55db681eebe"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1089,
+     "sha256": "f1ec0f61133ba91bb7f6ad897e7e6d2cf36e7861e4a75279d5055a5c89d8767e"
+    },
+    {
+     "reader": "r3",
+     "bytes": 114,
+     "sha256": "cfc2eee4288434b7007731551264a4d8f53ccff1accc748747354eded915be7f"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      7,
+      15
+     ],
+     "b": [
+      7,
+      16
+     ],
+     "answer": "text",
+     "text": "([?38?])]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      33,
+      41
+     ],
+     "b": [
+      34,
+      42
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      74,
+      85
+     ],
+     "b": [
+      75,
+      75
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      96,
+      96
+     ],
+     "b": [
+      86,
+      97
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      389,
+      415
+     ],
+     "b": [
+      390,
+      420
+     ],
+     "answer": "text",
+     "text": "0230 [?D?]/ 70 [?D?] 4GF",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      473,
+      481
+     ],
+     "b": [
+      478,
+      486
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1053,
+      1083
+     ],
+     "b": [
+      1058,
+      1059
+     ],
+     "answer": "text",
+     "text": "[illegible] [?144a?]]\n[handwritten:",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
