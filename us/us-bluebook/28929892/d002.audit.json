@@ -1,0 +1,144 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929892/d002",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p002",
+   "settled_at": 1798326023,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2344,
+     "sha256": "9083aaa3b8d87e48e19b7026ec994477199a0bb54f9b493d0997854b27d556bf"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2357,
+     "sha256": "5e3e0e0e7b4cb8505397dd8a261f35eee47ba9f024592bfed4a0645242893c19"
+    },
+    {
+     "reader": "r3",
+     "bytes": 79,
+     "sha256": "f0f4ced98d0010cbb3977103c67418dd767449cb9b3a10ce9262a947c1b0e442"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      464,
+      481
+     ],
+     "b": [
+      464,
+      477
+     ],
+     "answer": "text",
+     "text": "[?Appendices?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      482,
+      486
+     ],
+     "b": [
+      478,
+      490
+     ],
+     "answer": "text",
+     "text": "\"[?E?]\"",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      993,
+      1003
+     ],
+     "b": [
+      997,
+      1011
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1207,
+      1220
+     ],
+     "b": [
+      1215,
+      1227
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1248,
+      1250
+     ],
+     "b": [
+      1255,
+      1261
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1565,
+      1572
+     ],
+     "b": [
+      1576,
+      1584
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2208,
+      2213
+     ],
+     "b": [
+      2220,
+      2225
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
