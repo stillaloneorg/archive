@@ -1,0 +1,342 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28930550/d020",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p031",
+   "settled_at": 1798327874,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2633,
+     "sha256": "22b378ee7871d70da981534c2ac979fae67eda5042f4d4a081c4726f01b69523"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2650,
+     "sha256": "31e84b97cace46d8711780f787cecd41e5abd986950893f66b3af54973452ec2"
+    },
+    {
+     "reader": "r3",
+     "bytes": 119,
+     "sha256": "337d33885a0885abff53e232e3cf222315cfa9c29efce7dcd17c9eaf5e209fb4"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      21
+     ],
+     "b": [
+      0,
+      12
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      22,
+      40
+     ],
+     "b": [
+      13,
+      23
+     ],
+     "answer": "text",
+     "text": "[?RESTRICTED?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      41,
+      64
+     ],
+     "b": [
+      24,
+      24
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2593,
+      2593
+     ],
+     "b": [
+      2553,
+      2577
+     ],
+     "answer": "text",
+     "text": "[?RESTRICTED?]\nUNCLASSIFIED",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2606,
+      2611
+     ],
+     "b": [
+      2590,
+      2603
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2612,
+      2633
+     ],
+     "b": [
+      2604,
+      2649
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p032",
+   "settled_at": 1798327874,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2787,
+     "sha256": "3a42ec9242d0c7dcf9f1be462bd306075e5ef0f8cfe26ae2ec8362c337ca7084"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2765,
+     "sha256": "4bf0ab71ed3dd591ec9c73795f221361a92295feb6c5dcb19d4d9bf147d11d7d"
+    },
+    {
+     "reader": "r3",
+     "bytes": 189,
+     "sha256": "030ffbe6cb0ac7361c0022e73890922caa5af7bf91c2c7e2eabafd7b7b5ecec2"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      18
+     ],
+     "b": [
+      0,
+      10
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      19,
+      41
+     ],
+     "b": [
+      11,
+      23
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      42,
+      84
+     ],
+     "b": [
+      24,
+      24
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2631,
+      2701
+     ],
+     "b": [
+      2571,
+      2667
+     ],
+     "answer": "text",
+     "text": "43 feet across, and 4 miles high proceeding SW at 10 miles per hour.\n[?RESTRICTED?]\nUNCLASSIFIED\n2",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2718,
+      2724
+     ],
+     "b": [
+      2684,
+      2689
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2725,
+      2746
+     ],
+     "b": [
+      2690,
+      2712
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2747,
+      2766
+     ],
+     "b": [
+      2713,
+      2741
+     ],
+     "answer": "text",
+     "text": "[handwritten: Inc [?#33g?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2767,
+      2769
+     ],
+     "b": [
+      2742,
+      2742
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p033",
+   "settled_at": 1798327874,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 726,
+     "sha256": "5874553bbe7dfe063abc58ff11feff95475e3b2e6af29347836583a738c4429d"
+    },
+    {
+     "reader": "r2",
+     "bytes": 738,
+     "sha256": "3d32556950712d13ef566f2d907ca61c5f55c5d53aa7c3c533cc1175cdefd276"
+    },
+    {
+     "reader": "r3",
+     "bytes": 114,
+     "sha256": "2a0108bcf90d2555e3b190fef94e10575c0fe6a3baf0944f8e97c24a40232898"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      22
+     ],
+     "b": [
+      0,
+      10
+     ],
+     "answer": "text",
+     "text": "[?RESTRICTED?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      23,
+      41
+     ],
+     "b": [
+      11,
+      23
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      42,
+      64
+     ],
+     "b": [
+      24,
+      24
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      684,
+      706
+     ],
+     "b": [
+      643,
+      667
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      721,
+      726
+     ],
+     "b": [
+      682,
+      737
+     ],
+     "answer": "text",
+     "text": "Inc #33]\n[handwritten: RFC]\n[handwritten: [?RFC?]]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
