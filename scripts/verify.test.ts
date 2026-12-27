@@ -513,7 +513,7 @@ test("an empty English translation fails its decision", t => {
 type Settled = { answer: string; text?: string; reader?: string; by?: string };
 const looked: Settled = { answer: "text", text: "[?cobra?]", reader: "r6" };
 const person: Settled = { answer: "text", text: "prata", by: "linen_settler" };
-function lookCopy(t: { after: (fn: () => void) => void }, json = '["cobra",null]', first = looked, second = person) {
+function lookCopy(t: { after: (fn: () => void) => void }, json = '["cobra",null]', first = looked, second = person, look = "look-1") {
   const dir = copy(t), path = resolve(dir, document + ".raw-2.md");
   const other = "Papel cedro\n=== p002 ===\nCor verde\n";
   writeFileSync(path, readFileSync(path, "utf8").replace("cobre", "cedro"));
@@ -524,7 +524,7 @@ function lookCopy(t: { after: (fn: () => void) => void }, json = '["cobra",null]
   editAudit(dir, a => {
     const page = a.pages[0];
     a.readers.r6 = { ...a.readers.r1, model: "third-model" };
-    page.look = "look-1";
+    page.look = look;
     page.raw[1].sha256 = hash(other);
     page.raw.push({ reader: "r6", bytes: Buffer.byteLength(json), sha256: hash(json) });
     page.choices = [{ a: page.choices[0].a, b: page.choices[0].b, ...second }, { a: [5, 11], b: [5, 11], ...first }];
@@ -537,10 +537,21 @@ test("a page with a look replays each place it closes and leaves the others to a
   for (const dir of [
     lookCopy(t),
     lookCopy(t, '["cobre","verde"]', { answer: "a", reader: "r6" }, { answer: "b", reader: "r6" }),
+    lookCopy(t, undefined, undefined, undefined, "look-2"),
+    lookCopy(t, '["cobre","verde"]', { answer: "a", reader: "r6" }, { answer: "b", reader: "r6" }, "look-2"),
   ]) {
     const result = run(dir);
     assert.equal(result.status, 0, result.stderr);
   }
+});
+
+test("a page replays with the look it names: look-2 closes a place look-1 leaves open", t => {
+  const json = '["[stamp: cobre]",null]', stamped = { answer: "text", text: "[stamp: cobre]", reader: "r6" };
+  const result = run(lookCopy(t, json, stamped, person, "look-2"));
+  assert.equal(result.status, 0, result.stderr);
+  rejected(lookCopy(t, json, stamped, person, "look-1"), 1, "settlement", auditFile);
+  const byHand = { ...stamped, reader: undefined, by: "linen_settler" };
+  rejected(lookCopy(t, json, byHand, person, "look-2"), 1, "settlement", auditFile);
 });
 
 test("a look is read from its own page's third reading", t => {
@@ -566,7 +577,10 @@ for (const [name, ...args] of [
   ["JSON that is not canonical", '["cobra", null]'],
   ["a third reading that is not JSON", "cobra"],
 ] as [string, string?, Settled?, Settled?][]) {
-  test(`${name} fails settlement`, t => rejected(lookCopy(t, ...args), 1, "settlement", auditFile));
+  test(`${name} fails settlement`, t => {
+    const [json, first, second] = args;
+    for (const look of ["look-1", "look-2"]) rejected(lookCopy(t, json, first, second, look), 1, "settlement", auditFile);
+  });
 }
 
 test("a look needs a third reading, and a reader's text needs a look", t => {
@@ -723,15 +737,16 @@ test("fixture files match the complete SHA256SUMS manifest", t => {
   assert.deepEqual(names.sort(), readdirSync(resolve(dir, folder)).map(name => folder + "/" + name).sort());
 });
 
-test("layout-2 to layout-6 and look-1 byte copies match their pinned SHA256SUMS", () => {
+test("layout-2 to layout-6, look-1 and look-2 byte copies match their pinned SHA256SUMS", () => {
   const dir = resolve(root, "scripts/rules");
-  assert.deepEqual(checkSums(dir), ["layout-2.ts", "layout-3.ts", "layout-4.ts", "layout-5.ts", "layout-6.ts", "look-1.ts"]);
+  assert.deepEqual(checkSums(dir), ["layout-2.ts", "layout-3.ts", "layout-4.ts", "layout-5.ts", "layout-6.ts", "look-1.ts", "look-2.ts"]);
   assert.equal(hash(readFileSync(resolve(dir, "layout-2.ts"))), "6ad09a937185871354b7c7b5386fff75b5ff957f0dc73348c9730ef1b9ca9b26");
   assert.equal(hash(readFileSync(resolve(dir, "layout-3.ts"))), "062fee486964391e178eb6f2f1e98a3e708ce82730439d8ee465fb582ba62c97");
   assert.equal(hash(readFileSync(resolve(dir, "layout-4.ts"))), "a2a6a942b0fa19b24204d205737028922c70514beec341338be7f1eed3effd31");
   assert.equal(hash(readFileSync(resolve(dir, "layout-5.ts"))), "2647f76ebc18b55c5e4ae0909b128bbc38b3f439ff77ea31ba4289c60e050416");
   assert.equal(hash(readFileSync(resolve(dir, "layout-6.ts"))), "ab973e6b7b8a992303e97a204db1a1c21d75043faab16ba0fe4621db424d463b");
   assert.equal(hash(readFileSync(resolve(dir, "look-1.ts"))), "2f8bf8fa872a3d6f1ae36318ac00971ec9debdd94c6a8d37cc5e19497106a61e");
+  assert.equal(hash(readFileSync(resolve(dir, "look-2.ts"))), "09da5d3aaa85ae724e503d34682ccd51ea736dce3831c0e240565c613678b86b");
 });
 
 test("a page compared under layout-3 verifies with its byte copy", t => {
