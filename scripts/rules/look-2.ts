@@ -159,6 +159,9 @@ export function settle(page: string, sides: Side[], looks: Answer[], full: Side)
       for (const [w, n] of inA) if (Math.min(n, at(inB, w)) > at(inText, w)) return null;
       const blanks = (text: string) => atoms(text, true).filter(x => x.key === NA).length, sureWord = (text: string) => atoms(text, true).some(x => x.word && x.sure);
       if (Math.min(blanks(a), blanks(b)) > blanks(t) || wordless(t) && sureWord(a) && sureWord(b)) return null;
+      // A label both readings have stays, and a sign no reading has never enters.
+      const has = (text: string, mark: RegExp) => (text.match(mark) ?? []).length, labels = [/\[stamp:/g, /\[handwritten:/g, /\[folio:/g];
+      if (labels.some(kind => Math.min(has(a, kind), has(b, kind)) > has(t, kind)) || has(t, /[%#&]/g) > Math.max(has(a, /[%#&]/g), has(b, /[%#&]/g))) return null;
       // A new line inside a table row would put what follows in another column.
       if (t.includes("\n") && !(a + b).includes("\n") && page.split("\n").some(row => row.includes(`⟦${i + 1}⟧`) && row.includes("|"))) return null;
       if (wordless(t)) guard.add(i); // D5, tested with the page count; here it also binds a text that equals one reading
