@@ -1,0 +1,219 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929539/d052",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p028",
+   "settled_at": 1798376416,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 501,
+     "sha256": "10e44398641780dc7ca14c30b578d384e440eb2e09bf5cfc4edd911fcdf9781e"
+    },
+    {
+     "reader": "r2",
+     "bytes": 513,
+     "sha256": "8091d26b6570bb1441192dbee88a3ed17254d821946a833818484dfe6715ac0e"
+    },
+    {
+     "reader": "r3",
+     "bytes": 132,
+     "sha256": "41c64dda33b64ce81cedb53c7611ae84efd3ff45da6dfbb80b5d666167d21f42"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      26,
+      38
+     ],
+     "b": [
+      26,
+      26
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      81,
+      81
+     ],
+     "b": [
+      69,
+      81
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      353,
+      430
+     ],
+     "b": [
+      353,
+      353
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      490,
+      501
+     ],
+     "b": [
+      413,
+      513
+     ],
+     "answer": "text",
+     "text": "[illegible]\n[illegible]\n[stamp: DOWNGRADED AT 3 YEAR INTERVALS; DECLASSIFIED AFTER 12 YEARS. DOD DIR 5200.10]",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p029",
+   "settled_at": 1798376416,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 3583,
+     "sha256": "ced75c813302553c6289f1dfd8b92703ecffc644d21c75849811b16f1b868afb"
+    },
+    {
+     "reader": "r2",
+     "bytes": 3603,
+     "sha256": "6099bc3622d568fd9b6d344c7b45aff0dca59fc25448527e41f09d165b3c1984"
+    },
+    {
+     "reader": "r3",
+     "bytes": 115,
+     "sha256": "a3d2a27ee57c4b99e311dcc34ee8d88c83994108895e9a6e0901df7f19da90ae"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      12
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      13,
+      25
+     ],
+     "b": [
+      25,
+      25
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      36,
+      36
+     ],
+     "b": [
+      36,
+      48
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3472,
+      3472
+     ],
+     "b": [
+      3488,
+      3520
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3492,
+      3504
+     ],
+     "b": [
+      3540,
+      3555
+     ],
+     "answer": "text",
+     "text": "[?INTERVALS?];",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3525,
+      3533
+     ],
+     "b": [
+      3576,
+      3587
+     ],
+     "answer": "text",
+     "text": "[?YEARS?].",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3540,
+      3583
+     ],
+     "b": [
+      3594,
+      3603
+     ],
+     "answer": "text",
+     "text": "5200.10]\n[handwritten: (#1]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
