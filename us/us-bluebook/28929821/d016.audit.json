@@ -1,0 +1,215 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929821/d016",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p010",
+   "settled_at": 1798325637,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1289,
+     "sha256": "d3f5a93aba3aa673c20fb5c469d2a4a8b4633835175ff520632626894ec3bc15"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1282,
+     "sha256": "bfe7ed0279bc96265a5323bc7b44702f2c460f4a03424eff64c331b75b716455"
+    },
+    {
+     "reader": "r3",
+     "bytes": 39,
+     "sha256": "ee2377890d48b2319ea86e039db0125c925ababe2ccd2478375c826fec9da498"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      1
+     ],
+     "b": [
+      0,
+      4
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2,
+      8
+     ],
+     "b": [
+      5,
+      5
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1203,
+      1204
+     ],
+     "b": [
+      1200,
+      1204
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1205,
+      1206
+     ],
+     "b": [
+      1205,
+      1217
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1207,
+      1211
+     ],
+     "b": [
+      1218,
+      1218
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1267,
+      1289
+     ],
+     "b": [
+      1282,
+      1282
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p011",
+   "settled_at": 1798325637,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 688,
+     "sha256": "6bbfacce629044468555f7cfc5c9606a65e15ffa4a0493a43f61bd9c1059eb64"
+    },
+    {
+     "reader": "r2",
+     "bytes": 703,
+     "sha256": "a189df9983692ae29cf8f25f5733811e9218760724d512dbaaeb28d0bda342ab"
+    },
+    {
+     "reader": "r3",
+     "bytes": 36,
+     "sha256": "8216472fe60902ff529d814ee32e9ef5fa1451c71c53ff2e9d3d2b7c3adb47a8"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      1
+     ],
+     "b": [
+      0,
+      4
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2,
+      8
+     ],
+     "b": [
+      5,
+      5
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      659,
+      660
+     ],
+     "b": [
+      656,
+      660
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      661,
+      662
+     ],
+     "b": [
+      661,
+      677
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      663,
+      667
+     ],
+     "b": [
+      678,
+      678
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
