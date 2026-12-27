@@ -1,0 +1,293 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929677/d004",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p004",
+   "settled_at": 1798376836,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1375,
+     "sha256": "ae42e14d78d7fefc1eb940b4904e808a883a5c64452af7b146e90f8000deed02"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1338,
+     "sha256": "6665cfeec0ef5d673a08b65819382feb5709eda8db034bfb56e85e972ee94253"
+    },
+    {
+     "reader": "r3",
+     "bytes": 354,
+     "sha256": "8d28a641ae0e42ab1ca91f9116735bb5bd2e4482f4646c0d944b2f6a339b6c78"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      10
+     ],
+     "answer": "text",
+     "text": "[folio: [?122?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      11,
+      45
+     ],
+     "b": [
+      21,
+      46
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      229,
+      271
+     ],
+     "b": [
+      229,
+      263
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      283,
+      348
+     ],
+     "b": [
+      275,
+      342
+     ],
+     "answer": "text",
+     "text": "Company which concern is doing construction work at Harmon [?Fld?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      376,
+      397
+     ],
+     "b": [
+      370,
+      393
+     ],
+     "answer": "text",
+     "text": "above-named concern",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      422,
+      444
+     ],
+     "b": [
+      418,
+      444
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      537,
+      550
+     ],
+     "b": [
+      536,
+      550
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      716,
+      721
+     ],
+     "b": [
+      715,
+      720
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      776,
+      783
+     ],
+     "b": [
+      775,
+      783
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1261,
+      1286
+     ],
+     "b": [
+      1260,
+      1260
+     ],
+     "answer": "text",
+     "text": "[?UNCLASSIFIED?]\n[illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1304,
+      1375
+     ],
+     "b": [
+      1278,
+      1338
+     ],
+     "answer": "text",
+     "text": "[illegible] [?INTERVALS?]; NOT [?AUTOMATICALLY?] [?DECLASSIFIED?] [illegible]]",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p005",
+   "settled_at": 1798376836,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 856,
+     "sha256": "35ddbf0085614a61500f69fd1c4b678ead64c88fad57f593503e0a8463f023b4"
+    },
+    {
+     "reader": "r2",
+     "bytes": 836,
+     "sha256": "5c755bcfacb9147ef1cc22c2ca59b9a4992d342213289a6470e5eb732693c779"
+    },
+    {
+     "reader": "r3",
+     "bytes": 177,
+     "sha256": "07d47569644930b3da3b01e7b9b0561cf48922470ca4fde373a2dc61ccf11cb2"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      12
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "answer": "text",
+     "text": "[folio: [?123?]]\n[illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      257,
+      278
+     ],
+     "b": [
+      245,
+      266
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      364,
+      414
+     ],
+     "b": [
+      352,
+      401
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      702,
+      754
+     ],
+     "b": [
+      693,
+      747
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      826,
+      831
+     ],
+     "b": [
+      818,
+      823
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      844,
+      856
+     ],
+     "b": [
+      836,
+      836
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
