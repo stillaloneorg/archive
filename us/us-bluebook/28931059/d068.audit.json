@@ -1,0 +1,146 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28931059/d068",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "kenzo",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "high",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p101",
+   "settled_at": 1798333527,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 578,
+     "sha256": "6426c34b334a5f3454a93136b5d77297e21947cd8c6c9131f7f61f207d30f61a"
+    },
+    {
+     "reader": "r2",
+     "bytes": 515,
+     "sha256": "98d1198e5df20354201ed5afec46994a3f044ffd9f75f45f3a8e74a068e98359"
+    },
+    {
+     "reader": "r3",
+     "bytes": 188,
+     "sha256": "4c4426c4d93eb7563a48935714bed46a43bcb47d0d19b544813d94f0075939a0"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      40,
+      44
+     ],
+     "b": [
+      44,
+      52
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      52,
+      59
+     ],
+     "b": [
+      64,
+      71
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      72,
+      113
+     ],
+     "b": [
+      84,
+      124
+     ],
+     "answer": "text",
+     "text": "[?BEKJ1/CGAS?] ELIZ CITY N C [?010055Z?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      322,
+      356
+     ],
+     "b": [
+      341,
+      365
+     ],
+     "answer": "text",
+     "text": "[?01/0115Z?] [?JEEEEE?] [?01/0115Z?] AUG BEKJ",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      357,
+      381
+     ],
+     "b": [
+      366,
+      366
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      388,
+      445
+     ],
+     "b": [
+      373,
+      403
+     ],
+     "answer": "text",
+     "text": "[?ACTION?] INFOR [?AUG?] 1 [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      528,
+      578
+     ],
+     "b": [
+      486,
+      514
+     ],
+     "answer": "text",
+     "text": "[?related?] checks & investigations. [?ACH?]]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
