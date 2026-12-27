@@ -1,0 +1,219 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929677/d008",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p009",
+   "settled_at": 1798324613,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1118,
+     "sha256": "1f9266a308302749f95e07231adc198580dacd795c5e8152195acd51d68d393b"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1075,
+     "sha256": "70fd17a1396f5331606164da882d31ef62097a442c3eadf371f9cfece97e7879"
+    },
+    {
+     "reader": "r3",
+     "bytes": 168,
+     "sha256": "da201e93ee85d9bbded02c13035f980017501a859309ca38e5f9bbebf0281598"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      12,
+      23
+     ],
+     "b": [
+      12,
+      23
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      53,
+      66
+     ],
+     "b": [
+      53,
+      53
+     ],
+     "answer": "text",
+     "text": "[?UNCLASSIFIED?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      258,
+      269
+     ],
+     "b": [
+      245,
+      261
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      416,
+      428
+     ],
+     "b": [
+      408,
+      414
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      499,
+      511
+     ],
+     "b": [
+      485,
+      489
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      872,
+      885
+     ],
+     "b": [
+      850,
+      866
+     ],
+     "answer": "text",
+     "text": "visibility: [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1017,
+      1029
+     ],
+     "b": [
+      997,
+      997
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1047,
+      1118
+     ],
+     "b": [
+      1015,
+      1075
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p010",
+   "settled_at": 1798376776,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 496,
+     "sha256": "c0b8dd95a1f685b9009c5223935ff9f8006ad582e7f23221effba331b7ce3640"
+    },
+    {
+     "reader": "r2",
+     "bytes": 510,
+     "sha256": "ec0016c0935768a6e39870c7f27848f0b3cd9156bfd78bee041d30e772ba0371"
+    },
+    {
+     "reader": "r3",
+     "bytes": 97,
+     "sha256": "e7c35ebb828570beda12d8e0cc040ef6d67d78e918abeac62519cf673ac62633"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      12
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "answer": "text",
+     "text": "[folio: [?119?]]\n[illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      237,
+      283
+     ],
+     "b": [
+      225,
+      281
+     ],
+     "answer": "text",
+     "text": "[?might?] high altitude. Then a number of [?intermittant?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      484,
+      484
+     ],
+     "b": [
+      481,
+      498
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
