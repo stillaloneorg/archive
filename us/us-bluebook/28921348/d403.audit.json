@@ -1,0 +1,312 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28921348/d403",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "1947",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p453",
+   "settled_at": 1798333435,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1438,
+     "sha256": "2914231d2beefc7db270c9ffe34f3d9e5f67db18109d69424c345b49c4778179"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1388,
+     "sha256": "7aefd55ede726fe40984a073ae5b0353eb514a6f44d7a4e1bc6b758388608c1d"
+    },
+    {
+     "reader": "r3",
+     "bytes": 386,
+     "sha256": "9e7f368fcb02c379ae0c5e779983e7987e2c019c7df511a6af720e5d5a8294a4"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      66,
+      69
+     ],
+     "b": [
+      66,
+      66
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      184,
+      207
+     ],
+     "b": [
+      181,
+      181
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      269,
+      292
+     ],
+     "b": [
+      243,
+      243
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      347,
+      370
+     ],
+     "b": [
+      298,
+      298
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      434,
+      457
+     ],
+     "b": [
+      362,
+      362
+     ],
+     "answer": "text",
+     "text": "| [handwritten: [?12355?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      510,
+      533
+     ],
+     "b": [
+      415,
+      415
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      582,
+      629
+     ],
+     "b": [
+      464,
+      488
+     ],
+     "answer": "text",
+     "text": "Astro] Other (SUN SPOT) | [handwritten: 12357]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      686,
+      709
+     ],
+     "b": [
+      545,
+      545
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      763,
+      786
+     ],
+     "b": [
+      599,
+      599
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      828,
+      851
+     ],
+     "b": [
+      641,
+      641
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      913,
+      936
+     ],
+     "b": [
+      703,
+      703
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      986,
+      1009
+     ],
+     "b": [
+      753,
+      753
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1050,
+      1073
+     ],
+     "b": [
+      794,
+      794
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1153,
+      1156
+     ],
+     "b": [
+      874,
+      874
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1192,
+      1196
+     ],
+     "b": [
+      910,
+      911
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1230,
+      1234
+     ],
+     "b": [
+      945,
+      946
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1256,
+      1280
+     ],
+     "b": [
+      968,
+      969
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1317,
+      1321
+     ],
+     "b": [
+      1006,
+      1007
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1362,
+      1366
+     ],
+     "b": [
+      1048,
+      1049
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1402,
+      1406
+     ],
+     "b": [
+      1085,
+      1086
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1434,
+      1437
+     ],
+     "b": [
+      1114,
+      1388
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
