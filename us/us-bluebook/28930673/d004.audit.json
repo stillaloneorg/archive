@@ -1,0 +1,148 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28930673/d004",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p005",
+   "settled_at": 1798328188,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1074,
+     "sha256": "bbeb250dc802435fd487ece27abb8fc34e93f23aea8f471255298b8feaeeb0ab"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1079,
+     "sha256": "2cb3f2d9f770ce8a1dd1079c4b173b90bce88dfd0ba31ce107e6f676a4e3e47b"
+    },
+    {
+     "reader": "r3",
+     "bytes": 185,
+     "sha256": "458f67012e84918262d16c338d919590018ba21f73f0058c50b04dde8b6f4c89"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      51,
+      57
+     ],
+     "b": [
+      51,
+      56
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      226,
+      239
+     ],
+     "b": [
+      225,
+      237
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      442,
+      458
+     ],
+     "b": [
+      440,
+      456
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      794,
+      828
+     ],
+     "b": [
+      792,
+      826
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      944,
+      1004
+     ],
+     "b": [
+      942,
+      1006
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1005,
+      1051
+     ],
+     "b": [
+      1007,
+      1055
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p006",
+   "settled_at": 1798305217,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 594,
+     "sha256": "2243055265f90c8a81ebfc43fec83694587b1ccc35909c1bb2014f65ae240000"
+    },
+    {
+     "reader": "r2",
+     "bytes": 594,
+     "sha256": "23d226ae7c20d7506d709fa7b4578a17d3aa598484eba12a3ddf32dedb8c89bd"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
