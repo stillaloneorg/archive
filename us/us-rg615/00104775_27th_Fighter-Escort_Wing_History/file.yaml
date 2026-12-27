@@ -1,0 +1,2268 @@
+{
+ "file": "us-rg615/00104775_27th_Fighter-Escort_Wing_History",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-rg615/00104775_27th_Fighter-Escort_Wing_History.yaml",
+  "commit": "2187a370420e8b0d9747eeb3ea4140eeb6a32592",
+  "blob": "77e8b74a325a7616960339b2136a318252598b8e"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p001",
+   "sha256": "03a838347985f7fb5a95e9d93371a1d09ad1e05e5d268c1855f2b16e688ad291",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p002",
+   "sha256": "c5d5437d8e070b08a0985a9948443573af1ca8ee84ae8f52d146da39c18847b7",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p003",
+   "sha256": "55775d44f67daace0cc7c861c6aa5ac98fdd880e7ca589bd037216e6816c469b",
+   "text": "publish"
+  },
+  {
+   "page": "p004",
+   "position": 4,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p004",
+   "sha256": "fbd805c636d6507da84d247ab28fcc4beb4fc055c24ba096e40920415f2d7306",
+   "text": "publish"
+  },
+  {
+   "page": "p005",
+   "position": 5,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p005",
+   "sha256": "ac048483f819993446f44c019d2e17c8b942bdc8cd6789e0347c595f19c7eaad",
+   "text": "publish"
+  },
+  {
+   "page": "p006",
+   "position": 6,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p006",
+   "sha256": "eba43e86765a82d9e5591f3e12b979e45042deadd47d714eb03983ed5fe859f3",
+   "text": "publish"
+  },
+  {
+   "page": "p007",
+   "position": 7,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p007",
+   "sha256": "0473af9427342af4358131b14efb4e6feb4ac695b6c377b9d5d4c197a99808e2",
+   "text": "publish"
+  },
+  {
+   "page": "p008",
+   "position": 8,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p008",
+   "sha256": "83ad8c537aca13a160c7a682f1fef6dbbfe09e8f0ff685615f3ed4ea9feac2e7",
+   "text": "publish"
+  },
+  {
+   "page": "p009",
+   "position": 9,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p009",
+   "sha256": "7a5638ae70d1720ad1c23ed00e2f3a98a6e50d8ecf9d0c1d330a23a575a9f68c",
+   "text": "publish"
+  },
+  {
+   "page": "p010",
+   "position": 10,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p010",
+   "sha256": "b8db4771c53c4ade57cbd8da190f52132bcdc343bb0de1f10a36dce46deb8106",
+   "text": "publish"
+  },
+  {
+   "page": "p011",
+   "position": 11,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p011",
+   "sha256": "202a0e576951cfd17489f6ace2d070fa9ba84abde6b48c19e432f8e484dde635",
+   "text": "publish"
+  },
+  {
+   "page": "p012",
+   "position": 12,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p012",
+   "sha256": "39abda2965cecf822c7aa193d81d59c9a63eed60a6bd3e237bd465b9e6a86529",
+   "text": "publish"
+  },
+  {
+   "page": "p013",
+   "position": 13,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p013",
+   "sha256": "a882c4ef4f309dfda031fb43586cd7724df93984f877e53bf62b7c83d8d6eeb3",
+   "text": "publish"
+  },
+  {
+   "page": "p014",
+   "position": 14,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p014",
+   "sha256": "00c40631f051dd26baf54fa0cc5d286c2dd8f619ef24dbebaf802369d78adde5",
+   "text": "publish"
+  },
+  {
+   "page": "p015",
+   "position": 15,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p015",
+   "sha256": "d6a65fd533ba2cd6bb8a6698f8e871e29ff41c6760b80742e68fb8a65dd98234",
+   "text": "publish"
+  },
+  {
+   "page": "p016",
+   "position": 16,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p016",
+   "sha256": "bdab144c3e124e814c9df21312c644aaa07bebb5b2b279f539212ac376c4c665",
+   "text": "publish"
+  },
+  {
+   "page": "p017",
+   "position": 17,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p017",
+   "sha256": "b32e5c740cad51cfee9d97253e600ae45a1937a23d594d05577fafe24df3e370",
+   "text": "publish"
+  },
+  {
+   "page": "p018",
+   "position": 18,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p018",
+   "sha256": "cec743249b870a05c68dd91de359ce778a080a8ba725b789928548f027fc7c6f",
+   "text": "publish"
+  },
+  {
+   "page": "p019",
+   "position": 19,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p019",
+   "sha256": "4c8a3a3c3c8e405a5ce88d29705c0a690ca68734de0e3dfbcd843d40d4c7e3ad",
+   "text": "publish"
+  },
+  {
+   "page": "p020",
+   "position": 20,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p020",
+   "sha256": "078290a4797740479c5381bfdf9ddc832629d2d4c6192383cdb63d7237f3cb62",
+   "text": "publish"
+  },
+  {
+   "page": "p021",
+   "position": 21,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p021",
+   "sha256": "def2945a391dc049149b99d630310a7e0712528d59f8c0f7587b519e81b63c58",
+   "text": "publish"
+  },
+  {
+   "page": "p022",
+   "position": 22,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p022",
+   "sha256": "09d539ecc2537c3cd05924bdfe1f73f318c218fe298e1f0a54c5f4f37bee28c5",
+   "text": "publish"
+  },
+  {
+   "page": "p023",
+   "position": 23,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p023",
+   "sha256": "eb2307a2ed6df8cf6d2ca29392ae1fb613b71cacb7af721d47b8e766ee8a8437",
+   "text": "publish"
+  },
+  {
+   "page": "p024",
+   "position": 24,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p024",
+   "sha256": "bcc7af0e39c8796c7ded9860fccf66f4c8a8d1ce1470fb8cde6744598c3ad91a",
+   "text": "publish"
+  },
+  {
+   "page": "p025",
+   "position": 25,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p025",
+   "sha256": "edcb33e3704929b0d47b53923faebb18b74c95c4fee87bd699af4bd48d621c22",
+   "text": "publish"
+  },
+  {
+   "page": "p026",
+   "position": 26,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p026",
+   "sha256": "a3e257ce3fa3863e547987c837860ebac0419dfec0ebd21176f897af8618d588",
+   "text": "publish"
+  },
+  {
+   "page": "p027",
+   "position": 27,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p027",
+   "sha256": "14185259c67be2d8c4cc830fc9fb00b429559726bd15b37edc78bae9a0a7c7aa",
+   "text": "publish"
+  },
+  {
+   "page": "p028",
+   "position": 28,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p028",
+   "sha256": "efb98c350c8d6bed5f66e1cd7c2fa8a5c73a63f47e7ad66f40c0428b4fe74872",
+   "text": "publish"
+  },
+  {
+   "page": "p029",
+   "position": 29,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p029",
+   "sha256": "9a6174a0870802cdfb9a86a3d37684cdd469155313ef9951692ce9b6a484917d",
+   "text": "publish"
+  },
+  {
+   "page": "p030",
+   "position": 30,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p030",
+   "sha256": "23d62e717d65bbcaeca81e0d203c0b812f067ef59e861d90a890f266893389e0",
+   "text": "publish"
+  },
+  {
+   "page": "p031",
+   "position": 31,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p031",
+   "sha256": "b004e2b1d267e2b6ac54e439fbdbffd58e3119a107c867bdf286ddf88acfe9b5",
+   "text": "publish"
+  },
+  {
+   "page": "p032",
+   "position": 32,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p032",
+   "sha256": "0bd2e2fe98604871af1b0fefb8c95b964d8a59d23e3421efb7ba1381f897031c",
+   "text": "publish"
+  },
+  {
+   "page": "p033",
+   "position": 33,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p033",
+   "sha256": "6f98927b616cc7ca85eafd7bab007d7bafa3ca0c9edc954c12fb60637eed25cf",
+   "text": "publish"
+  },
+  {
+   "page": "p034",
+   "position": 34,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p034",
+   "sha256": "9c9a6c498eea5eabd092dad7511454a5488faea641d3bedf3d149eaed69fb1d2",
+   "text": "publish"
+  },
+  {
+   "page": "p035",
+   "position": 35,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p035",
+   "sha256": "7cbca772efc7c8d5925dc0ed60b2b1750d864ef97a6c9f216103b4f08025c22f",
+   "text": "publish"
+  },
+  {
+   "page": "p036",
+   "position": 36,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p036",
+   "sha256": "422e66fb5e78dce8ac8b330593735a9fb2bad5c6ed5a5a19c6fb210833ecafeb",
+   "text": "publish"
+  },
+  {
+   "page": "p037",
+   "position": 37,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p037",
+   "sha256": "cbf47ef08da7d16d8cec7204b82f279eb985a9f27b72f7444819a37f7718fa60",
+   "text": "publish"
+  },
+  {
+   "page": "p038",
+   "position": 38,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p038",
+   "sha256": "beaf5e496bb619f60295df80e619aea6edb39ce965b48db1d97d17dfc6e0a7e0",
+   "text": "publish"
+  },
+  {
+   "page": "p039",
+   "position": 39,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p039",
+   "sha256": "8a86fc06c3d3f9febecb5d56bf1c7c220fe3ccb1e2d5acee746aaa8b86246e26",
+   "text": "publish"
+  },
+  {
+   "page": "p040",
+   "position": 40,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p040",
+   "sha256": "53be42e8857c5a9c2b4fb05dd53fcb39856e7698994746bc81eb46c9c074a3cb",
+   "text": "publish"
+  },
+  {
+   "page": "p041",
+   "position": 41,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p041",
+   "sha256": "16ce549e2f4fc25fb7edb824907784347782966388881a10c14a9a3f2824ef30",
+   "text": "publish"
+  },
+  {
+   "page": "p042",
+   "position": 42,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p042",
+   "sha256": "f43072c74aa21d28e3e9e4c55407d9834b64109064bb6412c034e356bd918978",
+   "text": "publish"
+  },
+  {
+   "page": "p043",
+   "position": 43,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p043",
+   "sha256": "c9d78aa4a724a414b0cc631351a0ba448f9ad89c10cbff53af7b29e833969920",
+   "text": "publish"
+  },
+  {
+   "page": "p044",
+   "position": 44,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p044",
+   "sha256": "4533e582cc771537a4c385460e022062249be8686480ec325a1b9eb5b803a476",
+   "text": "publish"
+  },
+  {
+   "page": "p045",
+   "position": 45,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p045",
+   "sha256": "f784b583563630348e0c1418e92cf561accf358fe78a942e91cd42c2f17be4da",
+   "text": "publish"
+  },
+  {
+   "page": "p046",
+   "position": 46,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p046",
+   "sha256": "2a87587d2f2c5e2bf58b52461c6f6190ef61eb1d8bab56c7d359dcf13f7f5aae",
+   "text": "publish"
+  },
+  {
+   "page": "p047",
+   "position": 47,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p047",
+   "sha256": "dbb51e3ea111f90b8f1b7f99f6bff6ab82854af295afa70f4a4689490694fcb8",
+   "text": "publish"
+  },
+  {
+   "page": "p048",
+   "position": 48,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p048",
+   "sha256": "90df5f888f40b4059015fa1cbba3a7162a99f2b7235176660e31c05f336f6e60",
+   "text": "publish"
+  },
+  {
+   "page": "p049",
+   "position": 49,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p049",
+   "sha256": "ccb77102eaaf00817f6dac6c4c649f21cf5fd614c1f02d10b1d1ee2ea4ac1195",
+   "text": "publish"
+  },
+  {
+   "page": "p050",
+   "position": 50,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p050",
+   "sha256": "48685a2a04f01cc0258675a53cff14e6cfc7fe7f3e615d2f6759333ea26879c9",
+   "text": "publish"
+  },
+  {
+   "page": "p051",
+   "position": 51,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p051",
+   "sha256": "84eeebaa59469df5b6988982b040bf31b5630cd3a0adb3d38b1cd207fa043578",
+   "text": "publish"
+  },
+  {
+   "page": "p052",
+   "position": 52,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p052",
+   "sha256": "dbe1c7bb1358ece57d33204f1c77a0b8711dcf180408f833d0f2947c81d73ec2",
+   "text": "publish"
+  },
+  {
+   "page": "p053",
+   "position": 53,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p053",
+   "sha256": "4c9766cad8f0e8ebb158c0485416f04255d1f62f6ec44f83749d26f86b60bf2e",
+   "text": "publish"
+  },
+  {
+   "page": "p054",
+   "position": 54,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p054",
+   "sha256": "154bbb0285f45b0e1617b6d02c9b4c0eec5a10b8b400f6c4197353e5c5e523cb",
+   "text": "publish"
+  },
+  {
+   "page": "p055",
+   "position": 55,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p055",
+   "sha256": "a43a0e1448bdc644715945f4c3fce6f10ee9129539ba3ad41fb121a2ad78afe9",
+   "text": "publish"
+  },
+  {
+   "page": "p056",
+   "position": 56,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p056",
+   "sha256": "cdc1d542a72033de8fb8e8aef905d92a09ca9e3134c5c6f85e44c7e23f23ebce",
+   "text": "publish"
+  },
+  {
+   "page": "p057",
+   "position": 57,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p057",
+   "sha256": "e334c7157a882a1566a4a04b4f7ddc9e05e3c386295a1bfa566ba62827032780",
+   "text": "publish"
+  },
+  {
+   "page": "p058",
+   "position": 58,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p058",
+   "sha256": "73b3d33f2197840b21342b8a5f3553d969244efac4ed3e540d530d370a79bad4",
+   "text": "publish"
+  },
+  {
+   "page": "p059",
+   "position": 59,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p059",
+   "sha256": "bcde071f2d1ced06bb63b56317b16600d514a9abac64fbeba135c1239699eb5f",
+   "text": "publish"
+  },
+  {
+   "page": "p060",
+   "position": 60,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p060",
+   "sha256": "24dc6fe0bb0e2ee02f78abbdb68be7a416b8c598d49ec6dabf6920fa834c0164",
+   "text": "publish"
+  },
+  {
+   "page": "p061",
+   "position": 61,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p061",
+   "sha256": "59b5df7964372075be6f7293573f3d58de80d9a17aa86b8fadd721d06614bc19",
+   "text": "publish"
+  },
+  {
+   "page": "p062",
+   "position": 62,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p062",
+   "sha256": "21de2dded2be0cb9a1e9b5bd9a9dc1fc753b51e4c71cfe81cd761a0582b59e56",
+   "text": "publish"
+  },
+  {
+   "page": "p063",
+   "position": 63,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p063",
+   "sha256": "97e9c9cad47d113b157218f724021a956048c5e886443e0ac88d0414e2fc6655",
+   "text": "publish"
+  },
+  {
+   "page": "p064",
+   "position": 64,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p064",
+   "sha256": "664a2742e79c1967a56638d263166b89b0e497d16597e2fb345d4f1ab05816c1",
+   "text": "publish"
+  },
+  {
+   "page": "p065",
+   "position": 65,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p065",
+   "sha256": "7f6d1f9386ebbf2fdeb5b3956e12c0a420d1c16d9dfb05033b2071d1d99c4118",
+   "text": "publish"
+  },
+  {
+   "page": "p066",
+   "position": 66,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p066",
+   "sha256": "5835ec70745597c1de20dbce1845792a999efade55d596acc98326d7fe5cd2fd",
+   "text": "publish"
+  },
+  {
+   "page": "p067",
+   "position": 67,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p067",
+   "sha256": "4906445d2d231af491f3fcced0b87eee96b4b54ee30fc7afa420c9ced54726c9",
+   "text": "publish"
+  },
+  {
+   "page": "p068",
+   "position": 68,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p068",
+   "sha256": "8c70a038f6b5e52639cefa20b397f4f259c52bb8f4f38b28800b69b1c4aa10ba",
+   "text": "publish"
+  },
+  {
+   "page": "p069",
+   "position": 69,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p069",
+   "sha256": "303705c01f17a6e0764f836b0995beda688c75ea5a36f6516140a09fa0d8ef7d",
+   "text": "publish"
+  },
+  {
+   "page": "p070",
+   "position": 70,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p070",
+   "sha256": "7d5495fd16cf9f1776ccf46e90c1bb1c7168aa43c288de6b40c8739a90577f41",
+   "text": "publish"
+  },
+  {
+   "page": "p071",
+   "position": 71,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p071",
+   "sha256": "b9a61e65f0dac25f19aceb6faec1b001e30a9832825ac6ef76beee5e07e1dac4",
+   "text": "publish"
+  },
+  {
+   "page": "p072",
+   "position": 72,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p072",
+   "sha256": "52d83ff57f0c29b7cd4160f5b3a938c020d23b25ca32199aebeaf19726e3d0c4",
+   "text": "publish"
+  },
+  {
+   "page": "p073",
+   "position": 73,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p073",
+   "sha256": "cbfc1ec788e0f83a7ee45c49f1f4f0f61cb80277d523e9f2a2a191e0ad312576",
+   "text": "publish"
+  },
+  {
+   "page": "p074",
+   "position": 74,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p074",
+   "sha256": "7e69a53c0aff121b1915d187f12e69764023f64eb6f0f4fe75662bbb84788d8d",
+   "text": "publish"
+  },
+  {
+   "page": "p075",
+   "position": 75,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p075",
+   "sha256": "d22cfa8a7b8967b8e555788e44e6a1ea13c1d7cb2a9f394608af5b3855627a4b",
+   "text": "publish"
+  },
+  {
+   "page": "p076",
+   "position": 76,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p076",
+   "sha256": "c71a01e9c36755002c3b095e9246539847319a0060133047c485a8ab67d9802f",
+   "text": "publish"
+  },
+  {
+   "page": "p077",
+   "position": 77,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p077",
+   "sha256": "ab5079c8697b8d71c771c0c25d2342606c1248745247a67ed484a4901712e3b3",
+   "text": "publish"
+  },
+  {
+   "page": "p078",
+   "position": 78,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p078",
+   "sha256": "9ed6c9171acfaddc44ecf3795770a85771efed7b2e91d8806746763cf19880ec",
+   "text": "publish"
+  },
+  {
+   "page": "p079",
+   "position": 79,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p079",
+   "sha256": "30e308f86b365d2bf57f799e23c17b8159f79da664cb0b39f028c9a0089a40ea",
+   "text": "publish"
+  },
+  {
+   "page": "p080",
+   "position": 80,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p080",
+   "sha256": "c42e8600a95102f36159a925e8f344ab43fdc2abb2bd022b07d2196b7ddd6336",
+   "text": "publish"
+  },
+  {
+   "page": "p081",
+   "position": 81,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p081",
+   "sha256": "7a830169e61137b9a0e8b457066f433ef5c145ce6182281d06365db4bf9b251f",
+   "text": "publish"
+  },
+  {
+   "page": "p082",
+   "position": 82,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p082",
+   "sha256": "b48b1a91edeebd285873cadbf39346d61131bdf45f986d3b8a645810c1cbafa5",
+   "text": "publish"
+  },
+  {
+   "page": "p083",
+   "position": 83,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p083",
+   "sha256": "dafaa37452f68dccce004151fe02d9aefff905e614c138b2bf147b161df28310",
+   "text": "publish"
+  },
+  {
+   "page": "p084",
+   "position": 84,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p084",
+   "sha256": "6b8139f9993b1baf6565abd97685797bad1d9015253028f7968b3d7faa6c24c5",
+   "text": "publish"
+  },
+  {
+   "page": "p085",
+   "position": 85,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p085",
+   "sha256": "621939859413fff8c03186ad4960b095ac6c93d9e179dc85d27dc9e3f8768775",
+   "text": "publish"
+  },
+  {
+   "page": "p086",
+   "position": 86,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p086",
+   "sha256": "ac411304f2f91c34d788a320f7072820b55acc9f849c7b5fb57a17ba55e4867e",
+   "text": "publish"
+  },
+  {
+   "page": "p087",
+   "position": 87,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p087",
+   "sha256": "a94126226ecd2e2a3d067a25d015e3927594174207800d867ca55985e1e0787b",
+   "text": "publish"
+  },
+  {
+   "page": "p088",
+   "position": 88,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p088",
+   "sha256": "0a70055ae2638398b1f3d139b67c8269a2c5645b80853287b5e263680e31feb5",
+   "text": "publish"
+  },
+  {
+   "page": "p089",
+   "position": 89,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p089",
+   "sha256": "4e6fee9e8231497f588d3426652dd5417e12d4e8d6169d0144d8a0d80940446d",
+   "text": "publish"
+  },
+  {
+   "page": "p090",
+   "position": 90,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p090",
+   "sha256": "571db560ca6024f886e447f2e27788866b1dfefd914a91ed88496924e5b7efa7",
+   "text": "publish"
+  },
+  {
+   "page": "p091",
+   "position": 91,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p091",
+   "sha256": "e9394c76adabe2b4d3891b96ce6a5f1154d6b5065ab4cf3e62e09b33a3020ece",
+   "text": "publish"
+  },
+  {
+   "page": "p092",
+   "position": 92,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p092",
+   "sha256": "ed6da8a682ef1f712cef7c5900d8d7bcc71e98b77657ff7f92bd1a2b78da8542",
+   "text": "publish"
+  },
+  {
+   "page": "p093",
+   "position": 93,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p093",
+   "sha256": "b2665ec7ed65674e467298a8f00e03ed0d6219bd3c4d1f8678ea3bc29ad1fa35",
+   "text": "publish"
+  },
+  {
+   "page": "p094",
+   "position": 94,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p094",
+   "sha256": "4a4d899ba470536505c517b9c31719f7da676a00f305c519181095e59cf24809",
+   "text": "publish"
+  },
+  {
+   "page": "p095",
+   "position": 95,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p095",
+   "sha256": "3ec681c780013e0407775162aa54bf52adacc5ccd005eb473bcf767d83d6ff8d",
+   "text": "publish"
+  },
+  {
+   "page": "p096",
+   "position": 96,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p096",
+   "sha256": "863074e221e5f66be641ff90b087e603f030e2f20e33957b0662bfe53d2c62da",
+   "text": "publish"
+  },
+  {
+   "page": "p097",
+   "position": 97,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p097",
+   "sha256": "bc6d3ff61c514d92f59f63ac152a29befa24645e312e0e996b8d8ae7fde3a81f",
+   "text": "publish"
+  },
+  {
+   "page": "p098",
+   "position": 98,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p098",
+   "sha256": "a107934c399d4df38c89acbd8d007741ebb9c57914eb9440c69739a79bdf0cb6",
+   "text": "publish"
+  },
+  {
+   "page": "p099",
+   "position": 99,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p099",
+   "sha256": "4c94b18ea450f00ea90e75a62c852feb91d1cebfaac6d3cefab1964c0770c36b",
+   "text": "publish"
+  },
+  {
+   "page": "p100",
+   "position": 100,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p100",
+   "sha256": "7aa0f44e66955971fba067277637881d2eb200038d43347da5d9555e91843cd0",
+   "text": "publish"
+  },
+  {
+   "page": "p101",
+   "position": 101,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p101",
+   "sha256": "a998e95ad4f32215f550b61bc9a1448fa3c845331f6dcdf9d975b83e2203e5f2",
+   "text": "publish"
+  },
+  {
+   "page": "p102",
+   "position": 102,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p102",
+   "sha256": "7b40ed75898a981b809431ac6fee59a7c1d5966df63fed9099fc7332ed6170dd",
+   "text": "publish"
+  },
+  {
+   "page": "p103",
+   "position": 103,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p103",
+   "sha256": "18136230384fe98691e66ac76abfcc73648902f3368715ec3a8c79b9ec3e83b6",
+   "text": "publish"
+  },
+  {
+   "page": "p104",
+   "position": 104,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p104",
+   "sha256": "3e5031a77cacc439d301d19eaff0d60fe04d3205f34183b17cb615640d048146",
+   "text": "publish"
+  },
+  {
+   "page": "p105",
+   "position": 105,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p105",
+   "sha256": "7058a341f627467cf9d5acb99c771b92febbca5a7fa58d0c79259f2445f17759",
+   "text": "publish"
+  },
+  {
+   "page": "p106",
+   "position": 106,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p106",
+   "sha256": "14b4f60c953fa4ae2e42d35eb9b67dc8f0817ae538b4e14c9521f66edbb8a3ab",
+   "text": "publish"
+  },
+  {
+   "page": "p107",
+   "position": 107,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p107",
+   "sha256": "20ff9cfb5428887a322767b5413deaf6eb1487d4b8a016be381a1fe3919da665",
+   "text": "publish"
+  },
+  {
+   "page": "p108",
+   "position": 108,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p108",
+   "sha256": "a6ded130394f8e30eec44bcfeb09b94bbf9fa6374e4393038f834b38d09d2cff",
+   "text": "publish"
+  },
+  {
+   "page": "p109",
+   "position": 109,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p109",
+   "sha256": "3f36cbd9d2e711ecc0f63b77b7a510ecbae90ff81b8090cb9a08377faf07c78b",
+   "text": "publish"
+  },
+  {
+   "page": "p110",
+   "position": 110,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p110",
+   "sha256": "c158141c81adeb06de3e120d16abeecc0724263e645669fca337f1cbefedbb32",
+   "text": "publish"
+  },
+  {
+   "page": "p111",
+   "position": 111,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p111",
+   "sha256": "5d3f13f7d8ceac4bf07b7ec4ad1484e95192576813031c9a3f78d5fde5bfc6f7",
+   "text": "publish"
+  },
+  {
+   "page": "p112",
+   "position": 112,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p112",
+   "sha256": "66c7d343fad010f13e376768bc798fabd1d851e8fc781f797cdef4bb7102b455",
+   "text": "publish"
+  },
+  {
+   "page": "p113",
+   "position": 113,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p113",
+   "sha256": "ef52c047b71fd4301a543c7c745eff0fb66c15b64773ab60dc774f039dfd20bc",
+   "text": "publish"
+  },
+  {
+   "page": "p114",
+   "position": 114,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p114",
+   "sha256": "7db05d8981b512c56ccc2af57eccd1d8384b00bfa2cbd71630b5a97dd26d3c37",
+   "text": "publish"
+  },
+  {
+   "page": "p115",
+   "position": 115,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p115",
+   "sha256": "da95b8e14b13cbff1e5cdca1b44bd58e6aa03ce9b8b91332751081da3ffbbd52",
+   "text": "publish"
+  },
+  {
+   "page": "p116",
+   "position": 116,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p116",
+   "sha256": "fa1b11e132ac5625692172e1de09b3b8d1c1866a21edc816d9f99a74332c95fa",
+   "text": "publish"
+  },
+  {
+   "page": "p117",
+   "position": 117,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p117",
+   "sha256": "0731afe60870a85ba546a145704fc96420a0af65bd2852efd1006a0de37e42bb",
+   "text": "publish"
+  },
+  {
+   "page": "p118",
+   "position": 118,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p118",
+   "sha256": "958358f543f68acb3e84c0cc9ebf098b43521cc1d9e2722e554d9b5ed674775f",
+   "text": "publish"
+  },
+  {
+   "page": "p119",
+   "position": 119,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p119",
+   "sha256": "8ee542fe7fd1e50ea86a36c8026805fd0b92dc984e763b9b895cef51d1a7367c",
+   "text": "publish"
+  },
+  {
+   "page": "p120",
+   "position": 120,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p120",
+   "sha256": "8913e18494085dc6c341b9843a2c3867715c0fa9581ca259c245e234fb1c97a1",
+   "text": "publish"
+  },
+  {
+   "page": "p121",
+   "position": 121,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p121",
+   "sha256": "f60b345146ee05857761fed56ae1946b344d9bc8be64cac87b588d23228d3bb7",
+   "text": "publish"
+  },
+  {
+   "page": "p122",
+   "position": 122,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p122",
+   "sha256": "c8325509132b17c4cb8a01b29c5cda8bc848205dcd220c896326a531b320acca",
+   "text": "publish"
+  },
+  {
+   "page": "p123",
+   "position": 123,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p123",
+   "sha256": "b9d7177a69566d65ac92b23468e38cd8b38d047821548a55a8156dd6b0d03791",
+   "text": "publish"
+  },
+  {
+   "page": "p124",
+   "position": 124,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p124",
+   "sha256": "32d48b30d68cfed666408f409ca3630252178933a5bb26d15799103118cac080",
+   "text": "publish"
+  },
+  {
+   "page": "p125",
+   "position": 125,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p125",
+   "sha256": "6aeeb670f5fdccb9115bf82021c0b3b23b92c5bb035157b9f60a01d55387899d",
+   "text": "publish"
+  },
+  {
+   "page": "p126",
+   "position": 126,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p126",
+   "sha256": "4fd319cc2e20e3b1d6eb96e49ce3f79fcda31643ffbfc6c788a28cfa2f106208",
+   "text": "publish"
+  },
+  {
+   "page": "p127",
+   "position": 127,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p127",
+   "sha256": "b02badfa130cbb195647475ade1f51c8d081470be3111f76726c5db531944115",
+   "text": "publish"
+  },
+  {
+   "page": "p128",
+   "position": 128,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p128",
+   "sha256": "f7127fb8172096a58a834e2b86f449a04b684bd15833788fd8ac8e5416e00270",
+   "text": "publish"
+  },
+  {
+   "page": "p129",
+   "position": 129,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p129",
+   "sha256": "8f06cee11022d108788c24ddc3d77626ae2a61fadbd3d496d3ef8f138fcd779e",
+   "text": "publish"
+  },
+  {
+   "page": "p130",
+   "position": 130,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p130",
+   "sha256": "4a9f1adf1a39fea2ef12a7e83160bf8401476e8799e3d051b942e1f85e5c4b39",
+   "text": "publish"
+  },
+  {
+   "page": "p131",
+   "position": 131,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p131",
+   "sha256": "0f400d8d7ba070fe8a5952d8ba78cd48e316b3274e02ea26d9a44e06bb5a84a2",
+   "text": "publish"
+  },
+  {
+   "page": "p132",
+   "position": 132,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p132",
+   "sha256": "e337a01ab0f1dcadcfef50c7754fbc06130079b9139bf45482d3718f6198d365",
+   "text": "publish"
+  },
+  {
+   "page": "p133",
+   "position": 133,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p133",
+   "sha256": "36be1b7ba285b5cead55eb2bcf49d050a263bd85e004c0d11efe0c33688c3e37",
+   "text": "publish"
+  },
+  {
+   "page": "p134",
+   "position": 134,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p134",
+   "sha256": "f8c71022c1e912d9d6e85f2ce7396ecf09a94bb3efdac48f7063f0a063c99fde",
+   "text": "publish"
+  },
+  {
+   "page": "p135",
+   "position": 135,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p135",
+   "sha256": "30cc338c4feb3a89497bf6dd4c19b8be11d078ecda8ad870e4e57e770b9cd772",
+   "text": "publish"
+  },
+  {
+   "page": "p136",
+   "position": 136,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p136",
+   "sha256": "6e39bf8ed5d666692f4d1dc33aa83ef54cb4a469bcc77be3a517421a25f6d3e0",
+   "text": "publish"
+  },
+  {
+   "page": "p137",
+   "position": 137,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p137",
+   "sha256": "f412fe0d5da7e2a6fe96de2a89ffd54e657a2a89357dc499ad0699c86f040d21",
+   "text": "publish"
+  },
+  {
+   "page": "p138",
+   "position": 138,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p138",
+   "sha256": "704808a90d475eda24ed993e8267c5659712ce9f55329e9328da0c5dcaeee43c",
+   "text": "publish"
+  },
+  {
+   "page": "p139",
+   "position": 139,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p139",
+   "sha256": "d4b94223245cfee1caa7adfcac7bdcbb2723990584ea88f9a0dc31bd353edaa7",
+   "text": "publish"
+  },
+  {
+   "page": "p140",
+   "position": 140,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p140",
+   "sha256": "74c6cc2e5d76ba22c501a64537d1601d16d3142b96da18b8036093b5583c4a29",
+   "text": "publish"
+  },
+  {
+   "page": "p141",
+   "position": 141,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p141",
+   "sha256": "a940395c0dd95350755c259fd3515d2abd3478cd5ffb5db588f92435aa429d59",
+   "text": "publish"
+  },
+  {
+   "page": "p142",
+   "position": 142,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p142",
+   "sha256": "e3cb18be04174d0672b6447ebe3a2303fc6cb11f7b6cbd8aae4c5f3051d592e8",
+   "text": "publish"
+  },
+  {
+   "page": "p143",
+   "position": 143,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p143",
+   "sha256": "011eb7668d9bbbb777ec3a7ad87427d67564e728698d70217468153a5dfe9df6",
+   "text": "publish"
+  },
+  {
+   "page": "p144",
+   "position": 144,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p144",
+   "sha256": "ec4f46e6ad3df3cfe54b3f2d2ae26e5e74feb3a978a067c89c1865ffc1e6e0bd",
+   "text": "publish"
+  },
+  {
+   "page": "p145",
+   "position": 145,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p145",
+   "sha256": "6123754c55d662cf45c6cd16ed2abf7e6b1c734d115ffcbfcafb3a4357543e7d",
+   "text": "publish"
+  },
+  {
+   "page": "p146",
+   "position": 146,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p146",
+   "sha256": "5b2d9fcb35c6ea8046caa9d1f658c58ef7fe90eb59a2aa15fb0479bc019e0ccd",
+   "text": "publish"
+  },
+  {
+   "page": "p147",
+   "position": 147,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p147",
+   "sha256": "ad29f3149c42dadf5c7c67942990d6fc747d9a3b65ba39a886d705792ac8c224",
+   "text": "publish"
+  },
+  {
+   "page": "p148",
+   "position": 148,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p148",
+   "sha256": "79f00f8db357df642636f1af66709163421d600dccf34b8c6a60e91d3d812b73",
+   "text": "publish"
+  },
+  {
+   "page": "p149",
+   "position": 149,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p149",
+   "sha256": "79928aab99c2a3b50acae4dbc077ad1ea74db23626fdc38c087d43d43b2bf9c6",
+   "text": "publish"
+  },
+  {
+   "page": "p150",
+   "position": 150,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p150",
+   "sha256": "4e6708576364fc1b68014a8f99c0ee635b3f1327ccdd1a2f5fa15d8ad3c9ae44",
+   "text": "publish"
+  },
+  {
+   "page": "p151",
+   "position": 151,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p151",
+   "sha256": "5023581b28929eb6c8adf3f732fdf04a57e27492d1790ffad3fcc1bdd4968e33",
+   "text": "publish"
+  },
+  {
+   "page": "p152",
+   "position": 152,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p152",
+   "sha256": "8f1bc82caba80a5040039ee2646e1f7be582f774b4d2259e03337f15b0a65e64",
+   "text": "publish"
+  },
+  {
+   "page": "p153",
+   "position": 153,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p153",
+   "sha256": "5ade5456cf08515a4c38924a6a9011e08bc2882036055a94cefce3caa8a872ae",
+   "text": "publish"
+  },
+  {
+   "page": "p154",
+   "position": 154,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p154",
+   "sha256": "99ceaaf10a07e1403ff68801bd8cb2c89daffb5e57f961c0c03b1222aa1b8fa5",
+   "text": "publish"
+  },
+  {
+   "page": "p155",
+   "position": 155,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p155",
+   "sha256": "f316c2d8f8748f5ca600eb0d4ad8b7a7a65d9a913cab8b86058eb6e37650597b",
+   "text": "publish"
+  },
+  {
+   "page": "p156",
+   "position": 156,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p156",
+   "sha256": "42b71a8aa4dafe3a97fad2e7fbccfe361590b0607fb4fd86aae9dfc919b033cb",
+   "text": "publish"
+  },
+  {
+   "page": "p157",
+   "position": 157,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p157",
+   "sha256": "3cb795794c2af07dafd724e1945cd8d1db8aac949eda40e9c48ab06205037685",
+   "text": "publish"
+  },
+  {
+   "page": "p158",
+   "position": 158,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p158",
+   "sha256": "308ab17394f3e774009230aed830c9c21f6f306195bb0ad5b3df3cb76cec3587",
+   "text": "publish"
+  },
+  {
+   "page": "p159",
+   "position": 159,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p159",
+   "sha256": "63a35bcb45eb2cc72b26b5c48574ff03d09b3e6d99107c1b9da6bac9494a48a6",
+   "text": "publish"
+  },
+  {
+   "page": "p160",
+   "position": 160,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p160",
+   "sha256": "d60dd013a164d2985f13c9a7ef4ed5d7d5614094d7fc902cb22b2219925dce7d",
+   "text": "publish"
+  },
+  {
+   "page": "p161",
+   "position": 161,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p161",
+   "sha256": "b74106348d603d33200806f59e4d16be77c97738f22998d29e12d6c81b03ee58",
+   "text": "publish"
+  },
+  {
+   "page": "p162",
+   "position": 162,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p162",
+   "sha256": "bd1ded99e3739192ee896579985f08331aab89506475f58868456bdcbba6dca2",
+   "text": "publish"
+  },
+  {
+   "page": "p163",
+   "position": 163,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p163",
+   "sha256": "cf5748a39c5f7be384003a7e8c32e65cc5ba50790ada18a07042d8db8fbcb4aa",
+   "text": "publish"
+  },
+  {
+   "page": "p164",
+   "position": 164,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p164",
+   "sha256": "cd2fd83bca38cf14edf16f541611fd2e3032a04f4439bbd28712189e1f4ed054",
+   "text": "publish"
+  },
+  {
+   "page": "p165",
+   "position": 165,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p165",
+   "sha256": "b19ac22b1370ee8c2cc29eb489c5d2e0aa905cccf9698e26fb691c9b03c8d1fe",
+   "text": "publish"
+  },
+  {
+   "page": "p166",
+   "position": 166,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p166",
+   "sha256": "59b33e0bc8b41eada588a4184017c06841cd224f022a17cafdc29e610a719bf2",
+   "text": "publish"
+  },
+  {
+   "page": "p167",
+   "position": 167,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p167",
+   "sha256": "5822ab1f01bddaf2b750df77ab50ad30b734ccf4e11ad81aa4f12e68eda8a5e4",
+   "text": "publish"
+  },
+  {
+   "page": "p168",
+   "position": 168,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p168",
+   "sha256": "229e66757aa1fa7a75b0a1ece5756c4bb94ec392c95b9956e5ecd84adbf4653b",
+   "text": "publish"
+  },
+  {
+   "page": "p169",
+   "position": 169,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p169",
+   "sha256": "d9a8d7b2a6520b81e1625c532aebbd815f7c266859025908239f24d6b6dcbf0e",
+   "text": "publish"
+  },
+  {
+   "page": "p170",
+   "position": 170,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p170",
+   "sha256": "92b1c78b4f29723458229cdd4045115629953e463c54b05ddfd5e463448be49e",
+   "text": "publish"
+  },
+  {
+   "page": "p171",
+   "position": 171,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p171",
+   "sha256": "5ee4c15738399acca257e64cf315acac13581646768e4ddec78584ffd37a6c11",
+   "text": "publish"
+  },
+  {
+   "page": "p172",
+   "position": 172,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p172",
+   "sha256": "d06ffbddb2a5d1dd407f668c00f54e43820e7f0b9f1c84e8caef43e6eeaf4d8c",
+   "text": "publish"
+  },
+  {
+   "page": "p173",
+   "position": 173,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p173",
+   "sha256": "280333564ef0768e5fef1dfcb5b1888ba435a5221c80a5c6171572a917cbc00f",
+   "text": "publish"
+  },
+  {
+   "page": "p174",
+   "position": 174,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p174",
+   "sha256": "be9982db4a485de3b00d4a901c28c570d7dd570b45f93f76837b1e872fa2f50e",
+   "text": "publish"
+  },
+  {
+   "page": "p175",
+   "position": 175,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p175",
+   "sha256": "43a79796428d8011101c2230c62331bc43abc28f9d93e1b0a3e39c37d745f00a",
+   "text": "publish"
+  },
+  {
+   "page": "p176",
+   "position": 176,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p176",
+   "sha256": "de0b84a01b1ce34213bd07f671e5bacebfa0e0614ad416f1dbafa445666bf55a",
+   "text": "publish"
+  },
+  {
+   "page": "p177",
+   "position": 177,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p177",
+   "sha256": "f27a5664548ecc784e900de53df0395fd681515eee96e40a9ab08c85268f66d0",
+   "text": "publish"
+  },
+  {
+   "page": "p178",
+   "position": 178,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p178",
+   "sha256": "71d7333c7e7fb1cc0910d60818ebf39564a5958c6ee3717028b8363de5c08311",
+   "text": "publish"
+  },
+  {
+   "page": "p179",
+   "position": 179,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p179",
+   "sha256": "4d050648dbeb2a2f137fa892b78f3473c0c3eb332e264f57ce305aaab19ad170",
+   "text": "publish"
+  },
+  {
+   "page": "p180",
+   "position": 180,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p180",
+   "sha256": "9ee304713f84a9984adc1555e9cea24f6b6e1aabaa4b7fab2579609acb379ad8",
+   "text": "publish"
+  },
+  {
+   "page": "p181",
+   "position": 181,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p181",
+   "sha256": "0696a333e7b0ab445c113a833f75c9b720f55425bfcc848e71ff55fceb8886f9",
+   "text": "publish"
+  },
+  {
+   "page": "p182",
+   "position": 182,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p182",
+   "sha256": "6cc28c10773f1d1fd6f41face5091fa0cdc0194cada7c80bfa6549c52defdd2d",
+   "text": "publish"
+  },
+  {
+   "page": "p183",
+   "position": 183,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p183",
+   "sha256": "f2352c303949fddc50315ef25f0163063bee2d3f782883aec75e5a23cf8533a8",
+   "text": "publish"
+  },
+  {
+   "page": "p184",
+   "position": 184,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p184",
+   "sha256": "3f703b460292ad3da903c003a49250f28297daa06c57a7b9e6de8063c1c46f62",
+   "text": "publish"
+  },
+  {
+   "page": "p185",
+   "position": 185,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p185",
+   "sha256": "d2be05469089c3663ab9fe6eab7595450d6381eb37f0ff132b6f47333a6cca70",
+   "text": "publish"
+  },
+  {
+   "page": "p186",
+   "position": 186,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p186",
+   "sha256": "2fc9449d5f83fae38bb40b84d6e80675836d9b0aefee82736a12f633d1965017",
+   "text": "publish"
+  },
+  {
+   "page": "p187",
+   "position": 187,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p187",
+   "sha256": "d574b316dca1500378766d6a0c684015fa208800876f0d1434a86dfedaae870f",
+   "text": "publish"
+  },
+  {
+   "page": "p188",
+   "position": 188,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p188",
+   "sha256": "56353f35f4e1c26fa4a15207f2afb9deed60b93fc2fa0276ae18189143bf0b59",
+   "text": "publish"
+  },
+  {
+   "page": "p189",
+   "position": 189,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p189",
+   "sha256": "a93532ff056fb197abec70d014f67dca436f1b14a1675023b7d3c1596d386c68",
+   "text": "publish"
+  },
+  {
+   "page": "p190",
+   "position": 190,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p190",
+   "sha256": "c3b027f418ef9bc6500ca39869292e77ba0f9f3280dfc8bf0b79ea2d7b7d4c87",
+   "text": "publish"
+  },
+  {
+   "page": "p191",
+   "position": 191,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p191",
+   "sha256": "2ecdaa6e4e650ce20b390aa1daf46e08b8cf0e2402311166f4c30b00b4935b7e",
+   "text": "publish"
+  },
+  {
+   "page": "p192",
+   "position": 192,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p192",
+   "sha256": "318820457eafcbb4d862ec6dc797cb9d7d33d23781c7a9f0fe14c26d53bb3f58",
+   "text": "publish"
+  },
+  {
+   "page": "p193",
+   "position": 193,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p193",
+   "sha256": "184583307416049fb110abfe38812e10459946040637aa918e066578bccfd5a6",
+   "text": "publish"
+  },
+  {
+   "page": "p194",
+   "position": 194,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p194",
+   "sha256": "bdb12a09595fdb5d962aea1ab39bcf5145109b37f9f4543399646ff9d4d80f87",
+   "text": "publish"
+  },
+  {
+   "page": "p195",
+   "position": 195,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p195",
+   "sha256": "2545605c0bf1cfefd1d5259d6203ff274baec6ab0f308449fc86518b04270b1e",
+   "text": "publish"
+  },
+  {
+   "page": "p196",
+   "position": 196,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p196",
+   "sha256": "4965ef0a7d10a605d728af648cfd341b9283455bd66172fcc1b02792a1eaff93",
+   "text": "publish"
+  },
+  {
+   "page": "p197",
+   "position": 197,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p197",
+   "sha256": "05acd0f50bf6679222008e14e030e2c4c707717f6b2425c8efc2b338dc7990f7",
+   "text": "publish"
+  },
+  {
+   "page": "p198",
+   "position": 198,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p198",
+   "sha256": "c60803fadb66df3539bef2791a42a8410a648bc4607b938eae421d16b27ebf46",
+   "text": "publish"
+  },
+  {
+   "page": "p199",
+   "position": 199,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p199",
+   "sha256": "5c0f8b7bb22e564189c537a6f19d789355f82e59118a3031a07bfb6d3170022c",
+   "text": "publish"
+  },
+  {
+   "page": "p200",
+   "position": 200,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p200",
+   "sha256": "a23971e3eb1773da51b01d4eceacbaf86a240fe069bb2f624abca92f85943e90",
+   "text": "publish"
+  },
+  {
+   "page": "p201",
+   "position": 201,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p201",
+   "sha256": "80610cf4214f1f291fbca468f6bb5bfa40dd32fa29988d85389fd73023100c4c",
+   "text": "publish"
+  },
+  {
+   "page": "p202",
+   "position": 202,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p202",
+   "sha256": "5a7c1b7d74f41962a9e9028bb43502d73543ccfdded2c9ba405a4921ba77cd19",
+   "text": "publish"
+  },
+  {
+   "page": "p203",
+   "position": 203,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p203",
+   "sha256": "539fe61b5cfb1d1ac4f7c03c6beec986a8a1b7886455c1fedd8076d4afb5cb0c",
+   "text": "publish"
+  },
+  {
+   "page": "p204",
+   "position": 204,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p204",
+   "sha256": "366e8d6cd9b2cc4ef8bae9a8ebbfb30815cf0bdda8e32959d8743c53448724cf",
+   "text": "publish"
+  },
+  {
+   "page": "p205",
+   "position": 205,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p205",
+   "sha256": "a3bbccc5594c07467bb4904064855d73c0ad1fc820a804a78065aec2c3134878",
+   "text": "publish"
+  },
+  {
+   "page": "p206",
+   "position": 206,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p206",
+   "sha256": "ff3fdf3ea67078ae694d137b104004deec24d20088c50447db00aa344b8a59dd",
+   "text": "publish"
+  },
+  {
+   "page": "p207",
+   "position": 207,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p207",
+   "sha256": "e08b109004b0ba52744b4e2937e497302c172d6e7f9cd6bab788d9f60548f973",
+   "text": "publish"
+  },
+  {
+   "page": "p208",
+   "position": 208,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p208",
+   "sha256": "8a5c3c2827be3fedc5f7fd875e6c6064c59fb9d5ba1bba1c1747f36795d46dfd",
+   "text": "publish"
+  },
+  {
+   "page": "p209",
+   "position": 209,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p209",
+   "sha256": "dac2a746030428ad3e942cbcae42a236f66ffa0714873ae548aff073e1523714",
+   "text": "publish"
+  },
+  {
+   "page": "p210",
+   "position": 210,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p210",
+   "sha256": "03f34bde9e80d9c530f8d0a0a717581eb18b427a8cc121901b8e26fad43fe63a",
+   "text": "publish"
+  },
+  {
+   "page": "p211",
+   "position": 211,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p211",
+   "sha256": "320281a1c1a438d5189d847469b9b12c653b5be1ebaca4657d32a905d3f02f58",
+   "text": "publish"
+  },
+  {
+   "page": "p212",
+   "position": 212,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p212",
+   "sha256": "62e8ba990f22443408808472ba7a99f700dc9329c6a0ec2f00707b55ae4baacd",
+   "text": "publish"
+  },
+  {
+   "page": "p213",
+   "position": 213,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p213",
+   "sha256": "1216f773e4d0ff7b13aa5de5fd909c18a6a22edbdc93855f0d98ba4d89b2f3eb",
+   "text": "publish"
+  },
+  {
+   "page": "p214",
+   "position": 214,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p214",
+   "sha256": "9c5465ec6ad0ec851a878040f6555ffe0699a538f6aaa5eb88a76749cb8621fc",
+   "text": "publish"
+  },
+  {
+   "page": "p215",
+   "position": 215,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p215",
+   "sha256": "9dd5f82391802e874e231d8243bde91a85f4ffa1995c5d3b1a8416b7154c7ef3",
+   "text": "publish"
+  },
+  {
+   "page": "p216",
+   "position": 216,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p216",
+   "sha256": "fd13318e6980a3cbf809caed3a683f3597e6665f5d27d1325d4604a0e397177a",
+   "text": "publish"
+  },
+  {
+   "page": "p217",
+   "position": 217,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p217",
+   "sha256": "dd3d29c06e1305b3731d62c49540cc2bd9087143be51cc65d705c902cf3c257c",
+   "text": "publish"
+  },
+  {
+   "page": "p218",
+   "position": 218,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p218",
+   "sha256": "a9fe39b6ed0a64a9aadfd4094b8b5c7904c89daa5777702716af8b86e28112bc",
+   "text": "publish"
+  },
+  {
+   "page": "p219",
+   "position": 219,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p219",
+   "sha256": "5f829d34c262a5346f0110afd9cc77d45fb10f47f5674644a9715769a2dd6fb7",
+   "text": "publish"
+  },
+  {
+   "page": "p220",
+   "position": 220,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p220",
+   "sha256": "bebe02c612bf771bbe5c588ab7da97f73255e576fcaf4844bf5c86ab05290e0e",
+   "text": "publish"
+  },
+  {
+   "page": "p221",
+   "position": 221,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p221",
+   "sha256": "3eb4a40693b61374cd447d43243a5897e6ca346c85350090860b787c5f478306",
+   "text": "publish"
+  },
+  {
+   "page": "p222",
+   "position": 222,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p222",
+   "sha256": "69b7575e9bc48e816e773d446e19ca6c4c501c5b9b1665cf9472284669988792",
+   "text": "publish"
+  },
+  {
+   "page": "p223",
+   "position": 223,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p223",
+   "sha256": "792681e262231d686d281f606b6c11541baf26b534d8084ea872ebf63ca5fdeb",
+   "text": "publish"
+  },
+  {
+   "page": "p224",
+   "position": 224,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p224",
+   "sha256": "e49d15eb0088a0dfc535b546c933276b288c35dd9628b522dcf6bcd0381c2b9d",
+   "text": "publish"
+  },
+  {
+   "page": "p225",
+   "position": 225,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p225",
+   "sha256": "f7aa67b2d8140d0954ca66809368678bec2684368672318a2c6997cabe36ac0d",
+   "text": "publish"
+  },
+  {
+   "page": "p226",
+   "position": 226,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p226",
+   "sha256": "937a5208d636e627e92b13ce5978df3fe7ba2ad7e9a506d92c793a7e7a524e9d",
+   "text": "publish"
+  },
+  {
+   "page": "p227",
+   "position": 227,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p227",
+   "sha256": "e91823a2762b05e6c65532c542f4de22503e570f01ffcf0a70b89723f009b637",
+   "text": "publish"
+  },
+  {
+   "page": "p228",
+   "position": 228,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p228",
+   "sha256": "474e263e92fda2c3c0f9675b897ba87a3df2428e49a2697065ba4bc90b9bc62e",
+   "text": "publish"
+  },
+  {
+   "page": "p229",
+   "position": 229,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p229",
+   "sha256": "c5e2684d2bdb4ebbc4328cb00b38608bf0b2d6ded518898d7fb7800701d9a7ed",
+   "text": "publish"
+  },
+  {
+   "page": "p230",
+   "position": 230,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p230",
+   "sha256": "035d9bcafc1043c12da90dfd023ae17bdaf7536e1f8b9a865f18047a3c083fee",
+   "text": "publish"
+  },
+  {
+   "page": "p231",
+   "position": 231,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p231",
+   "sha256": "6b3975450d475f28589ae05552bf5ae128a84c2a9e533c91af139c07eeea6439",
+   "text": "publish"
+  },
+  {
+   "page": "p232",
+   "position": 232,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p232",
+   "sha256": "b85e0efcf55f615cc4505763744d7da2dc6bfd8fd51e8bea47fd4f4e93c05084",
+   "text": "publish"
+  },
+  {
+   "page": "p233",
+   "position": 233,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p233",
+   "sha256": "02b03bd29cbdf16041a435eb52376e1088c98bcb7071b777c73f3d881d4d5ddd",
+   "text": "publish"
+  },
+  {
+   "page": "p234",
+   "position": 234,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p234",
+   "sha256": "eed4619c7b5366dd82936461511165e843320a94629f27e35d8f68842fca18ec",
+   "text": "publish"
+  },
+  {
+   "page": "p235",
+   "position": 235,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p235",
+   "sha256": "56fac3ad0c4ad501ebb1dc81b5929941cdf67af853e1d397be4bea60155b16ec",
+   "text": "publish"
+  },
+  {
+   "page": "p236",
+   "position": 236,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p236",
+   "sha256": "81d8204b7f562fb0dbd0b8046c588acf21ae586269b8934a7948924735122da9",
+   "text": "publish"
+  },
+  {
+   "page": "p237",
+   "position": 237,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p237",
+   "sha256": "24c7ef185fe3e0796e104c267df6215d7e3397629bb554d1875296434547d2f0",
+   "text": "publish"
+  },
+  {
+   "page": "p238",
+   "position": 238,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p238",
+   "sha256": "1415434ee4551321defd838812fec83e466af38b6528ebd66e6752903be0683f",
+   "text": "publish"
+  },
+  {
+   "page": "p239",
+   "position": 239,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p239",
+   "sha256": "6754c829e8a552a2adbca827de7c47ccfb4c443117733742376e123a3cf6595a",
+   "text": "publish"
+  },
+  {
+   "page": "p240",
+   "position": 240,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p240",
+   "sha256": "423cad94e4ef908b444b9a135dd8aa9563ae64274461ade561814490674d16ee",
+   "text": "publish"
+  },
+  {
+   "page": "p241",
+   "position": 241,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p241",
+   "sha256": "5eda514abf46298d0302d4c921287e23397249e24dd12190a51c5a760ab74a8b",
+   "text": "publish"
+  },
+  {
+   "page": "p242",
+   "position": 242,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p242",
+   "sha256": "b3721ae5676aa6081c439d07f73a75b60cb4b5d1e1b7f4daef8a52a7110491b1",
+   "text": "publish"
+  },
+  {
+   "page": "p243",
+   "position": 243,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p243",
+   "sha256": "487970793d8ef4dee87a70295b10bc46d41553ce93d4a1c0157163d7e56989b6",
+   "text": "publish"
+  },
+  {
+   "page": "p244",
+   "position": 244,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p244",
+   "sha256": "f6dd7ad09204824e664da709d2c78fb6d19a2d30b9d9553e540cd8fa10483bdc",
+   "text": "publish"
+  },
+  {
+   "page": "p245",
+   "position": 245,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p245",
+   "sha256": "3823d4126036bb9452f317a56a941cd16dfb4375c20dc39fc287d9ed2e692fea",
+   "text": "publish"
+  },
+  {
+   "page": "p246",
+   "position": 246,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p246",
+   "sha256": "91b42601e27b49faa672e8b4373e413c4251cb0238ab9f8763000bf24dbf0dc1",
+   "text": "publish"
+  },
+  {
+   "page": "p247",
+   "position": 247,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p247",
+   "sha256": "fd9ac1906e9f8a9c099747784efe708a9c9c04d90b73dd4a50bca43b4e915903",
+   "text": "publish"
+  },
+  {
+   "page": "p248",
+   "position": 248,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p248",
+   "sha256": "85203d54b4331a9ec1fb8cef1f6d3e0648b7f6bcf5194419a734e92a1e1fce19",
+   "text": "publish"
+  },
+  {
+   "page": "p249",
+   "position": 249,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p249",
+   "sha256": "b90bc19ce9efa6967e93af548bc89cf01b4e4d160d8aebabe8e39253f5753073",
+   "text": "publish"
+  },
+  {
+   "page": "p250",
+   "position": 250,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p250",
+   "sha256": "40d634778f257543a4b439b0f2c68a696432712a146b4080b78df909cd51717b",
+   "text": "publish"
+  },
+  {
+   "page": "p251",
+   "position": 251,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p251",
+   "sha256": "c6435c88fbbad543067f24debdacf18725a662802418bd2cffc895626750c044",
+   "text": "publish"
+  },
+  {
+   "page": "p252",
+   "position": 252,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p252",
+   "sha256": "811a5b5d60a40c65e044610817a50b86e9458ad18187cb2b1b0559374a2847d4",
+   "text": "publish"
+  },
+  {
+   "page": "p253",
+   "position": 253,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p253",
+   "sha256": "a35ed2663fe73c7e305bd2d2f10a99da863fe9a5c0c887e9f94cb4b05a1c26d6",
+   "text": "publish"
+  },
+  {
+   "page": "p254",
+   "position": 254,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p254",
+   "sha256": "fb7df694632d7d3d7d0ec2116b3b5fd252e7d1a5901e16a37fa42aaf73e6e782",
+   "text": "publish"
+  },
+  {
+   "page": "p255",
+   "position": 255,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p255",
+   "sha256": "2cdd0475c0d4d55176f21e1bf11c8309e4f66f3cc999dded78b780eb209b6a06",
+   "text": "publish"
+  },
+  {
+   "page": "p256",
+   "position": 256,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p256",
+   "sha256": "79ca6fc73efeadad6a45545cfc7e1647e9ee7b759979384e68a503670f10ee94",
+   "text": "publish"
+  },
+  {
+   "page": "p257",
+   "position": 257,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p257",
+   "sha256": "02f87c0fc8166f0586f2555ad68f4192676e00e64eeb37cd9a1d05fb4e702786",
+   "text": "publish"
+  },
+  {
+   "page": "p258",
+   "position": 258,
+   "scan": "shown",
+   "address": "scans/us-rg615/00104775_27th_Fighter-Escort_Wing_History/p258",
+   "sha256": "58075b1fae22050278471a8fd8cc7261b6b5f2a27711a78d90c56abbb1b0d29c",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 52
+  },
+  {
+   "document": "d002",
+   "first": 53,
+   "last": 62
+  },
+  {
+   "document": "d003",
+   "first": 63,
+   "last": 64
+  },
+  {
+   "document": "d004",
+   "first": 65,
+   "last": 66
+  },
+  {
+   "document": "d005",
+   "first": 67,
+   "last": 68
+  },
+  {
+   "document": "d006",
+   "first": 69,
+   "last": 70
+  },
+  {
+   "document": "d007",
+   "first": 71,
+   "last": 72
+  },
+  {
+   "document": "d008",
+   "first": 73,
+   "last": 76
+  },
+  {
+   "document": "d009",
+   "first": 77,
+   "last": 78
+  },
+  {
+   "document": "d010",
+   "first": 79,
+   "last": 80
+  },
+  {
+   "document": "d011",
+   "first": 81,
+   "last": 84
+  },
+  {
+   "document": "d012",
+   "first": 85,
+   "last": 86
+  },
+  {
+   "document": "d013",
+   "first": 87,
+   "last": 88
+  },
+  {
+   "document": "d014",
+   "first": 89,
+   "last": 90
+  },
+  {
+   "document": "d015",
+   "first": 91,
+   "last": 102
+  },
+  {
+   "document": "d016",
+   "first": 103,
+   "last": 104
+  },
+  {
+   "document": "d017",
+   "first": 105,
+   "last": 106
+  },
+  {
+   "document": "d018",
+   "first": 107,
+   "last": 108
+  },
+  {
+   "document": "d019",
+   "first": 109,
+   "last": 110
+  },
+  {
+   "document": "d020",
+   "first": 111,
+   "last": 112
+  },
+  {
+   "document": "d021",
+   "first": 113,
+   "last": 114
+  },
+  {
+   "document": "d022",
+   "first": 115,
+   "last": 116
+  },
+  {
+   "document": "d023",
+   "first": 117,
+   "last": 126
+  },
+  {
+   "document": "d024",
+   "first": 127,
+   "last": 128
+  },
+  {
+   "document": "d025",
+   "first": 129,
+   "last": 130
+  },
+  {
+   "document": "d026",
+   "first": 131,
+   "last": 134
+  },
+  {
+   "document": "d027",
+   "first": 135,
+   "last": 142
+  },
+  {
+   "document": "d028",
+   "first": 143,
+   "last": 144
+  },
+  {
+   "document": "d029",
+   "first": 145,
+   "last": 146
+  },
+  {
+   "document": "d030",
+   "first": 147,
+   "last": 160
+  },
+  {
+   "document": "d031",
+   "first": 161,
+   "last": 174
+  },
+  {
+   "document": "d032",
+   "first": 175,
+   "last": 188
+  },
+  {
+   "document": "d038",
+   "first": 189,
+   "last": 202
+  },
+  {
+   "document": "d039",
+   "first": 203,
+   "last": 206
+  },
+  {
+   "document": "d040",
+   "first": 207,
+   "last": 210
+  },
+  {
+   "document": "d041",
+   "first": 211,
+   "last": 216
+  },
+  {
+   "document": "d037",
+   "first": 217,
+   "last": 258
+  }
+ ],
+ "retired": [
+  "d033",
+  "d034",
+  "d035",
+  "d036"
+ ]
+}
