@@ -1,0 +1,27 @@
+{
+ "file": "us-bluebook/28931011",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-bluebook/28931011.yaml",
+  "commit": "a5e35c31a07d41d62b89d1a173f549a4bdda6720",
+  "blob": "6be94b1fa54853392405716d1db5cf8f4f3f310e"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931011/p001",
+   "sha256": "2ecb1a398bb0aa67fe38cc3fda7f5b2b38e68488289d03396293545b59425360",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 1
+  }
+ ],
+ "retired": []
+}
