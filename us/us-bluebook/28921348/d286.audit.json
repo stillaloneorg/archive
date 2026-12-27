@@ -1,0 +1,481 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28921348/d286",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "1947",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p300",
+   "settled_at": 1798331938,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2355,
+     "sha256": "00511e7939e0be84cea249a68dde7b17156272909eff3173b2f6aeb85093d686"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2247,
+     "sha256": "ccf4cb253f21e11f1b8d02df32c4d40bded4f6ec3d0f074bca92bb7af18b3e7b"
+    },
+    {
+     "reader": "r3",
+     "bytes": 837,
+     "sha256": "dfb4845269f2c509607acb96e61b49dcfaabd934927412f22618a5b3890911d8"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      70,
+      73
+     ],
+     "b": [
+      70,
+      70
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      79,
+      153
+     ],
+     "b": [
+      76,
+      129
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      225,
+      247
+     ],
+     "b": [
+      201,
+      201
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      251,
+      343
+     ],
+     "b": [
+      205,
+      264
+     ],
+     "answer": "text",
+     "text": "[?Farallon?] Islands, Pacific | Military | Other (MISSILE) | [handwritten: 8639]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      406,
+      428
+     ],
+     "b": [
+      327,
+      327
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      474,
+      496
+     ],
+     "b": [
+      373,
+      373
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      529,
+      614
+     ],
+     "b": [
+      406,
+      451
+     ],
+     "answer": "text",
+     "text": "[handwritten: [?Photo?] [?of?]] PHYSICAL SPECIMEN) | Other (RADAR REFLECTOR) | [handwritten: 8642]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      615,
+      637
+     ],
+     "b": [
+      452,
+      452
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      683,
+      705
+     ],
+     "b": [
+      498,
+      498
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      759,
+      781
+     ],
+     "b": [
+      552,
+      552
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      841,
+      863
+     ],
+     "b": [
+      612,
+      612
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      920,
+      942
+     ],
+     "b": [
+      669,
+      669
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      995,
+      1017
+     ],
+     "b": [
+      722,
+      722
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1064,
+      1086
+     ],
+     "b": [
+      769,
+      769
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1139,
+      1161
+     ],
+     "b": [
+      822,
+      822
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1219,
+      1241
+     ],
+     "b": [
+      880,
+      880
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1297,
+      1319
+     ],
+     "b": [
+      936,
+      936
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1372,
+      1394
+     ],
+     "b": [
+      989,
+      989
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1445,
+      1467
+     ],
+     "b": [
+      1040,
+      1040
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1523,
+      1545
+     ],
+     "b": [
+      1096,
+      1096
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1557,
+      1635
+     ],
+     "b": [
+      1108,
+      1153
+     ],
+     "answer": "text",
+     "text": "[?174.40W?] (Pacific) | Military | SATELLITE | [handwritten: 8655]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1696,
+      1718
+     ],
+     "b": [
+      1214,
+      1214
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1775,
+      1797
+     ],
+     "b": [
+      1271,
+      1271
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1851,
+      1873
+     ],
+     "b": [
+      1325,
+      1325
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1916,
+      1938
+     ],
+     "b": [
+      1368,
+      1368
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2018,
+      2021
+     ],
+     "b": [
+      1448,
+      1448
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2055,
+      2059
+     ],
+     "b": [
+      1482,
+      1483
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2094,
+      2098
+     ],
+     "b": [
+      1518,
+      1519
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2130,
+      2134
+     ],
+     "b": [
+      1551,
+      1552
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2170,
+      2193
+     ],
+     "b": [
+      1588,
+      1589
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2226,
+      2230
+     ],
+     "b": [
+      1622,
+      1623
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2264,
+      2268
+     ],
+     "b": [
+      1657,
+      1658
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2291,
+      2295
+     ],
+     "b": [
+      1681,
+      1682
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2310,
+      2314
+     ],
+     "b": [
+      1697,
+      1698
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2351,
+      2354
+     ],
+     "b": [
+      1735,
+      2247
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
