@@ -1,0 +1,259 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28931013/d005",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p005",
+   "settled_at": 1798329616,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2370,
+     "sha256": "d263d735619436cfac442491266757121f985d1de48743fb091a1af3d0250889"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2420,
+     "sha256": "799198d5749930c88ac7bb24377b0606ad0c004fb2ae0985a74b3ff8730f8a5f"
+    },
+    {
+     "reader": "r3",
+     "bytes": 315,
+     "sha256": "3b89045a4989b0499723c3c48bcb7ce831a2f0ec89802ced49086154e55394c4"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      26
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      423,
+      427
+     ],
+     "b": [
+      401,
+      413
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      490,
+      507
+     ],
+     "b": [
+      476,
+      488
+     ],
+     "answer": "text",
+     "text": "[?App?].",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      508,
+      512
+     ],
+     "b": [
+      489,
+      495
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      571,
+      577
+     ],
+     "b": [
+      554,
+      565
+     ],
+     "answer": "text",
+     "text": "Paul [?M?].",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      884,
+      888
+     ],
+     "b": [
+      872,
+      884
+     ],
+     "answer": "text",
+     "text": "[?and?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1081,
+      1099
+     ],
+     "b": [
+      1081,
+      1102
+     ],
+     "answer": "text",
+     "text": "[?indications?], [?how?]-",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1233,
+      1246
+     ],
+     "b": [
+      1236,
+      1248
+     ],
+     "answer": "text",
+     "text": "[?if?] [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1266,
+      1276
+     ],
+     "b": [
+      1268,
+      1286
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1517,
+      1528
+     ],
+     "b": [
+      1527,
+      1541
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1591,
+      1598
+     ],
+     "b": [
+      1604,
+      1612
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1998,
+      2018
+     ],
+     "b": [
+      2020,
+      2043
+     ],
+     "answer": "text",
+     "text": "generally [?discredit?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2086,
+      2096
+     ],
+     "b": [
+      2111,
+      2123
+     ],
+     "answer": "text",
+     "text": "[?and?] [illegible] [?so?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2097,
+      2171
+     ],
+     "b": [
+      2124,
+      2185
+     ],
+     "answer": "text",
+     "text": "cannot be disregarded. The numerical designation is merely the [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2172,
+      2178
+     ],
+     "b": [
+      2186,
+      2198
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2365,
+      2370
+     ],
+     "b": [
+      2385,
+      2420
+     ],
+     "answer": "text",
+     "text": "[?236?],\n[handwritten: 20 JULY 48]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
