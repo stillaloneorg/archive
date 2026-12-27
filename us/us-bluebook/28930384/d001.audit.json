@@ -1,0 +1,364 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28930384/d001",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "settled_at": 1798327449,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 631,
+     "sha256": "71a0c85f8e691683cbc2f9ca2cd99379783ef1a84cb1ee31b351f4aacd3fda41"
+    },
+    {
+     "reader": "r2",
+     "bytes": 797,
+     "sha256": "9d4b99d6506fe499a7a22d6a9e8768385692c10eb6b2cdf8d395f20e0781f728"
+    },
+    {
+     "reader": "r3",
+     "bytes": 464,
+     "sha256": "c9072ceb948c48e17c9668f6e69575ffa0716a46de06da4d2db418b2e683b240"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      14
+     ],
+     "b": [
+      0,
+      14
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      15,
+      40
+     ],
+     "b": [
+      15,
+      64
+     ],
+     "answer": "text",
+     "text": "PROJECT [?10073?] RECORD CARD",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      69,
+      80
+     ],
+     "b": [
+      88,
+      105
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      81,
+      97
+     ],
+     "b": [
+      106,
+      106
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      104,
+      116
+     ],
+     "b": [
+      113,
+      118
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      117,
+      138
+     ],
+     "b": [
+      119,
+      127
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      139,
+      150
+     ],
+     "b": [
+      128,
+      138
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      151,
+      161
+     ],
+     "b": [
+      139,
+      156
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      162,
+      209
+     ],
+     "b": [
+      157,
+      179
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      210,
+      217
+     ],
+     "b": [
+      180,
+      187
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      220,
+      231
+     ],
+     "b": [
+      190,
+      190
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      232,
+      242
+     ],
+     "b": [
+      191,
+      208
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      243,
+      272
+     ],
+     "b": [
+      209,
+      232
+     ],
+     "answer": "text",
+     "text": "PHOTOS -----\nSKETCHES ------",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      279,
+      293
+     ],
+     "b": [
+      239,
+      246
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      294,
+      316
+     ],
+     "b": [
+      247,
+      264
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      317,
+      340
+     ],
+     "b": [
+      265,
+      265
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      355,
+      362
+     ],
+     "b": [
+      280,
+      321
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      367,
+      374
+     ],
+     "b": [
+      326,
+      369
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      379,
+      386
+     ],
+     "b": [
+      374,
+      428
+     ],
+     "answer": "text",
+     "text": "-----\n[?Estimated?]\n[?Measured?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      394,
+      403
+     ],
+     "b": [
+      436,
+      500
+     ],
+     "answer": "text",
+     "text": "20,000'\n[?Estimated?]\n[?Measured?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      426,
+      434
+     ],
+     "b": [
+      523,
+      546
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      453,
+      461
+     ],
+     "b": [
+      565,
+      601
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      508,
+      508
+     ],
+     "b": [
+      648,
+      700
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      532,
+      540
+     ],
+     "b": [
+      724,
+      735
+     ],
+     "answer": "text",
+     "text": "([?2?] [?Jan?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      576,
+      631
+     ],
+     "b": [
+      771,
+      797
+     ],
+     "answer": "text",
+     "text": "Prob Meteor\n(1 witness)]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
