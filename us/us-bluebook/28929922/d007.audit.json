@@ -1,0 +1,196 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929922/d007",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p008",
+   "settled_at": 1798326181,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 975,
+     "sha256": "64c39bc520fdf510ebbed369b0547005ee654cff893fd5fba30cc87516c37641"
+    },
+    {
+     "reader": "r2",
+     "bytes": 934,
+     "sha256": "69c2e692b7d1a65f7866e738ed9b9f74666cd7d5515a3862f5b4674e01aacaf1"
+    },
+    {
+     "reader": "r3",
+     "bytes": 232,
+     "sha256": "85774146f2a233d0e903c43465cfad4125f35be82331fbff37fc1575b6c13c91"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      49,
+      56
+     ],
+     "b": [
+      49,
+      67
+     ],
+     "answer": "text",
+     "text": "# [?61a?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      74,
+      96
+     ],
+     "b": [
+      85,
+      85
+     ],
+     "answer": "text",
+     "text": "UNCLASSIFIED",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      288,
+      322
+     ],
+     "b": [
+      276,
+      318
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      437,
+      450
+     ],
+     "b": [
+      433,
+      438
+     ],
+     "answer": "text",
+     "text": "[?N/Sx?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      776,
+      782
+     ],
+     "b": [
+      764,
+      783
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      814,
+      836
+     ],
+     "b": [
+      815,
+      815
+     ],
+     "answer": "text",
+     "text": "UNCLASSIFIED",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      848,
+      905
+     ],
+     "b": [
+      827,
+      869
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      906,
+      968
+     ],
+     "b": [
+      870,
+      926
+     ],
+     "answer": "text",
+     "text": "group of moving stars which traveled clockwise above [illegible] [?city?].",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p009",
+   "settled_at": 1798326181,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 160,
+     "sha256": "2f59051ac9ea6ec46da9b09ec6cb8153d0e4e6bab91ad3c58a6839f8d805f771"
+    },
+    {
+     "reader": "r2",
+     "bytes": 160,
+     "sha256": "bfaebcc739231e5a42b096db4ad7142104544a2f71cd5dbc23777b9189aec944"
+    },
+    {
+     "reader": "r3",
+     "bytes": 33,
+     "sha256": "00f11c1f936d355fcd498178ff171f3fa117681018432f5d7f7d970f6187628e"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      106,
+      136
+     ],
+     "b": [
+      106,
+      135
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
