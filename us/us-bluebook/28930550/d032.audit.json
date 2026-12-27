@@ -1,0 +1,158 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28930550/d032",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p049",
+   "settled_at": 1798327943,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 853,
+     "sha256": "41be12de77e8f055daf53b28d4dee23c02785503300af0497fc9b8591f81803e"
+    },
+    {
+     "reader": "r2",
+     "bytes": 798,
+     "sha256": "5d4317679b62e6cede60589ecf076ff1e2ce5efa579c27dbd7ec7b92ffcacc58"
+    },
+    {
+     "reader": "r3",
+     "bytes": 163,
+     "sha256": "6dd642b41ca204fa3a0e812b61671e37c7ecd69e677e50a94249ed038c26175e"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      21
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      399,
+      449
+     ],
+     "b": [
+      378,
+      431
+     ],
+     "answer": "text",
+     "text": "[?F?]. Duesler is no longer a member of this Organiz-",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      450,
+      457
+     ],
+     "b": [
+      432,
+      440
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      573,
+      593
+     ],
+     "b": [
+      556,
+      567
+     ],
+     "answer": "text",
+     "text": "[?LEWIS?] [?B?]. [?WEIGOLD?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      748,
+      759
+     ],
+     "b": [
+      718,
+      730
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      775,
+      787
+     ],
+     "b": [
+      746,
+      758
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      800,
+      813
+     ],
+     "b": [
+      771,
+      784
+     ],
+     "answer": "text",
+     "text": "[?Objject?] above",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      826,
+      853
+     ],
+     "b": [
+      797,
+      797
+     ],
+     "answer": "text",
+     "text": "[handwritten: [?Incid?] # [?33?]]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
