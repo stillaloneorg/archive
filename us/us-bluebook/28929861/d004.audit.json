@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929861/d004",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p004",
+   "settled_at": 1798303199,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 330,
+     "sha256": "e662d57f98159cf73c54965aad9eebf9fdf87610d79f25fa64d46399d1a0e3f9"
+    },
+    {
+     "reader": "r2",
+     "bytes": 331,
+     "sha256": "ce80a2704701603c7a0991144836e1d07f9c5e5208faf40a9ade20c3a46cb2e4"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
