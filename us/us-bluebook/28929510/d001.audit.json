@@ -1,0 +1,130 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929510/d001",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.2-sol",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "settled_at": 1798323035,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 764,
+     "sha256": "4440c250bfc80c22762d09f645ccec1f4ae99f9524096c99aec249a264eb2c57"
+    },
+    {
+     "reader": "r2",
+     "bytes": 990,
+     "sha256": "a29523666e80e4c34e6399563d7acb5438aa9be5fe13122e2071fa35563321a9"
+    },
+    {
+     "reader": "r3",
+     "bytes": 254,
+     "sha256": "bbdd2c4936e026346e72aebf1e1188fa0373f8e3cbab3cea81674e61cc210e99"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      157,
+      157
+     ],
+     "b": [
+      157,
+      184
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      172,
+      172
+     ],
+     "b": [
+      199,
+      219
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      182,
+      182
+     ],
+     "b": [
+      229,
+      233
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      645,
+      645
+     ],
+     "b": [
+      696,
+      858
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      678,
+      678
+     ],
+     "b": [
+      891,
+      899
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      721,
+      731
+     ],
+     "b": [
+      942,
+      957
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
