@@ -1,0 +1,108 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929741/d003",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p003",
+   "settled_at": 1798324967,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 516,
+     "sha256": "8242c915bf323556bb3a7d9da0998c654f3a781e1866f77b9cf7ffd0d94067ea"
+    },
+    {
+     "reader": "r2",
+     "bytes": 536,
+     "sha256": "153e788d579bf208fc8529fb171b826ee357268bcac58d55595d656d0545dc1e"
+    },
+    {
+     "reader": "r3",
+     "bytes": 118,
+     "sha256": "c6c7ea413ae946b31e6ecdfac48d061078a425752cd33ee8d2ac2fac05674b41"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      319,
+      330
+     ],
+     "b": [
+      319,
+      355
+     ],
+     "answer": "text",
+     "text": "[handwritten: James F.X. [?OConnell?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      342,
+      342
+     ],
+     "b": [
+      367,
+      395
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      356,
+      356
+     ],
+     "b": [
+      409,
+      428
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      444,
+      516
+     ],
+     "b": [
+      516,
+      535
+     ],
+     "answer": "text",
+     "text": "[?Bek?] [?ci?] [?16?]]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
