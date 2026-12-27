@@ -92,13 +92,8 @@
    "last": 2
   },
   {
-   "document": "d009",
+   "document": "d012",
    "first": 3,
-   "last": 3
-  },
-  {
-   "document": "d010",
-   "first": 4,
    "last": 4
   },
   {
@@ -125,6 +120,8 @@
  "retired": [
   "d003",
   "d006",
-  "d007"
+  "d007",
+  "d009",
+  "d010"
  ]
 }
