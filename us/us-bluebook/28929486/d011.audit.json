@@ -1,0 +1,167 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929486/d011",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.2-sol",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p006",
+   "settled_at": 1798322751,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1853,
+     "sha256": "aaaff89c16e3808bf2f2b2a1182079ee47f0d69649f0c6dc77eb2093fe25a9d8"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1826,
+     "sha256": "2bb9273d84fbee3ff33eb2a1138cfd2f09425e74eeb347192065d310aacff20f"
+    },
+    {
+     "reader": "r3",
+     "bytes": 108,
+     "sha256": "96dbdea2105f5e9bc43db96bc62b9589e939875aceba2f479a6f52a53e61fc30"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      11
+     ],
+     "b": [
+      0,
+      10
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      12,
+      17
+     ],
+     "b": [
+      11,
+      11
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      30,
+      30
+     ],
+     "b": [
+      24,
+      29
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1618,
+      1626
+     ],
+     "b": [
+      1617,
+      1617
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1640,
+      1654
+     ],
+     "b": [
+      1631,
+      1631
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1671,
+      1671
+     ],
+     "b": [
+      1648,
+      1681
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1684,
+      1695
+     ],
+     "b": [
+      1694,
+      1694
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1721,
+      1732
+     ],
+     "b": [
+      1720,
+      1730
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1827,
+      1853
+     ],
+     "b": [
+      1825,
+      1825
+     ],
+     "answer": "text",
+     "text": "[handwritten: [illegible]]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
