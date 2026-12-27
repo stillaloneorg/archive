@@ -1,0 +1,102 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28930719/d003",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p003",
+   "settled_at": 1798305283,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 433,
+     "sha256": "e680f3687764128fe4c9027aabc21a3fbb21b0a1cd296979491185ebf56c0bef"
+    },
+    {
+     "reader": "r2",
+     "bytes": 433,
+     "sha256": "e680f3687764128fe4c9027aabc21a3fbb21b0a1cd296979491185ebf56c0bef"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p004",
+   "settled_at": 1798379236,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 903,
+     "sha256": "7aa62d7cb04da0d71209036fa3a48603ed60d840cbfe84a2d9c44edd400aa1b0"
+    },
+    {
+     "reader": "r2",
+     "bytes": 887,
+     "sha256": "199c2bc92e95d82f4cd6206ddea8836d32982077b1b2f770c5644b1934dde4f0"
+    },
+    {
+     "reader": "r3",
+     "bytes": 82,
+     "sha256": "8a33447eb2dc17079094738cadf6818fafb93bbe400a0eb17da92f4fa373e778"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      26
+     ],
+     "b": [
+      0,
+      10
+     ],
+     "answer": "text",
+     "text": "[folio: [illegible]]\n[folio: 7]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      752,
+      793
+     ],
+     "b": [
+      736,
+      777
+     ],
+     "answer": "text",
+     "text": "Target strength was S5 fading at [?18,000?]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
