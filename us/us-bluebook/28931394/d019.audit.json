@@ -1,0 +1,157 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28931394/d019",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p025",
+   "settled_at": 1798329724,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1317,
+     "sha256": "ed93131803c491945fcae0eb5ae4f463260159d207a9fbe7c786f9d4878ca62d"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1352,
+     "sha256": "c5d8bada804927daf16d3a5d8eb3fe36eaaa8f72db865eb37be3f3ba5a368c57"
+    },
+    {
+     "reader": "r3",
+     "bytes": 183,
+     "sha256": "6eaed76ca89980e515f6ff17aa7e9acd5d56fd5b7ff6caa4442f9497af80b55b"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      11
+     ],
+     "b": [
+      0,
+      10
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      12,
+      34
+     ],
+     "b": [
+      11,
+      35
+     ],
+     "answer": "text",
+     "text": "UNCLASSIFIED",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      77,
+      77
+     ],
+     "b": [
+      78,
+      99
+     ],
+     "answer": "text",
+     "text": "[?MCIAXO-3/RRS/jjg?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      78,
+      95
+     ],
+     "b": [
+      100,
+      100
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      170,
+      221
+     ],
+     "b": [
+      175,
+      175
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1198,
+      1198
+     ],
+     "b": [
+      1152,
+      1267
+     ],
+     "answer": "text",
+     "text": "UNCLASSIFIED\n[?3?]\n[illegible]\n[handwritten: Return AXO Cy [?w/Date?]]\n[handwritten: [?Desk?]]\n[handwritten: [?350.09?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1259,
+      1267
+     ],
+     "b": [
+      1328,
+      1335
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1283,
+      1317
+     ],
+     "b": [
+      1351,
+      1351
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
