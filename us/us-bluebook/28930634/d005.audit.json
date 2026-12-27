@@ -1,0 +1,131 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28930634/d005",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p005",
+   "settled_at": 1798327962,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1165,
+     "sha256": "e1ada1a332e88fa042bd9bc2c1d43a05a69eeb424a60fe5cc9db89ffb1d68128"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1166,
+     "sha256": "06b5ba6a01871910a58eb363a546f7d3b23edfd080624a0bdec286b1e307c762"
+    },
+    {
+     "reader": "r3",
+     "bytes": 61,
+     "sha256": "8f06d57a395545fbb2d6fbde41e912fe8a42db4e73340e33c9dc473b51a0a89f"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      236,
+      254
+     ],
+     "b": [
+      236,
+      254
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      647,
+      677
+     ],
+     "b": [
+      647,
+      677
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1158,
+      1165
+     ],
+     "b": [
+      1158,
+      1165
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p006",
+   "settled_at": 1798327962,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1609,
+     "sha256": "52d13b19b8deba43d317f4c0919cd5f44996edb06583a7b95524ce1a21df23fa"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1609,
+     "sha256": "1949b90f1447da098cae470b5dd553f5a0ea29ba7c0f226178bbcb7d316fd12b"
+    },
+    {
+     "reader": "r3",
+     "bytes": 10,
+     "sha256": "706b5ef16e63b432059a123e34e4d4f42d9feab4c1c487e0098246d55e3b05ba"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      147,
+      154
+     ],
+     "b": [
+      147,
+      153
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
