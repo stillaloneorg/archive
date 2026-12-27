@@ -1,0 +1,132 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929760/d002",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p002",
+   "settled_at": 1798325097,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 915,
+     "sha256": "4332885c0c0509e3560f765d25758e40f922c2992820634fa92bc681f7de3fa0"
+    },
+    {
+     "reader": "r2",
+     "bytes": 917,
+     "sha256": "5a68ed51ea8dbb3896028b265d2872df22b97b915fcb7a6427647dfc5704076e"
+    },
+    {
+     "reader": "r3",
+     "bytes": 107,
+     "sha256": "33c3b363b372e94e93125385ebbb8ddf3d818199a0b4b5232c714357aadb09e9"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      11
+     ],
+     "b": [
+      0,
+      10
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      631,
+      642
+     ],
+     "b": [
+      630,
+      661
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      745,
+      756
+     ],
+     "b": [
+      764,
+      774
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      809,
+      835
+     ],
+     "b": [
+      827,
+      844
+     ],
+     "answer": "text",
+     "text": "YEAR INTERVALS;",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      838,
+      862
+     ],
+     "b": [
+      847,
+      862
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      906,
+      915
+     ],
+     "b": [
+      906,
+      916
+     ],
+     "answer": "text",
+     "text": "[?7-3712-2?]]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
