@@ -115,13 +115,8 @@
    "last": 5
   },
   {
-   "document": "d011",
+   "document": "d013",
    "first": 6,
-   "last": 6
-  },
-  {
-   "document": "d012",
-   "first": 7,
    "last": 7
   },
   {
@@ -142,6 +137,8 @@
  ],
  "retired": [
   "d004",
-  "d005"
+  "d005",
+  "d011",
+  "d012"
  ]
 }
