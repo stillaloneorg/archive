@@ -1,0 +1,146 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929498/d008",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.2-sol",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p008",
+   "settled_at": 1798323018,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 77,
+     "sha256": "24cbaa73481935e7043a1027ffd0112b556c7231d3a749cc336e81b288b54a7e"
+    },
+    {
+     "reader": "r2",
+     "bytes": 63,
+     "sha256": "56d9a7f5342dd60a3869690a5a37af434644fb1e61e4f0d9e78ee870af75d7c4"
+    },
+    {
+     "reader": "r3",
+     "bytes": 56,
+     "sha256": "edcba95e783175c7997bcbfe5515db5288e9f99731cb181e6299d35628ebc3ea"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      20,
+      77
+     ],
+     "b": [
+      20,
+      63
+     ],
+     "answer": "text",
+     "text": "[handwritten: [illegible] [?Flying?] [?Disc?] [?FAKE?])]",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p009",
+   "settled_at": 1798323018,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 46,
+     "sha256": "acd784bbaae0cff977734e70d742b8ed68296ab7902948401de9e870266a9237"
+    },
+    {
+     "reader": "r2",
+     "bytes": 19,
+     "sha256": "81d09d18c9d0a6daecfde5ad023e15fd4d24704d189329b67f3cfcdcbba36573"
+    },
+    {
+     "reader": "r3",
+     "bytes": 30,
+     "sha256": "99fc8ea0455644e8d102e6f4ec087fda7ab9b028bde69b2e3c120897a3bcfd60"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      19,
+      46
+     ],
+     "b": [
+      19,
+      19
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p010",
+   "settled_at": 1798376176,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 42,
+     "sha256": "375d937c0f45c04a431776d9be3fa84239b0db76eaf746efc6a859a6b698850d"
+    },
+    {
+     "reader": "r2",
+     "bytes": 44,
+     "sha256": "a22c8f303140682c0bf4eda3faad3128dcaa3f023f4e7c3e235f4f60054c6ba3"
+    },
+    {
+     "reader": "r3",
+     "bytes": 30,
+     "sha256": "99fc8ea0455644e8d102e6f4ec087fda7ab9b028bde69b2e3c120897a3bcfd60"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      33,
+      42
+     ],
+     "b": [
+      33,
+      44
+     ],
+     "answer": "text",
+     "text": "[handwritten: [illegible]]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
