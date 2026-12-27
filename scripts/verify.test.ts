@@ -746,7 +746,7 @@ test("layout-2 to layout-6, look-1 and look-2 byte copies match their pinned SHA
   assert.equal(hash(readFileSync(resolve(dir, "layout-5.ts"))), "2647f76ebc18b55c5e4ae0909b128bbc38b3f439ff77ea31ba4289c60e050416");
   assert.equal(hash(readFileSync(resolve(dir, "layout-6.ts"))), "ab973e6b7b8a992303e97a204db1a1c21d75043faab16ba0fe4621db424d463b");
   assert.equal(hash(readFileSync(resolve(dir, "look-1.ts"))), "2f8bf8fa872a3d6f1ae36318ac00971ec9debdd94c6a8d37cc5e19497106a61e");
-  assert.equal(hash(readFileSync(resolve(dir, "look-2.ts"))), "09da5d3aaa85ae724e503d34682ccd51ea736dce3831c0e240565c613678b86b");
+  assert.equal(hash(readFileSync(resolve(dir, "look-2.ts"))), "2570ea7b4caef31500b80d9bdd1ae5fb7889ee80125707dead599f0c23e28d74");
 });
 
 test("a page compared under layout-3 verifies with its byte copy", t => {

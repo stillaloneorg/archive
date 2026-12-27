@@ -6,8 +6,9 @@
 //   D1  "---", "- - -", "—" and "[mark: no answer]" are one thing, the mark of an empty form field. It is not a word and is not counted.
 //   D2  a [redacted] of the look that no reading shares is published as [illegible]: something is there, what it is stays unsaid.
 //   D3  a [handwritten: …], [stamp: …] or [folio: …] label that no reading shares passes; the words inside it still need a reading.
-//   D4  the open places of one page are settled together: the tests that compare a place word by word with its own two sides give way
-//       to the count of the whole page, which stays. So a line the readings put at different places settles at the one the look gives it.
+//   D4  the open places of one page are settled together: a word may stand at a place more often than its own two sides have it there,
+//       while the count of the whole page allows it. So a line the readings put at different places settles at the one the look gives it.
+//       What both readings have at a place still never leaves it.
 //   D5  a text without words (or an empty look) stands against a sure word of that place only when the page still holds the word
 //       as often as the reading that has it most; in the second pass this holds even when the text equals one reading.
 //       An empty look takes the side that holds nothing but an empty-field or illegible mark, because the page cannot hold an empty text.
@@ -153,9 +154,9 @@ export function settle(page: string, sides: Side[], looks: Answer[], full: Side)
     const look = looks[i], t = text[i] = look === null ? null : wider(sides[i], look, room), { a, b } = sides[i];
     out[i] = (() => {
       if (t === null) return null;
-      // Brackets and cells both readings have at this place must stay; words are left to the page count below.
+      // What both readings have at this place must stay here: "was not seen" never becomes "was seen" because the page has "not" elsewhere.
       const [inA, inB, inText] = [a, b, t].map(x => held(x, true, true));
-      for (const [w, n] of inA) if (/^[\[\]|]$/.test(w) && Math.min(n, at(inB, w)) > at(inText, w)) return null;
+      for (const [w, n] of inA) if (Math.min(n, at(inB, w)) > at(inText, w)) return null;
       if (wordless(t)) guard.add(i); // D5, tested with the page count; here it also binds a text that equals one reading
       if (flat(t) === flat(a)) return { answer: "a" };
       if (flat(t) === flat(b)) return { answer: "b" };
