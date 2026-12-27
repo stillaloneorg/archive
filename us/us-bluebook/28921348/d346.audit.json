@@ -1,0 +1,717 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28921348/d346",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "1947",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p385",
+   "settled_at": 1798381156,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 3773,
+     "sha256": "fae1bee59545a45f98c1e52ae04a590f0e0e02cf8db70649850ec0b6f21bf7ee"
+    },
+    {
+     "reader": "r2",
+     "bytes": 3588,
+     "sha256": "6a3960a7a9f15a0cc7c3fe5590797f411971bdb2699c8b88c55b3042a72f458a"
+    },
+    {
+     "reader": "r3",
+     "bytes": 1475,
+     "sha256": "67eda66fdbacd67c6e2593d7e856f0d3d77e99f6fa7b3b9b5b673f52580210b4"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      28,
+      31
+     ],
+     "b": [
+      28,
+      28
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      71,
+      94
+     ],
+     "b": [
+      68,
+      68
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      154,
+      177
+     ],
+     "b": [
+      128,
+      128
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      228,
+      251
+     ],
+     "b": [
+      179,
+      179
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      303,
+      326
+     ],
+     "b": [
+      231,
+      231
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      371,
+      394
+     ],
+     "b": [
+      276,
+      276
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      445,
+      468
+     ],
+     "b": [
+      327,
+      327
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      519,
+      542
+     ],
+     "b": [
+      378,
+      378
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      613,
+      636
+     ],
+     "b": [
+      449,
+      449
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      693,
+      716
+     ],
+     "b": [
+      506,
+      506
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      773,
+      796
+     ],
+     "b": [
+      563,
+      563
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      861,
+      874
+     ],
+     "b": [
+      628,
+      629
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      894,
+      917
+     ],
+     "b": [
+      649,
+      649
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      978,
+      1001
+     ],
+     "b": [
+      710,
+      710
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1058,
+      1081
+     ],
+     "b": [
+      767,
+      767
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1131,
+      1154
+     ],
+     "b": [
+      817,
+      817
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1203,
+      1226
+     ],
+     "b": [
+      866,
+      866
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1280,
+      1303
+     ],
+     "b": [
+      920,
+      920
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1362,
+      1385
+     ],
+     "b": [
+      979,
+      979
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1436,
+      1459
+     ],
+     "b": [
+      1030,
+      1030
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1514,
+      1537
+     ],
+     "b": [
+      1085,
+      1085
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1579,
+      1602
+     ],
+     "b": [
+      1127,
+      1127
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1656,
+      1679
+     ],
+     "b": [
+      1181,
+      1181
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1737,
+      1760
+     ],
+     "b": [
+      1239,
+      1239
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1825,
+      1848
+     ],
+     "b": [
+      1304,
+      1304
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1907,
+      1930
+     ],
+     "b": [
+      1363,
+      1363
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1984,
+      2007
+     ],
+     "b": [
+      1417,
+      1417
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2051,
+      2074
+     ],
+     "b": [
+      1461,
+      1461
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2132,
+      2155
+     ],
+     "b": [
+      1519,
+      1519
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2206,
+      2229
+     ],
+     "b": [
+      1570,
+      1570
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2277,
+      2300
+     ],
+     "b": [
+      1618,
+      1618
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2344,
+      2367
+     ],
+     "b": [
+      1662,
+      1662
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2413,
+      2436
+     ],
+     "b": [
+      1708,
+      1708
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2487,
+      2510
+     ],
+     "b": [
+      1759,
+      1759
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2568,
+      2591
+     ],
+     "b": [
+      1817,
+      1817
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2655,
+      2678
+     ],
+     "b": [
+      1881,
+      1881
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2742,
+      2765
+     ],
+     "b": [
+      1945,
+      1945
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2818,
+      2841
+     ],
+     "b": [
+      1998,
+      1998
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2890,
+      2913
+     ],
+     "b": [
+      2047,
+      2047
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2962,
+      2985
+     ],
+     "b": [
+      2096,
+      2096
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3046,
+      3100
+     ],
+     "b": [
+      2157,
+      2219
+     ],
+     "answer": "text",
+     "text": "[handwritten: 10797] | 31 | Hedgeville, West Virginia [handwritten: ([?see?] [?following?])]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3129,
+      3225
+     ],
+     "b": [
+      2248,
+      2289
+     ],
+     "answer": "text",
+     "text": "[handwritten: 10798] | 31 | Presque Isle State Park, Pa (FOLDER)",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3262,
+      3275
+     ],
+     "b": [
+      2326,
+      2327
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3296,
+      3309
+     ],
+     "b": [
+      2348,
+      2349
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3323,
+      3336
+     ],
+     "b": [
+      2363,
+      2364
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3403,
+      3433
+     ],
+     "b": [
+      2431,
+      2455
+     ],
+     "answer": "text",
+     "text": "| DATE | LOCATION | SOURCE",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3434,
+      3472
+     ],
+     "b": [
+      2456,
+      2488
+     ],
+     "answer": "text",
+     "text": "| 6 | Marion, Indiana | [redacted]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3473,
+      3511
+     ],
+     "b": [
+      2489,
+      2521
+     ],
+     "answer": "text",
+     "text": "| 19 | Topeka, Kansas | [redacted]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3512,
+      3556
+     ],
+     "b": [
+      2522,
+      2560
+     ],
+     "answer": "text",
+     "text": "| 19-20 | Albany, Louisiana | [redacted]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3557,
+      3599
+     ],
+     "b": [
+      2561,
+      2597
+     ],
+     "answer": "text",
+     "text": "| 22 | Kane, Pennsylvania | [redacted]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3600,
+      3656
+     ],
+     "b": [
+      2598,
+      2628
+     ],
+     "answer": "text",
+     "text": "[handwritten: 10799] | 26 | Mentor, Ohio | [redacted]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3657,
+      3687
+     ],
+     "b": [
+      2629,
+      2653
+     ],
+     "answer": "text",
+     "text": "| 28 | Canada | [redacted]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3688,
+      3724
+     ],
+     "b": [
+      2654,
+      2684
+     ],
+     "answer": "text",
+     "text": "| 29 | Tyler, Texas | [redacted]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3725,
+      3772
+     ],
+     "b": [
+      2685,
+      3588
+     ],
+     "answer": "text",
+     "text": "| 31 | Northern Ontario, Canada | [redacted]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
