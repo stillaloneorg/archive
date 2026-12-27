@@ -1,0 +1,221 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929795/d002",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p002",
+   "settled_at": 1798325331,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 870,
+     "sha256": "b89ed28cd897c33b1a4b1a47b8284f59feafaf09ae78f3ac81b301bda0ed94cd"
+    },
+    {
+     "reader": "r2",
+     "bytes": 794,
+     "sha256": "522f47740e330f674369cfc28a1837e51bc9b94ec30e0ff096a8282d665cb8b2"
+    },
+    {
+     "reader": "r3",
+     "bytes": 206,
+     "sha256": "4cceb26d3191bfc246d19dc8a71b53e4fbb6ed04610d2890ff9210b7554641ae"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      7,
+      16
+     ],
+     "b": [
+      7,
+      15
+     ],
+     "answer": "text",
+     "text": "[?194?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      17,
+      28
+     ],
+     "b": [
+      16,
+      16
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      41,
+      82
+     ],
+     "b": [
+      29,
+      99
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      101,
+      115
+     ],
+     "b": [
+      118,
+      118
+     ],
+     "answer": "text",
+     "text": "Incident # [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      187,
+      209
+     ],
+     "b": [
+      190,
+      190
+     ],
+     "answer": "text",
+     "text": "[redacted], [?Hackensack?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      210,
+      221
+     ],
+     "b": [
+      191,
+      218
+     ],
+     "answer": "text",
+     "text": "[redacted],",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      789,
+      796
+     ],
+     "b": [
+      786,
+      786
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      797,
+      870
+     ],
+     "b": [
+      787,
+      793
+     ],
+     "answer": "text",
+     "text": "[stamp: [illegible] AUTOMATICALLY [illegible] [?5200.10?]]",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p003",
+   "settled_at": 1798325331,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 252,
+     "sha256": "48e67f9144fe66a37fd27ae01949bb5829e3d801c7794753ed3b2d2d17c8561c"
+    },
+    {
+     "reader": "r2",
+     "bytes": 250,
+     "sha256": "be34d27ef2d81443c7d2345cf119f8e6c8a0eea67c7c6d1fce581150f8437364"
+    },
+    {
+     "reader": "r3",
+     "bytes": 56,
+     "sha256": "58f42b0680d62fcf03b6ea5f30eca895ecbba67a6962404b656d1abbe41ea9cb"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      7,
+      16
+     ],
+     "b": [
+      7,
+      15
+     ],
+     "answer": "text",
+     "text": "[?195?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      30,
+      42
+     ],
+     "b": [
+      29,
+      40
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      129,
+      158
+     ],
+     "b": [
+      127,
+      156
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
