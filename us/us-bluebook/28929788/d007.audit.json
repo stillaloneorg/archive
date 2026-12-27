@@ -1,0 +1,301 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929788/d007",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "famverse",
+   "family": "claude",
+   "model": "claude-sonnet-5-6",
+   "effort": "1.5",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r4": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p002",
+   "settled_at": 1798377256,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2364,
+     "sha256": "7a00353d5379382923a622dac047b72bb90e0d5bc1920fa126208c8361faf745"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2389,
+     "sha256": "0fee4f59b99a39302e486d4e5407569208cf42a240edde89129e80385b2c29fb"
+    },
+    {
+     "reader": "r3",
+     "bytes": 187,
+     "sha256": "89468cd9d1d3aa4c934282275d3c389a32987de91e6f2b75a2b66c7c934ce46f"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      13
+     ],
+     "b": [
+      0,
+      29
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      53,
+      53
+     ],
+     "b": [
+      69,
+      154
+     ],
+     "answer": "text",
+     "text": "[illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      258,
+      309
+     ],
+     "b": [
+      359,
+      359
+     ],
+     "answer": "text",
+     "text": "FOR VICTORY BUY UNITED STATES WAR BONDS AND STAMPS",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      567,
+      575
+     ],
+     "b": [
+      617,
+      626
+     ],
+     "answer": "text",
+     "text": "Lt Col",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2115,
+      2115
+     ],
+     "b": [
+      2166,
+      2178
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2135,
+      2147
+     ],
+     "b": [
+      2198,
+      2198
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2207,
+      2239
+     ],
+     "b": [
+      2266,
+      2302
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2253,
+      2277
+     ],
+     "b": [
+      2316,
+      2331
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2294,
+      2299
+     ],
+     "b": [
+      2348,
+      2354
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2308,
+      2338
+     ],
+     "b": [
+      2363,
+      2363
+     ],
+     "answer": "text",
+     "text": "[stamp: 1003295]",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p003",
+   "settled_at": 1798325279,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1470,
+     "sha256": "c5c4e820c98ed07302877bbec19eb89b5a34799ffff252a68d86e9d21d7248f9"
+    },
+    {
+     "reader": "r4",
+     "bytes": 1475,
+     "sha256": "7553fa1b98cf6c1fa8b695a0761a6e4811242906ef6a69c3866d7337290a48fa"
+    },
+    {
+     "reader": "r3",
+     "bytes": 55,
+     "sha256": "439188fc619a526e8c598fbe19cd3532f85ac2ba6a024aa3b1e6e08c00c0b622"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      1423,
+      1437
+     ],
+     "b": [
+      1423,
+      1436
+     ],
+     "answer": "text",
+     "text": "[illegible] [?Natoli?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1451,
+      1470
+     ],
+     "b": [
+      1450,
+      1474
+     ],
+     "answer": "text",
+     "text": "[?Mr?]. [?Briggs?] [?74153?]]",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p004",
+   "settled_at": 1798325279,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1079,
+     "sha256": "488ade5cca5d829a06e96fb8f93002eb14c54f10f2f83505f92dae8ded9a33f5"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1092,
+     "sha256": "ff24f8766878c9c9de9beba8df8e2de85c29c870123d2e50f487a1ba4f1bf4e5"
+    },
+    {
+     "reader": "r3",
+     "bytes": 57,
+     "sha256": "b4bbc98faf9ad8c6272fcf6fba5f675aef16b35e2cbfaa300135c3a7bbd29851"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      34,
+      58
+     ],
+     "b": [
+      34,
+      34
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      86,
+      86
+     ],
+     "b": [
+      62,
+      86
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      924,
+      935
+     ],
+     "b": [
+      924,
+      948
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
