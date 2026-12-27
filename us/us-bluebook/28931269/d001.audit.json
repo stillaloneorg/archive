@@ -1,0 +1,193 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28931269/d001",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "kenzo",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "high",
+   "project": false
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "settled_at": 1798333983,
+   "rule": "layout-5",
+   "look": "look-1",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 786,
+     "sha256": "82c125272cf4e472e8f50df2f5d9b0f9af0eff21f61d60004884c4bf93dd5f35"
+    },
+    {
+     "reader": "r2",
+     "bytes": 778,
+     "sha256": "89e8f4a0ec4c5f93c3f85e75d8605d166a3946c475dbd6b48ebcf933dbaa837f"
+    },
+    {
+     "reader": "r3",
+     "bytes": 154,
+     "sha256": "03aed3c021ba0945240e471aa9c952a6f357af709bc11ef30b0ed83748a1ecbb"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      11
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      25,
+      47
+     ],
+     "b": [
+      36,
+      48
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      112,
+      115
+     ],
+     "b": [
+      113,
+      116
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      146,
+      146
+     ],
+     "b": [
+      147,
+      158
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      373,
+      392
+     ],
+     "b": [
+      385,
+      385
+     ],
+     "answer": "text",
+     "text": "Estimated\nMeasured",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      405,
+      405
+     ],
+     "b": [
+      398,
+      417
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      421,
+      456
+     ],
+     "b": [
+      433,
+      473
+     ],
+     "answer": "text",
+     "text": "[handwritten: [illegible] Ball with tail",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      473,
+      492
+     ],
+     "b": [
+      490,
+      490
+     ],
+     "answer": "text",
+     "text": "Estimated\nMeasured",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      499,
+      499
+     ],
+     "b": [
+      497,
+      516
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      722,
+      726
+     ],
+     "b": [
+      739,
+      744
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      751,
+      779
+     ],
+     "b": [
+      769,
+      770
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
