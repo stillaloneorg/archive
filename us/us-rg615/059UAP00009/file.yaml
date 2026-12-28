@@ -1,0 +1,43 @@
+{
+ "file": "us-rg615/059UAP00009",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-rg615/059UAP00009.yaml",
+  "commit": "4e79c5dc122a480229959171025c370a638798bc",
+  "blob": "12bfb517c4d2a453f6692350528be8c398367f44"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-rg615/059UAP00009/p001",
+   "sha256": "8dbde23cab0d728cab3ef8db611fdc981053ad9320a0ce0a31beefb9c026b922",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-rg615/059UAP00009/p002",
+   "sha256": "71c757e89996e6472b2cac5eeb0698485e6b10663f249511d37b1047d5b89d62",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/us-rg615/059UAP00009/p003",
+   "sha256": "6555f1fa2b36eea4f8908ae53b86e1e20865d07fba558e5dc37333776b501dd4",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 3
+  }
+ ],
+ "retired": []
+}
