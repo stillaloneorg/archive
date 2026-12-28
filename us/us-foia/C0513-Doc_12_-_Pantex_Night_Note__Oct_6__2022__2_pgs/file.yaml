@@ -1,0 +1,35 @@
+{
+ "file": "us-foia/C0513-Doc_12_-_Pantex_Night_Note__Oct_6__2022__2_pgs",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-foia/C0513-Doc_12_-_Pantex_Night_Note__Oct_6__2022__2_pgs.yaml",
+  "commit": "bc216b4c526b0ff30d8e177cecf2f23ab76d747a",
+  "blob": "d33d4a9687673cfb89a144cafce67885be4d7e3e"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_12_-_Pantex_Night_Note__Oct_6__2022__2_pgs/p001",
+   "sha256": "01b9e44272c8293a7c59a38986df94da3c1f90998407ccded4f3fee2c6cdc7d2",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_12_-_Pantex_Night_Note__Oct_6__2022__2_pgs/p002",
+   "sha256": "f84aa75f38036b00e22a19f9d0dc8ef67b0ed76fc1592a6b79161c92db8b06eb",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 2
+  }
+ ],
+ "retired": []
+}
