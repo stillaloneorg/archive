@@ -1,0 +1,188 @@
+{
+ "format": 1,
+ "document": "us-osd-uap/20-F-0163.pdf/d123",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p040",
+   "settled_at": 1798448836,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 707,
+     "sha256": "66eb7eb9d39e779b1c4378fee9b4182f9366168e74367281dd023778595a7046"
+    },
+    {
+     "reader": "r2",
+     "bytes": 712,
+     "sha256": "9065de75c45b4ab12937dd72cc390e188152a03dc257ee7a885f3508e18bd996"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p041",
+   "settled_at": 1798448836,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 867,
+     "sha256": "c2639218e97e905c5652a57c63a9486f07f991508cf40a78e53f7df7e9d2741e"
+    },
+    {
+     "reader": "r2",
+     "bytes": 873,
+     "sha256": "82901f6391a789f6f59b6ff4ee319b9a8f2fb686600a3f48ab9259ad58194700"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p042",
+   "settled_at": 1798448836,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 864,
+     "sha256": "5e7b386fc8b4ac6742ee1fa70af6da80d0956509f706702e9daee4ebf18c4f0e"
+    },
+    {
+     "reader": "r2",
+     "bytes": 870,
+     "sha256": "f438c2e53a3b9c3f41cc95e8778d260682ef2461a6f4e51cba2db61fbaede71b"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p043",
+   "settled_at": 1798448836,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2569,
+     "sha256": "61f71a95abe9678934848f30b816654db9e6684b656c462990b4990aaa1978dc"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2573,
+     "sha256": "4ea5f9c365da9d1f69c9e0b14efaa2529de1e767e0ad8416f265862ac788e2cd"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p044",
+   "settled_at": 1798448836,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 748,
+     "sha256": "24680914b7d2c08d9c6a4494ef8dc2dfd4ad81cfb21bbd9d42d5258addbbafb6"
+    },
+    {
+     "reader": "r2",
+     "bytes": 753,
+     "sha256": "35de8d517b6b01adad17021e0a4feb76e0dee043db7ccba0542bfcd6f924ed29"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p045",
+   "settled_at": 1798448836,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 884,
+     "sha256": "4112e00d1ca83f13bc01492f427a8a3468305fa6bd096175d5ac91347b6e8fc0"
+    },
+    {
+     "reader": "r2",
+     "bytes": 890,
+     "sha256": "b499fd082aa23130e82c19ad75bddf49f02683fcb5be7d5edd184754cd5fb297"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p046",
+   "settled_at": 1798448836,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 758,
+     "sha256": "aed32c28f611042e4e511b0c98fc622f693f964cfb3a67f8fbf6f7c4c48c5c29"
+    },
+    {
+     "reader": "r2",
+     "bytes": 764,
+     "sha256": "e07549e26b4d9f4cd1df35b7279271d87d5db4d16ea2da2f19ad3b8460362912"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p047",
+   "settled_at": 1798448836,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2259,
+     "sha256": "daefa45b0241a8473e3b916a57e7b8a53e4664b23c1f037579bf0e1dac56f328"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2264,
+     "sha256": "4b2be21fba90fb93d336508cc9199b367b3d0d9ccc1c014ffea355827b6d800c"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p048",
+   "settled_at": 1798448836,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 899,
+     "sha256": "873b55640a83770425bfb6d6039133218744f6db0d4a6ba11878e4b8dea9d004"
+    },
+    {
+     "reader": "r2",
+     "bytes": 902,
+     "sha256": "cebd9103bec46cadf605c39ee43a5f63874f2ecb62c0667851df60f46030d173"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
