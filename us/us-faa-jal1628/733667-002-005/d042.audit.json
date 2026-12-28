@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "document": "us-faa-jal1628/733667-002-005/d042",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p058",
+   "settled_at": 1798460156,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 346,
+     "sha256": "9dc3c66982b729e9a56dff4658867ba942dc8d5315a4ae3e55fd1e9529575541"
+    },
+    {
+     "reader": "r2",
+     "bytes": 346,
+     "sha256": "9dc3c66982b729e9a56dff4658867ba942dc8d5315a4ae3e55fd1e9529575541"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
