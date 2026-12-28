@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-331-120752-numeric-files-1944-1945-37153-german-armament-equipment-documents/d003",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p003",
+   "settled_at": 1798439040,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 634,
+     "sha256": "7f2cc78af585b4bc6f869515327f127b62ecad537c75493f75e12d608e693e3a"
+    },
+    {
+     "reader": "r2",
+     "bytes": 630,
+     "sha256": "3aad52c07453f4a018dded7f0ec59c5915b60e685c6d7af434315f4d48f91dd4"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
