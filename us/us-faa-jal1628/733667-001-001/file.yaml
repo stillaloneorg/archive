@@ -1,0 +1,106 @@
+{
+ "file": "us-faa-jal1628/733667-001-001",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-faa-jal1628/733667-001-001.yaml",
+  "commit": "96f44b4b7c97700900958066fd1e16b281e9dd79",
+  "blob": "3a9bff41a509f2f5de750f5b9a1f9613d6978f6c"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-faa-jal1628/733667-001-001/p002",
+   "sha256": "bbb12b2e861b307bd434f6fc2f960e74e9b2afa3d266ddb5e8c96ca000cf095f",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/us-faa-jal1628/733667-001-001/p003",
+   "sha256": "9e7d2510cadf9da8800412ac678ff87ccab9bf067af5ba634c6e9eb9763849a9",
+   "text": "publish"
+  },
+  {
+   "page": "p004",
+   "position": 4,
+   "scan": "shown",
+   "address": "scans/us-faa-jal1628/733667-001-001/p004",
+   "sha256": "58e9f4e1bec8a2708eeb9b009407521d3b3967040c7f59ca68d5c80ac840ad46",
+   "text": "publish"
+  },
+  {
+   "page": "p005",
+   "position": 5,
+   "scan": "shown",
+   "address": "scans/us-faa-jal1628/733667-001-001/p005",
+   "sha256": "f2a2e3b24c064eaa16c0ce14278e49509d43f0edd30022878f0f38b1d109d36d",
+   "text": "publish"
+  },
+  {
+   "page": "p006",
+   "position": 6,
+   "scan": "shown",
+   "address": "scans/us-faa-jal1628/733667-001-001/p006",
+   "sha256": "ce162c4b84197bc8cd474fa415ce2d787625bf75158711cc41536fdf1a026d4f",
+   "text": "publish"
+  },
+  {
+   "page": "p007",
+   "position": 7,
+   "scan": "shown",
+   "address": "scans/us-faa-jal1628/733667-001-001/p007",
+   "sha256": "86853d467e2c517ecfc7949c6ebcd31ab53b9b2308a6c1c8bdff02b16185ba97",
+   "text": "publish"
+  },
+  {
+   "page": "p008",
+   "position": 8,
+   "scan": "shown",
+   "address": "scans/us-faa-jal1628/733667-001-001/p008",
+   "sha256": "74b8f950217aefcdb93f235bebe13471dd6be8ee9cbcd4cc63ef27a59e4c5fb3",
+   "text": "publish"
+  },
+  {
+   "page": "p009",
+   "position": 9,
+   "scan": "shown",
+   "address": "scans/us-faa-jal1628/733667-001-001/p009",
+   "sha256": "3512337f098c4a16ae8c740701389245496e24ef3951c54ccd4bf3e8cb57653c",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 1
+  },
+  {
+   "document": "d002",
+   "first": 2,
+   "last": 2
+  },
+  {
+   "document": "d003",
+   "first": 3,
+   "last": 3
+  },
+  {
+   "document": "d004",
+   "first": 4,
+   "last": 9
+  }
+ ],
+ "retired": []
+}
