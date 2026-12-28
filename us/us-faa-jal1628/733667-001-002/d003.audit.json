@@ -1,0 +1,191 @@
+{
+ "format": 1,
+ "document": "us-faa-jal1628/733667-001-002/d003",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.2-astra",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p004",
+   "settled_at": 1798481675,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 644,
+     "sha256": "e44e9cf783434511f6fd40fa35a8fac30e3c8f522609f53e5ffebc084680e636"
+    },
+    {
+     "reader": "r2",
+     "bytes": 620,
+     "sha256": "f26945c5fc671c36e46f61473d60407a0ea026492a37630d5dc4e7eaf0d8f547"
+    },
+    {
+     "reader": "r3",
+     "bytes": 149,
+     "sha256": "8dce17a5120f1f908995c366bd71855a6ec22a14138c4d866ec2249f78dffd3e"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      20,
+      23
+     ],
+     "b": [
+      20,
+      21
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      75,
+      78
+     ],
+     "b": [
+      73,
+      74
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      140,
+      143
+     ],
+     "b": [
+      136,
+      137
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      204,
+      207
+     ],
+     "b": [
+      198,
+      199
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      255,
+      258
+     ],
+     "b": [
+      247,
+      248
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      310,
+      356
+     ],
+     "b": [
+      300,
+      343
+     ],
+     "answer": "text",
+     "text": "| Transcript of Interview with First [?Oficer?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      367,
+      370
+     ],
+     "b": [
+      354,
+      355
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      425,
+      490
+     ],
+     "b": [
+      410,
+      473
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      534,
+      537
+     ],
+     "b": [
+      517,
+      518
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      580,
+      583
+     ],
+     "b": [
+      561,
+      562
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      632,
+      635
+     ],
+     "b": [
+      611,
+      612
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
