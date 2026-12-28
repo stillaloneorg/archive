@@ -1,0 +1,11 @@
+{
+  "state": "pending",
+  "manifest_sha256": "960e0b2fd6cae644f82ff0171279d68a0b404b53e2414fef144c42a04a403524",
+  "submitted_at": 1798452930,
+  "calendars": [
+    "https://alice.btc.calendar.opentimestamps.org",
+    "https://bob.btc.calendar.opentimestamps.org",
+    "https://btc.calendar.catallaxy.com",
+    "https://finney.calendar.eternitywall.com"
+  ]
+}
