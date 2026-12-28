@@ -1,0 +1,69 @@
+{
+ "file": "us-faa-jal1628/733667-001-012",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-faa-jal1628/733667-001-012.yaml",
+  "commit": "96f44b4b7c97700900958066fd1e16b281e9dd79",
+  "blob": "825379339efd75b461f271e7e820749e9ee06fcb"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-faa-jal1628/733667-001-012/p002",
+   "sha256": "9a6a08166300c3cfaaadfc736ad7b88a397ed3ec9b1988ccbe4333c124f7c3d8",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/us-faa-jal1628/733667-001-012/p003",
+   "sha256": "2abc7e4e242bd0a02ca71857fd864abeeab25fcf86c04c54a74ba070c168fad6",
+   "text": "publish"
+  },
+  {
+   "page": "p004",
+   "position": 4,
+   "scan": "shown",
+   "address": "scans/us-faa-jal1628/733667-001-012/p004",
+   "sha256": "b2c27143e76762e64c876e0f1a2f6edba8c775c863c8e20a2e196026042196d7",
+   "text": "publish"
+  },
+  {
+   "page": "p005",
+   "position": 5,
+   "scan": "shown",
+   "address": "scans/us-faa-jal1628/733667-001-012/p005",
+   "sha256": "1d2a98b464d0f1a510576738ae0f0ef3d33b2364e1c3d40a1c530ed2b9c741eb",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 1
+  },
+  {
+   "document": "d002",
+   "first": 2,
+   "last": 2
+  },
+  {
+   "document": "d003",
+   "first": 3,
+   "last": 5
+  }
+ ],
+ "retired": []
+}
