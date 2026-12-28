@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "document": "us-osd-uap/20-F-0164.pdf/d113",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p396",
+   "settled_at": 1798454573,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 582,
+     "sha256": "9f280f844ce7d5208c695438c7431bf59edb7f1111126a2fc2467c0b7fc45549"
+    },
+    {
+     "reader": "r2",
+     "bytes": 586,
+     "sha256": "fc90c43d7fb02b77387094865a59124705b5d02fce4d7bcd252d091391c24176"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
