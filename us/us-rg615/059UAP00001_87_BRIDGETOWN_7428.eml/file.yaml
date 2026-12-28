@@ -1,0 +1,43 @@
+{
+ "file": "us-rg615/059UAP00001_87_BRIDGETOWN_7428.eml",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-rg615/059UAP00001_87_BRIDGETOWN_7428.eml.yaml",
+  "commit": "4e79c5dc122a480229959171025c370a638798bc",
+  "blob": "b134da56befc5b8a5578431a747efaa05a1d702d"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-rg615/059UAP00001_87_BRIDGETOWN_7428.eml/p001",
+   "sha256": "7247d171286f1074a991a386bc13b8f2c7efa04c442e72c35387e95c4986e674",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-rg615/059UAP00001_87_BRIDGETOWN_7428.eml/p002",
+   "sha256": "7bbc46b6494576d5ca9bb89d94ec1d73477ef56535a94bde962e1afdc71bb05b",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/us-rg615/059UAP00001_87_BRIDGETOWN_7428.eml/p003",
+   "sha256": "86b1df6c0b01f2117093b9ef30f60bba761ecc845dcd9a01e4e6d3c66b5fcbb9",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 3
+  }
+ ],
+ "retired": []
+}

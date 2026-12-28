@@ -1,0 +1,80 @@
+{
+ "format": 1,
+ "document": "us-rg615/059UAP00001_87_BRIDGETOWN_7428.eml/d001",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "settled_at": 1798416919,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1504,
+     "sha256": "42440893f66d0fb326f4923a3c83121c996bfde7e6a9c135c87efa553be0fea2"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1504,
+     "sha256": "42440893f66d0fb326f4923a3c83121c996bfde7e6a9c135c87efa553be0fea2"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p002",
+   "settled_at": 1798416919,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 554,
+     "sha256": "97be2d351f1324dd3ca0f863efd7d6ee5d4d7478cd775e5626788f4bc8b97af7"
+    },
+    {
+     "reader": "r2",
+     "bytes": 554,
+     "sha256": "97be2d351f1324dd3ca0f863efd7d6ee5d4d7478cd775e5626788f4bc8b97af7"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p003",
+   "settled_at": 1798416919,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 166,
+     "sha256": "499f57e3aa2d497dca180d4c67751a9423d2b382b9581c1a4c4c37c5562e6b32"
+    },
+    {
+     "reader": "r2",
+     "bytes": 166,
+     "sha256": "499f57e3aa2d497dca180d4c67751a9423d2b382b9581c1a4c4c37c5562e6b32"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
