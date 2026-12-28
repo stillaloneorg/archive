@@ -1,0 +1,134 @@
+{
+ "format": 1,
+ "document": "us-faa-jal1628/733667-001-011/d011",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p074",
+   "settled_at": 1798446752,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1578,
+     "sha256": "e8c8c66993b5682c4e751fc7ec63370be5dcc916ce49ddacb6cc816099653f87"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1592,
+     "sha256": "333b952f821503179b535ec4c205018220f933c90c0cf891d86eb4e3bfac9969"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p075",
+   "settled_at": 1798446752,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1429,
+     "sha256": "856a65cefa815fe3c9b41c00fc5bedee965539515a754008fbffb215f8d04720"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1445,
+     "sha256": "5f1da7e466e7056f82b39a7fe6de65a3e0351c974ecc0524fd70d51815c4b7e6"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p076",
+   "settled_at": 1798446752,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1779,
+     "sha256": "51fbbce162c8cf7e220d6cdf7322f47b428d6263ea4f84da6a558572cdc200fe"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1793,
+     "sha256": "aa98b9bf48651e55f6cdf97ac8f8ffeb4cf178ee57abb29417a4ee667006fe09"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p077",
+   "settled_at": 1798446752,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1104,
+     "sha256": "7419e80d554fd6f7af41586af198f0247f0adacde6e6a2630fc590382627f1c7"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1122,
+     "sha256": "8b6b695cb7db1564b99266f51ecc72aa4f90bc4dda02ec0392d1fd00559f7aa7"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p078",
+   "settled_at": 1798446752,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 591,
+     "sha256": "8114d318f481ba9c3de3d5179eb7589c6edf972943912807b07c2461d30665aa"
+    },
+    {
+     "reader": "r2",
+     "bytes": 594,
+     "sha256": "1c81d5ceb361ee050167ecd61157b70e9bf10da383a9789e9dc1848f82abd702"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p079",
+   "settled_at": 1798446752,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 241,
+     "sha256": "25d82ef9ea6aa13f850c9d849c6cdf34d87fcad1992be7768b17299fe720faae"
+    },
+    {
+     "reader": "r2",
+     "bytes": 241,
+     "sha256": "25d82ef9ea6aa13f850c9d849c6cdf34d87fcad1992be7768b17299fe720faae"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
