@@ -1,0 +1,70 @@
+{
+ "format": 1,
+ "document": "us-faa-jal1628/733667-001-001/d002",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.2-astra",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p002",
+   "settled_at": 1798481575,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 709,
+     "sha256": "6ccaebdb3be6ce306799c971a3a311f0a07023eecf644dc5dad41811145dbf39"
+    },
+    {
+     "reader": "r2",
+     "bytes": 706,
+     "sha256": "4b60805f88b7ebd37c0e449ae4e4bbcd70e53882c4b030c963581680bd2ee5a9"
+    },
+    {
+     "reader": "r3",
+     "bytes": 19,
+     "sha256": "a527e9040c85c188716fadf564941241667616437571cc1adb748e35c72f852c"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      692,
+      708
+     ],
+     "b": [
+      692,
+      706
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
