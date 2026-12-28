@@ -1,0 +1,132 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-65-hs1-834228961-62-hq-83894-section-9/d111",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.2-astra",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p067",
+   "settled_at": 1798481815,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 748,
+     "sha256": "4f04f48fd752d5286998b508fed82682c302a45a31afac6105d71662907d759d"
+    },
+    {
+     "reader": "r2",
+     "bytes": 745,
+     "sha256": "f93a3ad3fa942d31d43ece0a6031b69fcc3aad45552c4b50ab904ccbf6babfe5"
+    },
+    {
+     "reader": "r3",
+     "bytes": 34,
+     "sha256": "96d39a5af76e8b80e708e45bd8c0a08b753cc393a756ce01945a43aee3e91f56"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      36,
+      57
+     ],
+     "b": [
+      36,
+      54
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      560,
+      560
+     ],
+     "b": [
+      557,
+      565
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      595,
+      603
+     ],
+     "b": [
+      600,
+      600
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p068",
+   "settled_at": 1798481815,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 57,
+     "sha256": "e67b915367272291d2c526148528e4bc8cccc6a7434e6f2f2e44ad104d249ae9"
+    },
+    {
+     "reader": "r2",
+     "bytes": 54,
+     "sha256": "34fb3964a017ce7a90aa5675a4e4ff6310c7cccfad20e85581c13472141afead"
+    },
+    {
+     "reader": "r3",
+     "bytes": 24,
+     "sha256": "25fdc524dd1624dc5420712a2d2797f02daa8c4361124ef2ba3126bfe6fbfbd8"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      16,
+      36
+     ],
+     "b": [
+      16,
+      33
+     ],
+     "answer": "text",
+     "text": "[?25?] 200 80 10.00]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
