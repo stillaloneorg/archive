@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "document": "us-foia/C0513-Doc_14_-_Investigative_Plan__Y18-127__Apr_28__2018__14_pgs/d010",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p007",
+   "settled_at": 1798458590,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 54,
+     "sha256": "ee44d0a8c954b16572c5b4bce239ba7a8079e3abcda2f96fc191df9c212119f0"
+    },
+    {
+     "reader": "r2",
+     "bytes": 55,
+     "sha256": "b9d25dfaa666f7292d2ad4aed2001cd47380a8089b8c390072a2fa5add6162c0"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
