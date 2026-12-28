@@ -1,0 +1,98 @@
+{
+ "format": 1,
+ "document": "us-osd-uap/20-F-0163.pdf/d068",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p213",
+   "settled_at": 1798450133,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2407,
+     "sha256": "156a740a4e89bb717939f54c9e0f29ca41fda830380e1a0419dcba9213222183"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2413,
+     "sha256": "961d0056ce006b7b7c47ab94a7e1ac00085d5c401d1cbfd062b2aa743a603dd5"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p214",
+   "settled_at": 1798450133,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 461,
+     "sha256": "0bd45f9285f743b47db09ddfd1177b84ec8d2e39ad8975a73f8f24e74a73ec23"
+    },
+    {
+     "reader": "r2",
+     "bytes": 464,
+     "sha256": "2dece440cbfc4aee7675cb5465deefb4e52f01b17ffb12e0ee9f80cedf2ef2bd"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p215",
+   "settled_at": 1798450133,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1207,
+     "sha256": "343abcbd6ddfaa72fb157e806450bf749cecd5979d4a10751088b02339c8190e"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1212,
+     "sha256": "5b1f171965f9ed69dae11e48f52b19334c84eafba4a6fc13da993031215cf976"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p216",
+   "settled_at": 1798450133,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1206,
+     "sha256": "1dc4f1298de7c38a21ec3b4cff23892839831d049ff7d3ae815ffff7ca498411"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1209,
+     "sha256": "4d53fca128c681ee62da6f13701a97be7553c1be8370636f6153081dbfbfa26b"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
