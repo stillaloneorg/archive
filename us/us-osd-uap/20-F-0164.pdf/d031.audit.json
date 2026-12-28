@@ -1,0 +1,116 @@
+{
+ "format": 1,
+ "document": "us-osd-uap/20-F-0164.pdf/d031",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p080",
+   "settled_at": 1798452538,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 869,
+     "sha256": "c66936f80644206ac4c572f90542a80e76abaac7a4f032a6c20db05a1f1f8a4b"
+    },
+    {
+     "reader": "r2",
+     "bytes": 879,
+     "sha256": "56a8c00c913212e2fd64e21b8835536f435c3f56bb3fab5122eb80a6c2a6472b"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p081",
+   "settled_at": 1798452538,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 807,
+     "sha256": "c32ab47b83eb025426e76c8b121547ae51c86c62e08c98aa404229c918dd16ff"
+    },
+    {
+     "reader": "r2",
+     "bytes": 817,
+     "sha256": "7676c7e94daa32aff6b603033ca880054eed230eb276d29dd69fd25aade2847c"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p082",
+   "settled_at": 1798452538,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1198,
+     "sha256": "54f8d24b5144fbb09ede240022d40b82e75d8fa25a0800b8631b0d56a5b0f8b6"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1213,
+     "sha256": "89f965e546b77dd90978cd6e7407b308f9192451b79cbb3bd0b2d537b4eceb39"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p083",
+   "settled_at": 1798452538,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1083,
+     "sha256": "1acae5fe27f1655036453f2b979e420df7264e3fe12391a3629f77714d6f174d"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1094,
+     "sha256": "0bb7f4b029e19f9b8ab14ddd0d26c35ee77d30ffdd5cf31453799f5a8acf3303"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p084",
+   "settled_at": 1798452538,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 637,
+     "sha256": "2913a5b415094d1afc1f8cd7a0f33df15db6045117f01295f84d8edec5c4efbb"
+    },
+    {
+     "reader": "r2",
+     "bytes": 648,
+     "sha256": "a243eba7cf8e63b8d40ad88fee7d8d2534bd655e5102017456fe97d1f9ffe3e1"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
