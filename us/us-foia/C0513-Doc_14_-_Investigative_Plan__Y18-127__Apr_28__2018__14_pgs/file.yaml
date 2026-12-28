@@ -1,0 +1,170 @@
+{
+ "file": "us-foia/C0513-Doc_14_-_Investigative_Plan__Y18-127__Apr_28__2018__14_pgs",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-foia/C0513-Doc_14_-_Investigative_Plan__Y18-127__Apr_28__2018__14_pgs.yaml",
+  "commit": "1542e28c1b0d40fa508e27ee32eb3eb844fbc745",
+  "blob": "de4a3fedadbf85f7aff5691c265eb5b437e3b32e"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_14_-_Investigative_Plan__Y18-127__Apr_28__2018__14_pgs/p001",
+   "sha256": "855f8b960af89b096cb162beb273cfa9ecab1da16c2b86bd94ad836522b57008",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_14_-_Investigative_Plan__Y18-127__Apr_28__2018__14_pgs/p002",
+   "sha256": "1c04b2101b93db63134f7c980d5259dbd21fa7d855fb41d408499463eb9daae9",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_14_-_Investigative_Plan__Y18-127__Apr_28__2018__14_pgs/p003",
+   "sha256": "93cd935273243f4c7597e0298b974e8925b3df6bbe25724466279d0cb5c394c3",
+   "text": "publish"
+  },
+  {
+   "page": "p004",
+   "position": 4,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_14_-_Investigative_Plan__Y18-127__Apr_28__2018__14_pgs/p004",
+   "sha256": "471f49f476f588d7c3afe083f64f324a0529932b68f139cc3f3871271f442743",
+   "text": "publish"
+  },
+  {
+   "page": "p005",
+   "position": 5,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_14_-_Investigative_Plan__Y18-127__Apr_28__2018__14_pgs/p005",
+   "sha256": "15d46f298d4f25416893da2330ea5e4eb2462bf66059dcfb3810ef7af28add09",
+   "text": "publish"
+  },
+  {
+   "page": "p006",
+   "position": 6,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_14_-_Investigative_Plan__Y18-127__Apr_28__2018__14_pgs/p006",
+   "sha256": "5c0b17073d00a234018a16213182cb09ab3b03470dc0533cf34509ffb90cd645",
+   "text": "publish"
+  },
+  {
+   "page": "p007",
+   "position": 7,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_14_-_Investigative_Plan__Y18-127__Apr_28__2018__14_pgs/p007",
+   "sha256": "3c3f67794e84df12f6d136edffb956e4569ee42a4bb00184e1777e8ddf4528a9",
+   "text": "publish"
+  },
+  {
+   "page": "p008",
+   "position": 8,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_14_-_Investigative_Plan__Y18-127__Apr_28__2018__14_pgs/p008",
+   "sha256": "a5bffe7b5dded5167d0a906bf32911b2bf1c26e0f57893f1bbfbf9a91a9f4386",
+   "text": "publish"
+  },
+  {
+   "page": "p009",
+   "position": 9,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_14_-_Investigative_Plan__Y18-127__Apr_28__2018__14_pgs/p009",
+   "sha256": "10068cb88da329d36e8ba35e9df897cd62da7555cce4c6d00f5e3c610ac2af00",
+   "text": "publish"
+  },
+  {
+   "page": "p010",
+   "position": 10,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_14_-_Investigative_Plan__Y18-127__Apr_28__2018__14_pgs/p010",
+   "sha256": "121776d79e97cd2855ac01b38f0ea632b9ec40e0f40424c3686eb58646842d55",
+   "text": "publish"
+  },
+  {
+   "page": "p011",
+   "position": 11,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_14_-_Investigative_Plan__Y18-127__Apr_28__2018__14_pgs/p011",
+   "sha256": "2ebea8a5677657ddda895d9a9b857b593ea3c3204821b7defa55e276810fe596",
+   "text": "publish"
+  },
+  {
+   "page": "p012",
+   "position": 12,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_14_-_Investigative_Plan__Y18-127__Apr_28__2018__14_pgs/p012",
+   "sha256": "b6cd34710ba99ba285f790a4c9a94d62f668593ec13c88cff29b068282cab5ff",
+   "text": "publish"
+  },
+  {
+   "page": "p013",
+   "position": 13,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_14_-_Investigative_Plan__Y18-127__Apr_28__2018__14_pgs/p013",
+   "sha256": "b4820773fb9db0052e7792537a0eb787c83c9d56af8b8ff0ab9d4c278d53e235",
+   "text": "publish"
+  },
+  {
+   "page": "p014",
+   "position": 14,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_14_-_Investigative_Plan__Y18-127__Apr_28__2018__14_pgs/p014",
+   "sha256": "2b24c671f31497b334c1b7eeeaaa1e0b73d73c9a80e68b2a13760ce56094e802",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 1
+  },
+  {
+   "document": "d002",
+   "first": 2,
+   "last": 2
+  },
+  {
+   "document": "d003",
+   "first": 3,
+   "last": 4
+  },
+  {
+   "document": "d009",
+   "first": 5,
+   "last": 6
+  },
+  {
+   "document": "d010",
+   "first": 7,
+   "last": 7
+  },
+  {
+   "document": "d005",
+   "first": 8,
+   "last": 9
+  },
+  {
+   "document": "d006",
+   "first": 10,
+   "last": 10
+  },
+  {
+   "document": "d011",
+   "first": 11,
+   "last": 14
+  }
+ ],
+ "retired": [
+  "d004",
+  "d007",
+  "d008"
+ ]
+}
