@@ -1,0 +1,62 @@
+{
+ "format": 1,
+ "document": "us-osd-uap/20-F-0164.pdf/d116",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p421",
+   "settled_at": 1798454753,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 687,
+     "sha256": "e4418f0466e5f66768e9355db94e641d0fb75ec474307060b60636932b6510f4"
+    },
+    {
+     "reader": "r2",
+     "bytes": 697,
+     "sha256": "201366bb0d1e6cf39d784468c1c21c0509e51ca77f80b3c6528f051f9caf48ac"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p422",
+   "settled_at": 1798454753,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1,
+     "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1,
+     "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
