@@ -1,0 +1,267 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-65-hs1-834228961-62-hq-83894-section-8/d063",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.2-astra",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p199",
+   "settled_at": 1798481720,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1719,
+     "sha256": "609c1943e42049e49914d3027394ff15fb91035dde916345bb4a71a62c61f9ed"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1771,
+     "sha256": "d2d756697b241a97ab2fb145d522c7992de2373d03e0b38a2052aa2c27a30c4d"
+    },
+    {
+     "reader": "r3",
+     "bytes": 181,
+     "sha256": "b028c97811886cdc457f7ec534024f7400df527b2b2c67bcd503fdaa456a37cd"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      20,
+      33
+     ],
+     "b": [
+      20,
+      20
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      57,
+      57
+     ],
+     "b": [
+      44,
+      48
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      129,
+      129
+     ],
+     "b": [
+      120,
+      133
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1343,
+      1356
+     ],
+     "b": [
+      1354,
+      1369
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1398,
+      1399
+     ],
+     "b": [
+      1411,
+      1424
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1466,
+      1466
+     ],
+     "b": [
+      1491,
+      1519
+     ],
+     "answer": "text",
+     "text": "[handwritten: [illegible]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1487,
+      1515
+     ],
+     "b": [
+      1540,
+      1540
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1586,
+      1594
+     ],
+     "b": [
+      1611,
+      1615
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1677,
+      1700
+     ],
+     "b": [
+      1698,
+      1724
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1719,
+      1719
+     ],
+     "b": [
+      1743,
+      1771
+     ],
+     "answer": "text",
+     "text": "[stamp: [?30?] NOV 20 1957]",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p200",
+   "settled_at": 1798481720,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 310,
+     "sha256": "c7b06305151e5c981553ba87b497eb2ffa39883f905dba1f68752ce0e83c7399"
+    },
+    {
+     "reader": "r2",
+     "bytes": 322,
+     "sha256": "ca8ffce44a35e5368748cfb18978e3fb05640adbbc45a688108f341ee4bc1dc1"
+    },
+    {
+     "reader": "r3",
+     "bytes": 163,
+     "sha256": "c3d13b5e10d741f9f7b88e4d9229e67e6c35c990d255f054b9a1abdaa71a8f2e"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      7,
+      55
+     ],
+     "b": [
+      7,
+      53
+     ],
+     "answer": "text",
+     "text": "[?MAILS?] [?AND?] [?FILES?] SECTION FBI U.S. DEPT. OF JUSTICE NOV 19",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      75,
+      125
+     ],
+     "b": [
+      73,
+      125
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      133,
+      154
+     ],
+     "b": [
+      133,
+      158
+     ],
+     "answer": "text",
+     "text": "REC'D - ESPIONAGE FBI",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      201,
+      206
+     ],
+     "b": [
+      205,
+      212
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      297,
+      310
+     ],
+     "b": [
+      303,
+      322
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
