@@ -1,0 +1,167 @@
+{
+ "format": 1,
+ "document": "us-rg615/00104775_27th_Fighter-Escort_Wing_History/d005",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.2-astra",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p067",
+   "settled_at": 1798481849,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1358,
+     "sha256": "ccbf7ea45897b44bdced58b44a630e2025e847448cdc0215b2b77d072ef27349"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1330,
+     "sha256": "00baaba91706673f252187c79318bd070f19cd6285991a8cd1228951fc3673a7"
+    },
+    {
+     "reader": "r3",
+     "bytes": 105,
+     "sha256": "eefa2d1edfe443b1c0a5f04b5e5830f1d8aed7884a79891efb327d9646ad3592"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      39
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      874,
+      887
+     ],
+     "b": [
+      913,
+      917
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1191,
+      1194
+     ],
+     "b": [
+      1221,
+      1224
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1244,
+      1291
+     ],
+     "b": [
+      1274,
+      1312
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1309,
+      1357
+     ],
+     "b": [
+      1330,
+      1330
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p068",
+   "settled_at": 1798481849,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 96,
+     "sha256": "7dfc3a7ac30bf15fc481e8ceee9179dec55749d6f78985dab4ee3e6139f575f9"
+    },
+    {
+     "reader": "r2",
+     "bytes": 77,
+     "sha256": "1a4ca5f9f9a6360bdfc44a36ead31eb2dc9558bcc4f0e780cb841b68bf790463"
+    },
+    {
+     "reader": "r3",
+     "bytes": 83,
+     "sha256": "9ffabb80da884f2eae91d716b09e99a4551df36573e3ca590800aec9b583f676"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      47
+     ],
+     "b": [
+      0,
+      38
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      48,
+      95
+     ],
+     "b": [
+      39,
+      77
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
