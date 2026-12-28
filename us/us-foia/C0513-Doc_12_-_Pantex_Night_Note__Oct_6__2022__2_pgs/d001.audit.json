@@ -1,0 +1,62 @@
+{
+ "format": 1,
+ "document": "us-foia/C0513-Doc_12_-_Pantex_Night_Note__Oct_6__2022__2_pgs/d001",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "settled_at": 1798458308,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1774,
+     "sha256": "8edcbd0db2fae17990708da326bcf69e9827851b61a9b64f931d2779631b0e04"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1780,
+     "sha256": "f11215dc2527abf57a52f8280e6e591cd916b4163e3ff0fd279481ce3d4edd51"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p002",
+   "settled_at": 1798458308,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 270,
+     "sha256": "c509647dba1aea8e978d1d40089c76437431c7038603caf986b46d48fd141118"
+    },
+    {
+     "reader": "r2",
+     "bytes": 271,
+     "sha256": "7502f4e9d0e66276fcca4e0d96cb5d9f6453f620649dc3a56082d2583078696c"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
