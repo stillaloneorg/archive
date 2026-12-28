@@ -1,0 +1,1642 @@
+{
+ "file": "us-nara-osi-ufo/45484701-001-001.pdf",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-nara-osi-ufo/45484701-001-001.pdf.yaml",
+  "commit": "7744c72e1abb96532f43886255d3302ec76431df",
+  "blob": "adb74ee25fe503735e56c08e51c64acf279cb53e"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p001",
+   "sha256": "84b1b707896bd5b568ac4f9887902437f552df5a0a278d06b6da8f516afab62b",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p002",
+   "sha256": "324f7daf7f6cc4cb26996618ca50462413baa30981844c0174127c564c9bb748",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p003",
+   "sha256": "5693e9c1c1ece029a8a4df22eed57502c5b5d72088669a5717ee91c6a619bb16",
+   "text": "publish"
+  },
+  {
+   "page": "p004",
+   "position": 4,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p004",
+   "sha256": "74f7800819f8613c99a57789edf4954300bd7f4199162ffa2435be8795b0edb7",
+   "text": "publish"
+  },
+  {
+   "page": "p005",
+   "position": 5,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p005",
+   "sha256": "b60ed022dd3912859cad1f95669f59b2aa3da2fea3838dbadd65143c52a8bc77",
+   "text": "publish"
+  },
+  {
+   "page": "p006",
+   "position": 6,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p006",
+   "sha256": "25c3df8a76262414c6915d200d3e07f8461cf7b8ad7cbf3ba6a83646c46d8937",
+   "text": "publish"
+  },
+  {
+   "page": "p007",
+   "position": 7,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p007",
+   "sha256": "8888aa088783be32bafdd7d70db9c71d3b5143caaca9b73b5041ea4cd53d1271",
+   "text": "publish"
+  },
+  {
+   "page": "p008",
+   "position": 8,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p008",
+   "sha256": "dfaafc6ac83bb587d2f992f02571373bb112110ac106a5713abfd17b104ca649",
+   "text": "publish"
+  },
+  {
+   "page": "p009",
+   "position": 9,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p009",
+   "sha256": "6fe3fc7fac2e6a803f3ab6f49a3d20b5299a30256b5a8e88dc9b178c063e8957",
+   "text": "publish"
+  },
+  {
+   "page": "p010",
+   "position": 10,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p010",
+   "sha256": "901c27c00ef2e84e2982fda3f7e3bcac2c09b65aef52a28b217f92bdca9f1a1d",
+   "text": "publish"
+  },
+  {
+   "page": "p011",
+   "position": 11,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p011",
+   "sha256": "95ea669bc70ba0f17c4b7de95bbc4f95d36b1068551850d9ba230dcbbfd93fa5",
+   "text": "publish"
+  },
+  {
+   "page": "p012",
+   "position": 12,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p012",
+   "sha256": "98f86309eabc821d731589ae715f4f5c6088914bea7b993fa82c7642dbee3b09",
+   "text": "publish"
+  },
+  {
+   "page": "p013",
+   "position": 13,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p013",
+   "sha256": "cd8f57989cdc2ca1aeb940b2d96c51b48d2605ed3afb1fb76bb6b8947fde99b9",
+   "text": "publish"
+  },
+  {
+   "page": "p014",
+   "position": 14,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p014",
+   "sha256": "4159f33a1878c89ae2bb7462953d50b93dd7a58a83490de63c38db250a8f5ca5",
+   "text": "publish"
+  },
+  {
+   "page": "p015",
+   "position": 15,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p015",
+   "sha256": "6c77f20c6d7dda11f1e7b2fe47bab2c2ab656eb6d3b34db6394e2a1218cfdf68",
+   "text": "publish"
+  },
+  {
+   "page": "p016",
+   "position": 16,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p016",
+   "sha256": "8e20c4808dcbcca3db84e4cdaefa97c88be71f5b4646da62721c77ba613466d0",
+   "text": "publish"
+  },
+  {
+   "page": "p017",
+   "position": 17,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p017",
+   "sha256": "0aa148b8e2251ace084eb59167ee93de1055839018d5323aefd877e4cccca0dd",
+   "text": "publish"
+  },
+  {
+   "page": "p018",
+   "position": 18,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p018",
+   "sha256": "f2b998f8624801ea67ddf4152300165160c24eb34eb617e9391e4e5ac0d5a476",
+   "text": "publish"
+  },
+  {
+   "page": "p019",
+   "position": 19,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p019",
+   "sha256": "d6166dee92c9491455247388fce0dbbd2ccfa4de9988730bef2d5c939d7b3366",
+   "text": "publish"
+  },
+  {
+   "page": "p020",
+   "position": 20,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p020",
+   "sha256": "cb88295a9b90dd643c47516aab5e4ef914ae3aea7a3888b577f8ebd8e2a1be56",
+   "text": "publish"
+  },
+  {
+   "page": "p021",
+   "position": 21,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p021",
+   "sha256": "5b9fac7cf5c87945bf9ec655228413198fd2788ddb36192d1efbd349cf70f2d0",
+   "text": "publish"
+  },
+  {
+   "page": "p022",
+   "position": 22,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p022",
+   "sha256": "71802a4602aa4c363ffb9e9a8f9c926d8a53633ec1514ec222a1ea671684b84b",
+   "text": "publish"
+  },
+  {
+   "page": "p023",
+   "position": 23,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p023",
+   "sha256": "b9e60bdfc1e5869b36a634f754c4ba1b53775770573b7ca9d9ce17eb407a208b",
+   "text": "publish"
+  },
+  {
+   "page": "p024",
+   "position": 24,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p024",
+   "sha256": "3708ec250a6855f520be92eaafc02e5c9ec0c8c487bb8083f97051fe24878bf0",
+   "text": "publish"
+  },
+  {
+   "page": "p025",
+   "position": 25,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p025",
+   "sha256": "7d0e22818488d272578a438149b49f3057761c67272c148582b683553e527b93",
+   "text": "publish"
+  },
+  {
+   "page": "p026",
+   "position": 26,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p026",
+   "sha256": "09ce8420acc8bc8c9a0965ab3e267e39d7acda4c4a1b9dd0f5336aa0e44bff64",
+   "text": "publish"
+  },
+  {
+   "page": "p027",
+   "position": 27,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p027",
+   "sha256": "2ed85130ae025bda14f380d99f3ad195dc88de69c39fc7d7ccbd59bae886f272",
+   "text": "publish"
+  },
+  {
+   "page": "p028",
+   "position": 28,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p028",
+   "sha256": "1ef05e3fb5c101ac9086b3503f8da978de1d4c6cfe4f324f11b8041c4b60c63e",
+   "text": "publish"
+  },
+  {
+   "page": "p029",
+   "position": 29,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p029",
+   "sha256": "a2fe4b8e0ef616f90f02beed1c1df5af6385b913e2631a3219de6cac665a3351",
+   "text": "publish"
+  },
+  {
+   "page": "p030",
+   "position": 30,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p030",
+   "sha256": "00515bd5a406bcbeb67474465b2778aa7380c6031caa5f99414a1c6f091a7e3e",
+   "text": "publish"
+  },
+  {
+   "page": "p031",
+   "position": 31,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p031",
+   "sha256": "46471fd725e98df5f918a14c44721658eaf127087cdc5c597fb38c0292ce85a9",
+   "text": "publish"
+  },
+  {
+   "page": "p032",
+   "position": 32,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p032",
+   "sha256": "4aecbf15353fd6d29f92252810e6649a0a5c4a36e2658fd9c71f5a30dc64d91f",
+   "text": "publish"
+  },
+  {
+   "page": "p033",
+   "position": 33,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p033",
+   "sha256": "f2b2d478880bb36cf10d881d0b5c22b79213f34c1f429c0def497cb7a231253c",
+   "text": "publish"
+  },
+  {
+   "page": "p034",
+   "position": 34,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p034",
+   "sha256": "ad3ce30fcb3122342e8b36f529303029d0db7ddd73f342a2d1ccf86605107d8c",
+   "text": "publish"
+  },
+  {
+   "page": "p035",
+   "position": 35,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p035",
+   "sha256": "4c334821e38b62891cb232d7cb7afd1732f9bdf0742c82f099338c090cabd4cc",
+   "text": "publish"
+  },
+  {
+   "page": "p036",
+   "position": 36,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p036",
+   "sha256": "79d480b2d261abd0244122867820bda63f6ce3700e39f2da12938f20993239da",
+   "text": "publish"
+  },
+  {
+   "page": "p037",
+   "position": 37,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p037",
+   "sha256": "69c238aa3566675e0eab843db8af6015aaabf37fecfeeecd544e30386a8e1040",
+   "text": "publish"
+  },
+  {
+   "page": "p038",
+   "position": 38,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p038",
+   "sha256": "a2917dbd69fa4e0b41ac9c99d0ef5a710a4fce0b2c9c6c4be08babb15048f729",
+   "text": "publish"
+  },
+  {
+   "page": "p039",
+   "position": 39,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p039",
+   "sha256": "91406c646003250e308bcdb398ec17323ed0034aa2682282425dd7db7a4853e0",
+   "text": "publish"
+  },
+  {
+   "page": "p040",
+   "position": 40,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p040",
+   "sha256": "e767730edec628ac39a4ec393d733adbd594ab7462040c75a994f62063493301",
+   "text": "publish"
+  },
+  {
+   "page": "p041",
+   "position": 41,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p041",
+   "sha256": "88c72838b9ddd577fdebf970e171bf763a9b03e608ec4147009a957fd1ad33ab",
+   "text": "publish"
+  },
+  {
+   "page": "p042",
+   "position": 42,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p042",
+   "sha256": "b0f41476115979248a37afbbce9126fe88a8c16734aeea2d759678a1ecf28a6b",
+   "text": "publish"
+  },
+  {
+   "page": "p043",
+   "position": 43,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p043",
+   "sha256": "5b1ffcdd05b176dc3f3c8808cc3917ca612b1c42469be5d66d706c7c320b9f33",
+   "text": "publish"
+  },
+  {
+   "page": "p044",
+   "position": 44,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p044",
+   "sha256": "1d41df7b33606867146ea3542671ebdce3d96c6c068e01313be18b50a4bc0e8f",
+   "text": "publish"
+  },
+  {
+   "page": "p045",
+   "position": 45,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p045",
+   "sha256": "366c531a5b8ec68b0979fab610bbc7e95a80f78e0cb08c53dae1ee70b31f7467",
+   "text": "publish"
+  },
+  {
+   "page": "p046",
+   "position": 46,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p046",
+   "sha256": "021bbb103ece1d721875719ce729b3c54a403bdef6eef6fa9316645396835966",
+   "text": "publish"
+  },
+  {
+   "page": "p047",
+   "position": 47,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p047",
+   "sha256": "b0702e12f2e08ec7e229994b1d3c72a6a57d51ec0160609afe54e37577adabf0",
+   "text": "publish"
+  },
+  {
+   "page": "p048",
+   "position": 48,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p048",
+   "sha256": "dbe4e75e9b4275adc9566d813ef60f76e12c240c8ebefe017ae385bb5a467b27",
+   "text": "publish"
+  },
+  {
+   "page": "p049",
+   "position": 49,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p049",
+   "sha256": "ba45d227c56b7684885780147b743b44ed282b0d61ee755293721eba9345fd5b",
+   "text": "publish"
+  },
+  {
+   "page": "p050",
+   "position": 50,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p050",
+   "sha256": "e2094a5a58824900f7489e0f30242112c2fd93d81e77a6aa6b395825248f636b",
+   "text": "publish"
+  },
+  {
+   "page": "p051",
+   "position": 51,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p051",
+   "sha256": "2974e752fd03c0b86db09692a8f71ebb2800ad2ac59c46ca46890d329f10e169",
+   "text": "publish"
+  },
+  {
+   "page": "p052",
+   "position": 52,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p052",
+   "sha256": "b72b4768c4c0a593f0571bd8d0d55557a1ad1e062ea4fcbf7b6be680d3b4b2e1",
+   "text": "publish"
+  },
+  {
+   "page": "p053",
+   "position": 53,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p053",
+   "sha256": "c6a32ba762e97e2f9b8a0e89cb4e4a90e44e824aa18df2f527bc178770c6b82d",
+   "text": "publish"
+  },
+  {
+   "page": "p054",
+   "position": 54,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p054",
+   "sha256": "76434073fe5ca06397bd0849c255abddf27a91057800c09d9a4ad23cf09c82d3",
+   "text": "publish"
+  },
+  {
+   "page": "p055",
+   "position": 55,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p055",
+   "sha256": "3c3705177c5afe5ae27a9a2def5e8f6f3e38aa0ccb09186e3373ec35624ee3e8",
+   "text": "publish"
+  },
+  {
+   "page": "p056",
+   "position": 56,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p056",
+   "sha256": "84f5d722a75c8cc39c5838ebb2202e98c7096085e0cff3c92c657aa5bb8f2585",
+   "text": "publish"
+  },
+  {
+   "page": "p057",
+   "position": 57,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p057",
+   "sha256": "ed7f8c8787dfbe1545263a73e1eba1998a3178386f3d7e333be0b2afb1d4f7cc",
+   "text": "publish"
+  },
+  {
+   "page": "p058",
+   "position": 58,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p058",
+   "sha256": "d7de447ecf0c2b587ef53ac6117062a62c88fe10c41872b9d8fdd60283a94fbe",
+   "text": "publish"
+  },
+  {
+   "page": "p059",
+   "position": 59,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p059",
+   "sha256": "376eca26aa892d2e9a11c4bd5f4f0f0e3ce5cb49266b8b4ec86334f57d151a68",
+   "text": "publish"
+  },
+  {
+   "page": "p060",
+   "position": 60,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p060",
+   "sha256": "43c2823285d6f834ff8f4bb98aec58893ff3b512fcbb5e586566d7ee30c27644",
+   "text": "publish"
+  },
+  {
+   "page": "p061",
+   "position": 61,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p061",
+   "sha256": "4882f5b2176e84f96d21658f45c05ab2c00e3669f2978a7e766b663752776786",
+   "text": "publish"
+  },
+  {
+   "page": "p062",
+   "position": 62,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p062",
+   "sha256": "85b39ed9a3638a5ddc5485e5bba63f137ddb07ab70765dc9a20ba4e88b3fbb12",
+   "text": "publish"
+  },
+  {
+   "page": "p063",
+   "position": 63,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p063",
+   "sha256": "c7967cd79e48bc01e808ef0d8a1cab74f0ba49a507eab2740cdbd9ace6d7a61d",
+   "text": "publish"
+  },
+  {
+   "page": "p064",
+   "position": 64,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p064",
+   "sha256": "9af338eddef862798cbfb34a5de324924ca48bc2d0e5f739c2a82e48b729bd6d",
+   "text": "publish"
+  },
+  {
+   "page": "p065",
+   "position": 65,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p065",
+   "sha256": "5038d43974c55ee3afcc507a3e61b3ff3874c9e1cd5fb3c01bcf10774cfd934e",
+   "text": "publish"
+  },
+  {
+   "page": "p066",
+   "position": 66,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p066",
+   "sha256": "d1629bef1c221fc2cb7e0a1d8974cfed5e89b27b2f3bae105660ebbcb0d8e187",
+   "text": "publish"
+  },
+  {
+   "page": "p067",
+   "position": 67,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p067",
+   "sha256": "58a301582c0efa4532e1b293ec6382ee311e3c3d2c1090664d46a376bde34337",
+   "text": "publish"
+  },
+  {
+   "page": "p068",
+   "position": 68,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p068",
+   "sha256": "168f4a2152d0a67edb5778305083aa2dcacc3f11ea164b361f9a19815cf0fafc",
+   "text": "publish"
+  },
+  {
+   "page": "p069",
+   "position": 69,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p069",
+   "sha256": "24244284959d4b2c9657d3c0a612548af447d212929cd6482cd3e3fdc75130fb",
+   "text": "publish"
+  },
+  {
+   "page": "p070",
+   "position": 70,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p070",
+   "sha256": "b4260afa7ff2c973bf4eafc63ca2d3055d53b2461ed8e987c104ed6ad63b9d03",
+   "text": "publish"
+  },
+  {
+   "page": "p071",
+   "position": 71,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p071",
+   "sha256": "1095f01e29cbb714e17a302623ced5189503eb0aafc5786189429c8651306eab",
+   "text": "publish"
+  },
+  {
+   "page": "p072",
+   "position": 72,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p072",
+   "sha256": "edc19e968335024ae5e4bfa47c245dc997c9c8d71200982ef51103769bcb9d6c",
+   "text": "publish"
+  },
+  {
+   "page": "p073",
+   "position": 73,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p073",
+   "sha256": "ac32c91be40a16ed50185a6381572b2bf8ee5e8dbdeca1f6339d1b34b75bc058",
+   "text": "publish"
+  },
+  {
+   "page": "p074",
+   "position": 74,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p074",
+   "sha256": "2178190c8a7924fe931dd14c060a86296e4afc6ea6ffb4a079785e18216e87ee",
+   "text": "publish"
+  },
+  {
+   "page": "p075",
+   "position": 75,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p075",
+   "sha256": "85e2bfd54f964c1d0b2d16277f54050bfa258d0002c7110033a8d01879bd8261",
+   "text": "publish"
+  },
+  {
+   "page": "p076",
+   "position": 76,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p076",
+   "sha256": "307046d235fbbfa7041814369ba54efba21cbfc11ebd740112840a0b603a4699",
+   "text": "publish"
+  },
+  {
+   "page": "p077",
+   "position": 77,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p077",
+   "sha256": "584b079b71445eb6ea630f8bde2be307429fcb8c183a50ccea0721afbf7ec982",
+   "text": "publish"
+  },
+  {
+   "page": "p078",
+   "position": 78,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p078",
+   "sha256": "b71d30ada10079b19b882acfec258bb940ebbd1dd63dc2bdb9f6fef58f48d890",
+   "text": "publish"
+  },
+  {
+   "page": "p079",
+   "position": 79,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p079",
+   "sha256": "d576df209eedc13f8b7ab717a559d1999b67b04b6bad2ac1347777627ce316c4",
+   "text": "publish"
+  },
+  {
+   "page": "p080",
+   "position": 80,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p080",
+   "sha256": "cd68d48c39971f6d4c6d1392632d4a2829158005dbc600d79121a33aa0b4af02",
+   "text": "publish"
+  },
+  {
+   "page": "p081",
+   "position": 81,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p081",
+   "sha256": "304148b951584063b72aec057614934b628defec56409622da559ce44bf8f334",
+   "text": "publish"
+  },
+  {
+   "page": "p082",
+   "position": 82,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p082",
+   "sha256": "90cfb81d883aead8444ebe790974bff2b678dc6d40be13a47ff1d69a9f17c4e7",
+   "text": "publish"
+  },
+  {
+   "page": "p083",
+   "position": 83,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p083",
+   "sha256": "13469ecc6621da65b3ec4e5f5efa0e1223337f5811e89c1a41c6b0ea3d8bee60",
+   "text": "publish"
+  },
+  {
+   "page": "p084",
+   "position": 84,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p084",
+   "sha256": "a17cbb51b222ff3844fde76e5a3fbdff3eb003ba575328616b9a5d63007abc6f",
+   "text": "publish"
+  },
+  {
+   "page": "p085",
+   "position": 85,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p085",
+   "sha256": "f28e9e3ca2d99faeee2067114b5d477a8c6c46f0486276ed914b97989d127d1f",
+   "text": "publish"
+  },
+  {
+   "page": "p086",
+   "position": 86,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p086",
+   "sha256": "cc9803d79070fcaa6bd5b4b507db3ef924404e18ea5defe75d49ae6783ecb2bd",
+   "text": "publish"
+  },
+  {
+   "page": "p087",
+   "position": 87,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p087",
+   "sha256": "5c0b6f6eea36fde3d63d6284f03f803524b26e429a47f9279be0a1ecd6688520",
+   "text": "publish"
+  },
+  {
+   "page": "p088",
+   "position": 88,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p088",
+   "sha256": "595b206338693afe27c375b091dc42c10f0bb3d85b002e3b4402299fc08ac1ca",
+   "text": "publish"
+  },
+  {
+   "page": "p089",
+   "position": 89,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p089",
+   "sha256": "45e9990349318c7605e8f6e2cef4b8c0cef0f2b338c5ec92857cdeaffbf2b4e6",
+   "text": "publish"
+  },
+  {
+   "page": "p090",
+   "position": 90,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p090",
+   "sha256": "5a5ba04f6e3e74591a360b281c75e1dbabb1a99980df10ec18d8b87b15804ad8",
+   "text": "publish"
+  },
+  {
+   "page": "p091",
+   "position": 91,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p091",
+   "sha256": "0cf71dc3ad3c7a1efcb59b8b76bb3fd8e7b30d075881b7f61df85b6c1bc50af5",
+   "text": "publish"
+  },
+  {
+   "page": "p092",
+   "position": 92,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p092",
+   "sha256": "120e8f8eb82ab7d2a4f1662fec8678b2a950cb7d05a5cc4835c55095a066ba3e",
+   "text": "publish"
+  },
+  {
+   "page": "p093",
+   "position": 93,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p093",
+   "sha256": "3f4eaced245be89849436625f31d8fbe90a5f71738d7deed773d40480281ce50",
+   "text": "publish"
+  },
+  {
+   "page": "p094",
+   "position": 94,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p094",
+   "sha256": "f4170545e73db65262c9ad76c4c272792a8883561dbda1d167a2769eb6cbdc98",
+   "text": "publish"
+  },
+  {
+   "page": "p095",
+   "position": 95,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p095",
+   "sha256": "4fce3c2eaf78addbfc675254af267049b0ac12bfafc18d2b11bfb5fda061b759",
+   "text": "publish"
+  },
+  {
+   "page": "p096",
+   "position": 96,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p096",
+   "sha256": "a7846a446de907895a7451ba3fe313f1872b820b84b1bb2c7d9e1b65b8bd59bf",
+   "text": "publish"
+  },
+  {
+   "page": "p097",
+   "position": 97,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p097",
+   "sha256": "3028b3149bc2f39e0ae9c7ab75e22ee41344df34d8fc3bbfe10be1ca12a03d2c",
+   "text": "publish"
+  },
+  {
+   "page": "p098",
+   "position": 98,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p098",
+   "sha256": "c8a6d92641dc0bd21504fb3a45291140274c1527b5da1b2b7671afbc612318ef",
+   "text": "publish"
+  },
+  {
+   "page": "p099",
+   "position": 99,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p099",
+   "sha256": "0efcf5f513415bcbcd634d4b7cc31458ac6db3abbaeb886033a64d805e0b15c9",
+   "text": "publish"
+  },
+  {
+   "page": "p100",
+   "position": 100,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p100",
+   "sha256": "82f88e03c50da64ae2cd722d6c4abe9e7a7fa529cbd057c61c450a9a143d94a2",
+   "text": "publish"
+  },
+  {
+   "page": "p101",
+   "position": 101,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p101",
+   "sha256": "4b767fd44b8850dffe9e4637c57539e42d1d13cdc6714c40464f3748b1516af1",
+   "text": "publish"
+  },
+  {
+   "page": "p102",
+   "position": 102,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p102",
+   "sha256": "fc8ab53f4c4d38857ad3898e2c5c7de4a0a0cfa7412ed9a7649aebcefc376640",
+   "text": "publish"
+  },
+  {
+   "page": "p103",
+   "position": 103,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p103",
+   "sha256": "e5586af2c985cdc51c9fc4d3837f5cde8efeb75cc4f57cbbc54d798a877c7653",
+   "text": "publish"
+  },
+  {
+   "page": "p104",
+   "position": 104,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p104",
+   "sha256": "9521d84679fe28012101f32a74eda762f3cc6c84e726e43692eb1e42208de837",
+   "text": "publish"
+  },
+  {
+   "page": "p105",
+   "position": 105,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p105",
+   "sha256": "a9c536f61166c400741bb89c25e70331f9500db94607c2dbd0a37d0e1183d808",
+   "text": "publish"
+  },
+  {
+   "page": "p106",
+   "position": 106,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p106",
+   "sha256": "f1bcd21503b9df3af3bda9ad75504dfd6c90c733b3817cf1581a73e66c9bd931",
+   "text": "publish"
+  },
+  {
+   "page": "p107",
+   "position": 107,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p107",
+   "sha256": "16d31db5eb3654f86834b420635d2929b3daf776d4b2a8a13a9e1f41b82e0b34",
+   "text": "publish"
+  },
+  {
+   "page": "p108",
+   "position": 108,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p108",
+   "sha256": "e0409499e647c3f83d5a0aa4661f984ff8f8c3c391a32e324daecc80656da575",
+   "text": "publish"
+  },
+  {
+   "page": "p109",
+   "position": 109,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p109",
+   "sha256": "f9bee5c36381c72d14df0805e87d4b4d3c5254a2ad6b37f7b4b52da2bc9db920",
+   "text": "publish"
+  },
+  {
+   "page": "p110",
+   "position": 110,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p110",
+   "sha256": "b7a6342cba4906e5fbdcc0c214ddccbd8d936e1f7625dce0727af61682aaa542",
+   "text": "publish"
+  },
+  {
+   "page": "p111",
+   "position": 111,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p111",
+   "sha256": "4de52a463e8dfb5a81d9ee073b964783fceb39a39973a0d0f345bdc2ff8bc976",
+   "text": "publish"
+  },
+  {
+   "page": "p112",
+   "position": 112,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p112",
+   "sha256": "5df980ea683eac69636c99f44f48b9329940e13b8391e296d6570dae9598c159",
+   "text": "publish"
+  },
+  {
+   "page": "p113",
+   "position": 113,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p113",
+   "sha256": "5a30654acf7e8ad9ad4da2e921f9bf3d6f93cf9e0ff4d99e17c584d9a1da8a19",
+   "text": "publish"
+  },
+  {
+   "page": "p114",
+   "position": 114,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p114",
+   "sha256": "59e8f1ed2b409a2a7cc27ed5edf78790cde01e43da98155331018f2cb15b9b71",
+   "text": "publish"
+  },
+  {
+   "page": "p115",
+   "position": 115,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p115",
+   "sha256": "b56bacb0125c5672af187a6b739bd6d6527d641caf2483ed1bcaf07f7a35aa8b",
+   "text": "publish"
+  },
+  {
+   "page": "p116",
+   "position": 116,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p116",
+   "sha256": "01267d3809f0a3bc2a3de0e8c49f485570c1cd1253b99f026510f1e683f71658",
+   "text": "publish"
+  },
+  {
+   "page": "p117",
+   "position": 117,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p117",
+   "sha256": "45bba64adafe998d8d57288d7f0fea37ecd015b1453f849f1f5a871742b6cd4b",
+   "text": "publish"
+  },
+  {
+   "page": "p118",
+   "position": 118,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p118",
+   "sha256": "2b5b68693b1e6688dca7fef5533b0613788cefa160df03f94a592c7777238a89",
+   "text": "publish"
+  },
+  {
+   "page": "p119",
+   "position": 119,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p119",
+   "sha256": "3692e937aa56ce440040ec3061b683979d853e23b6c7a96594b5eb5f0bd9eb1f",
+   "text": "publish"
+  },
+  {
+   "page": "p120",
+   "position": 120,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p120",
+   "sha256": "cc0ffbbc2736f3d0f9055fabd10a7a010d9794231f27b701b021ae536142ad92",
+   "text": "publish"
+  },
+  {
+   "page": "p121",
+   "position": 121,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p121",
+   "sha256": "dac9d4795347bfeae47351b3573fc05d5e1b19856890c6f189eea2d48c20d2e0",
+   "text": "publish"
+  },
+  {
+   "page": "p122",
+   "position": 122,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p122",
+   "sha256": "48f6fc8c44490147ad3b1e493ea79cd87e6ecce5fa1138c284115e511365bc43",
+   "text": "publish"
+  },
+  {
+   "page": "p123",
+   "position": 123,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p123",
+   "sha256": "11987bd71418fc14501e74ae8be4a05fc88ebcfde530abd0017e64583b7f2c5b",
+   "text": "publish"
+  },
+  {
+   "page": "p124",
+   "position": 124,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p124",
+   "sha256": "38b9859b47dd7f57d28a25498fc472eb4f27857cd40d4f0478c1d8a9b54e9929",
+   "text": "publish"
+  },
+  {
+   "page": "p125",
+   "position": 125,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p125",
+   "sha256": "1e260da041d35363812f4d09e2c4e6b4d470bbb4c10502b37dec03bb96d93db5",
+   "text": "publish"
+  },
+  {
+   "page": "p126",
+   "position": 126,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p126",
+   "sha256": "428df6d7bf90732be43e454b8704340376377797537830623a23b741cecbb655",
+   "text": "publish"
+  },
+  {
+   "page": "p127",
+   "position": 127,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p127",
+   "sha256": "c090c71724055eaffe38ed77a3c9e0ebc88da80d1f3db08bb9f5d422aab45d7e",
+   "text": "publish"
+  },
+  {
+   "page": "p128",
+   "position": 128,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p128",
+   "sha256": "7e573bfa013157e14559ea8c05f2b1795c157b210ef6c7579e6d37033ae1c2a5",
+   "text": "publish"
+  },
+  {
+   "page": "p129",
+   "position": 129,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p129",
+   "sha256": "1ab8eec561146018f2bf52b4e7f42974598190371cb294802d79c82492061dc8",
+   "text": "publish"
+  },
+  {
+   "page": "p130",
+   "position": 130,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p130",
+   "sha256": "d1b02145e7b1233888c18a8e44f0317c61a9eb48710947820eba901c9fe102f8",
+   "text": "publish"
+  },
+  {
+   "page": "p131",
+   "position": 131,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p131",
+   "sha256": "f97b7d114e1cc60c0fd28c707eab0894f71b7d3a6ff9dd0dd0a1c0a0c63cbd7a",
+   "text": "publish"
+  },
+  {
+   "page": "p132",
+   "position": 132,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p132",
+   "sha256": "cdc3e0e0a41e7da2005f9ceeb7dd139c5a9c1b55dfb48717e90f54aca67faf00",
+   "text": "publish"
+  },
+  {
+   "page": "p133",
+   "position": 133,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p133",
+   "sha256": "b971868b0bb60c942cbedacea28c40b429c01b9051b14fc85e850434a009b17e",
+   "text": "publish"
+  },
+  {
+   "page": "p134",
+   "position": 134,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p134",
+   "sha256": "a49c6a7e1190654effe5fe626f801f5916fa29361fdca84eff18bfa4467aa471",
+   "text": "publish"
+  },
+  {
+   "page": "p135",
+   "position": 135,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p135",
+   "sha256": "41091a72ce8b572eddcff1e36ccac838867bf85de5a0632e57c3aa0672243afc",
+   "text": "publish"
+  },
+  {
+   "page": "p136",
+   "position": 136,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p136",
+   "sha256": "0418b8b1cedd929f636f1ff6cfebd09d1f1a0b4a55c1f6d7b9a6d00c017e2c8f",
+   "text": "publish"
+  },
+  {
+   "page": "p137",
+   "position": 137,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p137",
+   "sha256": "52270bd89f59c5bf80b762f9c1f71d07df10fc3133c8671d3a069d154ef9322e",
+   "text": "publish"
+  },
+  {
+   "page": "p138",
+   "position": 138,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p138",
+   "sha256": "944261857354613ed02638ef76e233d772e79c874b3e6515dca1aeb97f41a1b5",
+   "text": "publish"
+  },
+  {
+   "page": "p139",
+   "position": 139,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p139",
+   "sha256": "974c1ee0341dbd158a708b5c02e2a0611502e527289b909c0aaf48c6b53c7551",
+   "text": "publish"
+  },
+  {
+   "page": "p140",
+   "position": 140,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p140",
+   "sha256": "8144af15359b6ff963a200d049a3428bc7e2e2274fcb4c19cdfe6b5186176905",
+   "text": "publish"
+  },
+  {
+   "page": "p141",
+   "position": 141,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p141",
+   "sha256": "a1eb1cad5718b02ed7575d111ecc9dc2c2f56a15320c5449d28eccd6c77c9bbf",
+   "text": "publish"
+  },
+  {
+   "page": "p142",
+   "position": 142,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p142",
+   "sha256": "1c5ab760472bedd116632e6ce7ac2d76b6dfde15d9790f138a3c8cf256e367dd",
+   "text": "publish"
+  },
+  {
+   "page": "p143",
+   "position": 143,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p143",
+   "sha256": "a59b0d5e9fcc666d3ede207b33c5f4a443069f2bc8e7147a1c757dedc41d2136",
+   "text": "publish"
+  },
+  {
+   "page": "p144",
+   "position": 144,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p144",
+   "sha256": "607a4d9c0607ab746be0e0be83e65c9c0beaf7449192b013db29f46d89e4963a",
+   "text": "publish"
+  },
+  {
+   "page": "p145",
+   "position": 145,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p145",
+   "sha256": "2b386e27385a16203d0d4eb998a91c6f1a92798ea0d92d10ce0894f4f03f1560",
+   "text": "publish"
+  },
+  {
+   "page": "p146",
+   "position": 146,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p146",
+   "sha256": "5e2eb1b546e81cfd963a4e005fad078689e59f5d28f72208185231ca180777dc",
+   "text": "publish"
+  },
+  {
+   "page": "p147",
+   "position": 147,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p147",
+   "sha256": "40a584c60a1acac0a010027f9c39b7f121ba7d65b9e7e925759a1fe26d946ba7",
+   "text": "publish"
+  },
+  {
+   "page": "p148",
+   "position": 148,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p148",
+   "sha256": "ada84c8d3bec73dca6919038f4230e24f586bca521643e14b44a21a9eeff91e1",
+   "text": "publish"
+  },
+  {
+   "page": "p149",
+   "position": 149,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p149",
+   "sha256": "a2b72015546a5616692597e775941912d7a64f598d83840ff55759127a869ed0",
+   "text": "publish"
+  },
+  {
+   "page": "p150",
+   "position": 150,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p150",
+   "sha256": "d52e78dee059de5867e99431100ba93b45b4cfe896b72c6b516adec0cc6ef858",
+   "text": "publish"
+  },
+  {
+   "page": "p151",
+   "position": 151,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p151",
+   "sha256": "d183037ad0cd76198b93c11487133bd5a4a9d48de995f7081ae8c7ad17c05c1c",
+   "text": "publish"
+  },
+  {
+   "page": "p152",
+   "position": 152,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p152",
+   "sha256": "c150b84713f6b6f814d1c173dc07762706ec4bbbd3f62b01a8539a897f9f8cb4",
+   "text": "publish"
+  },
+  {
+   "page": "p153",
+   "position": 153,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p153",
+   "sha256": "1c1606f0c44a098d1ff7872cfe63747be699bfbaa1cabf26192c3a3b63a0258b",
+   "text": "publish"
+  },
+  {
+   "page": "p154",
+   "position": 154,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p154",
+   "sha256": "520885849ad01a1b9eaccf5cd42e102982cdc464fa4df92f3ed34767924df4bf",
+   "text": "publish"
+  },
+  {
+   "page": "p155",
+   "position": 155,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p155",
+   "sha256": "b88ed00f8f38aa77597b24ba8424f4cd60bbeb0201c7cdbbb4ceb700ad796002",
+   "text": "publish"
+  },
+  {
+   "page": "p156",
+   "position": 156,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p156",
+   "sha256": "c8a8577418beea4d69899972305617c8a91465680cc27a38f0bbbfc2d8936365",
+   "text": "publish"
+  },
+  {
+   "page": "p157",
+   "position": 157,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p157",
+   "sha256": "2f16f07dd3baa704eacd4d7c21bd1bcdee1c9693e26dad42afefd748ed944b75",
+   "text": "publish"
+  },
+  {
+   "page": "p158",
+   "position": 158,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p158",
+   "sha256": "93f01a9e4e1b147e90f7115d4760f258be6b0f2f784e8aeae7dc684e7e866420",
+   "text": "publish"
+  },
+  {
+   "page": "p159",
+   "position": 159,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p159",
+   "sha256": "bdad53a406c7f1bb1e69cb72a9aa8f48d7a4b4ee8048277c473c2af81d4ee069",
+   "text": "publish"
+  },
+  {
+   "page": "p160",
+   "position": 160,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p160",
+   "sha256": "5ef1de7128341af08e9f73a61b62fdd5787cfd9e8b812f70d933755fb3319126",
+   "text": "publish"
+  },
+  {
+   "page": "p161",
+   "position": 161,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p161",
+   "sha256": "c6fc4165af062c43f992220efb20a0714d30e20f6bb69b875455186e8633c784",
+   "text": "publish"
+  },
+  {
+   "page": "p162",
+   "position": 162,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p162",
+   "sha256": "c0eff8f3af907b2f00959babbd819ea489e5a34c393c82d5008f16c25f331fbe",
+   "text": "publish"
+  },
+  {
+   "page": "p163",
+   "position": 163,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p163",
+   "sha256": "1b8c3d9e246968ad70cc475c41a6a5ab236e99b3cf4e9465c552821b702f7f00",
+   "text": "publish"
+  },
+  {
+   "page": "p164",
+   "position": 164,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p164",
+   "sha256": "7c092aef7c8b206348f478befe431c5bd9f1b492d3c9c0ca0346a1192fccb29a",
+   "text": "publish"
+  },
+  {
+   "page": "p165",
+   "position": 165,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p165",
+   "sha256": "34d157d3c44ac0e4c0ff9bdb83e4ed1c194812477f90ddeb982cbb2257766833",
+   "text": "publish"
+  },
+  {
+   "page": "p166",
+   "position": 166,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p166",
+   "sha256": "ba726039f6eb2462533b77d42c62ca55834382d74f547df51d95e003160a9b86",
+   "text": "publish"
+  },
+  {
+   "page": "p167",
+   "position": 167,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p167",
+   "sha256": "ab54200511a74d042c203eed87d852ad5bb052e28c301e82210c39219f4a4739",
+   "text": "publish"
+  },
+  {
+   "page": "p168",
+   "position": 168,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p168",
+   "sha256": "9d60cb428cad14b8675ce16e0ebf03a15f39f589c656efb069d4e2c8272d61bb",
+   "text": "publish"
+  },
+  {
+   "page": "p169",
+   "position": 169,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p169",
+   "sha256": "b7637355b4a6572068fd74105e1d03571c44e1178cd14bef211fd5c46019061a",
+   "text": "publish"
+  },
+  {
+   "page": "p170",
+   "position": 170,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p170",
+   "sha256": "3d97afc86753cad59ec4daf22eacdc7a8bcc271d2b78236d478d1e75b972ca71",
+   "text": "publish"
+  },
+  {
+   "page": "p171",
+   "position": 171,
+   "scan": "shown",
+   "address": "scans/us-nara-osi-ufo/45484701-001-001.pdf/p171",
+   "sha256": "d3794ef417b9f4f1a001e6a8b37192cba1af97830f17ab46c67b60a30b47696b",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 2
+  },
+  {
+   "document": "d002",
+   "first": 3,
+   "last": 3
+  },
+  {
+   "document": "d003",
+   "first": 4,
+   "last": 12
+  },
+  {
+   "document": "d043",
+   "first": 13,
+   "last": 14
+  },
+  {
+   "document": "d044",
+   "first": 15,
+   "last": 18
+  },
+  {
+   "document": "d005",
+   "first": 19,
+   "last": 24
+  },
+  {
+   "document": "d006",
+   "first": 25,
+   "last": 26
+  },
+  {
+   "document": "d007",
+   "first": 27,
+   "last": 27
+  },
+  {
+   "document": "d008",
+   "first": 28,
+   "last": 28
+  },
+  {
+   "document": "d009",
+   "first": 29,
+   "last": 29
+  },
+  {
+   "document": "d010",
+   "first": 30,
+   "last": 44
+  },
+  {
+   "document": "d011",
+   "first": 45,
+   "last": 47
+  },
+  {
+   "document": "d012",
+   "first": 48,
+   "last": 48
+  },
+  {
+   "document": "d013",
+   "first": 49,
+   "last": 53
+  },
+  {
+   "document": "d014",
+   "first": 54,
+   "last": 57
+  },
+  {
+   "document": "d015",
+   "first": 58,
+   "last": 58
+  },
+  {
+   "document": "d016",
+   "first": 59,
+   "last": 59
+  },
+  {
+   "document": "d017",
+   "first": 60,
+   "last": 61
+  },
+  {
+   "document": "d018",
+   "first": 62,
+   "last": 66
+  },
+  {
+   "document": "d019",
+   "first": 67,
+   "last": 71
+  },
+  {
+   "document": "d045",
+   "first": 72,
+   "last": 76
+  },
+  {
+   "document": "d022",
+   "first": 77,
+   "last": 77
+  },
+  {
+   "document": "d023",
+   "first": 78,
+   "last": 79
+  },
+  {
+   "document": "d024",
+   "first": 80,
+   "last": 86
+  },
+  {
+   "document": "d025",
+   "first": 87,
+   "last": 87
+  },
+  {
+   "document": "d026",
+   "first": 88,
+   "last": 89
+  },
+  {
+   "document": "d027",
+   "first": 90,
+   "last": 95
+  },
+  {
+   "document": "d028",
+   "first": 96,
+   "last": 96
+  },
+  {
+   "document": "d029",
+   "first": 97,
+   "last": 98
+  },
+  {
+   "document": "d030",
+   "first": 99,
+   "last": 100
+  },
+  {
+   "document": "d031",
+   "first": 101,
+   "last": 104
+  },
+  {
+   "document": "d046",
+   "first": 105,
+   "last": 106
+  },
+  {
+   "document": "d047",
+   "first": 107,
+   "last": 108
+  },
+  {
+   "document": "d048",
+   "first": 109,
+   "last": 110
+  },
+  {
+   "document": "d049",
+   "first": 111,
+   "last": 112
+  },
+  {
+   "document": "d050",
+   "first": 113,
+   "last": 114
+  },
+  {
+   "document": "d051",
+   "first": 115,
+   "last": 116
+  },
+  {
+   "document": "d052",
+   "first": 117,
+   "last": 118
+  },
+  {
+   "document": "d053",
+   "first": 119,
+   "last": 120
+  },
+  {
+   "document": "d054",
+   "first": 121,
+   "last": 122
+  },
+  {
+   "document": "d055",
+   "first": 123,
+   "last": 124
+  },
+  {
+   "document": "d033",
+   "first": 125,
+   "last": 127
+  },
+  {
+   "document": "d034",
+   "first": 128,
+   "last": 138
+  },
+  {
+   "document": "d035",
+   "first": 139,
+   "last": 144
+  },
+  {
+   "document": "d036",
+   "first": 145,
+   "last": 146
+  },
+  {
+   "document": "d037",
+   "first": 147,
+   "last": 151
+  },
+  {
+   "document": "d038",
+   "first": 152,
+   "last": 155
+  },
+  {
+   "document": "d039",
+   "first": 156,
+   "last": 157
+  },
+  {
+   "document": "d040",
+   "first": 158,
+   "last": 164
+  },
+  {
+   "document": "d041",
+   "first": 165,
+   "last": 167
+  },
+  {
+   "document": "d042",
+   "first": 168,
+   "last": 171
+  }
+ ],
+ "retired": [
+  "d004",
+  "d020",
+  "d021",
+  "d032"
+ ]
+}
