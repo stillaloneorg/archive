@@ -4528,14 +4528,25 @@
    "last": 477
   },
   {
-   "document": "d138",
+   "document": "d139",
    "first": 478,
+   "last": 478
+  },
+  {
+   "document": "d140",
+   "first": 479,
+   "last": 479
+  },
+  {
+   "document": "d141",
+   "first": 480,
    "last": 481
   }
  ],
  "retired": [
   "d135",
   "d136",
-  "d137"
+  "d137",
+  "d138"
  ]
 }
