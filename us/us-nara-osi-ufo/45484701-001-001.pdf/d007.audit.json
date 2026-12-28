@@ -1,0 +1,107 @@
+{
+ "format": 1,
+ "document": "us-nara-osi-ufo/45484701-001-001.pdf/d007",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.2-astra",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p027",
+   "settled_at": 1798481811,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1172,
+     "sha256": "a8a3815e47be9bd7fb7d879ee453bc57aef910bca9fb6c9284c8a41fa4e56969"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1213,
+     "sha256": "7c7bf6cd9a349f89db2e30760d32f6aab29d4f0c9b79928e40710051ccc35f31"
+    },
+    {
+     "reader": "r3",
+     "bytes": 169,
+     "sha256": "6a9f7794ea2606096c3535c3573f2caf41b9691990f0da8c832c87179df1b1cb"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      821,
+      821
+     ],
+     "b": [
+      821,
+      860
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      835,
+      846
+     ],
+     "b": [
+      874,
+      896
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      903,
+      1001
+     ],
+     "b": [
+      953,
+      1081
+     ],
+     "answer": "text",
+     "text": "[illegible] BY AUTHORITY OF THE DIRECTOR OF [illegible] BY KURT K. KUNZE, Capt, USAF Historian 8",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1133,
+      1172
+     ],
+     "b": [
+      1213,
+      1213
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
