@@ -1,0 +1,219 @@
+{
+ "format": 1,
+ "document": "us-rg615/00104775_27th_Fighter-Escort_Wing_History/d004",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.2-astra",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p065",
+   "settled_at": 1798481831,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 3115,
+     "sha256": "42200cfdae8aa9ced1caa844134c94542f688f2f6a4c6375dffbe7504db47515"
+    },
+    {
+     "reader": "r2",
+     "bytes": 3113,
+     "sha256": "b3496dd91dcce06e24c29236ea68bc7d4564cd2c1804430b703a482095757416"
+    },
+    {
+     "reader": "r3",
+     "bytes": 175,
+     "sha256": "0dbe2b6d56ef71081a87144f40ba934ed8122e3d9d1cdaa4accbd71e12530795"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      13
+     ],
+     "b": [
+      0,
+      56
+     ],
+     "answer": "text",
+     "text": "THIS PAGE IS DECLASSIFIED IAW EO 13526\nCONFIDENTIAL",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      357,
+      370
+     ],
+     "b": [
+      400,
+      413
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      571,
+      578
+     ],
+     "b": [
+      614,
+      621
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      728,
+      733
+     ],
+     "b": [
+      771,
+      776
+     ],
+     "answer": "text",
+     "text": "[?Rex?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1025,
+      1041
+     ],
+     "b": [
+      1068,
+      1083
+     ],
+     "answer": "text",
+     "text": "plane, the F84",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1416,
+      1427
+     ],
+     "b": [
+      1458,
+      1470
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1888,
+      1900
+     ],
+     "b": [
+      1931,
+      1944
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3001,
+      3048
+     ],
+     "b": [
+      3046,
+      3095
+     ],
+     "answer": "text",
+     "text": "THIS PAGE IS DECLASSIFIED IAW EO 13526",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3066,
+      3114
+     ],
+     "b": [
+      3113,
+      3113
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p066",
+   "settled_at": 1798481831,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 96,
+     "sha256": "7dfc3a7ac30bf15fc481e8ceee9179dec55749d6f78985dab4ee3e6139f575f9"
+    },
+    {
+     "reader": "r2",
+     "bytes": 77,
+     "sha256": "1a4ca5f9f9a6360bdfc44a36ead31eb2dc9558bcc4f0e780cb841b68bf790463"
+    },
+    {
+     "reader": "r3",
+     "bytes": 83,
+     "sha256": "9ffabb80da884f2eae91d716b09e99a4551df36573e3ca590800aec9b583f676"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      47
+     ],
+     "b": [
+      0,
+      38
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      48,
+      95
+     ],
+     "b": [
+      39,
+      77
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
