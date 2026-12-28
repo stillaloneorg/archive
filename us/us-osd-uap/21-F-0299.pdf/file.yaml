@@ -1,0 +1,842 @@
+{
+ "file": "us-osd-uap/21-F-0299.pdf",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-osd-uap/21-F-0299.pdf.yaml",
+  "commit": "ff351973ad5caacede1af2da8b42e8895dc89b68",
+  "blob": "2b7df3a631e82bc507b21e3d7db2e497116c3b3f"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p001",
+   "sha256": "c5692e6b9cc3c7c8e3719521df839faf43ca8016bd04de7f81d501df5b8a9c6f",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p002",
+   "sha256": "d2ab550c07df983a3093153332edab0cd238fcacc0f2bdae72d44210f0699cbf",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p004",
+   "position": 4,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p004",
+   "sha256": "f86be3e653563cb1222ecffe449d1970beac415b2b1ab7e155f89e08f203ae58",
+   "text": "publish"
+  },
+  {
+   "page": "p005",
+   "position": 5,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p005",
+   "sha256": "4f9a53f68cba822c20b1ce3c0f5b21bd993fa7e9c7ce3e7440a25acf2521d301",
+   "text": "publish"
+  },
+  {
+   "page": "p006",
+   "position": 6,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p006",
+   "sha256": "63eaef78140d1fefed1320ccd4e1c40615b384e3027f7fdf3558c647849012a7",
+   "text": "publish"
+  },
+  {
+   "page": "p007",
+   "position": 7,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p007",
+   "sha256": "bf37fbb8b96e3b278380f91b410a274c9b65fc2a31abd3efa533a74f0470af98",
+   "text": "publish"
+  },
+  {
+   "page": "p008",
+   "position": 8,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p008",
+   "sha256": "de055625e2033a47bb27ecc553bc456e7d8e237974f536b390e0229790567fe4",
+   "text": "publish"
+  },
+  {
+   "page": "p009",
+   "position": 9,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p009",
+   "sha256": "03b3283ef94d4a6bd1db8fd88175990e787358c1c5f881007248de877c4926a6",
+   "text": "publish"
+  },
+  {
+   "page": "p010",
+   "position": 10,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p010",
+   "sha256": "e76fd5f699eda1d31e3633f5a92405ef462002acffd068a5cb26d3ecbef621eb",
+   "text": "publish"
+  },
+  {
+   "page": "p011",
+   "position": 11,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p011",
+   "sha256": "8a4a67fd854d0dc27165910259971c4500b93006647ae0948693f823d7f96596",
+   "text": "publish"
+  },
+  {
+   "page": "p012",
+   "position": 12,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p012",
+   "sha256": "36309130bea24d917e58304a37c8f81380a5865e062e1cbc8de98f2631bbb785",
+   "text": "publish"
+  },
+  {
+   "page": "p013",
+   "position": 13,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p013",
+   "sha256": "c1ef59821a409c72dc9fdbef3796ad29a55658e9b2c84480904e6661706fdd61",
+   "text": "publish"
+  },
+  {
+   "page": "p014",
+   "position": 14,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p014",
+   "sha256": "5a4c2eb666c684217067a58a6f7cf78e13212d2c2b1a376da5ec4357b9549a5d",
+   "text": "publish"
+  },
+  {
+   "page": "p015",
+   "position": 15,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p015",
+   "sha256": "4451b8faf059f8dad0b093ce480f7547805baf4f65f62f01070ab2186b6a5f60",
+   "text": "publish"
+  },
+  {
+   "page": "p016",
+   "position": 16,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p016",
+   "sha256": "2a2730edeabd27d7ff4a3f9daf0c070c0a1cb8615df828af9c96fed309345453",
+   "text": "publish"
+  },
+  {
+   "page": "p017",
+   "position": 17,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p017",
+   "sha256": "cef7f8b9cad5bb78b5c3682859a01d03f98f6915ba8f7c7060142b5fc38a60d8",
+   "text": "publish"
+  },
+  {
+   "page": "p018",
+   "position": 18,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p018",
+   "sha256": "faffe54c204c9eb4ca9c62a7a2780d18155a658eebca9ad83f635f94806a39fa",
+   "text": "publish"
+  },
+  {
+   "page": "p019",
+   "position": 19,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p019",
+   "sha256": "9bac98c7dc434a14d8dd95ff1ee2c72a191c85308008d19d93eca44d2f46833d",
+   "text": "publish"
+  },
+  {
+   "page": "p020",
+   "position": 20,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p020",
+   "sha256": "18fe2083dd3b7e96b48457c360afeee9f5a6e91488522389aa527316e5db6ef3",
+   "text": "publish"
+  },
+  {
+   "page": "p021",
+   "position": 21,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p021",
+   "sha256": "a3d760d730890611aa22b79cb34c28602cd0a5a8fe80e7c548f34953be63c233",
+   "text": "publish"
+  },
+  {
+   "page": "p022",
+   "position": 22,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p022",
+   "sha256": "e20747275d74d78cb262f1eac5632c44c5689be4e7b41fc26163310c9bf7d7ec",
+   "text": "publish"
+  },
+  {
+   "page": "p023",
+   "position": 23,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p023",
+   "sha256": "0aff2a75f5bdc8c3f8a642ccde58a933ae2f168de55db6e7d54350f3e4fe5cc2",
+   "text": "publish"
+  },
+  {
+   "page": "p024",
+   "position": 24,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p024",
+   "sha256": "8b3c63b7ada9fbbf35c20687816b73d48171fa26944200f13759bfad9c6b1315",
+   "text": "publish"
+  },
+  {
+   "page": "p025",
+   "position": 25,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p025",
+   "sha256": "01a69fca3ea921a08d244cda057ea53d365642615ea09db46ab22f89bac599fb",
+   "text": "publish"
+  },
+  {
+   "page": "p026",
+   "position": 26,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p026",
+   "sha256": "6cc327352f064e6d67908ff1b190ad73056b712521edd480da1d0fea02ef2a3a",
+   "text": "publish"
+  },
+  {
+   "page": "p027",
+   "position": 27,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p027",
+   "sha256": "9c249ca241ea2311b0679acf7bfd9a1ddb02f84aa170d4f114c370efb3781edd",
+   "text": "publish"
+  },
+  {
+   "page": "p028",
+   "position": 28,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p028",
+   "sha256": "8e332a8c682b9730770350395208da3745eb470f39a23169563bf597c2e0506c",
+   "text": "publish"
+  },
+  {
+   "page": "p029",
+   "position": 29,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p029",
+   "sha256": "227a3f10cef155db4c6ee3ec9038621a87e6753eac85a47c570bc69e49e2cbec",
+   "text": "publish"
+  },
+  {
+   "page": "p030",
+   "position": 30,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p030",
+   "sha256": "77a9e97c91face3f5a8834bf9b2ad911aa53aab553aac62ebb6134a5b852f568",
+   "text": "publish"
+  },
+  {
+   "page": "p031",
+   "position": 31,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p031",
+   "sha256": "518cfe7f07deb3eb3af3be4660722efb815a2607222801d2f87a58a248a5eb1d",
+   "text": "publish"
+  },
+  {
+   "page": "p032",
+   "position": 32,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p032",
+   "sha256": "3b62525edc80a40a7a4f442ab8e409de19c7b6694cd5d5525557bf9c1cc43936",
+   "text": "publish"
+  },
+  {
+   "page": "p033",
+   "position": 33,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p033",
+   "sha256": "58f87984596e95a00304dc60cb21a58885cf8d10c327d0a7b77f7da68a4732ac",
+   "text": "publish"
+  },
+  {
+   "page": "p034",
+   "position": 34,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p034",
+   "sha256": "5e452edc2259543ec34eabf464c9736c24f3cd5950a0bb1060db383bd7712371",
+   "text": "publish"
+  },
+  {
+   "page": "p035",
+   "position": 35,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p035",
+   "sha256": "e125e154bfb54952e25f8ba2c372cac23faf015513f2ad468f8f3a6bb89fcece",
+   "text": "publish"
+  },
+  {
+   "page": "p036",
+   "position": 36,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p036",
+   "sha256": "fe92e7e4adb6919714a84cc6ab7db37f9540e3ccc446a9383cd9e2f2680f8699",
+   "text": "publish"
+  },
+  {
+   "page": "p037",
+   "position": 37,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p037",
+   "sha256": "5db4164dbae73b80580f2c4a37deec9f4c371f57797afab423f91edd2aabcad1",
+   "text": "publish"
+  },
+  {
+   "page": "p038",
+   "position": 38,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p038",
+   "sha256": "8dd505899a5f277edb843bf864cebbab4b00db3dbbe16b3f862372ad52050169",
+   "text": "publish"
+  },
+  {
+   "page": "p039",
+   "position": 39,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p039",
+   "sha256": "926a185fdbd228b40bafd0723c0ae0336dcc7a4ef49e29734a65a7d1f8b74132",
+   "text": "publish"
+  },
+  {
+   "page": "p040",
+   "position": 40,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p040",
+   "sha256": "9d5e0c96b7a85f2e59bb712f94b2985d8b08d23da39fcebd3c9e7d6b3d00fdd6",
+   "text": "publish"
+  },
+  {
+   "page": "p041",
+   "position": 41,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p041",
+   "sha256": "463f1a3dec76d3a7d57807d0ec5742824ad85627ee88b144c0bb68a134cde55e",
+   "text": "publish"
+  },
+  {
+   "page": "p042",
+   "position": 42,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p042",
+   "sha256": "a37511c2397e8580f7ca3805fa3f10f7200092b1f5c15891cb89bcb772f83a9c",
+   "text": "publish"
+  },
+  {
+   "page": "p043",
+   "position": 43,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p043",
+   "sha256": "d3a61204a824d01bedda6bfd0aa2fda27f6399481a79cab6e3765dbb57295b9f",
+   "text": "publish"
+  },
+  {
+   "page": "p044",
+   "position": 44,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p044",
+   "sha256": "d76d2e04392d184634d55523fb6e26056a896802c9b6967d76e7f06cfdf3d5ba",
+   "text": "publish"
+  },
+  {
+   "page": "p045",
+   "position": 45,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p045",
+   "sha256": "f87a01949b679d2efb4bff9a0715ab14374e8a51cf1e4589c3595fc6da71fc31",
+   "text": "publish"
+  },
+  {
+   "page": "p046",
+   "position": 46,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p046",
+   "sha256": "69e5c99f4cbde415e946ccd6d7e5d2c109b207e503c72b491b2b473d72b387a2",
+   "text": "publish"
+  },
+  {
+   "page": "p047",
+   "position": 47,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p047",
+   "sha256": "1069c7487257d3d19ef6de58a09a5f11904461eec7fbdcb4e5daefe407257041",
+   "text": "publish"
+  },
+  {
+   "page": "p048",
+   "position": 48,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p048",
+   "sha256": "57d7717a11210dd5f40ff7d78808a2aa7c204e233f532d45a77e7d17f4db55ac",
+   "text": "publish"
+  },
+  {
+   "page": "p049",
+   "position": 49,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p049",
+   "sha256": "a2897a6628a109ec0e73a1791f66e1b576799b5b76bd8a38b56f89dc7779a4f8",
+   "text": "publish"
+  },
+  {
+   "page": "p050",
+   "position": 50,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p050",
+   "sha256": "581707ae9debb91992f7314d2989b81ebd3ff8d27ac69883341df1f13a914995",
+   "text": "publish"
+  },
+  {
+   "page": "p051",
+   "position": 51,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p051",
+   "sha256": "0822518c1d731b33ef21fc169bcd41fc4d11d4d23c78e281175073ae2cea729a",
+   "text": "publish"
+  },
+  {
+   "page": "p052",
+   "position": 52,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p052",
+   "sha256": "bbab77e201269da13c1fbbf1bbf16687a831921e45e1c2e50c925e02eae02715",
+   "text": "publish"
+  },
+  {
+   "page": "p053",
+   "position": 53,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p053",
+   "sha256": "3a9d8676e76ba156bde43331556772ec568f30e4990ed8d9472bf098006d47e6",
+   "text": "publish"
+  },
+  {
+   "page": "p054",
+   "position": 54,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p054",
+   "sha256": "eb5d81321b69784a9c45b1f93f9bcf837af4a47422729612c223f6dc55579cc7",
+   "text": "publish"
+  },
+  {
+   "page": "p055",
+   "position": 55,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p055",
+   "sha256": "a31aad5ace65543e7dbb0a8c574fa73e5d4391e6effa6e9c1a452150c8acb649",
+   "text": "publish"
+  },
+  {
+   "page": "p056",
+   "position": 56,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p056",
+   "sha256": "edb9d4e878859b757e7e6b5ca8608529fd11cda615a6a7b16b8a40ad400f0363",
+   "text": "publish"
+  },
+  {
+   "page": "p057",
+   "position": 57,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p057",
+   "sha256": "09c020994b8f93a0977e3f23a1cb61195f32885113bf47a9f7fa40de729f9798",
+   "text": "publish"
+  },
+  {
+   "page": "p058",
+   "position": 58,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p058",
+   "sha256": "c8b98724530baefe47daf91f9637ef8387f58f288902933590484fc3862bfae4",
+   "text": "publish"
+  },
+  {
+   "page": "p059",
+   "position": 59,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p059",
+   "sha256": "b185bdca766547c4389ab28e465322b3f8e2b6485e98fa3a21a104bfd43269a2",
+   "text": "publish"
+  },
+  {
+   "page": "p060",
+   "position": 60,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p060",
+   "sha256": "7ad5e0e2ae26618823f7e0f0b48fbefdf2c6f08acc7bc4616b29c3004fa4aa1a",
+   "text": "publish"
+  },
+  {
+   "page": "p061",
+   "position": 61,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p061",
+   "sha256": "6334bf632b739ce28c6ef0cd77fb9e97a351e9e4c7330d1defea7fe73a372259",
+   "text": "publish"
+  },
+  {
+   "page": "p062",
+   "position": 62,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p062",
+   "sha256": "48da63eb69e2f1eca152e930b4c62d70253589de415b90e536575113a3ba9b21",
+   "text": "publish"
+  },
+  {
+   "page": "p063",
+   "position": 63,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p063",
+   "sha256": "366c7941add81a420cb4b1ba4e9ab2721c856a81f428debf58845f82a3900500",
+   "text": "publish"
+  },
+  {
+   "page": "p064",
+   "position": 64,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p064",
+   "sha256": "98d48ae8409ea5079e38d327702c8c9ca53cf3141bd65e7be1359d372d956891",
+   "text": "publish"
+  },
+  {
+   "page": "p065",
+   "position": 65,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p065",
+   "sha256": "d05a1c648f0cfe89cf515b17aef9dbfbdc10abb480f1bb752029bd9d86fc3ca5",
+   "text": "publish"
+  },
+  {
+   "page": "p066",
+   "position": 66,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p066",
+   "sha256": "393e404e184928aa816892584bad747451c21748806d30d8f47e4d86b57c4dbe",
+   "text": "publish"
+  },
+  {
+   "page": "p067",
+   "position": 67,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p067",
+   "sha256": "0dc7fa3bb50026d31fb46abe5f231479f253a7ca6a5c0999bce10c5824979819",
+   "text": "publish"
+  },
+  {
+   "page": "p068",
+   "position": 68,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p068",
+   "sha256": "9ffdeb13ad1345ef5946deb02b33f8df811dc140fdc528e3deb36603489de010",
+   "text": "publish"
+  },
+  {
+   "page": "p069",
+   "position": 69,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p069",
+   "sha256": "70ebf643f38495d36ded8aaf492f699e970fbae6b8d4ecd011092ec248b7eb6e",
+   "text": "publish"
+  },
+  {
+   "page": "p070",
+   "position": 70,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p070",
+   "sha256": "d35e590cc5bdc350c52c5de1ee7da2c6b0553030beae992f8869b54acbcf064c",
+   "text": "publish"
+  },
+  {
+   "page": "p071",
+   "position": 71,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p071",
+   "sha256": "c3ab5b2bbd2026915a6dc14b927ddff4694e3534ceeb6a9917e670ddb43fde07",
+   "text": "publish"
+  },
+  {
+   "page": "p072",
+   "position": 72,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p072",
+   "sha256": "3cb7428908b1b9ea07cb19281cea9a38bebe9f5935dc858c12c71d008b7165b7",
+   "text": "publish"
+  },
+  {
+   "page": "p073",
+   "position": 73,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p073",
+   "sha256": "c99f219be145fccb833f54c9eb49a96b79a8d16b90049777ec9c4a0ba3b072b7",
+   "text": "publish"
+  },
+  {
+   "page": "p074",
+   "position": 74,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p074",
+   "sha256": "4aaf92330ac4e48665f82ebcc99eb59e151af4d6342f288ae86a1238ad704408",
+   "text": "publish"
+  },
+  {
+   "page": "p075",
+   "position": 75,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p075",
+   "sha256": "296a46807f436f85e04a2862c55f1d23beb122ded67f5299d043a941ecb1eb53",
+   "text": "publish"
+  },
+  {
+   "page": "p076",
+   "position": 76,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p076",
+   "sha256": "fa94d619e1ad58a4e6a6c505a3b34029e7ed227468ceed9ffade04fb1b54d224",
+   "text": "publish"
+  },
+  {
+   "page": "p077",
+   "position": 77,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p077",
+   "sha256": "3747fcd94421efd3583c59920820929ed007da697b3c66ef618dcff452571ba5",
+   "text": "publish"
+  },
+  {
+   "page": "p078",
+   "position": 78,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p078",
+   "sha256": "41dd5f4e61d4776ce392f5605be2bf8ba8f6dc63fd37846b5a2cc644d0d8f001",
+   "text": "publish"
+  },
+  {
+   "page": "p079",
+   "position": 79,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p079",
+   "sha256": "44e1573d0d8dccb137c58c82c8c0b2ef02fb21f5d4026727d9eddc5ae855dd1b",
+   "text": "publish"
+  },
+  {
+   "page": "p080",
+   "position": 80,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p080",
+   "sha256": "a05a5bbfd38b98facbfe4c77deea039083ecdb1a83ab9ef72d8ecadc4d7382d1",
+   "text": "publish"
+  },
+  {
+   "page": "p081",
+   "position": 81,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p081",
+   "sha256": "102475564b959ce5888340014ccbb361ceaef0af3f0ce17a567d223985689a82",
+   "text": "publish"
+  },
+  {
+   "page": "p082",
+   "position": 82,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p082",
+   "sha256": "9831cbc5f174e1de1c34aad155b9d9702fb2714f3336d91c24be800c3f989111",
+   "text": "publish"
+  },
+  {
+   "page": "p083",
+   "position": 83,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p083",
+   "sha256": "ccf406b745cc98031f1b84503809a7f17405efc156f18c18df1e9e1f7b5ebc61",
+   "text": "publish"
+  },
+  {
+   "page": "p084",
+   "position": 84,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p084",
+   "sha256": "a22a272c96b4c733bf2bd9a47a75a647313ad3b1519a373d264001294d3e922d",
+   "text": "publish"
+  },
+  {
+   "page": "p085",
+   "position": 85,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p085",
+   "sha256": "d3e47f46e1a32cbd94b2eac4bf008c6c24f1f301e3fb26990f14a9b2cf337c91",
+   "text": "publish"
+  },
+  {
+   "page": "p086",
+   "position": 86,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p086",
+   "sha256": "b720ccbcb5894a3c7e1b2aee68a18218e9c8fa91e3c156661cd135202bdfc607",
+   "text": "publish"
+  },
+  {
+   "page": "p087",
+   "position": 87,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p087",
+   "sha256": "f8ce5354959a9a13ee81bdf47619adec1f794e16005721f0316cd4ee5505f80c",
+   "text": "publish"
+  },
+  {
+   "page": "p088",
+   "position": 88,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p088",
+   "sha256": "ececf509bf25c0799470a941780b6ff5da2e53ee70e5006f82ea13ec91b16778",
+   "text": "publish"
+  },
+  {
+   "page": "p089",
+   "position": 89,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p089",
+   "sha256": "8f9189bb53b1f992cc58be0fc50ebee5b2930ee60472abba257ffe07e684be01",
+   "text": "publish"
+  },
+  {
+   "page": "p090",
+   "position": 90,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p090",
+   "sha256": "d74f7d436d7baafc539fbfe4715032477e6b0680be6b9dd5d4d180d858608af0",
+   "text": "publish"
+  },
+  {
+   "page": "p091",
+   "position": 91,
+   "scan": "shown",
+   "address": "scans/us-osd-uap/21-F-0299.pdf/p091",
+   "sha256": "5f13ca15ac77fa475638ba88095f67e41b3bf41cc41312062a83eb23ce9070c4",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 2
+  },
+  {
+   "document": "d002",
+   "first": 3,
+   "last": 3
+  },
+  {
+   "document": "d003",
+   "first": 4,
+   "last": 4
+  },
+  {
+   "document": "d004",
+   "first": 5,
+   "last": 12
+  },
+  {
+   "document": "d005",
+   "first": 13,
+   "last": 22
+  },
+  {
+   "document": "d006",
+   "first": 23,
+   "last": 24
+  },
+  {
+   "document": "d007",
+   "first": 25,
+   "last": 26
+  },
+  {
+   "document": "d008",
+   "first": 27,
+   "last": 28
+  },
+  {
+   "document": "d009",
+   "first": 29,
+   "last": 30
+  },
+  {
+   "document": "d010",
+   "first": 31,
+   "last": 32
+  },
+  {
+   "document": "d011",
+   "first": 33,
+   "last": 34
+  },
+  {
+   "document": "d012",
+   "first": 35,
+   "last": 36
+  },
+  {
+   "document": "d013",
+   "first": 37,
+   "last": 37
+  },
+  {
+   "document": "d014",
+   "first": 38,
+   "last": 41
+  },
+  {
+   "document": "d015",
+   "first": 42,
+   "last": 48
+  },
+  {
+   "document": "d016",
+   "first": 49,
+   "last": 51
+  },
+  {
+   "document": "d017",
+   "first": 52,
+   "last": 69
+  },
+  {
+   "document": "d018",
+   "first": 70,
+   "last": 84
+  },
+  {
+   "document": "d019",
+   "first": 85,
+   "last": 87
+  },
+  {
+   "document": "d020",
+   "first": 88,
+   "last": 91
+  }
+ ],
+ "retired": []
+}
