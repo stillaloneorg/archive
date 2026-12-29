@@ -1,0 +1,144 @@
+{
+ "format": 1,
+ "document": "us-rg615/00104775_27th_Fighter-Escort_Wing_History/d013",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p087",
+   "settled_at": 1798587171,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 628,
+     "sha256": "bed2650e1188e8d7ffffa25d3157648ac913219fe709b113124221816e68c625"
+    },
+    {
+     "reader": "r2",
+     "bytes": 608,
+     "sha256": "360e6042977df113c0faf19d11e99d7cf633b12238084b0b6d6a4c09c53fb299"
+    },
+    {
+     "reader": "r3",
+     "bytes": 114,
+     "sha256": "7a067da11f4f6cd740295466189cf08685df1993c3cae6f975fe5b8cc9e3e0ab"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      39
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      489,
+      536
+     ],
+     "b": [
+      528,
+      566
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      574,
+      627
+     ],
+     "b": [
+      604,
+      608
+     ],
+     "answer": "text",
+     "text": "[?#3?]']\n[stamp: THIS PAGE IS DECLASSIFIED IAW EO 13526]",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p088",
+   "settled_at": 1798587171,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 96,
+     "sha256": "7dfc3a7ac30bf15fc481e8ceee9179dec55749d6f78985dab4ee3e6139f575f9"
+    },
+    {
+     "reader": "r2",
+     "bytes": 77,
+     "sha256": "1a4ca5f9f9a6360bdfc44a36ead31eb2dc9558bcc4f0e780cb841b68bf790463"
+    },
+    {
+     "reader": "r3",
+     "bytes": 101,
+     "sha256": "780b0baa999fe247b965aff71b321965c0e005872b0f610c2288ab05274c3a8f"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      47
+     ],
+     "b": [
+      0,
+      38
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      48,
+      95
+     ],
+     "b": [
+      39,
+      77
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
