@@ -1,0 +1,137 @@
+{
+ "format": 1,
+ "document": "us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/d008",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p165",
+   "settled_at": 1798588003,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1506,
+     "sha256": "b9194daf1d710fea1524f824f9c6d8c6c48f578a4e2a6fe02f2408dd21bf1139"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1512,
+     "sha256": "86e251b825cc12a34cf993127b9014671253af77568554ebac39237182d5dd2f"
+    },
+    {
+     "reader": "r3",
+     "bytes": 57,
+     "sha256": "050db89a1a898ccfd8511379e5407699c5c1f83fac562f0829d1a626e7ff24cf"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      13
+     ],
+     "b": [
+      0,
+      4
+     ],
+     "answer": "text",
+     "text": "[?f?]\n11",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      87,
+      98
+     ],
+     "b": [
+      78,
+      78
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      111,
+      111
+     ],
+     "b": [
+      91,
+      102
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1325,
+      1336
+     ],
+     "b": [
+      1316,
+      1351
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1346,
+      1359
+     ],
+     "b": [
+      1361,
+      1365
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p166",
+   "settled_at": 1798413950,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    },
+    {
+     "reader": "r2",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
