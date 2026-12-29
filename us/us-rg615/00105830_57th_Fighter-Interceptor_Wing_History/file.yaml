@@ -1,0 +1,1769 @@
+{
+ "file": "us-rg615/00105830_57th_Fighter-Interceptor_Wing_History",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History.yaml",
+  "commit": "f5d570fc2a8ebf71229897c8e82e3f9b12e5ce6d",
+  "blob": "c99aecf524769e7c604583871362b0e63f8ae08d"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p001",
+   "sha256": "4b103ef82c44461a4cbc5224c739e0237f22b916354c4d2578cf11dd3c539c98",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p002",
+   "sha256": "8946a0b43a48b0b62db74ace2262f0081ae8d7fa2217326a082017a6982364e2",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p003",
+   "sha256": "e85da00f4b0cde046985234241804f69a6b15460322b79ec716429705dd08fda",
+   "text": "publish"
+  },
+  {
+   "page": "p004",
+   "position": 4,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p004",
+   "sha256": "38eee71905361e472a47d8bd315e707306b0674a711d625b62cbd07fd0e00044",
+   "text": "publish"
+  },
+  {
+   "page": "p005",
+   "position": 5,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p005",
+   "sha256": "5850a990aba321abeb70e5297664881fa54680bc2d4249c701f18044c0f46b04",
+   "text": "publish"
+  },
+  {
+   "page": "p006",
+   "position": 6,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p006",
+   "sha256": "2ef733f47eab6ca0664a40a791e99a4cde81e7f5d7649b25ddf0d13c74974e97",
+   "text": "publish"
+  },
+  {
+   "page": "p007",
+   "position": 7,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p007",
+   "sha256": "a7f3f85712a3287978b4ddd9aceba55dcbc811e044484656b30e86324967cda3",
+   "text": "publish"
+  },
+  {
+   "page": "p008",
+   "position": 8,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p008",
+   "sha256": "cb328d8a66f3b786866c3c1901f874d9f1482d9644da15918eb556170c1a174a",
+   "text": "publish"
+  },
+  {
+   "page": "p009",
+   "position": 9,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p009",
+   "sha256": "c6becb4018c943cc16327dbc0251a1fe2b49e365154db45da656d146ffbf85ce",
+   "text": "publish"
+  },
+  {
+   "page": "p010",
+   "position": 10,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p010",
+   "sha256": "9e9a7351127cbe826cc08a5101c44b98d715f51da21ccebd60c7f52a7b39bb64",
+   "text": "publish"
+  },
+  {
+   "page": "p011",
+   "position": 11,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p011",
+   "sha256": "26dcc4c5dc93a30ca7269e75b1ed449c5f14779c5cd77a397b863b11a2c14af7",
+   "text": "publish"
+  },
+  {
+   "page": "p012",
+   "position": 12,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p012",
+   "sha256": "02744c230b12dace35705cae73a0e99f5c47e954d90b05ea7c379ac87e52bef4",
+   "text": "publish"
+  },
+  {
+   "page": "p013",
+   "position": 13,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p013",
+   "sha256": "44ba039ef416ce7f9c3f5b70424fe5c13d613409d0a27ffbc2958d54744dab55",
+   "text": "publish"
+  },
+  {
+   "page": "p014",
+   "position": 14,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p014",
+   "sha256": "d4d5bb13a4c963527e1736f401cc363731c86babd689915a5154429059182e5d",
+   "text": "publish"
+  },
+  {
+   "page": "p015",
+   "position": 15,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p015",
+   "sha256": "f91781d42b51f34bbefb7ee87bf37dcdd47725155837fb81eb60c4e95ed9fea7",
+   "text": "publish"
+  },
+  {
+   "page": "p016",
+   "position": 16,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p016",
+   "sha256": "ad932df5e3c8d8e71e32bdbc8fd74ef157a1341927d84643afa050368c1e6c8a",
+   "text": "publish"
+  },
+  {
+   "page": "p017",
+   "position": 17,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p017",
+   "sha256": "f883b5116ade62ae53a4c1ab07c0302d84865563553a3c733801f7fd51de424a",
+   "text": "publish"
+  },
+  {
+   "page": "p018",
+   "position": 18,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p018",
+   "sha256": "5f777b85d924807b1ccc35cab42cb1139e262f7e79f2962b7ca4096fc0b7b9b1",
+   "text": "publish"
+  },
+  {
+   "page": "p019",
+   "position": 19,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p019",
+   "sha256": "d3296c9233a764c771bad91cf49afeb2ec6a5bc39845dc277b912f4bbcb02716",
+   "text": "publish"
+  },
+  {
+   "page": "p020",
+   "position": 20,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p020",
+   "sha256": "4eed6f07b4e8bb3d602dc5089f5041307f405b9a3d2d5a93547000d431b015b0",
+   "text": "publish"
+  },
+  {
+   "page": "p021",
+   "position": 21,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p021",
+   "sha256": "94d28261b03483b0f521f4772e6a548430e2d9dad211c9a9ebb2063b6bc28af0",
+   "text": "publish"
+  },
+  {
+   "page": "p022",
+   "position": 22,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p022",
+   "sha256": "c1b4a427d1263caebb092febb7242eb24cc8311c5bac2d93cf72bca6aeb5e0ae",
+   "text": "publish"
+  },
+  {
+   "page": "p023",
+   "position": 23,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p023",
+   "sha256": "3d6499e0be44fd3662efb9a1294deb1d297bf2dbfb40ee5f025468dd36f77c21",
+   "text": "publish"
+  },
+  {
+   "page": "p024",
+   "position": 24,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p024",
+   "sha256": "25b414562e4ef959e37bbf3d3322bfc1bd7bda1c66d19cef9a288c7e6c4bedc6",
+   "text": "publish"
+  },
+  {
+   "page": "p025",
+   "position": 25,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p025",
+   "sha256": "26c5a66812ea3ed32049ba347b4a84ed45f154e9c843e3147891be8a86068d46",
+   "text": "publish"
+  },
+  {
+   "page": "p026",
+   "position": 26,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p026",
+   "sha256": "c7c65e56b021ed1688198a5d18ac0c50042cec0d988eaaaaedb0f53be82925a6",
+   "text": "publish"
+  },
+  {
+   "page": "p027",
+   "position": 27,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p027",
+   "sha256": "b92af74b212fee23409eddbbba161a6f9c58391ec3c0fade8b6bfa290722d560",
+   "text": "publish"
+  },
+  {
+   "page": "p028",
+   "position": 28,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p028",
+   "sha256": "283cacd1e85136c2cd4b4bb36c7fec1b3548523de6076adf3763ca7cf6f9a825",
+   "text": "publish"
+  },
+  {
+   "page": "p029",
+   "position": 29,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p029",
+   "sha256": "a61e8d398d29e0a677e5b634c3655d3adddeb9e46e3e3d6a10c7c3e8395aff0d",
+   "text": "publish"
+  },
+  {
+   "page": "p030",
+   "position": 30,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p030",
+   "sha256": "e729138418cb00f35375adde24ec0b3188333d3e053ecdabef4809645bb29bd9",
+   "text": "publish"
+  },
+  {
+   "page": "p031",
+   "position": 31,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p031",
+   "sha256": "92227cffc7bbb54d94e120666b7c57ca4b70f34d61f2549e9ac38761d6a32927",
+   "text": "publish"
+  },
+  {
+   "page": "p032",
+   "position": 32,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p032",
+   "sha256": "f688981887225adc7af416d639bc1198afe4edcc71b0fbeb475c834137ac670d",
+   "text": "publish"
+  },
+  {
+   "page": "p033",
+   "position": 33,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p033",
+   "sha256": "62c751600043d7ff69bd2b97c0fe6b06edfbc048cbeef5d878360ddcbf1158d9",
+   "text": "publish"
+  },
+  {
+   "page": "p034",
+   "position": 34,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p034",
+   "sha256": "9c3199ecf4bb62a8028e355e0d4b6a1f83819ab4a35ad44c3f1a031409ef6fb5",
+   "text": "publish"
+  },
+  {
+   "page": "p035",
+   "position": 35,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p035",
+   "sha256": "a9b2a000efee7fe26b63b2b9e8a8a5eacc047654c6c710caefb978d92dfd4d7c",
+   "text": "publish"
+  },
+  {
+   "page": "p036",
+   "position": 36,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p036",
+   "sha256": "c60d6f57f2ec4b855d0d5f1e2c909cd084b0a5f59f8b0bafee5b1365b6e4e394",
+   "text": "publish"
+  },
+  {
+   "page": "p037",
+   "position": 37,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p037",
+   "sha256": "a74e01b99e4f1ac9697241f49b3232df77a184f896335da37899f80fed807cab",
+   "text": "publish"
+  },
+  {
+   "page": "p038",
+   "position": 38,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p038",
+   "sha256": "66dd77e859221731a78abfdff536aec333c46eff0ae1b36e7290e55246afbb52",
+   "text": "publish"
+  },
+  {
+   "page": "p039",
+   "position": 39,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p039",
+   "sha256": "c57458877e301a3ab0a4ebdf77e2ac43136668e209bc0443eebaf060d54a20bc",
+   "text": "publish"
+  },
+  {
+   "page": "p040",
+   "position": 40,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p040",
+   "sha256": "b450096e518f3d929935a32793ecf3c1441c155362f56198837e618fd59ee01b",
+   "text": "publish"
+  },
+  {
+   "page": "p041",
+   "position": 41,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p041",
+   "sha256": "a214cc00fc03ce61dca6f031b71f596a1a61cecfc7a74991f352e7d5a49cb08c",
+   "text": "publish"
+  },
+  {
+   "page": "p042",
+   "position": 42,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p042",
+   "sha256": "197f80958f27e78cb949adbac564d1f103d01ea2993b45f7911429d495e3835d",
+   "text": "publish"
+  },
+  {
+   "page": "p043",
+   "position": 43,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p043",
+   "sha256": "d9bba233a949c8f6f9ae12d318826cdb120360e0bbeae3bb8adc7fde66fa8d97",
+   "text": "publish"
+  },
+  {
+   "page": "p044",
+   "position": 44,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p044",
+   "sha256": "66a9dd8d3895a77bcae275c29725309b9920944836b5a72c66eefccc8d2ff7a0",
+   "text": "publish"
+  },
+  {
+   "page": "p045",
+   "position": 45,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p045",
+   "sha256": "47591bba1c7fdceb66737f118a15d4dd1c2c0bb6ae9ef49bf90495525602b014",
+   "text": "publish"
+  },
+  {
+   "page": "p046",
+   "position": 46,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p046",
+   "sha256": "cede77a167d8222b6e194c44d3cd56d367a50d3e915cc737e0c2409e750310e0",
+   "text": "publish"
+  },
+  {
+   "page": "p047",
+   "position": 47,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p047",
+   "sha256": "6b23c7143c4f603182eec4d399fb6ddddfb11f98115fad2b7482b28ca87a9996",
+   "text": "publish"
+  },
+  {
+   "page": "p048",
+   "position": 48,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p048",
+   "sha256": "8a0f6a8a4b0f35662dc84842eb1215a4cb56cd97ae022180b6595b0dc3ec7fa2",
+   "text": "publish"
+  },
+  {
+   "page": "p049",
+   "position": 49,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p049",
+   "sha256": "71d208b5a888a01e42451bd4670d3fb76621b1d9dc14033831a92ee336b29eaf",
+   "text": "publish"
+  },
+  {
+   "page": "p050",
+   "position": 50,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p050",
+   "sha256": "63212b11edfeceac00ca398b9fb2c9bce3a8f761b8430cbc6eaedd3b08b5d0f2",
+   "text": "publish"
+  },
+  {
+   "page": "p051",
+   "position": 51,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p051",
+   "sha256": "54709f4dd7d8804e9d66ecf9d93d2fd2693435c562b37de12c1908ea6d3e5605",
+   "text": "publish"
+  },
+  {
+   "page": "p052",
+   "position": 52,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p052",
+   "sha256": "69c0793aa514837d44eeeb6015377ee9592d914797a4f8c43efe2ada7109679e",
+   "text": "publish"
+  },
+  {
+   "page": "p053",
+   "position": 53,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p053",
+   "sha256": "fe9684fe6f99300fa117040ee274b49c73cee15e988496a130e03d3e712dbed1",
+   "text": "publish"
+  },
+  {
+   "page": "p054",
+   "position": 54,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p054",
+   "sha256": "f84eb04b38e6e57a197cef4ef075546fe38c282964d315b6cc28569d4a82d41c",
+   "text": "publish"
+  },
+  {
+   "page": "p055",
+   "position": 55,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p055",
+   "sha256": "c1430b4a5385fbf95864103868603dae0b9f9db93f35a1b5001cb1faa151709d",
+   "text": "publish"
+  },
+  {
+   "page": "p056",
+   "position": 56,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p056",
+   "sha256": "7c00dfeac656326549a0e4da62e8c1ff642c4400b6a204aa0626bb5760e9b0c1",
+   "text": "publish"
+  },
+  {
+   "page": "p057",
+   "position": 57,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p057",
+   "sha256": "80c1947cd89a536920608bce35c13020828b390ce39a20ba62d65a3e55c8d6c1",
+   "text": "publish"
+  },
+  {
+   "page": "p058",
+   "position": 58,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p058",
+   "sha256": "15bb7cf14bfe2207e7bff1a87ab6e28d175ad3c96289d99753ee30eba0510b79",
+   "text": "publish"
+  },
+  {
+   "page": "p059",
+   "position": 59,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p059",
+   "sha256": "5b547418b66a96f751f9c865a71db103bea807b190c502023da3955d59ced0d7",
+   "text": "publish"
+  },
+  {
+   "page": "p060",
+   "position": 60,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p060",
+   "sha256": "3dd7f428318a638d4af7a9b5dc92eb86a7465b2d9741dc6078ca25a44de87bfa",
+   "text": "publish"
+  },
+  {
+   "page": "p061",
+   "position": 61,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p061",
+   "sha256": "867b7341b57d351388c0d1543d92d8d3236dd69b83455dfb192efcd40a045595",
+   "text": "publish"
+  },
+  {
+   "page": "p062",
+   "position": 62,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p062",
+   "sha256": "8c1810cb273abeaf79ab12674df04a888ce4106ef524bf0dbd1fa972134212e1",
+   "text": "publish"
+  },
+  {
+   "page": "p063",
+   "position": 63,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p063",
+   "sha256": "d3c8b538152eb4b130b8f808cd3c29deda13548375d666f173205948c1812170",
+   "text": "publish"
+  },
+  {
+   "page": "p064",
+   "position": 64,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p064",
+   "sha256": "bb45db424ee8cb17785590d5cc44a1c0b9c8f0c9b070c5bb00883d1c4257b2ad",
+   "text": "publish"
+  },
+  {
+   "page": "p065",
+   "position": 65,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p065",
+   "sha256": "1a463bf2d683e9e0a7dab33abe10af0b240bf6d5029bf6450dbfcdeb0affc241",
+   "text": "publish"
+  },
+  {
+   "page": "p066",
+   "position": 66,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p066",
+   "sha256": "92d2f4a3528431fad6e536ec4840ce848efc850d49548edd8aa2c6cbe8d1bcdc",
+   "text": "publish"
+  },
+  {
+   "page": "p067",
+   "position": 67,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p067",
+   "sha256": "398087adde23d95752c974c04232323b7bcf6ee714b97791597744855cfbb0e5",
+   "text": "publish"
+  },
+  {
+   "page": "p068",
+   "position": 68,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p068",
+   "sha256": "566b852512f0f30e316295f1cd287253e721e1245952c4e36fd7e77d43f82432",
+   "text": "publish"
+  },
+  {
+   "page": "p069",
+   "position": 69,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p069",
+   "sha256": "2dd3ab49413debd9e55c097034016f23cb736a16eb851e5558cd23bf4452fd7e",
+   "text": "publish"
+  },
+  {
+   "page": "p070",
+   "position": 70,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p070",
+   "sha256": "9d37e82f178ae19089a46f981a4f6be86be3c3bcf44d045857a91412fc7b27e6",
+   "text": "publish"
+  },
+  {
+   "page": "p071",
+   "position": 71,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p071",
+   "sha256": "80ecaccb1f1ece30347347d771645b51dcd394760d157806c0401679ca780fb7",
+   "text": "publish"
+  },
+  {
+   "page": "p072",
+   "position": 72,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p072",
+   "sha256": "57a6fb511beb903180fa70fe643f1c82dfe52931f8bd49eb5f90998bb59fd985",
+   "text": "publish"
+  },
+  {
+   "page": "p073",
+   "position": 73,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p073",
+   "sha256": "121f96bf3aa178ee607671d88053dfbefc21eb4bf8a6664d6ee64089d3e6b23b",
+   "text": "publish"
+  },
+  {
+   "page": "p074",
+   "position": 74,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p074",
+   "sha256": "9514614e6047bc6c2bea1d8c552f021fc5a53292051defad900011dd934caae5",
+   "text": "publish"
+  },
+  {
+   "page": "p075",
+   "position": 75,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p075",
+   "sha256": "ac09f49040706444817fba63c5685dc95ce4d7e8901838bae6d8b4a327b19348",
+   "text": "publish"
+  },
+  {
+   "page": "p076",
+   "position": 76,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p076",
+   "sha256": "7dbbe269edc7610f5969b5d9cd06b464bcca1553229514e51c25bdcdc81f8919",
+   "text": "publish"
+  },
+  {
+   "page": "p077",
+   "position": 77,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p077",
+   "sha256": "67cc64567c4add225364bd55e9cf7577454d343c10f6c46d96a27b53fdc9e293",
+   "text": "publish"
+  },
+  {
+   "page": "p078",
+   "position": 78,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p078",
+   "sha256": "1884531256b3296db7c468083bd312c0a1b1ebaf70963b918666fe9f7943e517",
+   "text": "publish"
+  },
+  {
+   "page": "p079",
+   "position": 79,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p079",
+   "sha256": "a1ed221ef64ea9c60de433e424be69d5c3e07f372e3ecb00bd46d2ad45c11ed8",
+   "text": "publish"
+  },
+  {
+   "page": "p080",
+   "position": 80,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p080",
+   "sha256": "c9cfddb7a3d71048e770cec34a9a94450ef0c05baa5731fc341b827eec3cc217",
+   "text": "publish"
+  },
+  {
+   "page": "p081",
+   "position": 81,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p081",
+   "sha256": "00e41d85cdfe1cd24c49002b26d4b0e2972f81bfce1cbd25052fb2fd9bf2400f",
+   "text": "publish"
+  },
+  {
+   "page": "p082",
+   "position": 82,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p082",
+   "sha256": "c828d5dd23ed332c840bc346170a188ed39d6ba3f7e9822b536ba2a3633a2c7b",
+   "text": "publish"
+  },
+  {
+   "page": "p083",
+   "position": 83,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p083",
+   "sha256": "5b0990bee4a3187e55c57f9e58f34db667ac2446f7690cb658e5a6e550e5db10",
+   "text": "publish"
+  },
+  {
+   "page": "p084",
+   "position": 84,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p084",
+   "sha256": "9192431a8cf6410a67f37ffc7ee98c83f5840e813ebd714f8acc92a0d5b825aa",
+   "text": "publish"
+  },
+  {
+   "page": "p085",
+   "position": 85,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p085",
+   "sha256": "a34953e3281bbdb4421983601c4c5180c223f372bbb8ad7198975fdf9e06a3ab",
+   "text": "publish"
+  },
+  {
+   "page": "p086",
+   "position": 86,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p086",
+   "sha256": "412a127fd210a48a1778a03c0a4234075037704012ea3ffce1cb399eed82d245",
+   "text": "publish"
+  },
+  {
+   "page": "p087",
+   "position": 87,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p087",
+   "sha256": "448a728f3a62e861f7fc4beb42fde4d5e6e45818740962589959d9335ee1c476",
+   "text": "publish"
+  },
+  {
+   "page": "p088",
+   "position": 88,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p088",
+   "sha256": "268bd3cc31d7be2208ceb209e20d3a09e8225a9dbb22367a5ac9fd49d4d9812e",
+   "text": "publish"
+  },
+  {
+   "page": "p089",
+   "position": 89,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p089",
+   "sha256": "a40c0d8e312691830327205a71bf93358445116982b0217f08444ecc25cd6fee",
+   "text": "publish"
+  },
+  {
+   "page": "p090",
+   "position": 90,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p090",
+   "sha256": "ee3e7a21961b502bccb904ec25813f33c0e305a1c0dad1505c3f185b03c77de6",
+   "text": "publish"
+  },
+  {
+   "page": "p091",
+   "position": 91,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p091",
+   "sha256": "35f34bf3e925a31340f2798169186f64c612040d1d569475ac7d9bdb0f350451",
+   "text": "publish"
+  },
+  {
+   "page": "p092",
+   "position": 92,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p092",
+   "sha256": "7dc27546557b8a128ab3b09c8966a81fb407a2590007320a60395ca20cacfe47",
+   "text": "publish"
+  },
+  {
+   "page": "p093",
+   "position": 93,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p093",
+   "sha256": "2153a51aecd0ff74bb50d4d592c164bfc87f94d9fc085df608f62742a475842c",
+   "text": "publish"
+  },
+  {
+   "page": "p094",
+   "position": 94,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p094",
+   "sha256": "8efb85f4b04694a345da48be0e9e2eb40c7bab5558b372cb02039fa0c150dee6",
+   "text": "publish"
+  },
+  {
+   "page": "p095",
+   "position": 95,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p095",
+   "sha256": "3fc31040019da35cb999099944def2a26c7dd4aced63330e3a7717766b5ece14",
+   "text": "publish"
+  },
+  {
+   "page": "p096",
+   "position": 96,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p096",
+   "sha256": "dadbaf4fc8a4614dccfff5d6a53ecc1b0abfbdac6313251a6718c1f245461fcd",
+   "text": "publish"
+  },
+  {
+   "page": "p097",
+   "position": 97,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p097",
+   "sha256": "c9eed65d18d8a6995d09f154ee80494c9c1f9c368f54d2084b4de4fcb2643bdc",
+   "text": "publish"
+  },
+  {
+   "page": "p098",
+   "position": 98,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p098",
+   "sha256": "c13e6c1724354cf7afdb19c42c96f60cdbc2c81cb1dc9ea098e7290838043c9a",
+   "text": "publish"
+  },
+  {
+   "page": "p099",
+   "position": 99,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p099",
+   "sha256": "1576b181adc6f684c71433078dfab522a789f0fe1ebf0e70ad74240214d2febe",
+   "text": "publish"
+  },
+  {
+   "page": "p100",
+   "position": 100,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p100",
+   "sha256": "dbebf5869de0c139a4be3dc1536a1021ae001e1e04b0c8d82dcef03807675a46",
+   "text": "publish"
+  },
+  {
+   "page": "p101",
+   "position": 101,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p101",
+   "sha256": "437db030520b0b3447135b3016b3b22f208de8f5317a8e92263417557f3fe028",
+   "text": "publish"
+  },
+  {
+   "page": "p102",
+   "position": 102,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p102",
+   "sha256": "7937ba34c60e583ae6e9723198270d46ab8697f28e53224372e05befd98be820",
+   "text": "publish"
+  },
+  {
+   "page": "p103",
+   "position": 103,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p103",
+   "sha256": "20cd4512b9d893c812870900da1661c2d8506bacb28589af14bbcb82420df14f",
+   "text": "publish"
+  },
+  {
+   "page": "p104",
+   "position": 104,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p104",
+   "sha256": "0c9bf4e3175e6cc63d49833d80410d3b650a9557a85847a1c0bb46e8b9977313",
+   "text": "publish"
+  },
+  {
+   "page": "p105",
+   "position": 105,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p105",
+   "sha256": "275a7b5a9cb591a011c583b8fa92c496f12915426afa33f6f930c212c7e603aa",
+   "text": "publish"
+  },
+  {
+   "page": "p106",
+   "position": 106,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p106",
+   "sha256": "9b5ca0990b38aec43ff9083f9e2b3e32fda9fd2fe2a9d697d2aa3ee279f58bf0",
+   "text": "publish"
+  },
+  {
+   "page": "p107",
+   "position": 107,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p107",
+   "sha256": "05c6e6d8cae955889b1d73eda0998de56b7f5abbd1971a0a90c0b471025344e6",
+   "text": "publish"
+  },
+  {
+   "page": "p108",
+   "position": 108,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p108",
+   "sha256": "954c64dbe3e9f453a0dd56dad99abf4b79c14bd8d0259b445fbdeb9e05afd7e3",
+   "text": "publish"
+  },
+  {
+   "page": "p109",
+   "position": 109,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p109",
+   "sha256": "47d18bd0ad30b9c5d64e81675ff432259c3770a6306b90f43259cfaaf79b2ab6",
+   "text": "publish"
+  },
+  {
+   "page": "p110",
+   "position": 110,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p110",
+   "sha256": "6e75444a9127f0ddc1c42a7b8c70d655bd27997520c30418b0fcd61f98f5f2a7",
+   "text": "publish"
+  },
+  {
+   "page": "p111",
+   "position": 111,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p111",
+   "sha256": "29e08a298694f3b3feedde7c24459a385a01d3aee6fe475aa7d1e3d70b6af39b",
+   "text": "publish"
+  },
+  {
+   "page": "p112",
+   "position": 112,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p112",
+   "sha256": "cd3f72720ef6966ff4b45db568852f36d320d909d924a8d9e3a6ddbb19e6e310",
+   "text": "publish"
+  },
+  {
+   "page": "p113",
+   "position": 113,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p113",
+   "sha256": "b98c4041785484b846f498d3e9d7ede174b5bf8dea61d9db7688fa906c0a9eff",
+   "text": "publish"
+  },
+  {
+   "page": "p114",
+   "position": 114,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p114",
+   "sha256": "cb1afffa5f9d159c90bc288ee08f93b8e5bb64373641666ab38e30b24c10004c",
+   "text": "publish"
+  },
+  {
+   "page": "p115",
+   "position": 115,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p115",
+   "sha256": "34fc4473cdfb4b1d633802f10839a234bd833fc1be15ce9e5e72e26f7a4cff97",
+   "text": "publish"
+  },
+  {
+   "page": "p116",
+   "position": 116,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p116",
+   "sha256": "5c00d84888c814273a15a160fd1e7f552a7cbbc8cc7b0f0b55d351738f2e3676",
+   "text": "publish"
+  },
+  {
+   "page": "p117",
+   "position": 117,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p117",
+   "sha256": "a7968a5ee065d7286f178646004f7c9d8d9ecd59872512c2318b02a1b82a3c5e",
+   "text": "publish"
+  },
+  {
+   "page": "p118",
+   "position": 118,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p118",
+   "sha256": "55c69b8013874d126baecf2725639e20bc3e95336e57c1a3cd73b93874715ac0",
+   "text": "publish"
+  },
+  {
+   "page": "p119",
+   "position": 119,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p119",
+   "sha256": "50523f9aa75fcf5778caba066b551b1bb9e2fa5f1c19430aba457ab1a7269b4b",
+   "text": "publish"
+  },
+  {
+   "page": "p120",
+   "position": 120,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p120",
+   "sha256": "52b9e6f67b6f185db3d3db95b9ea7476cbdce2c2107a01fbf15a9e9b7c01978e",
+   "text": "publish"
+  },
+  {
+   "page": "p121",
+   "position": 121,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p121",
+   "sha256": "dcfd155377c7800a02116da5386a6c4de112645e6e093866bb5ce0a26b90a0fc",
+   "text": "publish"
+  },
+  {
+   "page": "p122",
+   "position": 122,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p122",
+   "sha256": "669edcf184a475b14aa0ce3ccabf535db8a0b5bb0052f747c0cf4f58b118c356",
+   "text": "publish"
+  },
+  {
+   "page": "p123",
+   "position": 123,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p123",
+   "sha256": "5e3721130a2a576ea510240ae29f88941f96ba743df4decd667e7aaebe9a490d",
+   "text": "publish"
+  },
+  {
+   "page": "p124",
+   "position": 124,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p124",
+   "sha256": "91530e58e5aab9a2fe979d7a2c9d3a2d738e04fbd74fe120eb933a4990234a4d",
+   "text": "publish"
+  },
+  {
+   "page": "p125",
+   "position": 125,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p125",
+   "sha256": "9c53fb0526974f69125e1ad92ef14f5a6bcfca27f46bb4bc01ae891a638b7050",
+   "text": "publish"
+  },
+  {
+   "page": "p126",
+   "position": 126,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p126",
+   "sha256": "9fda908dc3f0b8ebb837d7c12c90fa4dc314e91cfbe914638de8b9c76904689f",
+   "text": "publish"
+  },
+  {
+   "page": "p127",
+   "position": 127,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p127",
+   "sha256": "8e5bd8559beeca2f6c103e28e6b8e673ac1538d3c1ee7c95c4c862d48f777be1",
+   "text": "publish"
+  },
+  {
+   "page": "p128",
+   "position": 128,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p128",
+   "sha256": "52025959563578d5852be6598dbbe0ed83443040a006e7f039484c791707f486",
+   "text": "publish"
+  },
+  {
+   "page": "p129",
+   "position": 129,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p129",
+   "sha256": "2597e7cdd6f79c07e2b223eeb9a7134ca87a949012ca719a49e84a0b7d840c78",
+   "text": "publish"
+  },
+  {
+   "page": "p130",
+   "position": 130,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p130",
+   "sha256": "4c7fcde1748c8faef00f171fb16e24232f691ced153b638d7b2c4ddb88fd0619",
+   "text": "publish"
+  },
+  {
+   "page": "p131",
+   "position": 131,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p131",
+   "sha256": "db4dfd6ac39f8bb8c5610487fbd4a90a2d28f0d78c4aa51c3c98a6419246b5ab",
+   "text": "publish"
+  },
+  {
+   "page": "p132",
+   "position": 132,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p132",
+   "sha256": "6d69b9aa07611347426f07c5dac60e76ad6e9d2f02ea29d398ff3fffb090caa4",
+   "text": "publish"
+  },
+  {
+   "page": "p133",
+   "position": 133,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p133",
+   "sha256": "183301e2363ac7d7ccd701f91d336dccf0f1fbb5e47bab7ddca3bea734542f5f",
+   "text": "publish"
+  },
+  {
+   "page": "p134",
+   "position": 134,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p134",
+   "sha256": "57c13389732bcac4331f7b5c8d98531bd2b961d24c5461107b22992626868b0e",
+   "text": "publish"
+  },
+  {
+   "page": "p135",
+   "position": 135,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p135",
+   "sha256": "482ba99540181a3f2f97489d1e651a345c4c0136e20988ac6691d7dc25c64cd3",
+   "text": "publish"
+  },
+  {
+   "page": "p136",
+   "position": 136,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p136",
+   "sha256": "ba1891e3e0284dbf84e47d10bc2471212a496ba955b8ce5e45e4c4aaf4a79fd2",
+   "text": "publish"
+  },
+  {
+   "page": "p137",
+   "position": 137,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p137",
+   "sha256": "faefdd6a187d0cf623fc321d2527d8046fd4d969656d9038bb84484229e741c7",
+   "text": "publish"
+  },
+  {
+   "page": "p138",
+   "position": 138,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p138",
+   "sha256": "dd68d895ea57586cd918dee0221c5b8de01938cc941e6c07af616deb9a9edc55",
+   "text": "publish"
+  },
+  {
+   "page": "p139",
+   "position": 139,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p139",
+   "sha256": "1f91404146beb28dc6584450436619b254a1a824a1f001924b7c5548dcabbd92",
+   "text": "publish"
+  },
+  {
+   "page": "p140",
+   "position": 140,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p140",
+   "sha256": "a3ed11d917338a1b8282bb64e5e4d75e8daff7131fb705e65e46dd89a5dd36e6",
+   "text": "publish"
+  },
+  {
+   "page": "p141",
+   "position": 141,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p141",
+   "sha256": "9c9e7c145e563103cb0bcd22250231fa124e2dd122f757c5c6e1614e5592fd3e",
+   "text": "publish"
+  },
+  {
+   "page": "p142",
+   "position": 142,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p142",
+   "sha256": "04732caf74f4f76ba38431f3d90d626d0a456cea932a1edfee4bee2e1614e4c6",
+   "text": "publish"
+  },
+  {
+   "page": "p143",
+   "position": 143,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p143",
+   "sha256": "5924959cf55224b4f2e7a302e76f76e1aa256cc1e6d1cf0bd160bef0cea9d5f8",
+   "text": "publish"
+  },
+  {
+   "page": "p144",
+   "position": 144,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p144",
+   "sha256": "20610cf2f46db168aa76ff6a9204122f2885c29bc934b15a16d204aaa1e3e5ef",
+   "text": "publish"
+  },
+  {
+   "page": "p145",
+   "position": 145,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p145",
+   "sha256": "383e133578a575e0e1bc98d2556526c99d57db2d35b4f3a6ebd9a354f3ff78e4",
+   "text": "publish"
+  },
+  {
+   "page": "p146",
+   "position": 146,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p146",
+   "sha256": "3364c2048c342158fef90d23fba0f919c63411d96896345fbfe34a4e9eb239a8",
+   "text": "publish"
+  },
+  {
+   "page": "p147",
+   "position": 147,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p147",
+   "sha256": "28aa4d685f617063307815cc6ff326bd29014858d30670f2566d77e067d008a9",
+   "text": "publish"
+  },
+  {
+   "page": "p148",
+   "position": 148,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p148",
+   "sha256": "cd34bbf3f7136e0f339f35b34ad51bd7b74b7f90153300ed441dee16b97fea59",
+   "text": "publish"
+  },
+  {
+   "page": "p149",
+   "position": 149,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p149",
+   "sha256": "114e745323fc85990daf0adc339d47d3252e509ff8d1eb71e047f25d11611eea",
+   "text": "publish"
+  },
+  {
+   "page": "p150",
+   "position": 150,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p150",
+   "sha256": "5891ba0b3dbf5aa66e0f1400652684386d3a609a1054a9630d65716bd1d427d0",
+   "text": "publish"
+  },
+  {
+   "page": "p151",
+   "position": 151,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p151",
+   "sha256": "5150bd09b5b30ce57ac5c4def83d1ba8e04a3fb891aac2e9c9d66543d5f51e16",
+   "text": "publish"
+  },
+  {
+   "page": "p152",
+   "position": 152,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p152",
+   "sha256": "b9dc4b3b6235721e3c5fabaef3db67419ae37b6b14d14c6c0ecc1c64cde08db6",
+   "text": "publish"
+  },
+  {
+   "page": "p153",
+   "position": 153,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p153",
+   "sha256": "b141b8e7ecaf7db8ffe34793f7c17bf71c89926e889929c42b0724e755bac4bf",
+   "text": "publish"
+  },
+  {
+   "page": "p154",
+   "position": 154,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p154",
+   "sha256": "c4e945221a0185c46f28f495d2ac07c0d20e5a21a04adef8fdc4ddb0f513f990",
+   "text": "publish"
+  },
+  {
+   "page": "p155",
+   "position": 155,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p155",
+   "sha256": "6c758ea7e4cbdd3cf1a60ffa8663be996c88574b2c0f9e05bc51bdde5c0c5907",
+   "text": "publish"
+  },
+  {
+   "page": "p156",
+   "position": 156,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p156",
+   "sha256": "6843f8d5b9ea177ee0e763ce57db55aef97c23b52e2c9ffe2b00ffd90f6ba9d7",
+   "text": "publish"
+  },
+  {
+   "page": "p157",
+   "position": 157,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p157",
+   "sha256": "562bc1a46a5f3ceeca33259f69d1d59adab5d3939281d14ff64a3896a69df81b",
+   "text": "publish"
+  },
+  {
+   "page": "p158",
+   "position": 158,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p158",
+   "sha256": "e05af607feca599c7a6d533871636caaf12b059892010a2913d78b6bba26dd91",
+   "text": "publish"
+  },
+  {
+   "page": "p159",
+   "position": 159,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p159",
+   "sha256": "7d9aec27beb9f7a8491f16e4ac83d45b225eb813ed18899d85c1c3c21fa2f793",
+   "text": "publish"
+  },
+  {
+   "page": "p160",
+   "position": 160,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p160",
+   "sha256": "f344d88384ade9fe8a564146a14600ca20dfc3cdf65fffc253f39c1d99752596",
+   "text": "publish"
+  },
+  {
+   "page": "p161",
+   "position": 161,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p161",
+   "sha256": "f87e2ae742ecbbdc4695fddf976f15acf6dc2c7e9a04c594c82f36a72465c7f8",
+   "text": "publish"
+  },
+  {
+   "page": "p162",
+   "position": 162,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p162",
+   "sha256": "458357e8b455f3a4a91d3953d4e337b82e0b1c225d245f74798ad416e660d9c0",
+   "text": "publish"
+  },
+  {
+   "page": "p163",
+   "position": 163,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p163",
+   "sha256": "d8ff249c0e82265ac9562e99a3db3cba7e20964ee58f2ada0432371dccfd4800",
+   "text": "publish"
+  },
+  {
+   "page": "p164",
+   "position": 164,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p164",
+   "sha256": "7cf85bc3a41bc92775d515e209077c289feb596316e45b2f776bf4a41a282a2b",
+   "text": "publish"
+  },
+  {
+   "page": "p165",
+   "position": 165,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p165",
+   "sha256": "835cf99a74e78db337889bce9f79ad26fdf5252e5800785e3fe49aacef6e183d",
+   "text": "publish"
+  },
+  {
+   "page": "p166",
+   "position": 166,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p166",
+   "sha256": "3b956c2b5788b4308e8eb9237b12c4eb645de571aa81ee0b6c1cee69341c8e18",
+   "text": "publish"
+  },
+  {
+   "page": "p167",
+   "position": 167,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p167",
+   "sha256": "cb7498ea93fc1596286082461f96ad051315fba799c4fb09dcdd100247ecd9cf",
+   "text": "publish"
+  },
+  {
+   "page": "p168",
+   "position": 168,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p168",
+   "sha256": "e8bcd38860dd5e8434181b9936178876edb78e1da60dd95cd7adf569685f0183",
+   "text": "publish"
+  },
+  {
+   "page": "p169",
+   "position": 169,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p169",
+   "sha256": "4c56e6a8072538e2e038ff1b61de3471b9da7f45c3d3365d5b815a0ac149e3cf",
+   "text": "publish"
+  },
+  {
+   "page": "p170",
+   "position": 170,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p170",
+   "sha256": "679af6d321882650d0ba966d3fb3add72094addea5e4cf1741a90f49136e5510",
+   "text": "publish"
+  },
+  {
+   "page": "p171",
+   "position": 171,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p171",
+   "sha256": "e4477851fab3fa60728f743157df631a81e816fefe1d2dc4b2da72acf49dd4d8",
+   "text": "publish"
+  },
+  {
+   "page": "p172",
+   "position": 172,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p172",
+   "sha256": "64ab0d31b14587f06a39f22dbb5e58cb993a5eddb8b1240778b82e004ee691b5",
+   "text": "publish"
+  },
+  {
+   "page": "p173",
+   "position": 173,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p173",
+   "sha256": "11a98facf01e7196c75942f3a679ba3759c078683e1c9ff8c00fe7d86a5da4ae",
+   "text": "publish"
+  },
+  {
+   "page": "p174",
+   "position": 174,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p174",
+   "sha256": "71476b92d195c81361fe4e9bfc25c1c32701d3af36695a98f0557f455f996f34",
+   "text": "publish"
+  },
+  {
+   "page": "p175",
+   "position": 175,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p175",
+   "sha256": "48fa44c1d987a64d96112106c5afe95e1b7a520d7af5a63aace9756ab9f31b57",
+   "text": "publish"
+  },
+  {
+   "page": "p176",
+   "position": 176,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p176",
+   "sha256": "951e8f6d14b6dc92e5dcc706af07a3e076c5d8cd816f43d64fcb46be74dce475",
+   "text": "publish"
+  },
+  {
+   "page": "p177",
+   "position": 177,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p177",
+   "sha256": "8cb7b4081bf8d25345dcfb7f7cc0044cb5aad648de0be9da3c76809653a79ca4",
+   "text": "publish"
+  },
+  {
+   "page": "p178",
+   "position": 178,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p178",
+   "sha256": "91ad12778a44713411da5d71cc04e6dc039a30f785114708de4690de5a554f6c",
+   "text": "publish"
+  },
+  {
+   "page": "p179",
+   "position": 179,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p179",
+   "sha256": "74ccf68b70a693a387d9fc508c6145621d74a521c1fd480151dbc28e7f7504cb",
+   "text": "publish"
+  },
+  {
+   "page": "p180",
+   "position": 180,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p180",
+   "sha256": "80d698e20a29bb49525e92024eb2ef7b6ecacf35179c7f13d3cb20432081dfbd",
+   "text": "publish"
+  },
+  {
+   "page": "p181",
+   "position": 181,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p181",
+   "sha256": "4048e16085c9d2e93dc8a7e80fdb1efc300d19f4500d6e432a14a123ddbd2fe3",
+   "text": "publish"
+  },
+  {
+   "page": "p182",
+   "position": 182,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p182",
+   "sha256": "854e78fa5b0584f56f1d03744bea42e377206b199e1ef23aa62b305937d5217c",
+   "text": "publish"
+  },
+  {
+   "page": "p183",
+   "position": 183,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p183",
+   "sha256": "68acff64755ee415dd01af2961b58d6ce163fedb70e52fd6b00af332333df18e",
+   "text": "publish"
+  },
+  {
+   "page": "p184",
+   "position": 184,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p184",
+   "sha256": "4f06c23c3e7899648d194e897c0a4e4d581bba76e0beea40a2a1dc5337e70a34",
+   "text": "publish"
+  },
+  {
+   "page": "p185",
+   "position": 185,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p185",
+   "sha256": "6029aa1286ac1ec3b76cbc60281a6b13ef5c05b143cc72c74b7fb7b6e1685de9",
+   "text": "publish"
+  },
+  {
+   "page": "p186",
+   "position": 186,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p186",
+   "sha256": "944180c78f6f1725c9af995620bdbfc4cee4e2b1dadc47492a2a237e7577c162",
+   "text": "publish"
+  },
+  {
+   "page": "p187",
+   "position": 187,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p187",
+   "sha256": "7f4b35fc38aaec6101efb30053f0db7a56482f957b03042676a17895413ec891",
+   "text": "publish"
+  },
+  {
+   "page": "p188",
+   "position": 188,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p188",
+   "sha256": "8936e8ab73de562808be1bc4abef88de8320926377e9832408d2aba27396048b",
+   "text": "publish"
+  },
+  {
+   "page": "p189",
+   "position": 189,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p189",
+   "sha256": "4194d8ec1125c62b65b8e9d469de394754b9d6b6b89b14012468be3ae9fbbf40",
+   "text": "publish"
+  },
+  {
+   "page": "p190",
+   "position": 190,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p190",
+   "sha256": "cbdbba349a391b26feeaaad9dd9848a7c06f4a88cc1efd5d88b576a757b9bcf9",
+   "text": "publish"
+  },
+  {
+   "page": "p191",
+   "position": 191,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p191",
+   "sha256": "2b933310c07c9cd6145a43a0e4f9eddea2351cf6b3fed0b28b61786a10a17405",
+   "text": "publish"
+  },
+  {
+   "page": "p192",
+   "position": 192,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p192",
+   "sha256": "5f585313ce580c5cf023dd099a7211e298bb331862f92df7f95398a73a341156",
+   "text": "publish"
+  },
+  {
+   "page": "p193",
+   "position": 193,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p193",
+   "sha256": "ff202f604040b49c788f9f5e15274acb09570212e8b8ec268b179aee9c6b8439",
+   "text": "publish"
+  },
+  {
+   "page": "p194",
+   "position": 194,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p194",
+   "sha256": "1a56ad11b3b2d30c91c0ac48d42bd552e200be888712ea12b465671e86f3ac7d",
+   "text": "publish"
+  },
+  {
+   "page": "p195",
+   "position": 195,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p195",
+   "sha256": "58d1d428e1461ee47b2f27fe13b95157f5b9343ff4c0dd8e1925ecbf83d50d11",
+   "text": "publish"
+  },
+  {
+   "page": "p196",
+   "position": 196,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p196",
+   "sha256": "8d739065cf53bd19c3fa745d7266d52dda087cd0af72262813c59ded4e3b3602",
+   "text": "publish"
+  },
+  {
+   "page": "p197",
+   "position": 197,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p197",
+   "sha256": "f9816a0bd17fd6f6e5f8c9b6ddebb5c9276bc05a2b1b7139ef66cc87597e9746",
+   "text": "publish"
+  },
+  {
+   "page": "p198",
+   "position": 198,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p198",
+   "sha256": "c58f9d864b7834747b7abe61900582572b793e35f514a89676398ef2f3ac2a42",
+   "text": "publish"
+  },
+  {
+   "page": "p199",
+   "position": 199,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p199",
+   "sha256": "834d0ef70cb3878e69dc2be855e98ab8ea59b8ff919ce4fc5b26edfb4966007f",
+   "text": "publish"
+  },
+  {
+   "page": "p200",
+   "position": 200,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p200",
+   "sha256": "20cd19502f7ec30737278f6b0d1dd563c3b7370b29af2c7648bc64f93776ac2b",
+   "text": "publish"
+  },
+  {
+   "page": "p201",
+   "position": 201,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p201",
+   "sha256": "d44122d98c9b336fd3fbc096ffc716eae0e4d51c51fafcd6cb3fa1748bc1e980",
+   "text": "publish"
+  },
+  {
+   "page": "p202",
+   "position": 202,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p202",
+   "sha256": "7344074e751533f951eb410d79b1cc446a0e2a1e1ede57b86c173cf8ad9a3574",
+   "text": "publish"
+  },
+  {
+   "page": "p203",
+   "position": 203,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p203",
+   "sha256": "8fe5fe31943acd7d2be430705777ee2d11a794c3c0b026cbcc1e71a4f624e6b1",
+   "text": "publish"
+  },
+  {
+   "page": "p204",
+   "position": 204,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p204",
+   "sha256": "5877e7bb2a912a1704948a3f872c39bd37cdeacf0e223e861bd694d738b7240a",
+   "text": "publish"
+  },
+  {
+   "page": "p205",
+   "position": 205,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p205",
+   "sha256": "669a6fab54873b1e58a8399e91b8698ac8db2915c18d65d699037a6d36d7e7ee",
+   "text": "publish"
+  },
+  {
+   "page": "p206",
+   "position": 206,
+   "scan": "shown",
+   "address": "scans/us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/p206",
+   "sha256": "9a20c17b99005b5b55e2d642f14e156a0276ccde5b7e569b6b584e3b6e8e87de",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 150
+  },
+  {
+   "document": "d002",
+   "first": 151,
+   "last": 154
+  },
+  {
+   "document": "d003",
+   "first": 155,
+   "last": 156
+  },
+  {
+   "document": "d004",
+   "first": 157,
+   "last": 158
+  },
+  {
+   "document": "d005",
+   "first": 159,
+   "last": 160
+  },
+  {
+   "document": "d006",
+   "first": 161,
+   "last": 162
+  },
+  {
+   "document": "d007",
+   "first": 163,
+   "last": 164
+  },
+  {
+   "document": "d008",
+   "first": 165,
+   "last": 166
+  },
+  {
+   "document": "d009",
+   "first": 167,
+   "last": 168
+  },
+  {
+   "document": "d010",
+   "first": 169,
+   "last": 176
+  },
+  {
+   "document": "d011",
+   "first": 177,
+   "last": 182
+  },
+  {
+   "document": "d012",
+   "first": 183,
+   "last": 186
+  },
+  {
+   "document": "d013",
+   "first": 187,
+   "last": 190
+  },
+  {
+   "document": "d014",
+   "first": 191,
+   "last": 192
+  },
+  {
+   "document": "d015",
+   "first": 193,
+   "last": 194
+  },
+  {
+   "document": "d016",
+   "first": 195,
+   "last": 196
+  },
+  {
+   "document": "d017",
+   "first": 197,
+   "last": 198
+  },
+  {
+   "document": "d020",
+   "first": 199,
+   "last": 200
+  },
+  {
+   "document": "d021",
+   "first": 201,
+   "last": 202
+  },
+  {
+   "document": "d022",
+   "first": 203,
+   "last": 204
+  },
+  {
+   "document": "d019",
+   "first": 205,
+   "last": 206
+  }
+ ],
+ "retired": [
+  "d018"
+ ]
+}
