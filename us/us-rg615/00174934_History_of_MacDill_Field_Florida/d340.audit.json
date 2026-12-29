@@ -1,0 +1,217 @@
+{
+ "format": 1,
+ "document": "us-rg615/00174934_History_of_MacDill_Field_Florida/d340",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p565",
+   "settled_at": 1798588285,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1686,
+     "sha256": "0e0e4e14109355f8aeebae489ced7fcc1e48dfba7a8dd7708c5afd0755148cd7"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1727,
+     "sha256": "394bffc3286ea0e25f165694c4433dab375fc020d01a34551176c26448d15748"
+    },
+    {
+     "reader": "r3",
+     "bytes": 95,
+     "sha256": "969b30ed5e404dafbffbe4a64a849afc0c24ca9f14efaa9c893e62967283dc4c"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      2,
+      33
+     ],
+     "b": [
+      2,
+      55
+     ],
+     "answer": "text",
+     "text": "Company Grade Officers will [illegible] their [illegible].",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      125,
+      132
+     ],
+     "b": [
+      150,
+      162
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      868,
+      873
+     ],
+     "b": [
+      907,
+      912
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1056,
+      1068
+     ],
+     "b": [
+      1097,
+      1110
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1190,
+      1194
+     ],
+     "b": [
+      1232,
+      1235
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p566",
+   "settled_at": 1798588285,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2686,
+     "sha256": "b2d5c19ff2fe0c84d0b4a270835c0c4ec8f85ad39eb1eb1b6d89b8118375b595"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2681,
+     "sha256": "0d9ba0c4fe1b1530f718d7012f8d6f34c6c04e723721c90e94788388274737ee"
+    },
+    {
+     "reader": "r3",
+     "bytes": 88,
+     "sha256": "b8b10e6461b50eb122b2de614ae284ea36ba8dc43e57f09a3b86bbf02aa07e0e"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      118,
+      137
+     ],
+     "b": [
+      114,
+      114
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      155,
+      165
+     ],
+     "b": [
+      132,
+      157
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      614,
+      621
+     ],
+     "b": [
+      602,
+      609
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1199,
+      1205
+     ],
+     "b": [
+      1192,
+      1198
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2022,
+      2033
+     ],
+     "b": [
+      2025,
+      2036
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2535,
+      2568
+     ],
+     "b": [
+      2543,
+      2563
+     ],
+     "answer": "text",
+     "text": "[?The?] Florida State",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
