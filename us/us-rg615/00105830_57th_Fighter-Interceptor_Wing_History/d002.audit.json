@@ -1,0 +1,221 @@
+{
+ "format": 1,
+ "document": "us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/d002",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p151",
+   "settled_at": 1798413821,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 115,
+     "sha256": "111538770233a37ca9420b41a1ad819b73e428254dacfc325151f965a8782700"
+    },
+    {
+     "reader": "r2",
+     "bytes": 115,
+     "sha256": "111538770233a37ca9420b41a1ad819b73e428254dacfc325151f965a8782700"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p152",
+   "settled_at": 1798413821,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    },
+    {
+     "reader": "r2",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p153",
+   "settled_at": 1798587924,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1670,
+     "sha256": "680fb72d6d778e31bf82c6a5a4980d461bbc37c9ba79eed4bbb71e4bd5b91f0d"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1680,
+     "sha256": "2eb803540e5a49db3681ddbd23321edae2e1a9e3948280f974a61b07330c0369"
+    },
+    {
+     "reader": "r3",
+     "bytes": 64,
+     "sha256": "c3929789beb6dd3ef039096b13e8c2519ad7a4f98874ae498180ef059e2b64fc"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      10
+     ],
+     "b": [
+      0,
+      1
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      49,
+      49
+     ],
+     "b": [
+      40,
+      52
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      75,
+      87
+     ],
+     "b": [
+      78,
+      78
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      138,
+      141
+     ],
+     "b": [
+      129,
+      130
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      210,
+      213
+     ],
+     "b": [
+      199,
+      200
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      270,
+      273
+     ],
+     "b": [
+      257,
+      258
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      329,
+      332
+     ],
+     "b": [
+      314,
+      315
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1510,
+      1522
+     ],
+     "b": [
+      1493,
+      1493
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1544,
+      1552
+     ],
+     "b": [
+      1515,
+      1562
+     ],
+     "answer": "text",
+     "text": "ORLEAN [?L?].",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p154",
+   "settled_at": 1798413821,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    },
+    {
+     "reader": "r2",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
