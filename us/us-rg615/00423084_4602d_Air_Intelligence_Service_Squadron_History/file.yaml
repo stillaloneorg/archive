@@ -1,0 +1,6123 @@
+{
+ "file": "us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History.yaml",
+  "commit": "2187a370420e8b0d9747eeb3ea4140eeb6a32592",
+  "blob": "5e70e0d30af8d3a4834f3fca81c5ac5a549ad6d8"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p001",
+   "sha256": "814006f93c0a834687981668b4d7540273eb9638672a60b528495503452a7f9d",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p002",
+   "sha256": "b51b39c1d46ddccb136e1221151c233b974ae83e5b2948b92a1873af606ff434",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p003",
+   "sha256": "22cc64b7d00bf33b5cd546e870d3c059b113cd2b59a123419e537d724da03025",
+   "text": "publish"
+  },
+  {
+   "page": "p004",
+   "position": 4,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p004",
+   "sha256": "323023d1137dd127793b21b684b723153eecbfa18ca70b42febec8316b2f6558",
+   "text": "publish"
+  },
+  {
+   "page": "p005",
+   "position": 5,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p005",
+   "sha256": "b93867088c0f126297b46f798630514aa0e4511f25530de28694ac136cbe92f0",
+   "text": "publish"
+  },
+  {
+   "page": "p006",
+   "position": 6,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p006",
+   "sha256": "32afc501af1d9ae761c326a4246071c69a439d47c5b084b0a38afc2468b77a97",
+   "text": "publish"
+  },
+  {
+   "page": "p007",
+   "position": 7,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p007",
+   "sha256": "65e7e5dafb9cd80be384b5725b19b36a6b9fc33e8ff772070adee57b75db3bf6",
+   "text": "publish"
+  },
+  {
+   "page": "p008",
+   "position": 8,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p008",
+   "sha256": "f7db0cb5d30ee4c74fba6c039508dbfe9b080361272753b5e072819f1fcb64d2",
+   "text": "publish"
+  },
+  {
+   "page": "p009",
+   "position": 9,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p009",
+   "sha256": "452353ba7447cb61e1478195e18f72301b795e91a3d188e14a7955efae11cd11",
+   "text": "publish"
+  },
+  {
+   "page": "p010",
+   "position": 10,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p010",
+   "sha256": "8cbe8bbe7cf6de72da9fa621ec9c637b8a68fed89b06badabda94c648d021cb1",
+   "text": "publish"
+  },
+  {
+   "page": "p011",
+   "position": 11,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p011",
+   "sha256": "fbcbcdbc10e80aec19142b32f1dc9a078344cff34aaa6091da8505eca47238f1",
+   "text": "publish"
+  },
+  {
+   "page": "p012",
+   "position": 12,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p012",
+   "sha256": "a267b48eb419c24687f6877ffc73431e42fab7b4cd2abde561f3b3b87f7a2655",
+   "text": "publish"
+  },
+  {
+   "page": "p013",
+   "position": 13,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p013",
+   "sha256": "7cbd6e557d26747b6fd71cd1d659895e1dc9f87ac63073696e4412edd9dbd2a4",
+   "text": "publish"
+  },
+  {
+   "page": "p014",
+   "position": 14,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p014",
+   "sha256": "b5b669d42ffcce08d75547d487dba0ba95820663213f5d3e8e8ebe1d11be929f",
+   "text": "publish"
+  },
+  {
+   "page": "p015",
+   "position": 15,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p015",
+   "sha256": "709632f04b186781aa1c0d8d233b6d27b4db14ab51df0ffd3be873b535da5468",
+   "text": "publish"
+  },
+  {
+   "page": "p016",
+   "position": 16,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p016",
+   "sha256": "2e5f2560467ba1734380f73b88732a19ec3b7366c8a6be92ec8ca2d128ea659c",
+   "text": "publish"
+  },
+  {
+   "page": "p017",
+   "position": 17,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p017",
+   "sha256": "5191ab11041ad631f03d09698fbf5d64831cd936c093b9462252775b02f869e7",
+   "text": "publish"
+  },
+  {
+   "page": "p018",
+   "position": 18,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p018",
+   "sha256": "118968b7f4798051e79d9dbc8a79114e0f63fd65e8597d8b2254ec20c40c4fc0",
+   "text": "publish"
+  },
+  {
+   "page": "p019",
+   "position": 19,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p019",
+   "sha256": "53ff29b9f8c8fe13f3f14bd1f0d3fcdea966d4d06c0fa9fe8b118c28e234a3a8",
+   "text": "publish"
+  },
+  {
+   "page": "p020",
+   "position": 20,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p020",
+   "sha256": "d6794caec6403661ba1c50f8215a331dd24b6eb09ea20168e222e3c4bdd2a6f1",
+   "text": "publish"
+  },
+  {
+   "page": "p021",
+   "position": 21,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p021",
+   "sha256": "aead31d5852e9ce40030e71730e73183318c91aeac5f1440f06acd673c2c6236",
+   "text": "publish"
+  },
+  {
+   "page": "p022",
+   "position": 22,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p022",
+   "sha256": "60ad41991b506f873bc5235c4019e8f9f33ad84b2fc7397073cbec1e9bc35e48",
+   "text": "publish"
+  },
+  {
+   "page": "p023",
+   "position": 23,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p023",
+   "sha256": "5dd1c22bd9863142bf531bf1fe39c56726377aea06f7805ab0a0baae4e15fa63",
+   "text": "publish"
+  },
+  {
+   "page": "p024",
+   "position": 24,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p024",
+   "sha256": "8cee9fa9489dbe90a5e84223154d3f94b266e3c103ef725a5c0cbf2d08cc17b0",
+   "text": "publish"
+  },
+  {
+   "page": "p025",
+   "position": 25,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p025",
+   "sha256": "a936f2210a45313d7e4cd223ed2a99bc457c7e815e9524e9e957e19b0822f3cd",
+   "text": "publish"
+  },
+  {
+   "page": "p026",
+   "position": 26,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p026",
+   "sha256": "bfb783849ab59185dfb27076e96adc1e7803581ef3749c43244baa0626f0d10b",
+   "text": "publish"
+  },
+  {
+   "page": "p027",
+   "position": 27,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p027",
+   "sha256": "f799ba883212d167549918370ba546de072b77b7a2b0e7a5b199dafd5e59a409",
+   "text": "publish"
+  },
+  {
+   "page": "p028",
+   "position": 28,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p028",
+   "sha256": "d848c0b190bbcde39c6fab17055a5055b1adc89300f73635bc5574e06c105737",
+   "text": "publish"
+  },
+  {
+   "page": "p029",
+   "position": 29,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p029",
+   "sha256": "1bf243febab198b41a090a0379227cc3f0e35c697f198aae8ed7d9a3f5e9d5a9",
+   "text": "publish"
+  },
+  {
+   "page": "p030",
+   "position": 30,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p030",
+   "sha256": "05cd5900deb9c2a785be099c00a0e54001d722aa1036ebb90beac944552de0f5",
+   "text": "publish"
+  },
+  {
+   "page": "p031",
+   "position": 31,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p031",
+   "sha256": "ae9b5179eb9d138d4be5cab8705ab1a0f928c6e7c8ab608b6d1d7c2d7f295fe2",
+   "text": "publish"
+  },
+  {
+   "page": "p032",
+   "position": 32,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p032",
+   "sha256": "e5d59dbd2e9bc129b1dd04c307188a8a2196696f0143d7dca144b0bd46412af7",
+   "text": "publish"
+  },
+  {
+   "page": "p033",
+   "position": 33,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p033",
+   "sha256": "f6b4f71ad0353d6bf23339c88e15cc5ba0fb01d45642593f41ef47b2ebb16f30",
+   "text": "publish"
+  },
+  {
+   "page": "p034",
+   "position": 34,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p034",
+   "sha256": "937f633fbacf4f2c335e8c9c8776b335fa87762f25e19d2bd776a088b5f113f7",
+   "text": "publish"
+  },
+  {
+   "page": "p035",
+   "position": 35,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p035",
+   "sha256": "63c3139400f67be5ab9efcef00398f83dd60e99cfd56b1a1def09b7a777e011a",
+   "text": "publish"
+  },
+  {
+   "page": "p036",
+   "position": 36,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p036",
+   "sha256": "4699ec1b05883bfd30581911f3eb6977878ce54421992de61b1e38d4dad13fd0",
+   "text": "publish"
+  },
+  {
+   "page": "p037",
+   "position": 37,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p037",
+   "sha256": "32138730a829efef9a70647719d757671ae76d2401b2de592f0c128323833c6b",
+   "text": "publish"
+  },
+  {
+   "page": "p038",
+   "position": 38,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p038",
+   "sha256": "b48b2e0e6053bb36ed9becfa9b4103553d0a1f4a5e9bdf66b8697b291347228b",
+   "text": "publish"
+  },
+  {
+   "page": "p039",
+   "position": 39,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p039",
+   "sha256": "0ea59e3b171e06433fdfd9afaadf7133c18fcc1db97d762a47ce0eb73fb53c14",
+   "text": "publish"
+  },
+  {
+   "page": "p040",
+   "position": 40,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p040",
+   "sha256": "e27a888b80d4447c5c4720920fcbfe6bc6fbcc40d4ac447f769b41cc0b96c6e1",
+   "text": "publish"
+  },
+  {
+   "page": "p041",
+   "position": 41,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p041",
+   "sha256": "6903248b7435ca327d15bad1bfdcc415cfbd4f8dd704656e19f99bf12fa98e13",
+   "text": "publish"
+  },
+  {
+   "page": "p042",
+   "position": 42,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p042",
+   "sha256": "9fc060e9223a7163aa8f49e2dbba5397adbe6add601e3c4a7a5fc8e5e90f4197",
+   "text": "publish"
+  },
+  {
+   "page": "p043",
+   "position": 43,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p043",
+   "sha256": "f9733f41ae6514bca5825d5a847fbf2529b63d1f5b068143e8843e4ec7e20bb1",
+   "text": "publish"
+  },
+  {
+   "page": "p044",
+   "position": 44,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p044",
+   "sha256": "3d9e7cf913f00a4666febe8d5feaaf2318e9d9acac5405c7e90cb0501d928ff6",
+   "text": "publish"
+  },
+  {
+   "page": "p045",
+   "position": 45,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p045",
+   "sha256": "4a3c9cebbe5b625922864b02bd9bb6465c34c238bc1487df770ba659e7bce963",
+   "text": "publish"
+  },
+  {
+   "page": "p046",
+   "position": 46,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p046",
+   "sha256": "d035ff9cb09185c27f116f12f7ee28f179723988c8b4cb76add77747d1afafad",
+   "text": "publish"
+  },
+  {
+   "page": "p047",
+   "position": 47,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p047",
+   "sha256": "a3feb243eac77616bd04884f6801721c5c53082123c3a6b1954a62f424e5c5e9",
+   "text": "publish"
+  },
+  {
+   "page": "p048",
+   "position": 48,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p048",
+   "sha256": "9f508c457e58d402ad7ca6d104a2f9bfb1bd8b3e969554754ab2f9eab8458aef",
+   "text": "publish"
+  },
+  {
+   "page": "p049",
+   "position": 49,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p049",
+   "sha256": "d510a14d1cf320ba16a13787505042cfcd8f1aa61220f3683c8a6fad94591d97",
+   "text": "publish"
+  },
+  {
+   "page": "p050",
+   "position": 50,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p050",
+   "sha256": "1015f3c697ad0dc703fef26f6e507d91b98a3caa7a4221ebebfd2a6b6c8ae12c",
+   "text": "publish"
+  },
+  {
+   "page": "p051",
+   "position": 51,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p051",
+   "sha256": "2d7a3c4506dae36add44cf6fb9204d8e955ff5ef9bb40095cd16602774fa8a7f",
+   "text": "publish"
+  },
+  {
+   "page": "p052",
+   "position": 52,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p052",
+   "sha256": "ad89ca5ce2b416285420b2f80d0d938638de1f2e4041b68bd5c56c6a17a179d9",
+   "text": "publish"
+  },
+  {
+   "page": "p053",
+   "position": 53,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p053",
+   "sha256": "815a678be0c4def69f30c81372d118653f3420c56aa9e2294d29c82bf6b2bf63",
+   "text": "publish"
+  },
+  {
+   "page": "p054",
+   "position": 54,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p054",
+   "sha256": "a602b0da984f60788fce0a21b0b8b7d2727a1b78aeb8f86ee1017ca072a7c894",
+   "text": "publish"
+  },
+  {
+   "page": "p055",
+   "position": 55,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p055",
+   "sha256": "7a2d95c339efe39cc6a40ed4318aceeb359b8188c96e9df96404bf7dfdd0f2c9",
+   "text": "publish"
+  },
+  {
+   "page": "p056",
+   "position": 56,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p056",
+   "sha256": "5ee12e32a469844185074987af7089e84fb8628e4fd26ca8d11017e20c11f598",
+   "text": "publish"
+  },
+  {
+   "page": "p057",
+   "position": 57,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p057",
+   "sha256": "481c4f7e3ea923c21fedb4f6201425226a3deca3089aef2275e32bb41984aa83",
+   "text": "publish"
+  },
+  {
+   "page": "p058",
+   "position": 58,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p058",
+   "sha256": "0428d64d808f35b1951dd952b1bef2d73b289788bff26386b9d7b72c2f12c9cf",
+   "text": "publish"
+  },
+  {
+   "page": "p059",
+   "position": 59,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p059",
+   "sha256": "7abc2dd684226ac0cc5e5f4215ac85444b23d74fd4e2c83f87f2c170a31deaf3",
+   "text": "publish"
+  },
+  {
+   "page": "p060",
+   "position": 60,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p060",
+   "sha256": "c1d46b1e1f85faa48983faa1d6fe2bf7a595c4332b77b69b732ae753d6bcb4d2",
+   "text": "publish"
+  },
+  {
+   "page": "p061",
+   "position": 61,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p061",
+   "sha256": "7aae71e297170e7e94da0fee28f124d877bc6b090d33c39faef5161fd41d7861",
+   "text": "publish"
+  },
+  {
+   "page": "p062",
+   "position": 62,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p062",
+   "sha256": "14ebcfeafbc9af218155ee79450d75319ff0b76253db47de925324caad902ee7",
+   "text": "publish"
+  },
+  {
+   "page": "p063",
+   "position": 63,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p063",
+   "sha256": "0bee83b84e4a208415475075629376ad1e94504b1fe66acecafe9b46d5c2e876",
+   "text": "publish"
+  },
+  {
+   "page": "p064",
+   "position": 64,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p064",
+   "sha256": "dc11a13374543fc549929f69dc7224c3a67b3719999908c788366fac1baa151c",
+   "text": "publish"
+  },
+  {
+   "page": "p065",
+   "position": 65,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p065",
+   "sha256": "c30ad4b4626b9e98fec1f3848bafc274377cc14ca5fa8b2f64dd9d42eb1d4e22",
+   "text": "publish"
+  },
+  {
+   "page": "p066",
+   "position": 66,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p066",
+   "sha256": "4feda860f38274f831b686f2b889b9180786de9a1e68126638cf1b53bfd7ca22",
+   "text": "publish"
+  },
+  {
+   "page": "p067",
+   "position": 67,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p067",
+   "sha256": "702e08a4d2c43e13e424ebad3a477f86010cb4309120f59c07bb263a994ea1b0",
+   "text": "publish"
+  },
+  {
+   "page": "p068",
+   "position": 68,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p068",
+   "sha256": "59554528f59d83e7cc52991208e1b9d3b1bf86f69a61e7c6cdf0cac6614a6cf6",
+   "text": "publish"
+  },
+  {
+   "page": "p069",
+   "position": 69,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p069",
+   "sha256": "cf2fe41e4f450163156b14bc6e590cc26da666f0894810221f7b128dbee3ae67",
+   "text": "publish"
+  },
+  {
+   "page": "p070",
+   "position": 70,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p070",
+   "sha256": "4b4cb17119e61090dc1627341a5427e1aca3642c300afc2bc5ae21d115b79be5",
+   "text": "publish"
+  },
+  {
+   "page": "p071",
+   "position": 71,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p071",
+   "sha256": "1ab2d0864f9ae23c322f284351b710bbc781be784631791537a8140e9e4c8bf1",
+   "text": "publish"
+  },
+  {
+   "page": "p072",
+   "position": 72,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p072",
+   "sha256": "7b7b24e40f1581f857c008b21908a4bd5a8be01e2cfec1d287d253df73923a87",
+   "text": "publish"
+  },
+  {
+   "page": "p073",
+   "position": 73,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p073",
+   "sha256": "863429a7290813370eaa6579934a640b1ac250ac50260af08dd20ae7026f89ea",
+   "text": "publish"
+  },
+  {
+   "page": "p074",
+   "position": 74,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p074",
+   "sha256": "66bb3f3117924c0b050b7debd03f871e9cdc83934897d474544a0b4fa2df9a1d",
+   "text": "publish"
+  },
+  {
+   "page": "p075",
+   "position": 75,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p075",
+   "sha256": "2263c867a6aa3f37d340ef09f5761fbfd69afc41394711e3d39c450159fa40c9",
+   "text": "publish"
+  },
+  {
+   "page": "p076",
+   "position": 76,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p076",
+   "sha256": "ec9da2491e45c672c3db944093d3f1d84efe71632a2108ef7d5783c90f39ac5a",
+   "text": "publish"
+  },
+  {
+   "page": "p077",
+   "position": 77,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p077",
+   "sha256": "f42120883503956b75ad819a0715a95f3d1da11dd32afdfce5a2fe1ae6a102fd",
+   "text": "publish"
+  },
+  {
+   "page": "p078",
+   "position": 78,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p078",
+   "sha256": "aece36e9c8559dfb53ac44db3f4b048ebe9cc410d038557d4ddc44d687f15677",
+   "text": "publish"
+  },
+  {
+   "page": "p079",
+   "position": 79,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p079",
+   "sha256": "540c911b27248f817dcd09766aa0c11a87432950ee08a3e8f38c30f3b65b0369",
+   "text": "publish"
+  },
+  {
+   "page": "p080",
+   "position": 80,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p080",
+   "sha256": "a95529c473e9ac2845df0c36b06af7b8b285b4685bf7bbdad0dcf9a6d18da410",
+   "text": "publish"
+  },
+  {
+   "page": "p081",
+   "position": 81,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p081",
+   "sha256": "bd39fe0d915253194dfbe9fa33fe9927de79039db96b5b1dc7ec55772ab8e8af",
+   "text": "publish"
+  },
+  {
+   "page": "p082",
+   "position": 82,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p082",
+   "sha256": "f172b12c2defd96ab1bfcd581775ee76d64495e538f0dbc9d5b46a53c1b7f1f3",
+   "text": "publish"
+  },
+  {
+   "page": "p083",
+   "position": 83,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p083",
+   "sha256": "7e31a30d0c62701c63cc482668fbcd6a319c4bcf46cac0345a2a94d573e35dc6",
+   "text": "publish"
+  },
+  {
+   "page": "p084",
+   "position": 84,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p084",
+   "sha256": "c19557502666b0ede1ee2d1a8702096809f8264f6e4d6ff87375627e9fc80622",
+   "text": "publish"
+  },
+  {
+   "page": "p085",
+   "position": 85,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p085",
+   "sha256": "1a6264bf4f96567db90c8eb572ceb2359084e93efa13aad5bc2f1021594d396d",
+   "text": "publish"
+  },
+  {
+   "page": "p086",
+   "position": 86,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p086",
+   "sha256": "45318842c8e5e71618f11729a38fa1afc486fc93b0f3d7a326d4ab54eee44579",
+   "text": "publish"
+  },
+  {
+   "page": "p087",
+   "position": 87,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p087",
+   "sha256": "8b74f2c7c6db66a2615240c8b638bc50901f8803af1f78ae84386d2e83267ebe",
+   "text": "publish"
+  },
+  {
+   "page": "p088",
+   "position": 88,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p088",
+   "sha256": "5c42881c1a7713458c5eeca5e143cdbe8d9966aa22ed92df102da212c1c472f9",
+   "text": "publish"
+  },
+  {
+   "page": "p089",
+   "position": 89,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p089",
+   "sha256": "d40768b7834ea3cfebcca5ec4eb562691024cf3d048a39470d7d36402814e4f1",
+   "text": "publish"
+  },
+  {
+   "page": "p090",
+   "position": 90,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p090",
+   "sha256": "bcb5b53eb03abb638dbe482c3ff8fa01f8b004e22e3500e9e98cc305e181718c",
+   "text": "publish"
+  },
+  {
+   "page": "p091",
+   "position": 91,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p091",
+   "sha256": "24c53bc751281eb01eeb6abbedcfd56f8ad3b097e18e97abd265359ef6151780",
+   "text": "publish"
+  },
+  {
+   "page": "p092",
+   "position": 92,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p092",
+   "sha256": "9d4ab4e4e375e03b1f63e8b7a9feda276a24bd11c81fe3b9d3b50c8379285e37",
+   "text": "publish"
+  },
+  {
+   "page": "p093",
+   "position": 93,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p093",
+   "sha256": "91d8867ec724ee4e812dc7554ec8e366dd1a17ac09671431c6c6933f719ff75a",
+   "text": "publish"
+  },
+  {
+   "page": "p094",
+   "position": 94,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p094",
+   "sha256": "00d92eef250d9b61a9e1019ce188ef518175e7273f4209c1b0d7c62ae72341b4",
+   "text": "publish"
+  },
+  {
+   "page": "p095",
+   "position": 95,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p095",
+   "sha256": "8a419a35e1289858939962164e570241d0b039a2d88dee0ace9f4fd5963db1ba",
+   "text": "publish"
+  },
+  {
+   "page": "p096",
+   "position": 96,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p096",
+   "sha256": "d555332741224448ee4653ebb5e714b49a1aee874d0cb29f7f69dc924fb32563",
+   "text": "publish"
+  },
+  {
+   "page": "p097",
+   "position": 97,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p097",
+   "sha256": "b84f13ffafd7a4119625ff46eda4f387a4cb33987627069dbc608df94a10c4ee",
+   "text": "publish"
+  },
+  {
+   "page": "p098",
+   "position": 98,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p098",
+   "sha256": "3642f98d2d3d6b9c4b4cd289fcd49f1b7d1288d56f2ffff7debee9c9f0f18940",
+   "text": "publish"
+  },
+  {
+   "page": "p099",
+   "position": 99,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p099",
+   "sha256": "2dc43ce02e0a90f48dca518ae4f86e35150005e48f10102370fc33cfd4546535",
+   "text": "publish"
+  },
+  {
+   "page": "p100",
+   "position": 100,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p100",
+   "sha256": "85c1fc1201af9552d9a21718793c8dafe130605d728dfa9854035eaf079a0d18",
+   "text": "publish"
+  },
+  {
+   "page": "p101",
+   "position": 101,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p101",
+   "sha256": "a50dde41ffb0a0e108c59b6fcc568de4cea4a03e0652cfa8302fff0284ea081c",
+   "text": "publish"
+  },
+  {
+   "page": "p102",
+   "position": 102,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p102",
+   "sha256": "332ff43e752ae56e6fe6362ba3c2ba7c2b4e1a8e89ab1ab70bf5522419cf4516",
+   "text": "publish"
+  },
+  {
+   "page": "p103",
+   "position": 103,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p103",
+   "sha256": "0a515679e9a79d4dab1fe80bbbc146d5e3788544ffb592f77ab5da5f87053f13",
+   "text": "publish"
+  },
+  {
+   "page": "p104",
+   "position": 104,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p104",
+   "sha256": "e517004e5088f1febc5f4d6942258b92b23f25a9461bf2c67b500d3221cff647",
+   "text": "publish"
+  },
+  {
+   "page": "p105",
+   "position": 105,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p105",
+   "sha256": "a35abcbafcc84cdfc906007001f107167a780db1ae2315fd16914d4f1063dc54",
+   "text": "publish"
+  },
+  {
+   "page": "p106",
+   "position": 106,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p106",
+   "sha256": "450abd2f85ef4865aa8eef5ed9aec0ce4ce3033de3257ba3897bbaeddac5d5e5",
+   "text": "publish"
+  },
+  {
+   "page": "p107",
+   "position": 107,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p107",
+   "sha256": "aefb2ab4ee6318d44c580e205f93c67283eba2600b12d47b39f7970d8e5816db",
+   "text": "publish"
+  },
+  {
+   "page": "p108",
+   "position": 108,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p108",
+   "sha256": "1553963fb2348a7d3890bd2588b75c8eb9ca8f2ee7928342a47b28931d8eb5b2",
+   "text": "publish"
+  },
+  {
+   "page": "p109",
+   "position": 109,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p109",
+   "sha256": "974226855d3e5a9af26ae356da3fe1f19a82a884279168e0d303d2d340478d6e",
+   "text": "publish"
+  },
+  {
+   "page": "p110",
+   "position": 110,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p110",
+   "sha256": "fa565138842b54b46a24fe90d4cd48cbf3c13d7c47eebd90b5949859a71d7280",
+   "text": "publish"
+  },
+  {
+   "page": "p111",
+   "position": 111,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p111",
+   "sha256": "13b3f337ecac85189f43343ab9b51ff979284c5f21c9ae7d5fd2456a68ac531c",
+   "text": "publish"
+  },
+  {
+   "page": "p112",
+   "position": 112,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p112",
+   "sha256": "69b4c34ea82f6a1a78f0332539cab2c3a1fd410b95408d5bbc1ef65c0a150152",
+   "text": "publish"
+  },
+  {
+   "page": "p113",
+   "position": 113,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p113",
+   "sha256": "772334888552a646676a5c9dabf0bd5a107f4d591614b1366fadb654ed0ef027",
+   "text": "publish"
+  },
+  {
+   "page": "p114",
+   "position": 114,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p114",
+   "sha256": "ac9d83417175a614192e228c007ffe3ab0871aa18e299a27435f18e52e377287",
+   "text": "publish"
+  },
+  {
+   "page": "p115",
+   "position": 115,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p115",
+   "sha256": "2ff82da7f0ec9f5290b97dbab5259010d1fe9868dffe7e104c33bbc739eaa0f3",
+   "text": "publish"
+  },
+  {
+   "page": "p116",
+   "position": 116,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p116",
+   "sha256": "bc433cacf8e35e94c0c39b22c39784a6bb0312841c600cf7ff858c383d938882",
+   "text": "publish"
+  },
+  {
+   "page": "p117",
+   "position": 117,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p117",
+   "sha256": "7cb72dd0e0a34d4a9b3422a3bb9c5702935cce6b0b65b3208230d021d4ca5fb5",
+   "text": "publish"
+  },
+  {
+   "page": "p118",
+   "position": 118,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p118",
+   "sha256": "eb3e09b7454866e64fc53128fa8b2bfe1b92fff39e11b9e0a702f6857bfa06a5",
+   "text": "publish"
+  },
+  {
+   "page": "p119",
+   "position": 119,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p119",
+   "sha256": "256f1bdd969da07e19d2aefb458221ac3d58a281b50f40c1d2bc97ca1737121c",
+   "text": "publish"
+  },
+  {
+   "page": "p120",
+   "position": 120,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p120",
+   "sha256": "3e0c48467240fea96561c9c2bd3791ad6eb324716086e688cd20e5816b6f4814",
+   "text": "publish"
+  },
+  {
+   "page": "p121",
+   "position": 121,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p121",
+   "sha256": "baed99c1ff4b35f8dccc0ba42e260a165db8983920552c2b2a0f22dbe239805d",
+   "text": "publish"
+  },
+  {
+   "page": "p122",
+   "position": 122,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p122",
+   "sha256": "403fb6ed75570f99ebcabdc93df6ed4a6d90a7a30617e5c96b2667a6cee5ed54",
+   "text": "publish"
+  },
+  {
+   "page": "p123",
+   "position": 123,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p123",
+   "sha256": "4a305542f51ca141e475ff3ffae5245a96cd649e4215344be512d7713bbb8ac6",
+   "text": "publish"
+  },
+  {
+   "page": "p124",
+   "position": 124,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p124",
+   "sha256": "b50d20a23b6ae65a4098cacd022958592d0d41ed41d5b4fb7c502603b59082de",
+   "text": "publish"
+  },
+  {
+   "page": "p125",
+   "position": 125,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p125",
+   "sha256": "8c91d72e1340c7504cb95c422940b0f7b19a727a6f044e9984fc79eeb9b633af",
+   "text": "publish"
+  },
+  {
+   "page": "p126",
+   "position": 126,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p126",
+   "sha256": "eb3d3c27dd4c681b7d734e89f8517c32c7f0de44d1496eda537ac54b475aa7e6",
+   "text": "publish"
+  },
+  {
+   "page": "p127",
+   "position": 127,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p127",
+   "sha256": "c239fa0b1e733e3696c6977f982be130a4cc6a992ea655d44ef751bdba456c37",
+   "text": "publish"
+  },
+  {
+   "page": "p128",
+   "position": 128,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p128",
+   "sha256": "079d7fd774be78a6b78503f4e1528eb0c2eb3569579f9020f1a0a14227176c32",
+   "text": "publish"
+  },
+  {
+   "page": "p129",
+   "position": 129,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p129",
+   "sha256": "b7308adb5571ae0281c4531a9f4357fd3662486692e17ce7f3a5dc0518f59908",
+   "text": "publish"
+  },
+  {
+   "page": "p130",
+   "position": 130,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p130",
+   "sha256": "402ee3f3fc8972622f6bcc8e1ff97ec0fc0c215b85a64854c41098c307d4d181",
+   "text": "publish"
+  },
+  {
+   "page": "p131",
+   "position": 131,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p131",
+   "sha256": "930849184bb91dec2d00805710908734be7471fd10d3595cd517d5a65c33697e",
+   "text": "publish"
+  },
+  {
+   "page": "p132",
+   "position": 132,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p132",
+   "sha256": "353e7a5d58f74529520a535de48d9350d99155e1f862f57b443699f332341a96",
+   "text": "publish"
+  },
+  {
+   "page": "p133",
+   "position": 133,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p133",
+   "sha256": "4c11b7e15b89c7746c97d42019c28a7bb9f0f643d743a189418af87655a73e80",
+   "text": "publish"
+  },
+  {
+   "page": "p134",
+   "position": 134,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p134",
+   "sha256": "a69b31009518f5ab5633a93c9e6e27b97b93127ddd4e3a2c81eeb78fba6f78f1",
+   "text": "publish"
+  },
+  {
+   "page": "p135",
+   "position": 135,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p135",
+   "sha256": "57619c3d087af10343fd1b7f1132729d1f3f34375bb818b91ef3f7d06164cae7",
+   "text": "publish"
+  },
+  {
+   "page": "p136",
+   "position": 136,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p136",
+   "sha256": "7bc5a649a5f09d1b5de4da81c010db2b39df7f436b5487447b83fbd201040e7c",
+   "text": "publish"
+  },
+  {
+   "page": "p137",
+   "position": 137,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p137",
+   "sha256": "c99bb231df552df14e6c0428a3ab75ab89b75ff5f0426c11cfa35d3d973e940b",
+   "text": "publish"
+  },
+  {
+   "page": "p138",
+   "position": 138,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p138",
+   "sha256": "0f3a2edab29f4bd96c7333a087d18bbbd1cbd6b127cd346887c083b31aacefaa",
+   "text": "publish"
+  },
+  {
+   "page": "p139",
+   "position": 139,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p139",
+   "sha256": "21e7c9f23da79d19a9b284a6a76f7512ef01f2d2fbf30f3b452902e64bad0ad5",
+   "text": "publish"
+  },
+  {
+   "page": "p140",
+   "position": 140,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p140",
+   "sha256": "b9c43aaaad504883478f2560860b715bedd85af173b046e75040a4c0f07b0396",
+   "text": "publish"
+  },
+  {
+   "page": "p141",
+   "position": 141,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p141",
+   "sha256": "e08a987845559b4bab748ff0f34cb5adeb5f8798d2e039b24e40bf1732bdb7e2",
+   "text": "publish"
+  },
+  {
+   "page": "p142",
+   "position": 142,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p142",
+   "sha256": "ad6fc3cddc8a3c5896d8c674716adb10a97bde8a43e645bf801ac699a46362cd",
+   "text": "publish"
+  },
+  {
+   "page": "p143",
+   "position": 143,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p143",
+   "sha256": "e3c8aeef648b082dd87e184192f16db047c19818269f1bd27376933eb31c750f",
+   "text": "publish"
+  },
+  {
+   "page": "p144",
+   "position": 144,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p144",
+   "sha256": "18164ddd55987d4d61c7347551b70c7e2723d33266f241643e0bb14e79be3b06",
+   "text": "publish"
+  },
+  {
+   "page": "p145",
+   "position": 145,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p145",
+   "sha256": "5fad9c79b312134ae25c30ee92d46ef63ef8c0df65d69c05e89d6aaf840344f9",
+   "text": "publish"
+  },
+  {
+   "page": "p146",
+   "position": 146,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p146",
+   "sha256": "ccefa728338ff9b7214491a10d272fb8b227b233d4b5d7f52e7dd8bba4fb9ace",
+   "text": "publish"
+  },
+  {
+   "page": "p147",
+   "position": 147,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p147",
+   "sha256": "ae3769f9e23f8b6a0a8eff5a150fec2d0074ce947576474c32d4e025bd6c7670",
+   "text": "publish"
+  },
+  {
+   "page": "p148",
+   "position": 148,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p148",
+   "sha256": "b9b0810adddd9bf714af6f0bc8e63e463fd88c331c15759496446e880dacde76",
+   "text": "publish"
+  },
+  {
+   "page": "p149",
+   "position": 149,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p149",
+   "sha256": "133bee7641c49d0825e580d5b63cbba7a55e4406a42c92e1ca9fe4f649e06150",
+   "text": "publish"
+  },
+  {
+   "page": "p150",
+   "position": 150,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p150",
+   "sha256": "aec52ff3efd74eb4dad95e7f8f1dde9139fa6751197a6ab817d27ac965086e1f",
+   "text": "publish"
+  },
+  {
+   "page": "p151",
+   "position": 151,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p151",
+   "sha256": "29aae8f5ce6b727a31d87eb0bf33bab80e0de09c4584c5f1a7b481ef9ab30999",
+   "text": "publish"
+  },
+  {
+   "page": "p152",
+   "position": 152,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p152",
+   "sha256": "d74beb34868e705fc05a514c18cbd5920953eb52c515fbbccc428673fa9842b9",
+   "text": "publish"
+  },
+  {
+   "page": "p153",
+   "position": 153,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p153",
+   "sha256": "d7405cf22a8d21fa44d5c45e935a84620d4dc0de4be18e9821f7ef9f7aca1623",
+   "text": "publish"
+  },
+  {
+   "page": "p154",
+   "position": 154,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p154",
+   "sha256": "4f3427ab07f34dc13fbdd0f8ddb53c7219cb409a52fb912efc1b8cfdae8e4812",
+   "text": "publish"
+  },
+  {
+   "page": "p155",
+   "position": 155,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p155",
+   "sha256": "462e567bfdd29508edf494d05b1e95da6499e953baea1653d9f5d1a50715bd4a",
+   "text": "publish"
+  },
+  {
+   "page": "p156",
+   "position": 156,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p156",
+   "sha256": "00c43ad289e5258d35798ae93629e73a84a6e22a8054d6973fb174cf27428fe1",
+   "text": "publish"
+  },
+  {
+   "page": "p157",
+   "position": 157,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p157",
+   "sha256": "aae3ec6228ef5ed9edb81ea45a01c3a2f0cdc2711fb17af2bce7a956edb17411",
+   "text": "publish"
+  },
+  {
+   "page": "p158",
+   "position": 158,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p158",
+   "sha256": "8d096024ebeb57ea141925f2650a9c74221129e60843ca2dc73dd0b5b15cbf92",
+   "text": "publish"
+  },
+  {
+   "page": "p159",
+   "position": 159,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p159",
+   "sha256": "8e1327fc140bff6712b0f95850a466972fc07f05ae04ca24746f7d88ecada4be",
+   "text": "publish"
+  },
+  {
+   "page": "p160",
+   "position": 160,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p160",
+   "sha256": "d580b5aeeae85a4fc21656d9c642aac91240ff1e9de00ea40b41e4444149c2f0",
+   "text": "publish"
+  },
+  {
+   "page": "p161",
+   "position": 161,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p161",
+   "sha256": "0e0a49e1006bc75c77ac43f0ba7e7fb2c0e40de10ba6407a2403430f49539de0",
+   "text": "publish"
+  },
+  {
+   "page": "p162",
+   "position": 162,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p162",
+   "sha256": "d8d8bd2d9fea96cec0d5270142da02b5b6e02ec45561a5bd0af83b74118deba2",
+   "text": "publish"
+  },
+  {
+   "page": "p163",
+   "position": 163,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p163",
+   "sha256": "0ce4264af8fec4a94114d3b7c6e37a170eb93848088b7ca005d90ffc31d310d3",
+   "text": "publish"
+  },
+  {
+   "page": "p164",
+   "position": 164,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p164",
+   "sha256": "e52886bce352057eba9f0529359e8bbf427917877988244ad6e1375c3424af80",
+   "text": "publish"
+  },
+  {
+   "page": "p165",
+   "position": 165,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p165",
+   "sha256": "95c71cedec2613e7803890e91e641cb0babaa34ff8d37bb0f9a47185afb821cf",
+   "text": "publish"
+  },
+  {
+   "page": "p166",
+   "position": 166,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p166",
+   "sha256": "80ac9fd9259a08aaad8433c175bc8509a68c1f9ca852072f5a38f22d96a209ec",
+   "text": "publish"
+  },
+  {
+   "page": "p167",
+   "position": 167,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p167",
+   "sha256": "117ba3bf9013fbe5232cda69d6542b6568eaf4580e185402d09f29d26d675520",
+   "text": "publish"
+  },
+  {
+   "page": "p168",
+   "position": 168,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p168",
+   "sha256": "ac1b573fc5c1966b2e120c0de9019e9827f3ac9f29b4847680610e8a8b7dcfb1",
+   "text": "publish"
+  },
+  {
+   "page": "p169",
+   "position": 169,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p169",
+   "sha256": "b05d7c0a0ee6d18c2c4b2ec674cda8b3d0d6204cd6a79ce3c8ccde8058754d00",
+   "text": "publish"
+  },
+  {
+   "page": "p170",
+   "position": 170,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p170",
+   "sha256": "089cea155c4264568faa85c1b4b2b9c53d6d6981460a9c282edfa2663534f7f7",
+   "text": "publish"
+  },
+  {
+   "page": "p171",
+   "position": 171,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p171",
+   "sha256": "e38f40182c1f4e70854da55c95780941dfb7f72333cf6143b389a8bbf8966553",
+   "text": "publish"
+  },
+  {
+   "page": "p172",
+   "position": 172,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p172",
+   "sha256": "8fee649989f7aee081719b87ae1ef840c7dbc6f88b73d6e3d1d89c3b17239b71",
+   "text": "publish"
+  },
+  {
+   "page": "p173",
+   "position": 173,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p173",
+   "sha256": "4f3655bac4f14dcc8cb0b65208112957b9d7a8a51bc12c7d02fc0aa3cfdb20b0",
+   "text": "publish"
+  },
+  {
+   "page": "p174",
+   "position": 174,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p174",
+   "sha256": "cdb20083e303483cf7c21554661c13becea2788481f1836c72728aabc756176d",
+   "text": "publish"
+  },
+  {
+   "page": "p175",
+   "position": 175,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p175",
+   "sha256": "c9eb2c8f67d894d04edb6711e0c3ec3310dfdd1d9df408732cd6d1599fdae93e",
+   "text": "publish"
+  },
+  {
+   "page": "p176",
+   "position": 176,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p176",
+   "sha256": "3baa19012812f5a824d8075537eb64989c4cbc1eded63ccbf24be5be3fcb5c3b",
+   "text": "publish"
+  },
+  {
+   "page": "p177",
+   "position": 177,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p177",
+   "sha256": "d4741e01215c736ffb0cbb758a45c20db414b28c3a72792b74d1d2c33b36cb76",
+   "text": "publish"
+  },
+  {
+   "page": "p178",
+   "position": 178,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p178",
+   "sha256": "32b4e4ed46950ed13c0b22de55e365389cbe8b81d09d4fb64210d998ee069b52",
+   "text": "publish"
+  },
+  {
+   "page": "p179",
+   "position": 179,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p179",
+   "sha256": "2057bdf20a6e03fcd4002d53a4d3cbd9f4c6841d6144d01c091ae973dc95253e",
+   "text": "publish"
+  },
+  {
+   "page": "p180",
+   "position": 180,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p180",
+   "sha256": "3e2b6b278e0c9bbc893bd1350948d734f2ee3965a4625bad75b8505173b25ebe",
+   "text": "publish"
+  },
+  {
+   "page": "p181",
+   "position": 181,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p181",
+   "sha256": "a2d127f49e05dca290cbb051c8cdffb60468c9e96367da9099c69e657858f598",
+   "text": "publish"
+  },
+  {
+   "page": "p182",
+   "position": 182,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p182",
+   "sha256": "f9f52fbf344bffea495a3f2fa2bd66cb2cea6cbfff171bca97c3595d1b0d0946",
+   "text": "publish"
+  },
+  {
+   "page": "p183",
+   "position": 183,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p183",
+   "sha256": "3de3f0ad8a1e5bed37dbe6a10c709421c3cf79fed3e861e8f81c777d3469efb2",
+   "text": "publish"
+  },
+  {
+   "page": "p184",
+   "position": 184,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p184",
+   "sha256": "4b2d7596e8df89dac90f779c29c27bd5d4515bfd4be0942b9798cc592eaee01e",
+   "text": "publish"
+  },
+  {
+   "page": "p185",
+   "position": 185,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p185",
+   "sha256": "bb4fa7d9667607dbbfe27af7d68fd880523f0ce50bb86327a7be30d077c9d4b0",
+   "text": "publish"
+  },
+  {
+   "page": "p186",
+   "position": 186,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p186",
+   "sha256": "f7d1c448cd2def2b470b86289f7392020356485653db7f7c9459ffe7d5ebc8e1",
+   "text": "publish"
+  },
+  {
+   "page": "p187",
+   "position": 187,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p187",
+   "sha256": "1821d380568f6e449df7249e1ac8235e947a38926403b010363963d7ab52674e",
+   "text": "publish"
+  },
+  {
+   "page": "p188",
+   "position": 188,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p188",
+   "sha256": "45f9650f46b82169f20e749a8f5e49352a4fcb02f4c1026598262c392faedbd6",
+   "text": "publish"
+  },
+  {
+   "page": "p189",
+   "position": 189,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p189",
+   "sha256": "cb0c28ed4425d46456091a017db29a48bdf65bdbb194190f00788201fb1c5ed0",
+   "text": "publish"
+  },
+  {
+   "page": "p190",
+   "position": 190,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p190",
+   "sha256": "5f862ec0dbf11026b17ddbb38537f61d6cff0c2d5777b1963aabfc35a32138b9",
+   "text": "publish"
+  },
+  {
+   "page": "p191",
+   "position": 191,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p191",
+   "sha256": "a1ca98f7deda5ebd364c257abb793b600952e7a5a419570c5c754c45a94ede8e",
+   "text": "publish"
+  },
+  {
+   "page": "p192",
+   "position": 192,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p192",
+   "sha256": "fa2f872cae8346c6aa296fe2e929e618d88800b537c7260193a810d98e40d18d",
+   "text": "publish"
+  },
+  {
+   "page": "p193",
+   "position": 193,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p193",
+   "sha256": "4939f2cc13a4a6476d2ae8f8ab4e7c4e616cc6460f26cf138dc5b13cd259bff3",
+   "text": "publish"
+  },
+  {
+   "page": "p194",
+   "position": 194,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p194",
+   "sha256": "e0446c94af794b97829e91de86a04ec9915aee917b589dc00fe9cd8eb931a0b9",
+   "text": "publish"
+  },
+  {
+   "page": "p195",
+   "position": 195,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p195",
+   "sha256": "b4e08c64c05e9c745efb35ffdb310d853f93b220a19d209dd0bc5a15dfcc5948",
+   "text": "publish"
+  },
+  {
+   "page": "p196",
+   "position": 196,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p196",
+   "sha256": "c85c5a51694678e7552cfca9431d18e0cca9d6b3b7f9e11d1c38182219298d17",
+   "text": "publish"
+  },
+  {
+   "page": "p197",
+   "position": 197,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p197",
+   "sha256": "f26d03d002f75aad1356764abdd1fe687726abe6887af9e085d14262892df705",
+   "text": "publish"
+  },
+  {
+   "page": "p198",
+   "position": 198,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p198",
+   "sha256": "2d8caa948c6c57718f1461f7b3ddf3a102c9e4699cf3edf95be44a8da731780d",
+   "text": "publish"
+  },
+  {
+   "page": "p199",
+   "position": 199,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p199",
+   "sha256": "eba2b4d1388ffefc48420add62a2c175a63533224b34029a8e0b611f72c75d6b",
+   "text": "publish"
+  },
+  {
+   "page": "p200",
+   "position": 200,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p200",
+   "sha256": "f914e86aef3108aaecfae8569313fea391d2d75c73c2f5101fedaf7ffa452ff7",
+   "text": "publish"
+  },
+  {
+   "page": "p201",
+   "position": 201,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p201",
+   "sha256": "bcbae08c14be2e49561e03f6c563331221719901ef6de8252a78f716140c7c69",
+   "text": "publish"
+  },
+  {
+   "page": "p202",
+   "position": 202,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p202",
+   "sha256": "96ec5fb44c8c1d1fd17e3d678268a67888e0f59b6d926c15dc5bb57a24b56eab",
+   "text": "publish"
+  },
+  {
+   "page": "p203",
+   "position": 203,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p203",
+   "sha256": "8879473db1e40bc886619adae309c39511618d06920b3c546f7423d2fa7e8cca",
+   "text": "publish"
+  },
+  {
+   "page": "p204",
+   "position": 204,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p204",
+   "sha256": "707417b98326f7ffa77ceb846f3a1535fe39448d764aba2d4c4e360bcc704a3d",
+   "text": "publish"
+  },
+  {
+   "page": "p205",
+   "position": 205,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p205",
+   "sha256": "6dc3b568cbd0a6a39c820c17c96536f135721fe1ab502d8b2fedffcb7b756372",
+   "text": "publish"
+  },
+  {
+   "page": "p206",
+   "position": 206,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p206",
+   "sha256": "b1aed45ad5aaf2ddaf94132bdaed6f20e1a683f6fa1135fb7033fac2fba5fcc2",
+   "text": "publish"
+  },
+  {
+   "page": "p207",
+   "position": 207,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p207",
+   "sha256": "b335feeecad120dea70476da2ca278231b585221f4d21fe0a0d6f231c9d7d8e9",
+   "text": "publish"
+  },
+  {
+   "page": "p208",
+   "position": 208,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p208",
+   "sha256": "6a9a0eeae3cd801e8d65ce729525dcabfad775718586a4d4b5e13f5f6b62c083",
+   "text": "publish"
+  },
+  {
+   "page": "p209",
+   "position": 209,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p209",
+   "sha256": "50c7d4dc8b9c0d61c1e772a94d57cc505398e284a0d2df863f9a6e17be5e61b9",
+   "text": "publish"
+  },
+  {
+   "page": "p210",
+   "position": 210,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p210",
+   "sha256": "321ed16e86a4eee0e6fba6fccfc47f06d20b71ac1d48a2a1678b991d0b82a5cd",
+   "text": "publish"
+  },
+  {
+   "page": "p211",
+   "position": 211,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p211",
+   "sha256": "58b296f8a4415592f37be04aa4da93f1590d573d51edfc92f60be48dc8dd759e",
+   "text": "publish"
+  },
+  {
+   "page": "p212",
+   "position": 212,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p212",
+   "sha256": "7accb05a1b7ee8d23cfb8eda903fd371b144f5dbe8253de8bd53d218e2a7cef3",
+   "text": "publish"
+  },
+  {
+   "page": "p213",
+   "position": 213,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p213",
+   "sha256": "b5dda89d322cc99171ef6af7801278be59897cbca6688452d2b47147773907aa",
+   "text": "publish"
+  },
+  {
+   "page": "p214",
+   "position": 214,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p214",
+   "sha256": "f1e6571dd3544c6c057d4832f16d2d63b13f3a5210853e6159aa59d1dc6761af",
+   "text": "publish"
+  },
+  {
+   "page": "p215",
+   "position": 215,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p215",
+   "sha256": "e05ee7a759a1d7eff2a355e0ddfab0d8efa3188b0d7a51c91065fbd4501693a6",
+   "text": "publish"
+  },
+  {
+   "page": "p216",
+   "position": 216,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p216",
+   "sha256": "aa99496ca6eb52089a0016f1c14c4d578d42add8fcb7246b9f4d1b66a4c5d9b1",
+   "text": "publish"
+  },
+  {
+   "page": "p217",
+   "position": 217,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p217",
+   "sha256": "6da68d9632436e5f8d696111d9a4c9684d41593874fab3fb08280eeb29935bb9",
+   "text": "publish"
+  },
+  {
+   "page": "p218",
+   "position": 218,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p218",
+   "sha256": "cddf783cc739b8872833d2d07aef7588fd93ce3d4c31c53e92d3e8018ab4e2cf",
+   "text": "publish"
+  },
+  {
+   "page": "p219",
+   "position": 219,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p219",
+   "sha256": "0c5a06ab701ed15607cdc49c01e0835a79a82e67fbfa0375bca22b8b1e183213",
+   "text": "publish"
+  },
+  {
+   "page": "p220",
+   "position": 220,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p220",
+   "sha256": "a3570b78acaaa14314fb85ff525dac41c30e343f50e23b0c16bb3536e1ec15e5",
+   "text": "publish"
+  },
+  {
+   "page": "p221",
+   "position": 221,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p221",
+   "sha256": "2c7e61a8c701e6706a5bf71e05659d63f5a1c2f7151818454c59da20821b70e2",
+   "text": "publish"
+  },
+  {
+   "page": "p222",
+   "position": 222,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p222",
+   "sha256": "ef7fc108f17832cbde2ba0132b0ae58c92dd44b49f9047a0b22d9eac62577ad0",
+   "text": "publish"
+  },
+  {
+   "page": "p223",
+   "position": 223,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p223",
+   "sha256": "15ad7259583455730b44beb50c4fce646ac066dd8d7d3d5bdf236b7b976ce726",
+   "text": "publish"
+  },
+  {
+   "page": "p224",
+   "position": 224,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p224",
+   "sha256": "3a31113060aa65a2f53f2391884b26460bea91c57534a3dfa2741bb22843b730",
+   "text": "publish"
+  },
+  {
+   "page": "p225",
+   "position": 225,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p225",
+   "sha256": "c301f4b85528264170529e1e3f9648eb2faf5af461fbdd4b39ddd84695b29226",
+   "text": "publish"
+  },
+  {
+   "page": "p226",
+   "position": 226,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p226",
+   "sha256": "6931587b5c560ed04704e15b303b19ef2450225ec79dc67b4ee6286bd12ab4d0",
+   "text": "publish"
+  },
+  {
+   "page": "p227",
+   "position": 227,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p227",
+   "sha256": "42b59bbf1c9404268c2044a1e64cc5027ebb92f51aa87ec48070975bd76d11b7",
+   "text": "publish"
+  },
+  {
+   "page": "p228",
+   "position": 228,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p228",
+   "sha256": "14c4fa8d3a64b8c6681c7a9a0f5e91a29d4eb929e10b87fe5012d95325c82001",
+   "text": "publish"
+  },
+  {
+   "page": "p229",
+   "position": 229,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p229",
+   "sha256": "8ce237fc8e2ecbc7527c418e42210c8e42bf5b9e0b4ccd95097d6c79558bc5a5",
+   "text": "publish"
+  },
+  {
+   "page": "p230",
+   "position": 230,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p230",
+   "sha256": "de5fc72861934f602c95d895ae894c03cc4e0d7a9f92c3287db934e18cddefe8",
+   "text": "publish"
+  },
+  {
+   "page": "p231",
+   "position": 231,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p231",
+   "sha256": "a19c13943654ae82c72f02a0747d19e331f277183d0d231f78b55145f47fdce5",
+   "text": "publish"
+  },
+  {
+   "page": "p232",
+   "position": 232,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p232",
+   "sha256": "1ae3e4977ba379fb813b06b77fe172da7c3031c4eceb615da0d001d0c7828ec9",
+   "text": "publish"
+  },
+  {
+   "page": "p233",
+   "position": 233,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p233",
+   "sha256": "45f6fe26412f0f4fdd53b424d6eaa21566c88ac34df053fb3a98d0eb690add3e",
+   "text": "publish"
+  },
+  {
+   "page": "p234",
+   "position": 234,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p234",
+   "sha256": "771a3c83e616ed78f74757b4cfbb77e47d22f742f7581136e405fe400079f2f9",
+   "text": "publish"
+  },
+  {
+   "page": "p235",
+   "position": 235,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p235",
+   "sha256": "1df9e6775596bc3324725737cd494579e231519913d4535ffeafca87d8ab4a89",
+   "text": "publish"
+  },
+  {
+   "page": "p236",
+   "position": 236,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p236",
+   "sha256": "82ca3f25452e4e30193ac1a20d44f1efba306c352113be7db36ac288fb6a1140",
+   "text": "publish"
+  },
+  {
+   "page": "p237",
+   "position": 237,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p237",
+   "sha256": "d20703fb4edfee8b15950f67d73539b9b360e99a35e576d7e2596929b10af9d0",
+   "text": "publish"
+  },
+  {
+   "page": "p238",
+   "position": 238,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p238",
+   "sha256": "e7ac4cb2632485609f4c67b085ccc0f14bf49d0d6139ef8598b03b1d1b6c6129",
+   "text": "publish"
+  },
+  {
+   "page": "p239",
+   "position": 239,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p239",
+   "sha256": "abb2f2446a79165679d99a1d8763ecc82d81e92d1b7a277d09a00d3af89d34a7",
+   "text": "publish"
+  },
+  {
+   "page": "p240",
+   "position": 240,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p240",
+   "sha256": "adc812689c367dc4cf7b1adbe88d434a54a26a7b778b8d621b98f7bf703a54f8",
+   "text": "publish"
+  },
+  {
+   "page": "p241",
+   "position": 241,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p241",
+   "sha256": "baefd74ba9cf0c25ae723e1bde2bffb41c280d361b60f74a43e20aeb15b6df9d",
+   "text": "publish"
+  },
+  {
+   "page": "p242",
+   "position": 242,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p242",
+   "sha256": "6bc85e0fb6e91bc531eabb1d1387d48e980dffd9272ba7fac1e50ec1618c72ec",
+   "text": "publish"
+  },
+  {
+   "page": "p243",
+   "position": 243,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p243",
+   "sha256": "7f3a0f0b68e2bff7c8ff74a888e76ba4686ddd6015276dfdd2353c3719ca0674",
+   "text": "publish"
+  },
+  {
+   "page": "p244",
+   "position": 244,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p244",
+   "sha256": "dfe6f4dec3dfb3654feab7084ab61203870e430f50d59c1c746b6b569fea3b9e",
+   "text": "publish"
+  },
+  {
+   "page": "p245",
+   "position": 245,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p245",
+   "sha256": "3967ff32ec2a858928cf9a50b87a82e72c91ae00de6fec46dfef7afaf42ca27b",
+   "text": "publish"
+  },
+  {
+   "page": "p246",
+   "position": 246,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p246",
+   "sha256": "af8074ae4937e216292b83b25c57163c989e3a92d32645353e77746456d31aa2",
+   "text": "publish"
+  },
+  {
+   "page": "p247",
+   "position": 247,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p247",
+   "sha256": "8872013e30c29ec8f296108ad118b1ebbd0675aae607b50234d575f797910364",
+   "text": "publish"
+  },
+  {
+   "page": "p248",
+   "position": 248,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p248",
+   "sha256": "969b2fc3c7a8a31af8793a9100a89abaf4ac51b18c063af2f96a8c6d589d45ac",
+   "text": "publish"
+  },
+  {
+   "page": "p249",
+   "position": 249,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p249",
+   "sha256": "19e5336d09fd5695909661c3e9784f28bef406eaf8434d01edcedcf4eca167cf",
+   "text": "publish"
+  },
+  {
+   "page": "p250",
+   "position": 250,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p250",
+   "sha256": "4186b3b19807b49231fee6b3e231a0f54d4b59c47834bc6d405a8bc3181a1452",
+   "text": "publish"
+  },
+  {
+   "page": "p251",
+   "position": 251,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p251",
+   "sha256": "8ffa9de3c4a51d68eb42b605eca9bbdacfb88e771f6c231fae679b17406634a2",
+   "text": "publish"
+  },
+  {
+   "page": "p252",
+   "position": 252,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p252",
+   "sha256": "f9e4680a657af0bc09ec7dcb62de24ae9a2bbe79f6fce571a54fac73e4f3ca90",
+   "text": "publish"
+  },
+  {
+   "page": "p253",
+   "position": 253,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p253",
+   "sha256": "6dc56c119524dfb35a8cdf14f65ee0262254726c0e2ea804fa7f2d01aa966cf4",
+   "text": "publish"
+  },
+  {
+   "page": "p254",
+   "position": 254,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p254",
+   "sha256": "8cf97d8c5c618f30ee9b2915520300ecc4ae4f06aba6fdd0e06fbdbb01d7bac4",
+   "text": "publish"
+  },
+  {
+   "page": "p255",
+   "position": 255,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p255",
+   "sha256": "a579d93df57da2f76adba3630ec35229d56881ea94f025137816dfd9ddae141e",
+   "text": "publish"
+  },
+  {
+   "page": "p256",
+   "position": 256,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p256",
+   "sha256": "71fb97f456ba5df0d296322259c00b6c0a3702f1192f653f0fea9103d93bba85",
+   "text": "publish"
+  },
+  {
+   "page": "p257",
+   "position": 257,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p257",
+   "sha256": "b48849b06c4fa6e827afffb3b51dae9159533fb516666ebe503fd8cdeff101cc",
+   "text": "publish"
+  },
+  {
+   "page": "p258",
+   "position": 258,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p258",
+   "sha256": "765695b4afb0eb26804c0da90dd7fc7ff6d939fc72f2f9555d4c33bcc25986d9",
+   "text": "publish"
+  },
+  {
+   "page": "p259",
+   "position": 259,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p259",
+   "sha256": "e49e0d4ab94a4d7642c5cbddd06406c9a621143fa4a7a88ce5f72383173db169",
+   "text": "publish"
+  },
+  {
+   "page": "p260",
+   "position": 260,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p260",
+   "sha256": "7dc7c2d025ae78d7055e3a3f11d4437b9af94842767b8f0eb705737ebd3c9c80",
+   "text": "publish"
+  },
+  {
+   "page": "p261",
+   "position": 261,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p261",
+   "sha256": "b5efaea64ddf25acd5dd48cc665d770ee755255317100d3b11c9712ce9cb0ab3",
+   "text": "publish"
+  },
+  {
+   "page": "p262",
+   "position": 262,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p262",
+   "sha256": "6624a9f8d3cd03795ad79c8deee5420cc769ab02d8965d4a0df19919e66ac209",
+   "text": "publish"
+  },
+  {
+   "page": "p263",
+   "position": 263,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p263",
+   "sha256": "1f07c37ee3d406b1a8eafe3a29aa9d67ebf6a1502c538c1e6cfba26700146769",
+   "text": "publish"
+  },
+  {
+   "page": "p264",
+   "position": 264,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p264",
+   "sha256": "d12d309e280f5980d4cfc9fb84eb4384536887d295eecfc25b2e2127d175602d",
+   "text": "publish"
+  },
+  {
+   "page": "p265",
+   "position": 265,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p265",
+   "sha256": "1bceca14f299a2ccc739ef04345ce10bd5b5e5effb8d39f6415853a5cae282d5",
+   "text": "publish"
+  },
+  {
+   "page": "p266",
+   "position": 266,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p266",
+   "sha256": "e684e70806ec36f2a68ec50058c29b22b827b37e9be6acb5bdd92cbbc8997371",
+   "text": "publish"
+  },
+  {
+   "page": "p267",
+   "position": 267,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p267",
+   "sha256": "467abfd492f93f11d4106355f420a34b4482cfa2ba57a337f1688e189f6342c2",
+   "text": "publish"
+  },
+  {
+   "page": "p268",
+   "position": 268,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p268",
+   "sha256": "78c4c2d35f59614a8d96f255a14b1d01c7a11d015755176bd8d4470cae66504a",
+   "text": "publish"
+  },
+  {
+   "page": "p269",
+   "position": 269,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p269",
+   "sha256": "18d96d52d8b22425bfac961d807ccf016e46a4758172bfb4db3294ebea3786eb",
+   "text": "publish"
+  },
+  {
+   "page": "p270",
+   "position": 270,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p270",
+   "sha256": "f26b78513d1859d681bdeedef1e3c404d1d78539915c2513b7b18df812dbf624",
+   "text": "publish"
+  },
+  {
+   "page": "p271",
+   "position": 271,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p271",
+   "sha256": "0405a65d5366270584ab00166616170436d3d0718bb42262728d97d9eb5dc693",
+   "text": "publish"
+  },
+  {
+   "page": "p272",
+   "position": 272,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p272",
+   "sha256": "a7556312e791d5d60ec580f929275ff2245df5b6c26eecf0666a0a8e3fcefc1b",
+   "text": "publish"
+  },
+  {
+   "page": "p273",
+   "position": 273,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p273",
+   "sha256": "0f7d3d0be1b099f672244d111605b238d3d0524ac7aaf656a32f1456087da87b",
+   "text": "publish"
+  },
+  {
+   "page": "p274",
+   "position": 274,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p274",
+   "sha256": "9d62860bcad0be89b3cb893d0dc8a7ab5fb3a73b5dca0c33fac11ddec71f7e00",
+   "text": "publish"
+  },
+  {
+   "page": "p275",
+   "position": 275,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p275",
+   "sha256": "4501e31caaf744ec232167ac4c3cccb14d1bc40cf917c3cabf9bf325a8c9e13f",
+   "text": "publish"
+  },
+  {
+   "page": "p276",
+   "position": 276,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p276",
+   "sha256": "d6e6d54a6904a8c7bc374efc8ae928dc6b50a9cd0ed187b9f994e1290e269ed5",
+   "text": "publish"
+  },
+  {
+   "page": "p277",
+   "position": 277,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p277",
+   "sha256": "3e9ada95b1bde7a058333408aa44a059ccb1440dda11e2b1870ca216b4001805",
+   "text": "publish"
+  },
+  {
+   "page": "p278",
+   "position": 278,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p278",
+   "sha256": "6affc8a5ad9c37526cbcedd12c0c1ccf5c42e74589bc4dbc815b75dba1a25887",
+   "text": "publish"
+  },
+  {
+   "page": "p279",
+   "position": 279,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p279",
+   "sha256": "0fa56dd82ce126279b3352f445a532abaa0241a14a4eeba0548acecff5fee182",
+   "text": "publish"
+  },
+  {
+   "page": "p280",
+   "position": 280,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p280",
+   "sha256": "772bbbbf0172357a7bf176a32e9ca45e16ae4b4b91f9e0d8dd75778057a3fd08",
+   "text": "publish"
+  },
+  {
+   "page": "p281",
+   "position": 281,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p281",
+   "sha256": "d5c8fac54850020912d70e012c3afd552fd66f977575772c0eff5096a440a82f",
+   "text": "publish"
+  },
+  {
+   "page": "p282",
+   "position": 282,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p282",
+   "sha256": "d2d188c5d0d9b743b1ffe409e74a3782fb18d9917f643af59a0e5bacbc66bc75",
+   "text": "publish"
+  },
+  {
+   "page": "p283",
+   "position": 283,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p283",
+   "sha256": "ae4a91a230e3b39a47999984565f8458ddc77ebcdac5597da0b54bcb4629d485",
+   "text": "publish"
+  },
+  {
+   "page": "p284",
+   "position": 284,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p284",
+   "sha256": "b29b4405e41cb637e99393ebe50ca2bad35a9d62f2da9fbf1ec2c68dbab1a016",
+   "text": "publish"
+  },
+  {
+   "page": "p285",
+   "position": 285,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p285",
+   "sha256": "bcfc4e2b90f65df3a91f1ed76cf880281c6cb81c3487a9d98cd2f96b2e945d27",
+   "text": "publish"
+  },
+  {
+   "page": "p286",
+   "position": 286,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p286",
+   "sha256": "b643c30d8d36acb77dbc713bc7af025aa74abb5ef63cf599829d6e8dd9e4472a",
+   "text": "publish"
+  },
+  {
+   "page": "p287",
+   "position": 287,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p287",
+   "sha256": "3cc3bee8a340eaa5616ff5688c60c1f934d872f50a8ef23624162f4a9c59bb71",
+   "text": "publish"
+  },
+  {
+   "page": "p288",
+   "position": 288,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p288",
+   "sha256": "fa241741129a27ff7bc8d73bddd2bf39873292f5812bfce98c960e4bb90025b7",
+   "text": "publish"
+  },
+  {
+   "page": "p289",
+   "position": 289,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p289",
+   "sha256": "4f96184efef980f50d06fea5d362800fa5f70b3b7caf086fae18897e01fc10c8",
+   "text": "publish"
+  },
+  {
+   "page": "p290",
+   "position": 290,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p290",
+   "sha256": "cb65f02fb5389bfd7fb54aeddd3f84ded6d4c81b78893871dd28be7db18d4082",
+   "text": "publish"
+  },
+  {
+   "page": "p291",
+   "position": 291,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p291",
+   "sha256": "e5e2ad8887a4c8d92216b4a7fbb39207976b50a01568aa6c2dc5de04078b9fa0",
+   "text": "publish"
+  },
+  {
+   "page": "p292",
+   "position": 292,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p292",
+   "sha256": "16618fe077023b7e694e9d4926cdd4c2825ff31098399cfeb0379bdc6ec52c13",
+   "text": "publish"
+  },
+  {
+   "page": "p293",
+   "position": 293,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p293",
+   "sha256": "79f382d9450f5e3f6909029ebc96af1e4500b9eb2acdedcacf2ddb28365300a6",
+   "text": "publish"
+  },
+  {
+   "page": "p294",
+   "position": 294,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p294",
+   "sha256": "275dfa6bb0856ce008921f016c6812a8f5f693441219b1a1c7d94b4ee87dff78",
+   "text": "publish"
+  },
+  {
+   "page": "p295",
+   "position": 295,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p295",
+   "sha256": "decb53158aadedcb692f42dcc4b2e60c3d7a584782b923fd54dcdcada118427e",
+   "text": "publish"
+  },
+  {
+   "page": "p296",
+   "position": 296,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p296",
+   "sha256": "ea8147fe3ab0d51248b284997c6415348ea3cee87a3c0a3188f994221023399c",
+   "text": "publish"
+  },
+  {
+   "page": "p297",
+   "position": 297,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p297",
+   "sha256": "c4f786ef82c7590bbd9a344810c6743f1a69cc3d97b1e6f254df9736c99413ba",
+   "text": "publish"
+  },
+  {
+   "page": "p298",
+   "position": 298,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p298",
+   "sha256": "a022c259daa32451f7d99f87a6cb2ff2d5e008373b70488151047126249f4440",
+   "text": "publish"
+  },
+  {
+   "page": "p299",
+   "position": 299,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p299",
+   "sha256": "f4c4b97ef8074930a9228b7db6f8403155dcc4e9eb7294a717324c5d98365ef2",
+   "text": "publish"
+  },
+  {
+   "page": "p300",
+   "position": 300,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p300",
+   "sha256": "fde8223109b7637ebad902575d98d5ead94fc8da979fee5f5b346d73c51ab3ec",
+   "text": "publish"
+  },
+  {
+   "page": "p301",
+   "position": 301,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p301",
+   "sha256": "003e136dc27d458a4e357d9cb6127d4625b213ae8e5bd72175857ea864a5b92d",
+   "text": "publish"
+  },
+  {
+   "page": "p302",
+   "position": 302,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p302",
+   "sha256": "bd0a8def55e516d8faf23173d5d7a8811585d5680667ecc28c440e17f21742be",
+   "text": "publish"
+  },
+  {
+   "page": "p303",
+   "position": 303,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p303",
+   "sha256": "d63a9a313bda183ddd55dd7f65c1b6e92ea4cf379f074a8f7ace4dde443b7d04",
+   "text": "publish"
+  },
+  {
+   "page": "p304",
+   "position": 304,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p304",
+   "sha256": "72e2e994ca5ea67115047cd3d3b27c36f52e972309d33ca533e1d572cafe6f60",
+   "text": "publish"
+  },
+  {
+   "page": "p305",
+   "position": 305,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p305",
+   "sha256": "0998279f46bb88b45cfb6b76387b21e26529f41528a878d377426c8923d8c31f",
+   "text": "publish"
+  },
+  {
+   "page": "p306",
+   "position": 306,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p306",
+   "sha256": "bf27aef67b31c22d445fd85e3ed68c362152f1bda68bbab42e4c517d218a38bb",
+   "text": "publish"
+  },
+  {
+   "page": "p307",
+   "position": 307,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p307",
+   "sha256": "1ece86f5d1bd9c558c9c0fcb9823edeeef505d8d410a451db5b30ec12bf07770",
+   "text": "publish"
+  },
+  {
+   "page": "p308",
+   "position": 308,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p308",
+   "sha256": "0e5ed2cedd4cda5fd157c36df8dde216b66546593aaa10023e3b089a6059fbcd",
+   "text": "publish"
+  },
+  {
+   "page": "p309",
+   "position": 309,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p309",
+   "sha256": "be63bc9bc6ca729aa08522071f016fe5959529292693c80159f1c7003c90067f",
+   "text": "publish"
+  },
+  {
+   "page": "p310",
+   "position": 310,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p310",
+   "sha256": "b16a080eb652b467a21f240330ae57254fe6c5c8b700d5c6243c8f71300d5650",
+   "text": "publish"
+  },
+  {
+   "page": "p311",
+   "position": 311,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p311",
+   "sha256": "a262de77253a807459f58599c503b902ebfd37bcc2d034227a48a0333f6023f6",
+   "text": "publish"
+  },
+  {
+   "page": "p312",
+   "position": 312,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p312",
+   "sha256": "2cbc020255b2e5eb7865f522e90a06f92ae61bbf9e4ce84c0552c0f7429374a1",
+   "text": "publish"
+  },
+  {
+   "page": "p313",
+   "position": 313,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p313",
+   "sha256": "1ee2966cf979235979252f2a1c1d9ff244f06259f10e2337ef58490ca626522d",
+   "text": "publish"
+  },
+  {
+   "page": "p314",
+   "position": 314,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p314",
+   "sha256": "0b6c5e77da2995f8539d4f557104271bc85502f7f1d2fe3b7b8810ce4202052e",
+   "text": "publish"
+  },
+  {
+   "page": "p315",
+   "position": 315,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p315",
+   "sha256": "ec86f42ff771ee22b6935077363c5e338ed8ef2f156f9ad21cc670a10d082b04",
+   "text": "publish"
+  },
+  {
+   "page": "p316",
+   "position": 316,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p316",
+   "sha256": "8d2af5a33359c107b0cb2bdf2a8ae72527a976752710260789203e91baf5f99e",
+   "text": "publish"
+  },
+  {
+   "page": "p317",
+   "position": 317,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p317",
+   "sha256": "96ac7aa0d78bee29347499b8d7000c9496c443ee6472f53eb941fa53b146d081",
+   "text": "publish"
+  },
+  {
+   "page": "p318",
+   "position": 318,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p318",
+   "sha256": "514586729641df6c9dab4642dbcdd7644ca4f7075b675963e870e9f206c47464",
+   "text": "publish"
+  },
+  {
+   "page": "p319",
+   "position": 319,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p319",
+   "sha256": "c8c573d16058e0aa9787a8272c71a0e2a31d86415b632ee47c1a04a5a5e0ec9c",
+   "text": "publish"
+  },
+  {
+   "page": "p320",
+   "position": 320,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p320",
+   "sha256": "f14aff09d1d75882df9a8304b7cd89cb936dc01c94b321c97e39d017d6360d87",
+   "text": "publish"
+  },
+  {
+   "page": "p321",
+   "position": 321,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p322",
+   "position": 322,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p322",
+   "sha256": "a92a0ac24810fec1da64311df1a1ae6801a5bfd5867145d7a473f5508d486fdd",
+   "text": "publish"
+  },
+  {
+   "page": "p323",
+   "position": 323,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p323",
+   "sha256": "338f451eabdde1a445dbbfc35d153faa9c084959d73df6ce6348a4e3c564bffb",
+   "text": "publish"
+  },
+  {
+   "page": "p324",
+   "position": 324,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p324",
+   "sha256": "80b7dae81fa9c742761d97eb144e74ee24ec4c2dd4a962e81795d283b3f48fca",
+   "text": "publish"
+  },
+  {
+   "page": "p325",
+   "position": 325,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p325",
+   "sha256": "4fdf1b68eb228eab4eb9425a917ce7cd39d6b19f9b7663e9634f430fdf01b471",
+   "text": "publish"
+  },
+  {
+   "page": "p326",
+   "position": 326,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p326",
+   "sha256": "7145124fb58268b9dd1e52aa5139cdb7197aa9a41039c7da35bb69c2057a7966",
+   "text": "publish"
+  },
+  {
+   "page": "p327",
+   "position": 327,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p327",
+   "sha256": "b5d4ae1caaa77f3a1e937d0dfc00acfb2b4e251be2e417bd1fe02e8e2bce64c0",
+   "text": "publish"
+  },
+  {
+   "page": "p328",
+   "position": 328,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p328",
+   "sha256": "9710e82ff5520fb070ce18e2dce5493a20bcd48ce8df491912aa6c9f1a92bb33",
+   "text": "publish"
+  },
+  {
+   "page": "p329",
+   "position": 329,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p330",
+   "position": 330,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p330",
+   "sha256": "6765266dfff1dc068a22dd71a525194be3068c1ff6af9a5e4d56e135c0e06812",
+   "text": "publish"
+  },
+  {
+   "page": "p331",
+   "position": 331,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p331",
+   "sha256": "396cb3c0ce4ce7ba5b4a0bbed1ab36b5c7c54eecfcf632d93c27457b13c3a139",
+   "text": "publish"
+  },
+  {
+   "page": "p332",
+   "position": 332,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p332",
+   "sha256": "35722de8e8e397277fa16b6c73941ff2b27a900adda64e54bac0997b3ecb1d6c",
+   "text": "publish"
+  },
+  {
+   "page": "p333",
+   "position": 333,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p333",
+   "sha256": "d650460bde65e9ba475a820de690f50a92db015c3127c196592b47e3e9b8fc44",
+   "text": "publish"
+  },
+  {
+   "page": "p334",
+   "position": 334,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p334",
+   "sha256": "ab3382095b4e29aeeba69853d3ac289d868f461e638924b8b759d413e116443b",
+   "text": "publish"
+  },
+  {
+   "page": "p335",
+   "position": 335,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p336",
+   "position": 336,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p336",
+   "sha256": "ba914dafe59b3bb12290912c11e5412774a47e78b957a6f2ed54d5f151bf04b4",
+   "text": "publish"
+  },
+  {
+   "page": "p337",
+   "position": 337,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p338",
+   "position": 338,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p338",
+   "sha256": "efbcc4ea657392b41d4bd857c13b0318e17e649baf7d7c81e119d9f69f6521a1",
+   "text": "publish"
+  },
+  {
+   "page": "p339",
+   "position": 339,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p339",
+   "sha256": "3be4c09f06f5d7264888391327c5aea9812fba575d918d5a19c1f5d31eae6447",
+   "text": "publish"
+  },
+  {
+   "page": "p340",
+   "position": 340,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p340",
+   "sha256": "e8522d23bbac9e39e0af2709cf2dc8223fb62efa23a4f982a8b19dcc513267ad",
+   "text": "publish"
+  },
+  {
+   "page": "p341",
+   "position": 341,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p341",
+   "sha256": "8c4d57c5c9807b27382a616cacec6accae1e97d2bae81ee1497c74b34c1a0a3e",
+   "text": "publish"
+  },
+  {
+   "page": "p342",
+   "position": 342,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p342",
+   "sha256": "eb1f641a5ca3d02f9ca8e226fc77e7c248ed8be515c7efdc919e916202783ccc",
+   "text": "publish"
+  },
+  {
+   "page": "p343",
+   "position": 343,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p343",
+   "sha256": "752bdb44272b46b8246636c8b3127acc848f0cbc6df972276f30094f762e8b04",
+   "text": "publish"
+  },
+  {
+   "page": "p344",
+   "position": 344,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p344",
+   "sha256": "ef246adf7c871cd038e3c975fc278cb7d9061a9b87fb6d9989231d8ef9eb33de",
+   "text": "publish"
+  },
+  {
+   "page": "p345",
+   "position": 345,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p345",
+   "sha256": "7c723bf143640e6090a8e4143945e98d781ef510b35d42781dedeacf7981f416",
+   "text": "publish"
+  },
+  {
+   "page": "p346",
+   "position": 346,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p346",
+   "sha256": "bd6ed28e3b78962adf8f9e695f609a14f2276c865694f49c13cfc9df288fef59",
+   "text": "publish"
+  },
+  {
+   "page": "p347",
+   "position": 347,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p347",
+   "sha256": "2a3b914bb23ecf22d455783f093fbaa4769fd7b1e03fe658f871e8dc71187116",
+   "text": "publish"
+  },
+  {
+   "page": "p348",
+   "position": 348,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p348",
+   "sha256": "f604b656ba57cd3e00fabf0a01e07895cd6b343bea0e18098ab5e41ba63b4b3f",
+   "text": "publish"
+  },
+  {
+   "page": "p349",
+   "position": 349,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p349",
+   "sha256": "fa3e50955d433ce9b46062058fc5515af188d34b8cd3bcd8dd46a7e859c0610e",
+   "text": "publish"
+  },
+  {
+   "page": "p350",
+   "position": 350,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p350",
+   "sha256": "ed2b9e9e36207673a27f602a54a93c8aa7623278aff6e7a2604dab192497cad3",
+   "text": "publish"
+  },
+  {
+   "page": "p351",
+   "position": 351,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p351",
+   "sha256": "3e0b28d566bc43f97cf48e78dbcc59b14d93af228209d8fdabc6454f2b415f00",
+   "text": "publish"
+  },
+  {
+   "page": "p352",
+   "position": 352,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p352",
+   "sha256": "84088ebb77b45c6f1b4eb944d567df44f8c77e675e41428c4477da5e43edddfc",
+   "text": "publish"
+  },
+  {
+   "page": "p353",
+   "position": 353,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p354",
+   "position": 354,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p354",
+   "sha256": "d40b5d64a7bc51e4fd101fca7bbc68654ea844c1e62a6dafb0c9174a3d5a06d0",
+   "text": "publish"
+  },
+  {
+   "page": "p355",
+   "position": 355,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p356",
+   "position": 356,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p356",
+   "sha256": "a37058c80ccbdde07c9fe1fec084d3a140cc191a913ad215cc1f2d310ca47794",
+   "text": "publish"
+  },
+  {
+   "page": "p357",
+   "position": 357,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p357",
+   "sha256": "452daedb275fdcb27ace55698afa2f57ee61a97a54668ec8a88a67c80b15aee9",
+   "text": "publish"
+  },
+  {
+   "page": "p358",
+   "position": 358,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p358",
+   "sha256": "2c9456dcf1f5836e9a67ca2ca11c3260f1f787d3ae6fd06487ee1890e9e7fdcf",
+   "text": "publish"
+  },
+  {
+   "page": "p359",
+   "position": 359,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p359",
+   "sha256": "46034008eb2e8a719dd613661eda9d9929d79baa788a930a71142ed97c7dc252",
+   "text": "publish"
+  },
+  {
+   "page": "p360",
+   "position": 360,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p360",
+   "sha256": "b669c767294a431e8ac20d61b049d3ec9f14eabee2cb84d437e2ca3571efe5dd",
+   "text": "publish"
+  },
+  {
+   "page": "p361",
+   "position": 361,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p362",
+   "position": 362,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p362",
+   "sha256": "cbc6407a4e33249c6f80f774ed00170268594b311f55fa878318e44b4520467e",
+   "text": "publish"
+  },
+  {
+   "page": "p363",
+   "position": 363,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p364",
+   "position": 364,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p364",
+   "sha256": "6324676a4bf34d4cf1b83d1027522d0368764a57a66959299ea8989501226ea4",
+   "text": "publish"
+  },
+  {
+   "page": "p365",
+   "position": 365,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p366",
+   "position": 366,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p366",
+   "sha256": "fbc7b00d5ce98d6ee39e67e61be027e33c3976ed6aca6c44d0acedf7881adcad",
+   "text": "publish"
+  },
+  {
+   "page": "p367",
+   "position": 367,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p367",
+   "sha256": "5f18160daca34239b9d2c9258f90850312a2c37172c8f92bbf8d42de2f0f331f",
+   "text": "publish"
+  },
+  {
+   "page": "p368",
+   "position": 368,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p368",
+   "sha256": "db331915b686b0467b821c6b32da54bb8068420f5125a3f6932a4f18723e26e0",
+   "text": "publish"
+  },
+  {
+   "page": "p369",
+   "position": 369,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p369",
+   "sha256": "2356bbdd9c37a53465f60856b635e8cec5907f72a1d3ef9fb780dcbf9bddf144",
+   "text": "publish"
+  },
+  {
+   "page": "p370",
+   "position": 370,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p370",
+   "sha256": "4c10efb108c28d043d584d309b435d1f68d2518c90c1a45d25fb7bcb704ca0a9",
+   "text": "publish"
+  },
+  {
+   "page": "p371",
+   "position": 371,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p372",
+   "position": 372,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p372",
+   "sha256": "5248205f9602082dba1fe4d11112846b5aee26922b5013c0e0a72a07a290ec07",
+   "text": "publish"
+  },
+  {
+   "page": "p373",
+   "position": 373,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p373",
+   "sha256": "1dfa0d6fe92863f46330d9344152d8e369f82ba7d5c3250daee19af1eb7bb7a4",
+   "text": "publish"
+  },
+  {
+   "page": "p374",
+   "position": 374,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p374",
+   "sha256": "ce9b14089d9d335120e0b60d55cfb43e94a65071ffe70531f7aff9836996118c",
+   "text": "publish"
+  },
+  {
+   "page": "p375",
+   "position": 375,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p376",
+   "position": 376,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p377",
+   "position": 377,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p377",
+   "sha256": "7e361bf5cee829dfc4f92077be6ac1d98f967d9098c832c40e1976f5b0560ebb",
+   "text": "publish"
+  },
+  {
+   "page": "p378",
+   "position": 378,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p378",
+   "sha256": "0f1153d1a7e426df086fb75f73f4e4c3a8f03365e8adfe611ebacf305501952b",
+   "text": "publish"
+  },
+  {
+   "page": "p379",
+   "position": 379,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p379",
+   "sha256": "3c8c8a25b1302a6ed3bc3667c19ac00f18c5c0506171dfeabf4ae8c9776fdb16",
+   "text": "publish"
+  },
+  {
+   "page": "p380",
+   "position": 380,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p380",
+   "sha256": "59cf61678fb0a030b4edb28614dc0878ca00de9f785e8bb0d66399e79acc95a3",
+   "text": "publish"
+  },
+  {
+   "page": "p381",
+   "position": 381,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p381",
+   "sha256": "0b7b1d734034ab33bca8a9a4f12be5c9f8f29da8a55cbe598ade487e15a388c6",
+   "text": "publish"
+  },
+  {
+   "page": "p382",
+   "position": 382,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p382",
+   "sha256": "d6e2865be9bd4de06c2a9366112f57d6dd9e1a2a8434e8cbdac0e4e1448a68e2",
+   "text": "publish"
+  },
+  {
+   "page": "p383",
+   "position": 383,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p383",
+   "sha256": "e39b46f9f8dcbdd6178d3dfd8c8489e6569f84f56424cd480e339eebae8b94cf",
+   "text": "publish"
+  },
+  {
+   "page": "p384",
+   "position": 384,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p384",
+   "sha256": "ddabe7bd8ef1e720722a954f856b6c4dc6b025b3d33b289fa39d9a59310add99",
+   "text": "publish"
+  },
+  {
+   "page": "p385",
+   "position": 385,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p385",
+   "sha256": "989874cde60f6774dcac700cee289ca6008a7b923944f103b7840434d0483fab",
+   "text": "publish"
+  },
+  {
+   "page": "p386",
+   "position": 386,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p386",
+   "sha256": "3d9fcf34ec582383c892c3e9aa4cbdf1459dc4ed31c515e433f9a80e229b0973",
+   "text": "publish"
+  },
+  {
+   "page": "p387",
+   "position": 387,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p387",
+   "sha256": "9df90629887624fb9d097a7136292b5d408f214165113050b769685dd12749a6",
+   "text": "publish"
+  },
+  {
+   "page": "p388",
+   "position": 388,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p388",
+   "sha256": "faa4d13cacd98c7e4263ec99ae34c671f80c026e3d21efeaa1b0adea4f19ef07",
+   "text": "publish"
+  },
+  {
+   "page": "p389",
+   "position": 389,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p390",
+   "position": 390,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p391",
+   "position": 391,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p391",
+   "sha256": "3d415649abe4d183ecf2df597f16728c6ae7360c9e10e1c62c1b9276f8406b17",
+   "text": "publish"
+  },
+  {
+   "page": "p392",
+   "position": 392,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p392",
+   "sha256": "2f3d6483fe20557dd81cdea7845a0c747eac9ea59b35b48561a337c285bf3b19",
+   "text": "publish"
+  },
+  {
+   "page": "p393",
+   "position": 393,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p393",
+   "sha256": "180f09d9515e0c8c0cfe9d3db563cc2450ff99a348d3724f159ff69ea80c61f9",
+   "text": "publish"
+  },
+  {
+   "page": "p394",
+   "position": 394,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p394",
+   "sha256": "6299a22916035c7200f629b7ea1c690175006e580c295fe9a922187dbfe03e74",
+   "text": "publish"
+  },
+  {
+   "page": "p395",
+   "position": 395,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p395",
+   "sha256": "4eca560b048f94418670bfea1e8a37096234d92f6dbfa0ce5b039679c7555a41",
+   "text": "publish"
+  },
+  {
+   "page": "p396",
+   "position": 396,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p396",
+   "sha256": "7bfc7bc8eb11d86825db0ca1cdf3b5c4516d3b76f8f5fc3ee0d87169599a3d69",
+   "text": "publish"
+  },
+  {
+   "page": "p397",
+   "position": 397,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p397",
+   "sha256": "23a70eef95c17aa0aa876af890fb42667d9fab23a1e5aad898a0329ca5021056",
+   "text": "publish"
+  },
+  {
+   "page": "p398",
+   "position": 398,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p398",
+   "sha256": "6b0e302b95ab2d11b1bd8b20729117817f98f9c056810831aeac82c5ff1425ad",
+   "text": "publish"
+  },
+  {
+   "page": "p399",
+   "position": 399,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p399",
+   "sha256": "3f97a6b295b6c324e688c67bb89db92c3be85571c79e486c0a3e6240bf3329de",
+   "text": "publish"
+  },
+  {
+   "page": "p400",
+   "position": 400,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p400",
+   "sha256": "1b12d9aeb84d87bafc616796d7927f7d56c0ee9df0db351d5f0070c06ae82d20",
+   "text": "publish"
+  },
+  {
+   "page": "p401",
+   "position": 401,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p401",
+   "sha256": "b0799cbfcc072d3c4ac399020c71bc18d03270158282624572134d9a1ed84f3d",
+   "text": "publish"
+  },
+  {
+   "page": "p402",
+   "position": 402,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p402",
+   "sha256": "e6d69f0a339a3c41dc8be642cb2592a02a81abbb94f87cd8a36a2da45d938cd5",
+   "text": "publish"
+  },
+  {
+   "page": "p403",
+   "position": 403,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p403",
+   "sha256": "0340156921411012909eed10e28982c3a8e96078642d88549927c5f8f74c593a",
+   "text": "publish"
+  },
+  {
+   "page": "p404",
+   "position": 404,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p404",
+   "sha256": "5f3b6107b1e51925f1e49cdcb650d6b531a58ea30e17857c405d6407b16aa98b",
+   "text": "publish"
+  },
+  {
+   "page": "p405",
+   "position": 405,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p405",
+   "sha256": "25c75a1120f2bd390738e4f63c9d7131b13c730088f6edf6a56abc256c92996e",
+   "text": "publish"
+  },
+  {
+   "page": "p406",
+   "position": 406,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p406",
+   "sha256": "064867295bb613c915b8e6bd560ab84690ae84910629996098e5d8e3955dcaa3",
+   "text": "publish"
+  },
+  {
+   "page": "p407",
+   "position": 407,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p407",
+   "sha256": "567c0e85f3e174ac4b5b74197d725a4723a9376e0a7a33fb4b0e009c728dcb57",
+   "text": "publish"
+  },
+  {
+   "page": "p408",
+   "position": 408,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p408",
+   "sha256": "b64f42d23957bf2cf36bb6e2e45e45e38622b98d0a505e1f7142af5986576275",
+   "text": "publish"
+  },
+  {
+   "page": "p409",
+   "position": 409,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p409",
+   "sha256": "4d3c8ac691fb74323a94f50acfda105bebd874d01ae2faa9e98dd921cd03b01f",
+   "text": "publish"
+  },
+  {
+   "page": "p410",
+   "position": 410,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p410",
+   "sha256": "93711a426fed0d585e5bbcef246e4b4b34469520c9de5a564791b337f13cfb32",
+   "text": "publish"
+  },
+  {
+   "page": "p411",
+   "position": 411,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p411",
+   "sha256": "a9f857474d3635c9993d2f959cdfc785bddfa47f0dd8d99c2bb655798e7e4332",
+   "text": "publish"
+  },
+  {
+   "page": "p412",
+   "position": 412,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p412",
+   "sha256": "beb22f06bb0f246c2e6d9e1f71e67be47099d9c325dad39d1e01e4d1b0453d98",
+   "text": "publish"
+  },
+  {
+   "page": "p413",
+   "position": 413,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p413",
+   "sha256": "6180ecbb1b1ff391ca84fb746448b74fb2dfee8f7a644b4ad36cfca68a54f288",
+   "text": "publish"
+  },
+  {
+   "page": "p414",
+   "position": 414,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p414",
+   "sha256": "c5e6920a200b1f67abe3e187886da193b4287c6576b3b7b6256921d520015bcd",
+   "text": "publish"
+  },
+  {
+   "page": "p415",
+   "position": 415,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p415",
+   "sha256": "a73923c58e36c4285c57907175660bc5cb74861d6af33f9039965b7d1402b0b1",
+   "text": "publish"
+  },
+  {
+   "page": "p416",
+   "position": 416,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p416",
+   "sha256": "7f26c0c1d3dc51ecbe98bd692fc591526b9fc609e41b5d90cc222073510605da",
+   "text": "publish"
+  },
+  {
+   "page": "p417",
+   "position": 417,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p417",
+   "sha256": "64672188f6aca2da4189b2e79dfca846fca4a906201681b7f9ef2a6d44304254",
+   "text": "publish"
+  },
+  {
+   "page": "p418",
+   "position": 418,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p418",
+   "sha256": "e3abfde7a86a88c2ed1cad8a169a395f50264486080c3f98d86b651becb7d2ae",
+   "text": "publish"
+  },
+  {
+   "page": "p419",
+   "position": 419,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p419",
+   "sha256": "157e1523b05a09a94d7d515017a3f19bbc8b48aec8924e28e15e1e181e406aa1",
+   "text": "publish"
+  },
+  {
+   "page": "p420",
+   "position": 420,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p420",
+   "sha256": "f1dd194e8306676401de8310848eb7af195db87ad14c9ceaf7e43226a727f2ac",
+   "text": "publish"
+  },
+  {
+   "page": "p421",
+   "position": 421,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p421",
+   "sha256": "7d10b6bb757210d658ec09d11f11a08a71b6c09b2be65f7f2ab2bdc94280fe2c",
+   "text": "publish"
+  },
+  {
+   "page": "p422",
+   "position": 422,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p422",
+   "sha256": "2c1382444d3f9a55e1f9ab9cf719ee2731ecdec4ca79fdb3233f85f27b15b595",
+   "text": "publish"
+  },
+  {
+   "page": "p423",
+   "position": 423,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p423",
+   "sha256": "843cca73e8aa641331fa05e76a5d1379545989b6bc63df7fffa5ea39b3095599",
+   "text": "publish"
+  },
+  {
+   "page": "p424",
+   "position": 424,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p424",
+   "sha256": "4208b1bed11150df91e0149f26c489428843579a7934cb69b8c725f6fe829c43",
+   "text": "publish"
+  },
+  {
+   "page": "p425",
+   "position": 425,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p425",
+   "sha256": "3c6f5328ff1307c94a8ba9ef459e599a37447c4e28b4afc827c0e586426b0357",
+   "text": "publish"
+  },
+  {
+   "page": "p426",
+   "position": 426,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p426",
+   "sha256": "780f1aca3cd4a639a395b3d14260b53346c972871d6b808ca2843c8cef5e1b8c",
+   "text": "publish"
+  },
+  {
+   "page": "p427",
+   "position": 427,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p427",
+   "sha256": "aa63d49cfcc2a6c0f5da93e0cfff2fdb312aec09a7d68baa255774cdb3adb387",
+   "text": "publish"
+  },
+  {
+   "page": "p428",
+   "position": 428,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p428",
+   "sha256": "dc77ac5cec238d3d32682ae7e74a39ae0714d5808d16767d7d5313c9c48082be",
+   "text": "publish"
+  },
+  {
+   "page": "p429",
+   "position": 429,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p429",
+   "sha256": "fc540bd7612014894ba5657705999da4258c7bc1f344acc3b518c38de3937301",
+   "text": "publish"
+  },
+  {
+   "page": "p430",
+   "position": 430,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p430",
+   "sha256": "5d657eeea8c2cb04dd357fadde3d2002a7908836d48ed44b406a62a925238955",
+   "text": "publish"
+  },
+  {
+   "page": "p431",
+   "position": 431,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p431",
+   "sha256": "f33074224f988193d5610508cb7877bddcfc4748856f6601eb1e2c42b07573a5",
+   "text": "publish"
+  },
+  {
+   "page": "p432",
+   "position": 432,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p432",
+   "sha256": "7a4e4464fbe42cad83bf9399e0e543f6b48b218b54cc585dfeb1663ffad00589",
+   "text": "publish"
+  },
+  {
+   "page": "p433",
+   "position": 433,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p433",
+   "sha256": "f3a0403269631ea8a0468d7c6dd148197edfda537737575d7b505426d91c3701",
+   "text": "publish"
+  },
+  {
+   "page": "p434",
+   "position": 434,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p434",
+   "sha256": "46ac4545d82deac2407052d6122b6a7768c20ce1432ef1ad81d02400af72a45f",
+   "text": "publish"
+  },
+  {
+   "page": "p435",
+   "position": 435,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p435",
+   "sha256": "91d1a5f2fdf8964cc41dd9ca44d9c99169a52a7448e5d48194fc3a5c003c17f8",
+   "text": "publish"
+  },
+  {
+   "page": "p436",
+   "position": 436,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p436",
+   "sha256": "e12d9b39cb49c1ef0a444744754e32f7c5a18c2aa1c884764b70475e5b263279",
+   "text": "publish"
+  },
+  {
+   "page": "p437",
+   "position": 437,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p437",
+   "sha256": "7b3fc502b5608f755193e8e06189d43a19902197137f0526217990b38d88ed4d",
+   "text": "publish"
+  },
+  {
+   "page": "p438",
+   "position": 438,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p438",
+   "sha256": "281d2e73263715c43d025b20cff3f65617ed3223966f69994638b26b7be34d0b",
+   "text": "publish"
+  },
+  {
+   "page": "p439",
+   "position": 439,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p439",
+   "sha256": "7d075bda9a7c4e234a1ca291113da941dafe7ac15145b263bf9421daf70ee315",
+   "text": "publish"
+  },
+  {
+   "page": "p440",
+   "position": 440,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p440",
+   "sha256": "af00d21c6482b4ba7f6c9c53ea69b7eefe690c3608103ea1672fea6ef917421a",
+   "text": "publish"
+  },
+  {
+   "page": "p441",
+   "position": 441,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p441",
+   "sha256": "7bc725fcfd52b0dda82c4694fc593ff72103790c009f181381a535aa97ace65a",
+   "text": "publish"
+  },
+  {
+   "page": "p442",
+   "position": 442,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p442",
+   "sha256": "0102316dc235e53cc028182bc1ea9b4071177d240fdeee374d529de17d8e1814",
+   "text": "publish"
+  },
+  {
+   "page": "p443",
+   "position": 443,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p443",
+   "sha256": "af8e8c9fca17159c1a380a070ee31cd1a11e68ce5d1c4d02aabd1d35c11c1dab",
+   "text": "publish"
+  },
+  {
+   "page": "p444",
+   "position": 444,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p444",
+   "sha256": "349f079afa3fc7524e16b4ef1c545930eed40628a91511e50893d439c44be669",
+   "text": "publish"
+  },
+  {
+   "page": "p445",
+   "position": 445,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p445",
+   "sha256": "abaeb3759678f0105712e07afbe174312d977fb6eddfc14b8a968c2d5ab9cd3d",
+   "text": "publish"
+  },
+  {
+   "page": "p446",
+   "position": 446,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p446",
+   "sha256": "4636d09e03f759ab3ed89e1491b8b6a222510e18bcaacbe67e0ae4e84cd3a5e5",
+   "text": "publish"
+  },
+  {
+   "page": "p447",
+   "position": 447,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p447",
+   "sha256": "b4b29f27d98056b69ad04a8581ff4237f7dba6e3dc85bdd2bb2a204aef97951f",
+   "text": "publish"
+  },
+  {
+   "page": "p448",
+   "position": 448,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p448",
+   "sha256": "6577204d9d555153dca974efdc3b67a60e1dc30ec486f3324fc002cb206dc098",
+   "text": "publish"
+  },
+  {
+   "page": "p449",
+   "position": 449,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p449",
+   "sha256": "3cee6152bde7d8e51d99b3b9a8ab18eb784b1fd10f72221835801580f26f8625",
+   "text": "publish"
+  },
+  {
+   "page": "p450",
+   "position": 450,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p450",
+   "sha256": "60f51e398d6410972cc897bc545287c7f04a62480f1f3bf57ef82e1a052c1e07",
+   "text": "publish"
+  },
+  {
+   "page": "p451",
+   "position": 451,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p451",
+   "sha256": "8f1c0d44028a9e58c80b61cfc34486db3080f511a1d170134af5486e4e113fb5",
+   "text": "publish"
+  },
+  {
+   "page": "p452",
+   "position": 452,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p452",
+   "sha256": "20ce1606f810eb3f57801fd574cbcfc9366c2419b4491c22668ba9b335e48418",
+   "text": "publish"
+  },
+  {
+   "page": "p453",
+   "position": 453,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p453",
+   "sha256": "76d6ab62449cbc1ba2dee7794557ab63bd3f902bf7c48b3aae3620bc1b3b379a",
+   "text": "publish"
+  },
+  {
+   "page": "p454",
+   "position": 454,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p454",
+   "sha256": "9d6bbafa9fe12e66f1fe590b04f925dfce2603e2cad453ca60c26473e3e9a999",
+   "text": "publish"
+  },
+  {
+   "page": "p455",
+   "position": 455,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p455",
+   "sha256": "254bafc931333b4ff781830c39c794e588c1ff9981f9b10c324c1217b3b30e9f",
+   "text": "publish"
+  },
+  {
+   "page": "p456",
+   "position": 456,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p456",
+   "sha256": "32f602c1db991e1ae8b7d8ff02da76b4f29c88cdee8137ba818d864c66582049",
+   "text": "publish"
+  },
+  {
+   "page": "p457",
+   "position": 457,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p457",
+   "sha256": "2566581593a76990742c7ddcd4d2df0d770347f015a855da4289abad43dc7f09",
+   "text": "publish"
+  },
+  {
+   "page": "p458",
+   "position": 458,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p458",
+   "sha256": "5340f93fc2c8618841c64e322fecad530b95020ee57e679cd62e9088fb8b5948",
+   "text": "publish"
+  },
+  {
+   "page": "p459",
+   "position": 459,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p459",
+   "sha256": "68ef6cf53d06e8ddc4ea1c328a7f90649a77612580835366d6edbcf06c9b360e",
+   "text": "publish"
+  },
+  {
+   "page": "p460",
+   "position": 460,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p460",
+   "sha256": "c48012655525df845d8abc2016ac766830ee47656dada9b58f04dadbb9f88c34",
+   "text": "publish"
+  },
+  {
+   "page": "p461",
+   "position": 461,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p461",
+   "sha256": "eca64d2d0725dbfbdfa5f775017c6c61a7e9e195dbce29ce9776449a4998d2e2",
+   "text": "publish"
+  },
+  {
+   "page": "p462",
+   "position": 462,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p462",
+   "sha256": "8385a2b4b4225ce1c4f70add67e85ae8762ceafcfd0a430d920ef242202e7fce",
+   "text": "publish"
+  },
+  {
+   "page": "p463",
+   "position": 463,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p463",
+   "sha256": "c653587ddf0705433f315820cab660eb1a8e003b8b7c7111bda7b74953df7675",
+   "text": "publish"
+  },
+  {
+   "page": "p464",
+   "position": 464,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p464",
+   "sha256": "7fd4fa21b06fae85fd849b2a173eded8bd4a132f02d22800b632e1c9f46abb6f",
+   "text": "publish"
+  },
+  {
+   "page": "p465",
+   "position": 465,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p465",
+   "sha256": "615a8efa85f87adf394bfa68286942ce88fc65cef4fa762cb82447343d63fd78",
+   "text": "publish"
+  },
+  {
+   "page": "p466",
+   "position": 466,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p466",
+   "sha256": "d952b730493b643814fb76c69d7beff2f41880f97751e77b1fc6128d948cd1dc",
+   "text": "publish"
+  },
+  {
+   "page": "p467",
+   "position": 467,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p467",
+   "sha256": "0ad39f9196d96fee34d0270bd1d07770e6c25e40e3a17040cdd48f27da93d3f8",
+   "text": "publish"
+  },
+  {
+   "page": "p468",
+   "position": 468,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p468",
+   "sha256": "dda7090a341c045d40ed68520f36e476f4fb24027b76162d2e9b4206bdc6783f",
+   "text": "publish"
+  },
+  {
+   "page": "p469",
+   "position": 469,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p469",
+   "sha256": "ada226b036569ec35c50f1a1860dbd85da82cc60e16f6348f763a1f3dcee0589",
+   "text": "publish"
+  },
+  {
+   "page": "p470",
+   "position": 470,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p470",
+   "sha256": "ec74cfc5bc6eddfb8bc2026b64a024db4b79571522d6db08e8052e4f8244a852",
+   "text": "publish"
+  },
+  {
+   "page": "p471",
+   "position": 471,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p471",
+   "sha256": "86cb7472f2fc1959909f18bec53f92c0c2de84639d5184e128fec9926fef944f",
+   "text": "publish"
+  },
+  {
+   "page": "p472",
+   "position": 472,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p472",
+   "sha256": "c7b4a0c71b9ba128f133defb9b9e15cb4bc068d32460ba82170b9f93c8fe6e37",
+   "text": "publish"
+  },
+  {
+   "page": "p473",
+   "position": 473,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p473",
+   "sha256": "237df268fe3eb1e365f85477917588ec5d201688d9cb159cc3f83031163b05de",
+   "text": "publish"
+  },
+  {
+   "page": "p474",
+   "position": 474,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p474",
+   "sha256": "db8560253ed648e21014d0970da493b07ed3d0dad84d5a405738abc29224ad89",
+   "text": "publish"
+  },
+  {
+   "page": "p475",
+   "position": 475,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p475",
+   "sha256": "5deb9c8a238dddc5d9c4b9f824f6c00cb08f0a7ad5975ec7b80e66a932d267ff",
+   "text": "publish"
+  },
+  {
+   "page": "p476",
+   "position": 476,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p476",
+   "sha256": "ad8ebb68d763d7234b955fe42776d63013abbd30e292f59c64c23c3024d2f1bf",
+   "text": "publish"
+  },
+  {
+   "page": "p477",
+   "position": 477,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p477",
+   "sha256": "e898f0835c7744519c92259001356c7cc2c4216d8b980409f890df97ffea6728",
+   "text": "publish"
+  },
+  {
+   "page": "p478",
+   "position": 478,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p478",
+   "sha256": "86c1dc68c46f2f6709fd5f2608ae964d03bcdb946f3ed464c792dd2bab5f6063",
+   "text": "publish"
+  },
+  {
+   "page": "p479",
+   "position": 479,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p479",
+   "sha256": "1c9fddffe64e2dde1518654a508ccf6e52bb94e717dde39f9705c0c981e77f92",
+   "text": "publish"
+  },
+  {
+   "page": "p480",
+   "position": 480,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p480",
+   "sha256": "2e481ad0081ef84d8b8abb65cdc6f4f05040255eedca68fb2ba55739cc45f42f",
+   "text": "publish"
+  },
+  {
+   "page": "p481",
+   "position": 481,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p481",
+   "sha256": "d7be97d3341e89dc91ed8756e87e2d31095ac79f8fb760b7495808e10f346dcc",
+   "text": "publish"
+  },
+  {
+   "page": "p482",
+   "position": 482,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p482",
+   "sha256": "c952b76060fc6f32100c1ee53d44bd756d6677613806366b618aff9b131b685d",
+   "text": "publish"
+  },
+  {
+   "page": "p483",
+   "position": 483,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p483",
+   "sha256": "90e3253bd91fd6d3850b98ed9758530617463398ff148f63048bfc4d47bb04c6",
+   "text": "publish"
+  },
+  {
+   "page": "p484",
+   "position": 484,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p484",
+   "sha256": "8ef383bd447859dbc4c7ab9f150bbc2a2bce2dc89ce0e03d74d680c05da4bd31",
+   "text": "publish"
+  },
+  {
+   "page": "p485",
+   "position": 485,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p485",
+   "sha256": "c584e698154066d3cc656b2bc6aeaa50f1514048bd2afe99fbc574daf42588b9",
+   "text": "publish"
+  },
+  {
+   "page": "p486",
+   "position": 486,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p486",
+   "sha256": "2d8273a89f80328248baa02eaaa672c8d7f0ab8f7c98444e0115094db81ff30f",
+   "text": "publish"
+  },
+  {
+   "page": "p487",
+   "position": 487,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p487",
+   "sha256": "bd23a3144e5f1b7f316619dabd590886941387f0f58705a43f265d3b7c11827e",
+   "text": "publish"
+  },
+  {
+   "page": "p488",
+   "position": 488,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p488",
+   "sha256": "24a3c5e1a5ba60adb728d0ed504daa2db790b07c7d7d88492f3781cd81cbf076",
+   "text": "publish"
+  },
+  {
+   "page": "p489",
+   "position": 489,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p489",
+   "sha256": "602040bd939503677ba1984db8cc5dfa41b0cb885be78ab4af3ed6cee2a0a18a",
+   "text": "publish"
+  },
+  {
+   "page": "p490",
+   "position": 490,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p490",
+   "sha256": "a328216d22670b28c3ce5699c8a6a9efbaedd651a7d9828ee6db699e13a2e585",
+   "text": "publish"
+  },
+  {
+   "page": "p491",
+   "position": 491,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p491",
+   "sha256": "0f3d1680120b08c26d73418af4b194b857443643e0e7cd96c7d2c692ebf303c5",
+   "text": "publish"
+  },
+  {
+   "page": "p492",
+   "position": 492,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p492",
+   "sha256": "ea2409a1abb336249ee7eb24837cccff8e862b7a4b78dd7909cec7b9cbc10044",
+   "text": "publish"
+  },
+  {
+   "page": "p493",
+   "position": 493,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p493",
+   "sha256": "ac26df6a94ca8ea56f43dbbeef2748f8967cae94a567882dcbfb8a479d5597bc",
+   "text": "publish"
+  },
+  {
+   "page": "p494",
+   "position": 494,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p494",
+   "sha256": "46bc8dde66fa7969e802579bd74eaa67c0df272185e1d093351f44f4f375f36a",
+   "text": "publish"
+  },
+  {
+   "page": "p495",
+   "position": 495,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p495",
+   "sha256": "5c028d0cc3c9db6b0f5d321f5b900f135277b1b2b368facfde2a25aa50cb6392",
+   "text": "publish"
+  },
+  {
+   "page": "p496",
+   "position": 496,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p496",
+   "sha256": "900e6d4137f718d78bca6ba78b0f363c3816c613a40f539f86cc2ce332b198e1",
+   "text": "publish"
+  },
+  {
+   "page": "p497",
+   "position": 497,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p497",
+   "sha256": "18efe3decd308be7da428a836b5b64b3576d2328d38b5b8adc29caef3ae4a9e9",
+   "text": "publish"
+  },
+  {
+   "page": "p498",
+   "position": 498,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p498",
+   "sha256": "e7d19dd1a375a667ba8951942fac311ff3fd89067d03e2c2b4dd36a5bf29a6c4",
+   "text": "publish"
+  },
+  {
+   "page": "p499",
+   "position": 499,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p499",
+   "sha256": "432497293cc8e1cbee26f80f42b8d9f54fc985fb0a2c6941950c41695ee54dda",
+   "text": "publish"
+  },
+  {
+   "page": "p500",
+   "position": 500,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p500",
+   "sha256": "1d8f72546af558bba5464f70851fccf9d0b6cc5c57bd30dff7ef29137b757e22",
+   "text": "publish"
+  },
+  {
+   "page": "p501",
+   "position": 501,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p501",
+   "sha256": "9e20f00c48e7df4ad9433824b0c504ecf4b19d985610d0776d5995960cf4d12e",
+   "text": "publish"
+  },
+  {
+   "page": "p502",
+   "position": 502,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p502",
+   "sha256": "5c9544f1e0e4e159f42d21e83b3a78805e66c9ee3c7b481a06938fc20467c07d",
+   "text": "publish"
+  },
+  {
+   "page": "p503",
+   "position": 503,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p503",
+   "sha256": "6570cba503c2fe3fbe0ac703a406581e60fd1c2420f8800837611fc68a5dd2df",
+   "text": "publish"
+  },
+  {
+   "page": "p504",
+   "position": 504,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p504",
+   "sha256": "cd97d9bb79743f313f7d119a93a32707520a6d261fa257a3b3736ec9a4c598a6",
+   "text": "publish"
+  },
+  {
+   "page": "p505",
+   "position": 505,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p505",
+   "sha256": "46421a4c4aed3e09d159bded573f6aa1c3d0441d85d0fd65293b85b190df20bd",
+   "text": "publish"
+  },
+  {
+   "page": "p506",
+   "position": 506,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p506",
+   "sha256": "07f4883bb6836860ebfc9dd0bde3b3b3b2c1c8e6709bedc1327db619e497e26c",
+   "text": "publish"
+  },
+  {
+   "page": "p507",
+   "position": 507,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p507",
+   "sha256": "db88683ecf683038bfa0bc50b9adc6cb08727e440f609710fe740537c88bcd32",
+   "text": "publish"
+  },
+  {
+   "page": "p508",
+   "position": 508,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p508",
+   "sha256": "1963b5b1689a752006428f0504d7a98066034d6439e8866ab49482d356d4f751",
+   "text": "publish"
+  },
+  {
+   "page": "p509",
+   "position": 509,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p509",
+   "sha256": "d37cb4920f90161197ae995ed081c5396ec48f326c3cdf41602c7faadcce1074",
+   "text": "publish"
+  },
+  {
+   "page": "p510",
+   "position": 510,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p510",
+   "sha256": "e71fdbe44553d44f742b70a6b222a147a258aa0f2c42bae6e0402d0679171175",
+   "text": "publish"
+  },
+  {
+   "page": "p511",
+   "position": 511,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p511",
+   "sha256": "ce760506d5bfa8ed17c8c7f2602b9499bbb8ed182b9055bf1e3c9b9da29e0122",
+   "text": "publish"
+  },
+  {
+   "page": "p512",
+   "position": 512,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p512",
+   "sha256": "31210964f13bee7dd684a32cbb5070b93c099bb5a2c0642afb8f7f52ae963b9f",
+   "text": "publish"
+  },
+  {
+   "page": "p513",
+   "position": 513,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p513",
+   "sha256": "eac1aac73ef7736b6b770b8150face51cf07da240bde15ce7e7faec4162c674e",
+   "text": "publish"
+  },
+  {
+   "page": "p514",
+   "position": 514,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p514",
+   "sha256": "31a849c8188de1c94ed6b5a400c76374dbe77ee679985cee0f4c0ba1cb4e522e",
+   "text": "publish"
+  },
+  {
+   "page": "p515",
+   "position": 515,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p515",
+   "sha256": "7e19b363cef3a3c6d6f0a94cafac2e72f5569251e01e7d07644628baf19f42c3",
+   "text": "publish"
+  },
+  {
+   "page": "p516",
+   "position": 516,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p516",
+   "sha256": "2d9ca829d3dbeccf4296f62de47c95d499275bf142b891585bfca7b6de24b44b",
+   "text": "publish"
+  },
+  {
+   "page": "p517",
+   "position": 517,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p517",
+   "sha256": "4abefcea3573160f4e010d0d44e865b0709e3fc9e2b7caaf75c4b3eaebb15ccb",
+   "text": "publish"
+  },
+  {
+   "page": "p518",
+   "position": 518,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p518",
+   "sha256": "d6a66824641550bcc3b33b2c1586464cfbddb7f5dd2b159621f829d98c05b5da",
+   "text": "publish"
+  },
+  {
+   "page": "p519",
+   "position": 519,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p519",
+   "sha256": "d1f205f622ac2660c259aefa83a5f38a7042c0b9bda49b25100249397c91dfb6",
+   "text": "publish"
+  },
+  {
+   "page": "p520",
+   "position": 520,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p520",
+   "sha256": "c248ec180cbe6a690fc1111e47511a221b9acb012c4d725a3a5e16fc7580f5fe",
+   "text": "publish"
+  },
+  {
+   "page": "p521",
+   "position": 521,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p521",
+   "sha256": "8d6dfd4bbd567c06f033dc42d536697ad7e9cc66e86eafde033ec19641115b25",
+   "text": "publish"
+  },
+  {
+   "page": "p522",
+   "position": 522,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p522",
+   "sha256": "6abdc8763a5d4cc3b991550391caadab3448935f8ba6a05d5cb13be51d86cec4",
+   "text": "publish"
+  },
+  {
+   "page": "p523",
+   "position": 523,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p523",
+   "sha256": "28f41fda455f27c82cca0d4d6527fb8e9959cd60a4ead667235196c534535470",
+   "text": "publish"
+  },
+  {
+   "page": "p524",
+   "position": 524,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p524",
+   "sha256": "6a5a07873a5b4e957858593f3a2ba79256a95a3b7379d898e1c8e86d94af2874",
+   "text": "publish"
+  },
+  {
+   "page": "p525",
+   "position": 525,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p525",
+   "sha256": "fb9ea3c266544bb846102869287b276ae6462e19d479ed476e9c1d658a5344a3",
+   "text": "publish"
+  },
+  {
+   "page": "p526",
+   "position": 526,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p526",
+   "sha256": "753d7f200fb2a5df9c93075196f18d800e202ec83b4891ffc1605a018b562981",
+   "text": "publish"
+  },
+  {
+   "page": "p527",
+   "position": 527,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p527",
+   "sha256": "7f68108747f27fad01004dd548ae0069076487332e67dfa10406b32112609eb3",
+   "text": "publish"
+  },
+  {
+   "page": "p528",
+   "position": 528,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p528",
+   "sha256": "902fd98539fdf1ae0bec33ea78650ca0f729636322e6ae7d5e733555524f2b9a",
+   "text": "publish"
+  },
+  {
+   "page": "p529",
+   "position": 529,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p529",
+   "sha256": "42ddafa506c4faec0bfede714a14912a178700f48d92b5b1537f5f241a4df61a",
+   "text": "publish"
+  },
+  {
+   "page": "p530",
+   "position": 530,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p530",
+   "sha256": "729984332710a80b43e4b04fb232e71c62f6133fa2c3c21c8c90e18ea432b1a7",
+   "text": "publish"
+  },
+  {
+   "page": "p531",
+   "position": 531,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p531",
+   "sha256": "30e828ec81e5acb23e9e8fde54544f9caa922797743b916b55504103e487cff6",
+   "text": "publish"
+  },
+  {
+   "page": "p532",
+   "position": 532,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p532",
+   "sha256": "e2c166b118056b2bd1257b337c1349306c07b6de6964bc91b2fab9c93a8cbf9a",
+   "text": "publish"
+  },
+  {
+   "page": "p533",
+   "position": 533,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p533",
+   "sha256": "3b547acc753d261ed53125b132fc34cb08c0c3d8110a26e4e104593aba653e48",
+   "text": "publish"
+  },
+  {
+   "page": "p534",
+   "position": 534,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p534",
+   "sha256": "1de83c0fc3085dcea1ae616bc289a9d08960ad9d7358da3f2ec212ea6bacf751",
+   "text": "publish"
+  },
+  {
+   "page": "p535",
+   "position": 535,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p535",
+   "sha256": "9881c7accbe4803542a6d3c6dbfb03fdc05b05d0514952b04349ea8053c4a2e5",
+   "text": "publish"
+  },
+  {
+   "page": "p536",
+   "position": 536,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p536",
+   "sha256": "2daa348aa5b8442044eeabc9050c65f7b650890790e9dc1b3900b200768f7681",
+   "text": "publish"
+  },
+  {
+   "page": "p537",
+   "position": 537,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p537",
+   "sha256": "dc3f178aba70771e43e380101801cc5c759dcb3a9b4ab3eccb9b665169505a36",
+   "text": "publish"
+  },
+  {
+   "page": "p538",
+   "position": 538,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p538",
+   "sha256": "24fee888a0df0e4684d0d98cea603efac2e7e6f02e82b57afe2087f24247a0be",
+   "text": "publish"
+  },
+  {
+   "page": "p539",
+   "position": 539,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p539",
+   "sha256": "592f27d3b54b3c5c076e72310e62dc1c44a91b180b341068f02d9311d13a983e",
+   "text": "publish"
+  },
+  {
+   "page": "p540",
+   "position": 540,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p540",
+   "sha256": "79fab382d74786de21b9120c5d196c3e9f9a79ad754ecdc5969710a69fb3659a",
+   "text": "publish"
+  },
+  {
+   "page": "p541",
+   "position": 541,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p541",
+   "sha256": "97967af59d57740901c0b2486482f4d5da3aefd8488f1f4cc1c222f6b2b5829d",
+   "text": "publish"
+  },
+  {
+   "page": "p542",
+   "position": 542,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p542",
+   "sha256": "76d4db2a83f1f77178a3f80778de39cfa3d4e92622526571a8b3a53d9b5f6742",
+   "text": "publish"
+  },
+  {
+   "page": "p543",
+   "position": 543,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p543",
+   "sha256": "a394172279785a2c01f00de58dc7d4b5b3113726e1becb1baee9b6627a457f06",
+   "text": "publish"
+  },
+  {
+   "page": "p544",
+   "position": 544,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p544",
+   "sha256": "fce4b471c681d96fb3b3c969ca4f1dbdf8262d50157c2895798607741f7de4ee",
+   "text": "publish"
+  },
+  {
+   "page": "p545",
+   "position": 545,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p545",
+   "sha256": "2ffd8e8406d754ac653788d1ebb1dffccaff8db9579c32e5f002feca386a05e6",
+   "text": "publish"
+  },
+  {
+   "page": "p546",
+   "position": 546,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p546",
+   "sha256": "4bd31dd6d75e9d7970f92cda25d5f3a80076a68cc4f5120b680794ebfe96b010",
+   "text": "publish"
+  },
+  {
+   "page": "p547",
+   "position": 547,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p547",
+   "sha256": "015dfe3375eba5db222b06f2aa2932d4dd16ba86a19340425b31a446263cce11",
+   "text": "publish"
+  },
+  {
+   "page": "p548",
+   "position": 548,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p548",
+   "sha256": "3cac217f9b62928b9872c6904e5576b53df4ecb00c89084870e6203158eff6c3",
+   "text": "publish"
+  },
+  {
+   "page": "p549",
+   "position": 549,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p549",
+   "sha256": "077611ee7acf7cfc3e2bc41efd6806e19c3bb802fd5e43e21ae41468cf4055e1",
+   "text": "publish"
+  },
+  {
+   "page": "p550",
+   "position": 550,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p550",
+   "sha256": "2a071856144381351906a82bdc874407be172ddea574ce94c127930cc577221d",
+   "text": "publish"
+  },
+  {
+   "page": "p551",
+   "position": 551,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p551",
+   "sha256": "08c76f5b3383db81bb2c3e83eec958d55891bafe8dff640f6250d0d59b5bf72a",
+   "text": "publish"
+  },
+  {
+   "page": "p552",
+   "position": 552,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p552",
+   "sha256": "5812462eedf4c61bff1240ef79204556281a71706b3e31ae8a1e28a3c9456fd2",
+   "text": "publish"
+  },
+  {
+   "page": "p553",
+   "position": 553,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p553",
+   "sha256": "fd615d85faaabcc75bf2e881d25e35f008c66eda909972a1520bb1eb155f1ba9",
+   "text": "publish"
+  },
+  {
+   "page": "p554",
+   "position": 554,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p554",
+   "sha256": "cccfc3f5d8b6f9b3719aab5123dca004caa23ca4232ed3e67a806de7df4b0468",
+   "text": "publish"
+  },
+  {
+   "page": "p555",
+   "position": 555,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p555",
+   "sha256": "8bb22f1f50fb32df4899003b9c5926771d548b92725fbc9b0e06539dd6e12154",
+   "text": "publish"
+  },
+  {
+   "page": "p556",
+   "position": 556,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p556",
+   "sha256": "3b387045c616e585cf986e9a667c89ba4d8023ea0eedb62bb99f8a556d6564f7",
+   "text": "publish"
+  },
+  {
+   "page": "p557",
+   "position": 557,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p557",
+   "sha256": "6bcfb2d5170af5786fd6299b377815822542a1c502655bf769e0ce03dc537e20",
+   "text": "publish"
+  },
+  {
+   "page": "p558",
+   "position": 558,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p558",
+   "sha256": "32bd3b7762ed0653ca2aed05f9093109317f9236c2691fd7da5bbc739699194b",
+   "text": "publish"
+  },
+  {
+   "page": "p559",
+   "position": 559,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p559",
+   "sha256": "517cdc1f4f09a21078f0c9584ec83de859b3a32a9d855aeff5825e22475b63d4",
+   "text": "publish"
+  },
+  {
+   "page": "p560",
+   "position": 560,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p560",
+   "sha256": "47567b1ba3b7652c48fb197441821e02710a80a61c7fee010293265b9cf40d97",
+   "text": "publish"
+  },
+  {
+   "page": "p561",
+   "position": 561,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p561",
+   "sha256": "98c9ec260e9ca2dc75bc3bceaf46a5bd90cf871f1969e50b08d6e20a7bcc4068",
+   "text": "publish"
+  },
+  {
+   "page": "p562",
+   "position": 562,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p562",
+   "sha256": "ebf2693157fcc86add59a2f88c089dade20dd6e4a3b4542827129d56e3cedc55",
+   "text": "publish"
+  },
+  {
+   "page": "p563",
+   "position": 563,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p563",
+   "sha256": "cf71771f1afe326f3964cb99301a22dc425e681aecc8edb2d9da98b10306d5b6",
+   "text": "publish"
+  },
+  {
+   "page": "p564",
+   "position": 564,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p564",
+   "sha256": "051647bdd9b51c94105949eeb245a5be659a2ddfbd9a9a1e6c502e8080e86b81",
+   "text": "publish"
+  },
+  {
+   "page": "p565",
+   "position": 565,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p565",
+   "sha256": "7b0d1a25435ae7b28cf0bfba14de4cbbc56f98ddd5ae4becdbe8587437514b28",
+   "text": "publish"
+  },
+  {
+   "page": "p566",
+   "position": 566,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p566",
+   "sha256": "321604a975a49f4dedc99b5512adcddd32a44e7853517e46ca9362a319d32113",
+   "text": "publish"
+  },
+  {
+   "page": "p567",
+   "position": 567,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p567",
+   "sha256": "c3717673ea668264e45e5024d8d586e2f68f31edf80ec786a9b04a45056ffd41",
+   "text": "publish"
+  },
+  {
+   "page": "p568",
+   "position": 568,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p568",
+   "sha256": "53e1294e39df7bec54b7ae711a523f78c3b4bbcc6197eca6dfa28e3bcdbcb30f",
+   "text": "publish"
+  },
+  {
+   "page": "p569",
+   "position": 569,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p569",
+   "sha256": "2cb324e5d656c2a8c0b377cde89fd1009d7f1503936784e4f5a679ff971ca398",
+   "text": "publish"
+  },
+  {
+   "page": "p570",
+   "position": 570,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p570",
+   "sha256": "ca2a50dca335d2cffc0214a1de56d4371716e413adba381396ac12890cd49ad3",
+   "text": "publish"
+  },
+  {
+   "page": "p571",
+   "position": 571,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p571",
+   "sha256": "0371805f8918348564c843ae177cae3b974bbc2028e9c4663252197bb37f17ec",
+   "text": "publish"
+  },
+  {
+   "page": "p572",
+   "position": 572,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p572",
+   "sha256": "5fd2bcf1a2483542a149056fcb281313c4081a2037c143e478ae1acd6cb8b322",
+   "text": "publish"
+  },
+  {
+   "page": "p573",
+   "position": 573,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p573",
+   "sha256": "3814e19a26a0dbcf258d37cfc0a91c57c515bc7d7ecdf870718af7aba0ede3ad",
+   "text": "publish"
+  },
+  {
+   "page": "p574",
+   "position": 574,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p574",
+   "sha256": "52a91d4c4840920c8067615c4ddec5ac05c715f5caae89761be497ce2e9b76a1",
+   "text": "publish"
+  },
+  {
+   "page": "p575",
+   "position": 575,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p575",
+   "sha256": "2656b729b4974f56569d52bb5641cdc5bcdd21adf235ca714313ba3458bda728",
+   "text": "publish"
+  },
+  {
+   "page": "p576",
+   "position": 576,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p576",
+   "sha256": "9c2198cc6acaa9cda54fc5248e4f6224ed01fb36f4e93212147e9018e34fec0c",
+   "text": "publish"
+  },
+  {
+   "page": "p577",
+   "position": 577,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p577",
+   "sha256": "b0d9ed2a6acf160cc38fbe4ec5ecf4e9acf83e99b7ea0805b896f06a2e38ed25",
+   "text": "publish"
+  },
+  {
+   "page": "p578",
+   "position": 578,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p578",
+   "sha256": "321a1c79519023c8fa535f798e4fc8e2af6d126b3dccaace7c23e457696c5480",
+   "text": "publish"
+  },
+  {
+   "page": "p579",
+   "position": 579,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p579",
+   "sha256": "70b9b7c77fc832edb33b566a9fd7264fa1ab78de6e10052184f0662c4d932a45",
+   "text": "publish"
+  },
+  {
+   "page": "p580",
+   "position": 580,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p580",
+   "sha256": "e375ada44ffd89299bfa211244f1463b1b23b413e01dcdc427d365d1edc0c67f",
+   "text": "publish"
+  },
+  {
+   "page": "p581",
+   "position": 581,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p581",
+   "sha256": "29b3188609754c7ddd78681b459bee9114d199394b9afed8c385218ec53e6e59",
+   "text": "publish"
+  },
+  {
+   "page": "p582",
+   "position": 582,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p582",
+   "sha256": "5e36501090930eaff11958fec02cbca17738216af45e1674c4b49ae6c355e850",
+   "text": "publish"
+  },
+  {
+   "page": "p583",
+   "position": 583,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p583",
+   "sha256": "156d33f286594b7e164db532000a362a399e6e83f3bcefd47975ba8c6d303b1e",
+   "text": "publish"
+  },
+  {
+   "page": "p584",
+   "position": 584,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p584",
+   "sha256": "4968ac73ba6849cdf52b48e0ea121e45999a0d78643f5e7c803b7901d617b56c",
+   "text": "publish"
+  },
+  {
+   "page": "p585",
+   "position": 585,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p585",
+   "sha256": "3f9b994ad11393e54b6370f9f62f48d1acdcf129b6692d8b5f8630c2d3bd460d",
+   "text": "publish"
+  },
+  {
+   "page": "p586",
+   "position": 586,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p586",
+   "sha256": "38e2fbaf1c65552155c564ce52996a8956c20a92cba785346d4f9c9155b204f5",
+   "text": "publish"
+  },
+  {
+   "page": "p587",
+   "position": 587,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p587",
+   "sha256": "45d880b51818a66565dad1bf293e6c3d03bb2f902072749392bb65d6d35d964b",
+   "text": "publish"
+  },
+  {
+   "page": "p588",
+   "position": 588,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p588",
+   "sha256": "be754beca9b23b401d129e13959b7ba3410c7a4335c36fdb1eaf791af498dfb1",
+   "text": "publish"
+  },
+  {
+   "page": "p589",
+   "position": 589,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p589",
+   "sha256": "b0c4e6dcc008630afd8fe929fe9c8aa431398864e054d3401d34494582e9812c",
+   "text": "publish"
+  },
+  {
+   "page": "p590",
+   "position": 590,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p590",
+   "sha256": "4f92acf2ca804d27d56d8cc1ddee5ccc2b21eb120e8f73f58c087285ba16cb21",
+   "text": "publish"
+  },
+  {
+   "page": "p591",
+   "position": 591,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p591",
+   "sha256": "58df04e7900e8066d5016a767e803182d3a2461fbe89bdd5ddfbaf02da998feb",
+   "text": "publish"
+  },
+  {
+   "page": "p592",
+   "position": 592,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p592",
+   "sha256": "c28a0c88d8185872ca68ce9a2445db655985879fcf4cdb657f072358683f525d",
+   "text": "publish"
+  },
+  {
+   "page": "p593",
+   "position": 593,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p593",
+   "sha256": "e0de9e01a3631a5eff3dc9f76263b443a29e66c7447537b7c90c3fa18dbb5d1e",
+   "text": "publish"
+  },
+  {
+   "page": "p594",
+   "position": 594,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p594",
+   "sha256": "71e9021570f29bd0044a7754b5e628ffbc15fe79ce57841557fd7c437ba55f39",
+   "text": "publish"
+  },
+  {
+   "page": "p595",
+   "position": 595,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p595",
+   "sha256": "fdfd234e9f9dc501c72d4cbca501a5678e9b6d497b41c6299c8f4580d8de4067",
+   "text": "publish"
+  },
+  {
+   "page": "p596",
+   "position": 596,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p596",
+   "sha256": "d9fa91ac68b5f4c0dcfb1f1328cac94cc56c2fbc0d5d133b99902a1d9bcc3354",
+   "text": "publish"
+  },
+  {
+   "page": "p597",
+   "position": 597,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p597",
+   "sha256": "1437fa3153f96278e4b30ddd8ede25cfbfb7b2f397025bd91d18467123070b45",
+   "text": "publish"
+  },
+  {
+   "page": "p598",
+   "position": 598,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p598",
+   "sha256": "ae25903cd672fceefcc28357f8e6d25efcb5908a51104a42853364f6c1ab71a9",
+   "text": "publish"
+  },
+  {
+   "page": "p599",
+   "position": 599,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p599",
+   "sha256": "4974d07468c47ef16259a503da7e94bb98fc224a2d592eebc0d3be03a302799c",
+   "text": "publish"
+  },
+  {
+   "page": "p600",
+   "position": 600,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p600",
+   "sha256": "ea5546355b770610d0a2858599cdd4fd32d902bf894ad0c499a55212bd734f87",
+   "text": "publish"
+  },
+  {
+   "page": "p601",
+   "position": 601,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p601",
+   "sha256": "9b7be910eb3128f6eea43e5d53f5a7e736d35f5a4281007ac50311cd15690ca8",
+   "text": "publish"
+  },
+  {
+   "page": "p602",
+   "position": 602,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p602",
+   "sha256": "9afceb1dfb9d11aa79b5e87aae32c66bdf4316cdbb1a6e8dfa75a0584c6b4ac5",
+   "text": "publish"
+  },
+  {
+   "page": "p603",
+   "position": 603,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p603",
+   "sha256": "8ac89842cf4d3b36a8c9876ec91545df5a42919bafd18b67880fbe86878b503c",
+   "text": "publish"
+  },
+  {
+   "page": "p604",
+   "position": 604,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p604",
+   "sha256": "0e82ac8d727d0c57766d2eae97592d29f44a834c66c2f94a76667607a46012e3",
+   "text": "publish"
+  },
+  {
+   "page": "p605",
+   "position": 605,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p605",
+   "sha256": "d1378fa44f5f4f778b24d97e5b76b20cae3ecc7185943dfb51b6ecce7734a36f",
+   "text": "publish"
+  },
+  {
+   "page": "p606",
+   "position": 606,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p606",
+   "sha256": "0ef86700afeb418b22e153902f339c610f01fb03161410a898912bf3682f30cf",
+   "text": "publish"
+  },
+  {
+   "page": "p607",
+   "position": 607,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p607",
+   "sha256": "208f98fddc0f22b357b68b754b596042557fe8878e1f14cc0d6a062c76f28983",
+   "text": "publish"
+  },
+  {
+   "page": "p608",
+   "position": 608,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p608",
+   "sha256": "514c7e45647189eed67138de38c0bb9dd160180d9e28740bf94514fe56c30d8e",
+   "text": "publish"
+  },
+  {
+   "page": "p609",
+   "position": 609,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p609",
+   "sha256": "9a830b9afe0fe55015a8472a7c35b4ca84622b345dd48452510e8611016227d4",
+   "text": "publish"
+  },
+  {
+   "page": "p610",
+   "position": 610,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p610",
+   "sha256": "d324de8e32eca0760beae74edf80708fec07c9d86858a9d42e4ef53a518482c5",
+   "text": "publish"
+  },
+  {
+   "page": "p611",
+   "position": 611,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p611",
+   "sha256": "0a85f76056a0669e8b252b4e0dbad8f7c5367402084bb6ee9884262bb6e9c6f5",
+   "text": "publish"
+  },
+  {
+   "page": "p612",
+   "position": 612,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p612",
+   "sha256": "c447a252ed78e44a7a931b3e6ff577f8c08a63bd2f140878fc02020f6fa8d864",
+   "text": "publish"
+  },
+  {
+   "page": "p613",
+   "position": 613,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p613",
+   "sha256": "de0f6439ab65e6339a9e20536b3d922763d313b0594776ab69b2836a44700e3b",
+   "text": "publish"
+  },
+  {
+   "page": "p614",
+   "position": 614,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p614",
+   "sha256": "ba038902dfb5ba53877d4d16e2c63b8b2dab47213fed55ab13870ad69ff20d71",
+   "text": "publish"
+  },
+  {
+   "page": "p615",
+   "position": 615,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p615",
+   "sha256": "4ca64a1e0b894a83a1281a22c5d64beceaf9dabd5a42beced740b1800bb9915f",
+   "text": "publish"
+  },
+  {
+   "page": "p616",
+   "position": 616,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p616",
+   "sha256": "766d49ba107e9eb496da65ea6f0ec204adfa6384b7b07d185177f89d8cfc3f46",
+   "text": "publish"
+  },
+  {
+   "page": "p617",
+   "position": 617,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p617",
+   "sha256": "53c914576e0493f43cc944048f5df7f20b1996ac66ddd983a204651a46a24982",
+   "text": "publish"
+  },
+  {
+   "page": "p618",
+   "position": 618,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p618",
+   "sha256": "97aa07c0635dce8c35f19b4380aaaa0042a50f110d69c6d4e68970f405bea641",
+   "text": "publish"
+  },
+  {
+   "page": "p619",
+   "position": 619,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p619",
+   "sha256": "686698f1f2e2e72ce9795999657096e2ded0d06f20ca553629576d3495838a7b",
+   "text": "publish"
+  },
+  {
+   "page": "p620",
+   "position": 620,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p620",
+   "sha256": "7f1d7129cb02594bef8a80efe9081e51087ca7c96ddc08c3438470b352b49809",
+   "text": "publish"
+  },
+  {
+   "page": "p621",
+   "position": 621,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p621",
+   "sha256": "721617c5eee7e314338d098c225d7e6034cf5b26113506e6b1a9ca7a72d02ca8",
+   "text": "publish"
+  },
+  {
+   "page": "p622",
+   "position": 622,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p622",
+   "sha256": "38bd8e90f9f3e22c895fa170a2c612a86bdafa2e47fa97a46276c9c7263bdaf7",
+   "text": "publish"
+  },
+  {
+   "page": "p623",
+   "position": 623,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p623",
+   "sha256": "b9d61ee4502026dbdaec2812bd72573d791279c1e3ac891450526269fb8d388a",
+   "text": "publish"
+  },
+  {
+   "page": "p624",
+   "position": 624,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p624",
+   "sha256": "ac805028691a04c96ebecef834774e8ca16a8978c36bedcd7ce6f80a9a8b2a05",
+   "text": "publish"
+  },
+  {
+   "page": "p625",
+   "position": 625,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p625",
+   "sha256": "18410e6e7328b1396c85ed3c650ab65963cb7ea940ea55d414e76e7588a7cfa5",
+   "text": "publish"
+  },
+  {
+   "page": "p626",
+   "position": 626,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p626",
+   "sha256": "5dd4e18a1c34928aeb7845ea1d0160512ffd72fc5f9501a5193b741d7ce8bd13",
+   "text": "publish"
+  },
+  {
+   "page": "p627",
+   "position": 627,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p627",
+   "sha256": "4bdd18399b47d20b33dae402764d858248da102fe2dd4880e42eda54d7de6ac9",
+   "text": "publish"
+  },
+  {
+   "page": "p628",
+   "position": 628,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p628",
+   "sha256": "b2fc01e49688a04e7d4bd2bd66725904f3f41119af53e6939b40375f1795f3d0",
+   "text": "publish"
+  },
+  {
+   "page": "p629",
+   "position": 629,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p629",
+   "sha256": "4266410c8d84a2097efaa87fe7ac2c68d4b3e3fdb8e13cfe683a04b669ccb5a4",
+   "text": "publish"
+  },
+  {
+   "page": "p630",
+   "position": 630,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p630",
+   "sha256": "c64fc7f18745f64716b1cd3ea2a194e7f573b748878629ff3e70d6507b24f85b",
+   "text": "publish"
+  },
+  {
+   "page": "p631",
+   "position": 631,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p631",
+   "sha256": "ef4171505682f52f3fa53ff1371aed012c6bec02962fb2d70a00ddf9e89ee307",
+   "text": "publish"
+  },
+  {
+   "page": "p632",
+   "position": 632,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p632",
+   "sha256": "2c61d62ffe4525b3b9257ec0fa24c2cb4358f54be3431c1cd6fe34de4f399ef2",
+   "text": "publish"
+  },
+  {
+   "page": "p633",
+   "position": 633,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p633",
+   "sha256": "542cc82bb53281863dd0ec895fc575a5e9f0b1d7d56fc547dec531b7e277f6d2",
+   "text": "publish"
+  },
+  {
+   "page": "p634",
+   "position": 634,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p634",
+   "sha256": "5a342d35ee0e2bcf08d23a6d1d19c7fd40b82abfcd0b97b489322854695c2fe9",
+   "text": "publish"
+  },
+  {
+   "page": "p635",
+   "position": 635,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p635",
+   "sha256": "ba29a4f3252eb5c86fc582fb16683929f625d34e2aa74389530822da83d80a9f",
+   "text": "publish"
+  },
+  {
+   "page": "p636",
+   "position": 636,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p636",
+   "sha256": "59e526d1d44d3ec8f99ac32727f4fcd454d03829b4cb306d58310ede0554a277",
+   "text": "publish"
+  },
+  {
+   "page": "p637",
+   "position": 637,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p637",
+   "sha256": "f1c88a3989ffa612c9416f0863e59b76e6d0fc7929aa9d1451eb9c49a058ba7a",
+   "text": "publish"
+  },
+  {
+   "page": "p638",
+   "position": 638,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p638",
+   "sha256": "a4bd55744e2c0168784d591b4e7d9d76cbf3a7b767fd5cf6fcb7e72ad8f5ca67",
+   "text": "publish"
+  },
+  {
+   "page": "p639",
+   "position": 639,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p639",
+   "sha256": "fdb34e146efbb9f2e3a7fa28a74d837598de12c092fc6d2e4bec5312118a2f77",
+   "text": "publish"
+  },
+  {
+   "page": "p640",
+   "position": 640,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p640",
+   "sha256": "78f39a9fccd179e482740a5cd63adb48dd1978f0741da8a51e9556d16486bf6e",
+   "text": "publish"
+  },
+  {
+   "page": "p641",
+   "position": 641,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p641",
+   "sha256": "4c331d718719f8ac05dfd90f1f7af332cf3479c87661bef63f9af340087713e0",
+   "text": "publish"
+  },
+  {
+   "page": "p642",
+   "position": 642,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p642",
+   "sha256": "0afcc48258d06ce4e7592f14109f4122837d1e700cc40f82a26d3e6377170969",
+   "text": "publish"
+  },
+  {
+   "page": "p643",
+   "position": 643,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p643",
+   "sha256": "ba7f9fbf71ffa092a1cd63a5d8e9119d34ba668ad5cc322b28bfb94f9606261a",
+   "text": "publish"
+  },
+  {
+   "page": "p644",
+   "position": 644,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p644",
+   "sha256": "3871512609dca4c96fa62ae17d4be1cbfba58ec68177b7697d2142002335fb27",
+   "text": "publish"
+  },
+  {
+   "page": "p645",
+   "position": 645,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p645",
+   "sha256": "4b97c3cc459c65ce24cf31fd7194f1fb7bab8461c33cbd78b1d5c7bf40af3147",
+   "text": "publish"
+  },
+  {
+   "page": "p646",
+   "position": 646,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p646",
+   "sha256": "b3a6fca1862b4938fefff668fd9dc532f9ed6f86ac061dea64efc818861ef798",
+   "text": "publish"
+  },
+  {
+   "page": "p647",
+   "position": 647,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p647",
+   "sha256": "5f7311a49137a0e19eeed9d1024863baf7e0f7434c93bfc760390cd11643ad2f",
+   "text": "publish"
+  },
+  {
+   "page": "p648",
+   "position": 648,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p648",
+   "sha256": "e17fe0e0227342c002bf39d5c5216b0fcf2ebf67bbcc3fd8bf00132006fc6273",
+   "text": "publish"
+  },
+  {
+   "page": "p649",
+   "position": 649,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p649",
+   "sha256": "dcf31f63af5be6791136ce3c19f154eceae40b461da0f5b11bddd2841dae201b",
+   "text": "publish"
+  },
+  {
+   "page": "p650",
+   "position": 650,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p650",
+   "sha256": "22934abe89ab4bcee13c45d7a1a083d4eef828dca3ad7203923c7738afbb988d",
+   "text": "publish"
+  },
+  {
+   "page": "p651",
+   "position": 651,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p651",
+   "sha256": "1d1fb448dd87156cd71e68de092292b525a59b17fb27e126364b480ddd00e619",
+   "text": "publish"
+  },
+  {
+   "page": "p652",
+   "position": 652,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p652",
+   "sha256": "746604c646ed5882991ed8fdcc652b91d84ee2e975c0c4eacccff50c50ca384d",
+   "text": "publish"
+  },
+  {
+   "page": "p653",
+   "position": 653,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p653",
+   "sha256": "31a82784ddeff3e48c4d9525be48318cb9ef05623783d03e70c141a90a05d619",
+   "text": "publish"
+  },
+  {
+   "page": "p654",
+   "position": 654,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p654",
+   "sha256": "dbd226946791e7535b2918101182e1b540d06b73860a4b60d0848eb94a851cb4",
+   "text": "publish"
+  },
+  {
+   "page": "p655",
+   "position": 655,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p655",
+   "sha256": "04c984d5daf3f3dd7381e98c430c892b7b6e5f8f8d7bf235d2c8b9476fd30a74",
+   "text": "publish"
+  },
+  {
+   "page": "p656",
+   "position": 656,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p656",
+   "sha256": "95e61e578539be2441da5b166582ca34998edaa86a63dc69667562036a7d602e",
+   "text": "publish"
+  },
+  {
+   "page": "p657",
+   "position": 657,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p657",
+   "sha256": "63f9258c3770c929cb6b97bd21bb640c3556e29b264e25cf805e2d39e14c7bce",
+   "text": "publish"
+  },
+  {
+   "page": "p658",
+   "position": 658,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p658",
+   "sha256": "b10ddc53b733b85d9f8e72ff4717c8d54a0b16a753f792b23775cdb49c9116fe",
+   "text": "publish"
+  },
+  {
+   "page": "p659",
+   "position": 659,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p659",
+   "sha256": "97969aa16541c03023c51730bb8f628ef435c5d7ba01aabefd5e90330572cc9f",
+   "text": "publish"
+  },
+  {
+   "page": "p660",
+   "position": 660,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p660",
+   "sha256": "922475ab891472911ca1759d4df4f0b1a3f372f0605f53e277727e4952ac5133",
+   "text": "publish"
+  },
+  {
+   "page": "p661",
+   "position": 661,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p661",
+   "sha256": "782197e2c8e6c297e26e7579249beee9b45ca498512d93259664f7c263825588",
+   "text": "publish"
+  },
+  {
+   "page": "p662",
+   "position": 662,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p662",
+   "sha256": "19c03423e64f4d6ebbd60d1cc838fdbbecf0dd5f14798b2830fc1927f51d6383",
+   "text": "publish"
+  },
+  {
+   "page": "p663",
+   "position": 663,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p663",
+   "sha256": "5d4c48998c7ea7985ab881d8b5ab44479505bc95983f07e7ad742936467d6074",
+   "text": "publish"
+  },
+  {
+   "page": "p664",
+   "position": 664,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p664",
+   "sha256": "2aca165373cbdd8ce61f6dd6f0fe12fde70a1a4cb04334bbe10274fbe8856e7f",
+   "text": "publish"
+  },
+  {
+   "page": "p665",
+   "position": 665,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p665",
+   "sha256": "541dfe6a74a9bab5549e29ddde9b169c9ccd9a83a641877517263936c4d29409",
+   "text": "publish"
+  },
+  {
+   "page": "p666",
+   "position": 666,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p666",
+   "sha256": "3b4a468edbc91f18ad21f0aeebd3930bb46451c3fef420b8bb44e930e95e88b7",
+   "text": "publish"
+  },
+  {
+   "page": "p667",
+   "position": 667,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p667",
+   "sha256": "d13c49e76d28f54330deb005ddfa5d26c5585fbf11e32b3288d90583b78c62a9",
+   "text": "publish"
+  },
+  {
+   "page": "p668",
+   "position": 668,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p668",
+   "sha256": "c07831bc7768c6a1b9709dcba67e01475aa17e99f6d98e2656bbc71d6e4f42cd",
+   "text": "publish"
+  },
+  {
+   "page": "p669",
+   "position": 669,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p669",
+   "sha256": "18694abeede17e96c918a3e419cd17fe51e1d96e850a3a12db6229586e9b59f7",
+   "text": "publish"
+  },
+  {
+   "page": "p670",
+   "position": 670,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p670",
+   "sha256": "c717c64e9fc9917e9e6e7e1e01b7c56bacc21b7bcc58493099285e8eadc6777f",
+   "text": "publish"
+  },
+  {
+   "page": "p671",
+   "position": 671,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p671",
+   "sha256": "90d698e8cbd4e686834632b2984ce2f6f6ebf7c48bddd3ca46f5a8166bb52c64",
+   "text": "publish"
+  },
+  {
+   "page": "p672",
+   "position": 672,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p672",
+   "sha256": "dc0194a3aec7c4859ad9ec40a11c3ef04609ed6860fd98f8f6bd604f4aa65dc5",
+   "text": "publish"
+  },
+  {
+   "page": "p673",
+   "position": 673,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p673",
+   "sha256": "23274946dd73d834a6e1446c2d1459315def9977e199e211c78990cb4b03ca95",
+   "text": "publish"
+  },
+  {
+   "page": "p674",
+   "position": 674,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p674",
+   "sha256": "d73088e1544cd4781ca3163289c952e8a554c2835c7d9e475705d18cd82ad5dd",
+   "text": "publish"
+  },
+  {
+   "page": "p675",
+   "position": 675,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p675",
+   "sha256": "9c1831896af657c950355246d59127666eadcdaa17313f769369b067e8846a79",
+   "text": "publish"
+  },
+  {
+   "page": "p676",
+   "position": 676,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p676",
+   "sha256": "2a87a3a661b3941434ce98ef26ccabbfbeccf740ce6a2bdf2bb4c76d1206c3f0",
+   "text": "publish"
+  },
+  {
+   "page": "p677",
+   "position": 677,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p677",
+   "sha256": "d2952f104d9f2e6125f97c4aeeec14725c7dd5ab0c39692a60c78a896988dc7e",
+   "text": "publish"
+  },
+  {
+   "page": "p678",
+   "position": 678,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p678",
+   "sha256": "ea61f8c4de350f0afdbf5df00a6617a7dae6d0bf77e37f36521ec1b61a5959a3",
+   "text": "publish"
+  },
+  {
+   "page": "p679",
+   "position": 679,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p679",
+   "sha256": "254ed7228b716583b82e63adb64a9dfaf1c6b140d25341040079573e1e343efe",
+   "text": "publish"
+  },
+  {
+   "page": "p680",
+   "position": 680,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p680",
+   "sha256": "93a64747646d127d288a6cae5416aac6b82de5e22a1d7dabcaaa65603337453e",
+   "text": "publish"
+  },
+  {
+   "page": "p681",
+   "position": 681,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p681",
+   "sha256": "d4dfa8dc57d73f46b174500949a1cd21eb721e73880175b84117b58832a22f14",
+   "text": "publish"
+  },
+  {
+   "page": "p682",
+   "position": 682,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p682",
+   "sha256": "c997a206f7e70fbaeb77d4d0de2a679b764960dd92d2113a56755a80b99ef426",
+   "text": "publish"
+  },
+  {
+   "page": "p683",
+   "position": 683,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p683",
+   "sha256": "28ed6d18668e3719e0b69e91784318bd5699064681459b6625ac8e4eef0a9235",
+   "text": "publish"
+  },
+  {
+   "page": "p684",
+   "position": 684,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p684",
+   "sha256": "5372302026f717cce4eaf146c108e2434abdd394f97b02a9ddb68cfc7d0e3ec4",
+   "text": "publish"
+  },
+  {
+   "page": "p685",
+   "position": 685,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p685",
+   "sha256": "c01d839254c8ee8bf8416e70f0f896c07a27110a253af2ff374862dd9cf47be7",
+   "text": "publish"
+  },
+  {
+   "page": "p686",
+   "position": 686,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p686",
+   "sha256": "f8b4214c7d77c253c10cd82351d10c08a970ddd2a92e4fd72364253ac3261bf2",
+   "text": "publish"
+  },
+  {
+   "page": "p687",
+   "position": 687,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p687",
+   "sha256": "1021bbfafa395eae049595209049233abd3bb6785603a22860b10d9ab9a7aad1",
+   "text": "publish"
+  },
+  {
+   "page": "p688",
+   "position": 688,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p688",
+   "sha256": "0d3d1fb18e4cefcfecc8b14811e783aa8172be09479e3e18da2c3649a38f88cc",
+   "text": "publish"
+  },
+  {
+   "page": "p689",
+   "position": 689,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p689",
+   "sha256": "951f0b89b54d7b764923455478b41ed77908759b0884bfb85599cccda334d2f7",
+   "text": "publish"
+  },
+  {
+   "page": "p690",
+   "position": 690,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p690",
+   "sha256": "3080b6fff476034f64e51b81736e2b26615b1aa1e44f24327d07bbc3c93a54b4",
+   "text": "publish"
+  },
+  {
+   "page": "p691",
+   "position": 691,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p691",
+   "sha256": "1901f3ef902d1ee5aaefc3634a543e16002020bd03f475641c556b430fea8110",
+   "text": "publish"
+  },
+  {
+   "page": "p692",
+   "position": 692,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p692",
+   "sha256": "e8fb01becd38270e35ef01c8790f9f0c24eeee4ba311e49e310daaacd8c0a30b",
+   "text": "publish"
+  },
+  {
+   "page": "p693",
+   "position": 693,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p693",
+   "sha256": "699669ffc4d2e6c6bf689b77efe3a0b92d6b3b744b13e01e17ef68c0f3e42e24",
+   "text": "publish"
+  },
+  {
+   "page": "p694",
+   "position": 694,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p694",
+   "sha256": "65d0c7c78626cc5d00b8e49b7bce1232f9099b5c542f8a0a3bb1cb8228017da9",
+   "text": "publish"
+  },
+  {
+   "page": "p695",
+   "position": 695,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p695",
+   "sha256": "9bbecf529b776c22236dbe455c5656dd9905ac8c97fd1587c987cee0cb37ec4e",
+   "text": "publish"
+  },
+  {
+   "page": "p696",
+   "position": 696,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p696",
+   "sha256": "39ea4baa7a4c8f9e252f26b35d417dab1ad0d1e02dc664b2561d2c1e06df6aba",
+   "text": "publish"
+  },
+  {
+   "page": "p697",
+   "position": 697,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p697",
+   "sha256": "26c82e07c477d186821a04ea1aa75a08772e49c034075708beebeb12f355d2df",
+   "text": "publish"
+  },
+  {
+   "page": "p698",
+   "position": 698,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p698",
+   "sha256": "bb7d57b81f9f45acb2b313b10ab80035fe685dd7e0cb1d12029455d587daf2de",
+   "text": "publish"
+  },
+  {
+   "page": "p699",
+   "position": 699,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p699",
+   "sha256": "6802527bfe8e219f2772b4b03152eeecb3f8457629ff78e79e1893b2ca31db56",
+   "text": "publish"
+  },
+  {
+   "page": "p700",
+   "position": 700,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p700",
+   "sha256": "7fd700157ae66c45315a60400ef1f832012c6c857013def3ec1a5c0b9cd5e8c6",
+   "text": "publish"
+  },
+  {
+   "page": "p701",
+   "position": 701,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p701",
+   "sha256": "bb66decdb26d81c0e3924ff6c36bc54f95d214ef2064f4d4be3da9989cd23824",
+   "text": "publish"
+  },
+  {
+   "page": "p702",
+   "position": 702,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p702",
+   "sha256": "09e13ba4fcdbc23150ce7aaacef97cf45baa7260905e3f2caa5752fe798ac354",
+   "text": "publish"
+  },
+  {
+   "page": "p703",
+   "position": 703,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p703",
+   "sha256": "6bf370aae2318bae5791017b9e65825bcb3659b7a5593ddb78dc40c32aaedc87",
+   "text": "publish"
+  },
+  {
+   "page": "p704",
+   "position": 704,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p704",
+   "sha256": "a8e584fbaaa705efa02f36094eeafb2804d6513906416dacca10bfd82127d304",
+   "text": "publish"
+  },
+  {
+   "page": "p705",
+   "position": 705,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p705",
+   "sha256": "30a5547369cbb56a47ebe3bcc968434e38ca37f17bd4b60556deeba80e88931c",
+   "text": "publish"
+  },
+  {
+   "page": "p706",
+   "position": 706,
+   "scan": "shown",
+   "address": "scans/us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/p706",
+   "sha256": "d0937b36cdb4d62eebc39ca5cd3ab63f7f8e5bf6b5e54a6838b49a4ba4e60852",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 2
+  },
+  {
+   "document": "d002",
+   "first": 3,
+   "last": 4
+  },
+  {
+   "document": "d003",
+   "first": 5,
+   "last": 60
+  },
+  {
+   "document": "d135",
+   "first": 61,
+   "last": 66
+  },
+  {
+   "document": "d005",
+   "first": 67,
+   "last": 70
+  },
+  {
+   "document": "d006",
+   "first": 71,
+   "last": 74
+  },
+  {
+   "document": "d007",
+   "first": 75,
+   "last": 98
+  },
+  {
+   "document": "d008",
+   "first": 99,
+   "last": 102
+  },
+  {
+   "document": "d136",
+   "first": 103,
+   "last": 108
+  },
+  {
+   "document": "d137",
+   "first": 109,
+   "last": 116
+  },
+  {
+   "document": "d055",
+   "first": 117,
+   "last": 118
+  },
+  {
+   "document": "d056",
+   "first": 119,
+   "last": 138
+  },
+  {
+   "document": "d138",
+   "first": 139,
+   "last": 142
+  },
+  {
+   "document": "d012",
+   "first": 143,
+   "last": 150
+  },
+  {
+   "document": "d013",
+   "first": 151,
+   "last": 152
+  },
+  {
+   "document": "d014",
+   "first": 153,
+   "last": 162
+  },
+  {
+   "document": "d015",
+   "first": 163,
+   "last": 164
+  },
+  {
+   "document": "d139",
+   "first": 165,
+   "last": 248
+  },
+  {
+   "document": "d019",
+   "first": 249,
+   "last": 252
+  },
+  {
+   "document": "d020",
+   "first": 253,
+   "last": 256
+  },
+  {
+   "document": "d140",
+   "first": 257,
+   "last": 296
+  },
+  {
+   "document": "d022",
+   "first": 297,
+   "last": 306
+  },
+  {
+   "document": "d023",
+   "first": 307,
+   "last": 310
+  },
+  {
+   "document": "d111",
+   "first": 311,
+   "last": 320
+  },
+  {
+   "document": "d141",
+   "first": 321,
+   "last": 321
+  },
+  {
+   "document": "d142",
+   "first": 322,
+   "last": 322
+  },
+  {
+   "document": "d113",
+   "first": 323,
+   "last": 328
+  },
+  {
+   "document": "d143",
+   "first": 329,
+   "last": 329
+  },
+  {
+   "document": "d144",
+   "first": 330,
+   "last": 330
+  },
+  {
+   "document": "d115",
+   "first": 331,
+   "last": 334
+  },
+  {
+   "document": "d145",
+   "first": 335,
+   "last": 335
+  },
+  {
+   "document": "d146",
+   "first": 336,
+   "last": 336
+  },
+  {
+   "document": "d147",
+   "first": 337,
+   "last": 337
+  },
+  {
+   "document": "d148",
+   "first": 338,
+   "last": 338
+  },
+  {
+   "document": "d089",
+   "first": 339,
+   "last": 342
+  },
+  {
+   "document": "d028",
+   "first": 343,
+   "last": 344
+  },
+  {
+   "document": "d029",
+   "first": 345,
+   "last": 348
+  },
+  {
+   "document": "d118",
+   "first": 349,
+   "last": 352
+  },
+  {
+   "document": "d149",
+   "first": 353,
+   "last": 353
+  },
+  {
+   "document": "d150",
+   "first": 354,
+   "last": 354
+  },
+  {
+   "document": "d151",
+   "first": 355,
+   "last": 355
+  },
+  {
+   "document": "d152",
+   "first": 356,
+   "last": 356
+  },
+  {
+   "document": "d121",
+   "first": 357,
+   "last": 360
+  },
+  {
+   "document": "d153",
+   "first": 361,
+   "last": 361
+  },
+  {
+   "document": "d154",
+   "first": 362,
+   "last": 362
+  },
+  {
+   "document": "d155",
+   "first": 363,
+   "last": 363
+  },
+  {
+   "document": "d156",
+   "first": 364,
+   "last": 364
+  },
+  {
+   "document": "d157",
+   "first": 365,
+   "last": 365
+  },
+  {
+   "document": "d158",
+   "first": 366,
+   "last": 366
+  },
+  {
+   "document": "d125",
+   "first": 367,
+   "last": 370
+  },
+  {
+   "document": "d159",
+   "first": 371,
+   "last": 371
+  },
+  {
+   "document": "d160",
+   "first": 372,
+   "last": 374
+  },
+  {
+   "document": "d161",
+   "first": 375,
+   "last": 376
+  },
+  {
+   "document": "d033",
+   "first": 377,
+   "last": 380
+  },
+  {
+   "document": "d034",
+   "first": 381,
+   "last": 384
+  },
+  {
+   "document": "d130",
+   "first": 385,
+   "last": 388
+  },
+  {
+   "document": "d162",
+   "first": 389,
+   "last": 390
+  },
+  {
+   "document": "d036",
+   "first": 391,
+   "last": 394
+  },
+  {
+   "document": "d037",
+   "first": 395,
+   "last": 398
+  },
+  {
+   "document": "d038",
+   "first": 399,
+   "last": 400
+  },
+  {
+   "document": "d039",
+   "first": 401,
+   "last": 404
+  },
+  {
+   "document": "d040",
+   "first": 405,
+   "last": 406
+  },
+  {
+   "document": "d041",
+   "first": 407,
+   "last": 416
+  },
+  {
+   "document": "d042",
+   "first": 417,
+   "last": 426
+  },
+  {
+   "document": "d043",
+   "first": 427,
+   "last": 436
+  },
+  {
+   "document": "d044",
+   "first": 437,
+   "last": 446
+  },
+  {
+   "document": "d045",
+   "first": 447,
+   "last": 456
+  },
+  {
+   "document": "d046",
+   "first": 457,
+   "last": 468
+  },
+  {
+   "document": "d163",
+   "first": 469,
+   "last": 488
+  },
+  {
+   "document": "d048",
+   "first": 489,
+   "last": 564
+  },
+  {
+   "document": "d049",
+   "first": 565,
+   "last": 566
+  },
+  {
+   "document": "d050",
+   "first": 567,
+   "last": 700
+  },
+  {
+   "document": "d051",
+   "first": 701,
+   "last": 702
+  },
+  {
+   "document": "d164",
+   "first": 703,
+   "last": 706
+  }
+ ],
+ "retired": [
+  "d004",
+  "d009",
+  "d010",
+  "d011",
+  "d016",
+  "d017",
+  "d018",
+  "d021",
+  "d024",
+  "d025",
+  "d026",
+  "d027",
+  "d030",
+  "d031",
+  "d032",
+  "d035",
+  "d047",
+  "d052",
+  "d053",
+  "d054",
+  "d057",
+  "d058",
+  "d059",
+  "d060",
+  "d061",
+  "d062",
+  "d063",
+  "d064",
+  "d065",
+  "d066",
+  "d067",
+  "d068",
+  "d069",
+  "d070",
+  "d071",
+  "d072",
+  "d073",
+  "d074",
+  "d075",
+  "d076",
+  "d077",
+  "d078",
+  "d079",
+  "d080",
+  "d081",
+  "d082",
+  "d083",
+  "d084",
+  "d085",
+  "d086",
+  "d087",
+  "d088",
+  "d090",
+  "d091",
+  "d092",
+  "d093",
+  "d094",
+  "d095",
+  "d096",
+  "d097",
+  "d098",
+  "d099",
+  "d100",
+  "d101",
+  "d102",
+  "d103",
+  "d104",
+  "d105",
+  "d106",
+  "d107",
+  "d108",
+  "d109",
+  "d110",
+  "d112",
+  "d114",
+  "d116",
+  "d117",
+  "d119",
+  "d120",
+  "d122",
+  "d123",
+  "d124",
+  "d126",
+  "d127",
+  "d128",
+  "d129",
+  "d131",
+  "d132",
+  "d133",
+  "d134"
+ ]
+}
