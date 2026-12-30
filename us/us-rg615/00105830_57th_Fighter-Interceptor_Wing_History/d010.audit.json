@@ -1,0 +1,220 @@
+{
+ "format": 1,
+ "document": "us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/d010",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p169",
+   "settled_at": 1798588019,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 419,
+     "sha256": "004c8de0cef25d52915cc3930998db683460fd9f5ed82cc33a6fdc5164bb50ac"
+    },
+    {
+     "reader": "r2",
+     "bytes": 427,
+     "sha256": "ab383be80babf9d7107828e58b8569099728c8cfe063f12e133ce4586ffa1cdb"
+    },
+    {
+     "reader": "r3",
+     "bytes": 25,
+     "sha256": "21db3c4c21da615388bf9b17f8854b89f5a91cddb0974596e3bc3ee129745d29"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      11
+     ],
+     "b": [
+      0,
+      2
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      166,
+      177
+     ],
+     "b": [
+      157,
+      185
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      180,
+      184
+     ],
+     "b": [
+      188,
+      192
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p170",
+   "settled_at": 1798414018,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    },
+    {
+     "reader": "r2",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p171",
+   "settled_at": 1798414018,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2454,
+     "sha256": "5152ea5521637c8ea63b22276be94b7cdee8fb603a0a4fb64772ea56275322df"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2454,
+     "sha256": "5152ea5521637c8ea63b22276be94b7cdee8fb603a0a4fb64772ea56275322df"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p172",
+   "settled_at": 1798414018,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    },
+    {
+     "reader": "r2",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p173",
+   "settled_at": 1798414018,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 3017,
+     "sha256": "1aea85ed12317df27eb2b2f5c4920eb2795446a4c4d87035810eb422b340f03a"
+    },
+    {
+     "reader": "r2",
+     "bytes": 3017,
+     "sha256": "1aea85ed12317df27eb2b2f5c4920eb2795446a4c4d87035810eb422b340f03a"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p174",
+   "settled_at": 1798414018,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    },
+    {
+     "reader": "r2",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p175",
+   "settled_at": 1798414018,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1342,
+     "sha256": "82a6988d6474d070dc5b433c4cec8104223664ed9301a91121bc3f9742920bf1"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1342,
+     "sha256": "82a6988d6474d070dc5b433c4cec8104223664ed9301a91121bc3f9742920bf1"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p176",
+   "settled_at": 1798414018,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    },
+    {
+     "reader": "r2",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
