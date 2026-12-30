@@ -1,0 +1,167 @@
+{
+ "format": 1,
+ "document": "us-rg615/00104775_27th_Fighter-Escort_Wing_History/d040",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p207",
+   "settled_at": 1798587901,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 933,
+     "sha256": "e26d0f3eabd37a18825349eba7e93ad40bca314f019aeb80f4490d8d01e10347"
+    },
+    {
+     "reader": "r2",
+     "bytes": 933,
+     "sha256": "88ee2bb4e60444b349e4aa456c7d08885725e4bfef4f210463a9b2d43473adb1"
+    },
+    {
+     "reader": "r3",
+     "bytes": 37,
+     "sha256": "420e3435dbbdd77cca572132b29723ca74be7533b2bf526da6ab7f6262d9f427"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      767,
+      777
+     ],
+     "b": [
+      767,
+      778
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      783,
+      790
+     ],
+     "b": [
+      784,
+      791
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      825,
+      837
+     ],
+     "b": [
+      826,
+      837
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p208",
+   "settled_at": 1798413645,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 108,
+     "sha256": "435c5817d92e846652b325bca8bf2094f878792a8d5f80970760847f52a79bcf"
+    },
+    {
+     "reader": "r2",
+     "bytes": 108,
+     "sha256": "435c5817d92e846652b325bca8bf2094f878792a8d5f80970760847f52a79bcf"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p209",
+   "settled_at": 1798587901,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2564,
+     "sha256": "3acbee48a0b99a670c21c58d1330a310a28eafb9afb17ffc9d036584abf3df3c"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2567,
+     "sha256": "f14bfb557355ed1ce70ec89fa2a1f4a1bca4f9519b495a2e691d928450cc2724"
+    },
+    {
+     "reader": "r3",
+     "bytes": 15,
+     "sha256": "81246df3650fe2468899a578d2b36021e57cf397150e4cd70ae3f6f3c41dac85"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      2456,
+      2468
+     ],
+     "b": [
+      2460,
+      2471
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p210",
+   "settled_at": 1798413645,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 3119,
+     "sha256": "e783903d8da5b59f8044808d95a62651f141026e815b2c0808dfbbf54aa436c9"
+    },
+    {
+     "reader": "r2",
+     "bytes": 3123,
+     "sha256": "2f93f4fe1fe4d69d852b6a343d4ee70ba24bbc36f2b90f62b5c9a142acd3315f"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
