@@ -1,0 +1,323 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28921348/d056",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p057",
+   "settled_at": 1798636678,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1362,
+     "sha256": "b1ab90ad862c37a8f226cfe1279f216be7d0907c1140c569d2c32d3322d1388f"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1679,
+     "sha256": "9e749fdaf90ef37ff130630b0395a50eaa7bd42ce4b8b8fee6719562a6f04e73"
+    },
+    {
+     "reader": "r3",
+     "bytes": 563,
+     "sha256": "a7194df10ef3388c2b77bdf25c3dab09061a0797a4f9b74fe41dc4b909e5f549"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      28,
+      29
+     ],
+     "b": [
+      28,
+      31
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      69,
+      69
+     ],
+     "b": [
+      71,
+      93
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      123,
+      123
+     ],
+     "b": [
+      147,
+      169
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      182,
+      182
+     ],
+     "b": [
+      228,
+      250
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      264,
+      264
+     ],
+     "b": [
+      332,
+      354
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      315,
+      315
+     ],
+     "b": [
+      405,
+      427
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      363,
+      363
+     ],
+     "b": [
+      475,
+      497
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      422,
+      422
+     ],
+     "b": [
+      556,
+      578
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      468,
+      468
+     ],
+     "b": [
+      624,
+      646
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      524,
+      524
+     ],
+     "b": [
+      702,
+      724
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      578,
+      578
+     ],
+     "b": [
+      778,
+      800
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      625,
+      625
+     ],
+     "b": [
+      847,
+      869
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      650,
+      695
+     ],
+     "b": [
+      894,
+      961
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      772,
+      772
+     ],
+     "b": [
+      1038,
+      1060
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      818,
+      818
+     ],
+     "b": [
+      1106,
+      1128
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      863,
+      863
+     ],
+     "b": [
+      1173,
+      1195
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      867,
+      917
+     ],
+     "b": [
+      1199,
+      1275
+     ],
+     "answer": "text",
+     "text": "Haslemoen, Norway | Civilian | INSUFFICIENT DATA\n[handwritten: 1431] |",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      970,
+      970
+     ],
+     "b": [
+      1328,
+      1350
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1069,
+      1070
+     ],
+     "b": [
+      1449,
+      1452
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1108,
+      1108
+     ],
+     "b": [
+      1490,
+      1512
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1158,
+      1159
+     ],
+     "b": [
+      1563,
+      1586
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1251,
+      1362
+     ],
+     "b": [
+      1679,
+      1679
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
