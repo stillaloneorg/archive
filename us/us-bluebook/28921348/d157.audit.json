@@ -1,0 +1,289 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28921348/d157",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p163",
+   "settled_at": 1798638588,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 3810,
+     "sha256": "d88dbf0261aa85dd5bf90c532db72074956edf11d450b8a924febc2da6979176"
+    },
+    {
+     "reader": "r2",
+     "bytes": 3798,
+     "sha256": "c1a052185b32bd8bf94429a4520295791bd9bd41cba92a0d61c1281957e4946c"
+    },
+    {
+     "reader": "r3",
+     "bytes": 304,
+     "sha256": "1b04bcd83c891318a9316cef3e0e4586ef456c99b4689a132a4f63fcd02bc385"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      775,
+      817
+     ],
+     "b": [
+      771,
+      772
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      847,
+      861
+     ],
+     "b": [
+      802,
+      846
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      994,
+      1006
+     ],
+     "b": [
+      979,
+      981
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2174,
+      2246
+     ],
+     "b": [
+      2149,
+      2181
+     ],
+     "answer": "text",
+     "text": "[handwritten: ([?Not?] [?in?] [?File?])]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2277,
+      2281
+     ],
+     "b": [
+      2212,
+      2243
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2303,
+      2316
+     ],
+     "b": [
+      2265,
+      2266
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3222,
+      3222
+     ],
+     "b": [
+      3172,
+      3175
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3260,
+      3260
+     ],
+     "b": [
+      3213,
+      3216
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3268,
+      3313
+     ],
+     "b": [
+      3224,
+      3276
+     ],
+     "answer": "text",
+     "text": "Kratz Springs, Louisiana | APRO Bulletin |\n|",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3353,
+      3353
+     ],
+     "b": [
+      3316,
+      3319
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3390,
+      3390
+     ],
+     "b": [
+      3356,
+      3359
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3441,
+      3441
+     ],
+     "b": [
+      3410,
+      3432
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3478,
+      3478
+     ],
+     "b": [
+      3469,
+      3472
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3513,
+      3513
+     ],
+     "b": [
+      3507,
+      3510
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3553,
+      3553
+     ],
+     "b": [
+      3550,
+      3553
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3606,
+      3606
+     ],
+     "b": [
+      3606,
+      3609
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3655,
+      3709
+     ],
+     "b": [
+      3658,
+      3714
+     ],
+     "answer": "text",
+     "text": "| [?23?] | Ventura County, California | Newsclipping |\n|",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3751,
+      3751
+     ],
+     "b": [
+      3756,
+      3759
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3789,
+      3810
+     ],
+     "b": [
+      3797,
+      3797
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
