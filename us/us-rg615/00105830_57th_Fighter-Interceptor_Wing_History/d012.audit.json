@@ -1,0 +1,167 @@
+{
+ "format": 1,
+ "document": "us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/d012",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p183",
+   "settled_at": 1798588050,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2610,
+     "sha256": "0affd35ebebd99f6ff7b18ba9661fb53223d2351ddd5a5c76bd820a021b25986"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2606,
+     "sha256": "272f857caf1b5b78823bec51a28639e07b6c4561894542a7922f246328470d49"
+    },
+    {
+     "reader": "r3",
+     "bytes": 67,
+     "sha256": "4764825836222f8b5def05e38d0f9229518035fffbfc04bd8281677c500db26d"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      11
+     ],
+     "b": [
+      0,
+      49
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1147,
+      1154
+     ],
+     "b": [
+      1191,
+      1199
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2449,
+      2501
+     ],
+     "b": [
+      2496,
+      2497
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p184",
+   "settled_at": 1798414164,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    },
+    {
+     "reader": "r2",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p185",
+   "settled_at": 1798588050,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2127,
+     "sha256": "005e707e48cd0ab5ea880c78967eab163cffc2b7679115fc836218d8564cb3aa"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2160,
+     "sha256": "9572c57818762bdb75a583b4b33ab1dcc8d3e1d12f4e3ac580dd3597d671721b"
+    },
+    {
+     "reader": "r3",
+     "bytes": 15,
+     "sha256": "bb8a8ae5c9ef775cf65f38eb8c4f1862c41c0f8bb06267d9faff285681d80a81"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      1939,
+      1950
+     ],
+     "b": [
+      1952,
+      1983
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p186",
+   "settled_at": 1798414164,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    },
+    {
+     "reader": "r2",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
