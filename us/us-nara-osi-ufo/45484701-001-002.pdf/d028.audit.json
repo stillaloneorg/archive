@@ -1,0 +1,169 @@
+{
+ "format": 1,
+ "document": "us-nara-osi-ufo/45484701-001-002.pdf/d028",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p169",
+   "settled_at": 1798593796,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1437,
+     "sha256": "b1ade6da7d44ec296c0edc7e87055a93a33219c01ea428c63bced4155eb7c4ff"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1460,
+     "sha256": "c63ce654f9371a9b5a2fdeabbd1070a97ceb1cf53b4c081488f24cb839e578ba"
+    },
+    {
+     "reader": "r3",
+     "bytes": 96,
+     "sha256": "571934c34c29635674c0e3f6576e0573d6c3a53525af70d868aa2561195cdae7"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      13
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      99,
+      99
+     ],
+     "b": [
+      86,
+      95
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      123,
+      132
+     ],
+     "b": [
+      119,
+      119
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      364,
+      374
+     ],
+     "b": [
+      351,
+      357
+     ],
+     "answer": "text",
+     "text": "[?1302?].",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      786,
+      809
+     ],
+     "b": [
+      769,
+      782
+     ],
+     "answer": "text",
+     "text": "CAF IN: 4 1 2 5",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1062,
+      1062
+     ],
+     "b": [
+      1033,
+      1052
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1186,
+      1189
+     ],
+     "b": [
+      1176,
+      1179
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1249,
+      1261
+     ],
+     "b": [
+      1239,
+      1251
+     ],
+     "answer": "text",
+     "text": "24 [?185?] 106]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1369,
+      1369
+     ],
+     "b": [
+      1359,
+      1388
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
