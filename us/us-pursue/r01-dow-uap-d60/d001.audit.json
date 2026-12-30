@@ -1,0 +1,1011 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-dow-uap-d60/d001",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "settled_at": 1798613906,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1483,
+     "sha256": "bc7b2e4afb5195a073e34e275907ec0437e6f0bfcec0a8454008c80727383a1b"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1545,
+     "sha256": "04b07281b964836274b26c1202326e23dfa8acd5a08498657815d3fffab88e1a"
+    },
+    {
+     "reader": "r3",
+     "bytes": 188,
+     "sha256": "3a85de765ea14b6ab19eb33c0d0ee87d90f42b2c5a73ef17353e1efd43761402"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      12
+     ],
+     "b": [
+      0,
+      41
+     ],
+     "answer": "text",
+     "text": "[?SECRET//REL?] [?TO?] [?USA?], [?FVEY?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      713,
+      726
+     ],
+     "b": [
+      742,
+      755
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1286,
+      1297
+     ],
+     "b": [
+      1315,
+      1339
+     ],
+     "answer": "text",
+     "text": "[?SECRET//REL?] [?TO?] [?USA?], [?FVEY?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1298,
+      1380
+     ],
+     "b": [
+      1340,
+      1340
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1483,
+      1483
+     ],
+     "b": [
+      1443,
+      1545
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p002",
+   "settled_at": 1798613906,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1026,
+     "sha256": "5c78874e2fd8f1735ad280b35f02e00f5ad596c4afa39627be5d058ac5833cf7"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1088,
+     "sha256": "ba51dcb3aec74b96c268046e42d22e74a9a5edcedc9b7c4a934957dcf4f99333"
+    },
+    {
+     "reader": "r3",
+     "bytes": 174,
+     "sha256": "c10187ca286ce61ab0f2a0417027ec1dff9f91c8f46495e55a17f9e349d36410"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      12
+     ],
+     "b": [
+      0,
+      41
+     ],
+     "answer": "text",
+     "text": "[?SECRET//REL?] [?TO?] [?USA?], [?FVEY?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      829,
+      840
+     ],
+     "b": [
+      858,
+      882
+     ],
+     "answer": "text",
+     "text": "[?SECRET//REL?] [?TO?] [?USA?], [?FVEY?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      841,
+      923
+     ],
+     "b": [
+      883,
+      883
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1026,
+      1026
+     ],
+     "b": [
+      986,
+      1088
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p003",
+   "settled_at": 1798613906,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1740,
+     "sha256": "a268c45d35ca3d16df4de6793a637a6ca7e747fe0e0e2050a6686a8695904eb2"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1402,
+     "sha256": "24549059e419b14b7e0ddf213ac905a2db97a10f47e7fe46511c0d5de08abeb3"
+    },
+    {
+     "reader": "r3",
+     "bytes": 674,
+     "sha256": "981d115f7fef3514c09625bd14dba19ed6149b1e8d8e06781bc9d6a126a12d97"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      12
+     ],
+     "b": [
+      0,
+      41
+     ],
+     "answer": "text",
+     "text": "[?SECRET//REL?] [?TO?] [?USA?], [?FVEY?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      209,
+      227
+     ],
+     "b": [
+      240,
+      240
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      268,
+      286
+     ],
+     "b": [
+      283,
+      283
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      339,
+      357
+     ],
+     "b": [
+      338,
+      338
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      396,
+      414
+     ],
+     "b": [
+      379,
+      379
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      442,
+      460
+     ],
+     "b": [
+      409,
+      409
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      499,
+      517
+     ],
+     "b": [
+      450,
+      450
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      546,
+      564
+     ],
+     "b": [
+      481,
+      481
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      604,
+      622
+     ],
+     "b": [
+      523,
+      523
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      650,
+      668
+     ],
+     "b": [
+      553,
+      553
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      707,
+      725
+     ],
+     "b": [
+      594,
+      594
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      753,
+      771
+     ],
+     "b": [
+      624,
+      624
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      793,
+      811
+     ],
+     "b": [
+      648,
+      648
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      840,
+      858
+     ],
+     "b": [
+      679,
+      679
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      880,
+      898
+     ],
+     "b": [
+      703,
+      703
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      914,
+      932
+     ],
+     "b": [
+      721,
+      721
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      968,
+      986
+     ],
+     "b": [
+      759,
+      759
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1033,
+      1051
+     ],
+     "b": [
+      808,
+      808
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1073,
+      1091
+     ],
+     "b": [
+      832,
+      832
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1121,
+      1139
+     ],
+     "b": [
+      864,
+      864
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1165,
+      1183
+     ],
+     "b": [
+      892,
+      892
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1210,
+      1228
+     ],
+     "b": [
+      921,
+      921
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1251,
+      1269
+     ],
+     "b": [
+      946,
+      946
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1297,
+      1315
+     ],
+     "b": [
+      976,
+      976
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1335,
+      1353
+     ],
+     "b": [
+      998,
+      998
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1506,
+      1524
+     ],
+     "b": [
+      1153,
+      1153
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1543,
+      1554
+     ],
+     "b": [
+      1172,
+      1196
+     ],
+     "answer": "text",
+     "text": "[?SECRET//REL?] [?TO?] [?USA?], [?FVEY?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1555,
+      1637
+     ],
+     "b": [
+      1197,
+      1197
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1740,
+      1740
+     ],
+     "b": [
+      1300,
+      1402
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p004",
+   "settled_at": 1798613906,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1587,
+     "sha256": "e49f18e8485443b6005e05c5ccbb32140271ab71828c4b7d991f5fd10af6af81"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1507,
+     "sha256": "d9750cb9b1c6e500933f221df1f465157d7a27f287026a3161ce449323958fcd"
+    },
+    {
+     "reader": "r3",
+     "bytes": 304,
+     "sha256": "a6795243af4bea068c0ba207becaf105fee46f6eec4a2a5b0da5cb96235f8bc4"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      12
+     ],
+     "b": [
+      0,
+      27
+     ],
+     "answer": "text",
+     "text": "[redacted]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      25,
+      43
+     ],
+     "b": [
+      42,
+      42
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      259,
+      277
+     ],
+     "b": [
+      260,
+      260
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1067,
+      1085
+     ],
+     "b": [
+      1052,
+      1052
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1108,
+      1126
+     ],
+     "b": [
+      1077,
+      1077
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1149,
+      1167
+     ],
+     "b": [
+      1102,
+      1102
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1207,
+      1225
+     ],
+     "b": [
+      1144,
+      1144
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1236,
+      1254
+     ],
+     "b": [
+      1157,
+      1157
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1276,
+      1294
+     ],
+     "b": [
+      1181,
+      1181
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1390,
+      1401
+     ],
+     "b": [
+      1277,
+      1301
+     ],
+     "answer": "text",
+     "text": "[?SECRET//REL?] [?TO?] [?USA?], [?FVEY?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1402,
+      1484
+     ],
+     "b": [
+      1302,
+      1302
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1587,
+      1587
+     ],
+     "b": [
+      1405,
+      1507
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p005",
+   "settled_at": 1798613906,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1372,
+     "sha256": "4992ef57ea1b02d92dd0aa6a0fc7ffa9bd543f43b38a9ecebb20c99efc5769ef"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1338,
+     "sha256": "f6a5164f9c17d4bfb69eee98124b25e13d47214f0d3d9dc8dd8df40dd60e8b12"
+    },
+    {
+     "reader": "r3",
+     "bytes": 294,
+     "sha256": "bf765e19d1a37beee763fa83865e9b4745e550983c0683e26c6e9deb848268ce"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      12
+     ],
+     "b": [
+      0,
+      41
+     ],
+     "answer": "text",
+     "text": "[?SECRET//REL?] [?TO?] [?USA?], [?FVEY?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      560,
+      578
+     ],
+     "b": [
+      591,
+      591
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      610,
+      628
+     ],
+     "b": [
+      625,
+      625
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      750,
+      768
+     ],
+     "b": [
+      749,
+      749
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      792,
+      810
+     ],
+     "b": [
+      775,
+      775
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      852,
+      870
+     ],
+     "b": [
+      819,
+      819
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      902,
+      920
+     ],
+     "b": [
+      853,
+      853
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1175,
+      1186
+     ],
+     "b": [
+      1108,
+      1132
+     ],
+     "answer": "text",
+     "text": "[?SECRET//REL?] [?TO?] [?USA?], [?FVEY?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1187,
+      1269
+     ],
+     "b": [
+      1133,
+      1133
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1372,
+      1372
+     ],
+     "b": [
+      1236,
+      1338
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p006",
+   "settled_at": 1798613906,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1576,
+     "sha256": "72808e2760960358c7aa83d124b9c1ac2ec8442838a32fa30df424ddf45ad64f"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1574,
+     "sha256": "a7e835a0828e60bbd6f211923965234254ad2ab2b2fb0b6c2287e641a9b6b5e7"
+    },
+    {
+     "reader": "r3",
+     "bytes": 254,
+     "sha256": "1d416c90ff6f4ba2b48c85f8c0151e4d89166218f63552a410c5914d2ab0dd04"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      12
+     ],
+     "b": [
+      0,
+      41
+     ],
+     "answer": "text",
+     "text": "[?SECRET//REL?] [?TO?] [?USA?], [?FVEY?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      98,
+      116
+     ],
+     "b": [
+      129,
+      129
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      142,
+      160
+     ],
+     "b": [
+      157,
+      157
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      298,
+      316
+     ],
+     "b": [
+      297,
+      297
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1241,
+      1259
+     ],
+     "b": [
+      1224,
+      1224
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1379,
+      1390
+     ],
+     "b": [
+      1344,
+      1368
+     ],
+     "answer": "text",
+     "text": "[?SECRET//REL?] [?TO?] [?USA?], [?FVEY?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1391,
+      1473
+     ],
+     "b": [
+      1369,
+      1369
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1576,
+      1576
+     ],
+     "b": [
+      1472,
+      1574
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
