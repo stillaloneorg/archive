@@ -1,0 +1,107 @@
+{
+ "format": 1,
+ "document": "us-nara-osi-ufo/45484701-001-006.pdf/d015",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p099",
+   "settled_at": 1798594447,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 856,
+     "sha256": "d971036844531be868a424956c4ee9610c03bf18dab8bff7dba467488864b8ff"
+    },
+    {
+     "reader": "r2",
+     "bytes": 859,
+     "sha256": "95c07aaa437dc8a10b13da251a4967a5468657b092cc889dac4a444410ac0833"
+    },
+    {
+     "reader": "r3",
+     "bytes": 127,
+     "sha256": "4498d73453eaf2a974cac5e447b85d6e43988e2fd8e76b1f7be66d4d906db885"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      37,
+      37
+     ],
+     "b": [
+      38,
+      59
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      588,
+      677
+     ],
+     "b": [
+      610,
+      610
+     ],
+     "answer": "text",
+     "text": "W. R. [?CLINGERMAN?]\nColonel, USAF\nChief, Tech Intelligence Division\nIntelligence Department",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      782,
+      782
+     ],
+     "b": [
+      715,
+      805
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      835,
+      855
+     ],
+     "b": [
+      859,
+      859
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
