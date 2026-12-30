@@ -1,0 +1,204 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-dow-uap-d55/d001",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "settled_at": 1798613773,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2054,
+     "sha256": "e792b02b0905c85425127d374adf6923edc2736424d1ba0f375c71d804ba9578"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2122,
+     "sha256": "b07b12f97418b42c70448113b14a5f0e31c4ade0e8cdbfef0f920253525b0603"
+    },
+    {
+     "reader": "r3",
+     "bytes": 241,
+     "sha256": "5d43b5f4353c76b677047897cc042f78942972d4ab2d88b57c6986167eac112a"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      16
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1009,
+      1023
+     ],
+     "b": [
+      1025,
+      1037
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1024,
+      1035
+     ],
+     "b": [
+      1038,
+      1067
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1108,
+      1115
+     ],
+     "b": [
+      1140,
+      1151
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1131,
+      1138
+     ],
+     "b": [
+      1167,
+      1174
+     ],
+     "answer": "text",
+     "text": "[?CV-063?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1210,
+      1218
+     ],
+     "b": [
+      1254,
+      1266
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1332,
+      1346
+     ],
+     "b": [
+      1380,
+      1392
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1347,
+      1358
+     ],
+     "b": [
+      1393,
+      1422
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1366,
+      1380
+     ],
+     "b": [
+      1430,
+      1442
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1775,
+      1857
+     ],
+     "b": [
+      1837,
+      1837
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1968,
+      2013
+     ],
+     "b": [
+      1948,
+      1979
+     ],
+     "answer": "text",
+     "text": "[?U.S?]. NAVAL FORCES EUROPE [?U.S?].",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2054,
+      2054
+     ],
+     "b": [
+      2020,
+      2122
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}

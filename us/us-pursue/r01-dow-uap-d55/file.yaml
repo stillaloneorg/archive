@@ -1,0 +1,27 @@
+{
+ "file": "us-pursue/r01-dow-uap-d55",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-pursue/r01-dow-uap-d55.yaml",
+  "commit": "aa7cbd2964ca5b1ddb7cd2a33cec9bf84add3d2c",
+  "blob": "df3ce32377f3d6289355b4ea641fa91287ebbac7"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-dow-uap-d55/p001",
+   "sha256": "f05ab18bb60ff4a425d86ab412405fc96f1980ed0edd40e19224f3a0c76638ea",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 1
+  }
+ ],
+ "retired": []
+}
