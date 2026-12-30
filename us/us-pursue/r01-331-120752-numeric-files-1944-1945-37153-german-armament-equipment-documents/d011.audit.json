@@ -1,0 +1,71 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-331-120752-numeric-files-1944-1945-37153-german-armament-equipment-documents/d011",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p012",
+   "settled_at": 1798634369,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 896,
+     "sha256": "f3e41b6149da93d21359dbde8051bf3d7b1fd81dfe0466e3d21040e331d1a3e9"
+    },
+    {
+     "reader": "r2",
+     "bytes": 896,
+     "sha256": "7c11a5615034b6bd24d18c11873ab61df339664b3edbe787e7a855779ec5818c"
+    },
+    {
+     "reader": "r3",
+     "bytes": 20,
+     "sha256": "b10d434e9f428f2540908a745da5f17320115d3c74c5e1d95f7eccd23b356363"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      811,
+      830
+     ],
+     "b": [
+      812,
+      830
+     ],
+     "answer": "text",
+     "text": "[?CM?] Grierson]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
