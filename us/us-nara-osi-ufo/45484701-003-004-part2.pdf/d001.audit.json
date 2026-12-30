@@ -1,0 +1,206 @@
+{
+ "format": 1,
+ "document": "us-nara-osi-ufo/45484701-003-004-part2.pdf/d001",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "settled_at": 1798609054,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2463,
+     "sha256": "a3e02f1e94fb3eb4bf8c0ba8e66afe75f958bc68c60d631ebfa8d6bbeb96bf1d"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2461,
+     "sha256": "703975c84f72456d452b2f3c332bbaded640205af5e389901e02704f194415a5"
+    },
+    {
+     "reader": "r3",
+     "bytes": 21,
+     "sha256": "dca0afb8e973d1d4cbd366e3a223373c01f1d242fd387cb8308170a67d63e72d"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      42,
+      47
+     ],
+     "b": [
+      42,
+      51
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      596,
+      606
+     ],
+     "b": [
+      596,
+      604
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p002",
+   "settled_at": 1798429719,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1765,
+     "sha256": "e5701966e181cd5e454b9c618cf99b7ca3606e1da27ce4b2ee7225cd9dca4a82"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1764,
+     "sha256": "4318479a0d8793deab93cf9eb5edcd91ec5c5b1eb273499d3366383fcb5e07b4"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p003",
+   "settled_at": 1798429719,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1654,
+     "sha256": "179b23333a008dd2012cd2793cd9a872561b09dd83ce4e264ce33895d13ffce8"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1654,
+     "sha256": "84cb9d66ca72985bdf8dac03f98117b146c87d8143672a649ca9ff25ea0b4a3d"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p004",
+   "settled_at": 1798609054,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 827,
+     "sha256": "bbc35177be584129d604f1bd58c8b6b059039c2bda39a2ad47ef8ca0232389f2"
+    },
+    {
+     "reader": "r2",
+     "bytes": 827,
+     "sha256": "402ca77649ac160e9bf1e4685231b5d55eaeeb579f40f6364c9763e5c5097424"
+    },
+    {
+     "reader": "r3",
+     "bytes": 26,
+     "sha256": "c3c78a27af30dd3812eef43d0be0e1e06b221f6a47e6ec34701811eed553817c"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      17,
+      17
+     ],
+     "b": [
+      17,
+      37
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      80,
+      100
+     ],
+     "b": [
+      100,
+      100
+     ],
+     "answer": "text",
+     "text": "[handwritten: MOON]",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p005",
+   "settled_at": 1798609054,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1236,
+     "sha256": "782f30e7bbb2b7607ac640e82d64340fd4b70025992eaf6406634b0949457a36"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1276,
+     "sha256": "216f9666e59c61292432caad2245b23128026cdeff7c788f3ebf18a2b5ce9a50"
+    },
+    {
+     "reader": "r3",
+     "bytes": 69,
+     "sha256": "1f79515a68744151261032eb5e88b4e7c266657d8835cf9f354e7a1707c8bcd5"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      1198,
+      1198
+     ],
+     "b": [
+      1194,
+      1238
+     ],
+     "answer": "text",
+     "text": "([?PAGE?] [?12?], [?THE?] [?INVASION?] OF [?PLANET?] [?EARTH?])",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
