@@ -1,0 +1,170 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929234/d003",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p003",
+   "settled_at": 1798635109,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 908,
+     "sha256": "8f0317a0525481c9e80bca90f937ac716b5870283c6cb168eea831034eaf8ce0"
+    },
+    {
+     "reader": "r2",
+     "bytes": 870,
+     "sha256": "75376b68a909f980e28bb5a5ffeb50122092022d16faa611a43d97978add8538"
+    },
+    {
+     "reader": "r3",
+     "bytes": 46,
+     "sha256": "8eedec76d5485bd8f1b2af76a84bae6c4fe90a5c1b7e6a39a315001618ce86df"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      7,
+      15
+     ],
+     "b": [
+      7,
+      11
+     ],
+     "answer": "text",
+     "text": "[?91?]]\n[illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      84,
+      91
+     ],
+     "b": [
+      80,
+      87
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      100,
+      103
+     ],
+     "b": [
+      96,
+      103
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      887,
+      908
+     ],
+     "b": [
+      870,
+      870
+     ],
+     "answer": "text",
+     "text": "[illegible]",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p004",
+   "settled_at": 1798635109,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 352,
+     "sha256": "1b0acab8159e140a52dc015617d366205bf0873ac283ff500f7ecb039d99a56e"
+    },
+    {
+     "reader": "r2",
+     "bytes": 338,
+     "sha256": "47d6154cca40153412d051e1d87a8175e6d7baa89db7b5ee66790ed3d62f88a5"
+    },
+    {
+     "reader": "r3",
+     "bytes": 101,
+     "sha256": "0ef5024adec93c17b8590387da7d63373a0a282dd9bb2543db032b9e253f67ea"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      100,
+      107
+     ],
+     "b": [
+      96,
+      101
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      196,
+      262
+     ],
+     "b": [
+      190,
+      254
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      286,
+      313
+     ],
+     "b": [
+      278,
+      300
+     ],
+     "answer": "text",
+     "text": "Menomonee Falls, Wisc.",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
