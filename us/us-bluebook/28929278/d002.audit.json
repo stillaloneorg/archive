@@ -1,0 +1,157 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929278/d002",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p002",
+   "settled_at": 1798635823,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1397,
+     "sha256": "c40a1da2e2e8723f6984edafffb23ef51400ea5b2fb12c76ea143536759a6f74"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1390,
+     "sha256": "0936a083df047c3c1ecae0e74fa26e14ef9ebf502ccb36ba2ace3a04109f4455"
+    },
+    {
+     "reader": "r3",
+     "bytes": 32,
+     "sha256": "02a30dd5ed3c276d49aa3891cb969969744b3f7eed3919898ed6964376a7d444"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      265,
+      277
+     ],
+     "b": [
+      265,
+      276
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      480,
+      495
+     ],
+     "b": [
+      479,
+      488
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p003",
+   "settled_at": 1798635823,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1267,
+     "sha256": "04050c09c81790b1c142014776361ef077d89031ca22aca214e87bda3a1d1bed"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1250,
+     "sha256": "faf1bc675837336d1fdbbc94580830e1fe608c722199e62c5ab36803e5ee8e4b"
+    },
+    {
+     "reader": "r3",
+     "bytes": 68,
+     "sha256": "3de34911d97bf90b270f7a2440f02bcf875a7a802332059dcec808cb8ebb224e"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      13
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      722,
+      739
+     ],
+     "b": [
+      734,
+      746
+     ],
+     "answer": "text",
+     "text": "[?protuberances?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      798,
+      811
+     ],
+     "b": [
+      805,
+      818
+     ],
+     "answer": "text",
+     "text": "[?stereoscopic?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1233,
+      1267
+     ],
+     "b": [
+      1240,
+      1250
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
