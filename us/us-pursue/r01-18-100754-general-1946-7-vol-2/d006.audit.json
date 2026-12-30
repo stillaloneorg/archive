@@ -1,0 +1,157 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-18-100754-general-1946-7-vol-2/d006",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p012",
+   "settled_at": 1798626704,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1591,
+     "sha256": "27dc5c45d3c7f1d762a5da8a59242b55e42fd8c96ac15b2b5c0040fc3c7ccdb2"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1590,
+     "sha256": "135744bdba601cba7120f1c32ee7de29b85278b492242ec09cd17959d7c1e4ad"
+    },
+    {
+     "reader": "r3",
+     "bytes": 7,
+     "sha256": "fefd087ffc4f52d9855c66847b119b1f91fe12015eb15f8e3e6f8fde523105ca"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      1586,
+      1590
+     ],
+     "b": [
+      1586,
+      1590
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p013",
+   "settled_at": 1798626704,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2176,
+     "sha256": "9f199aba3f369485f2f3564d634536f24a5fc87c12d46d03b64fc930f4caed87"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2175,
+     "sha256": "84c5378f68d29c04a6a97fc80e959acbe08439820811919d709546a33ca4c9c0"
+    },
+    {
+     "reader": "r3",
+     "bytes": 13,
+     "sha256": "fb22de983c6a3aba3aa69b4e21fe8ef038b0277aa1529563a79f2a516b30f822"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      1401,
+      1411
+     ],
+     "b": [
+      1401,
+      1411
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p014",
+   "settled_at": 1798626704,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 721,
+     "sha256": "ebd9abb68e5d8f737d91d1969dea8fd54baa4325bad0f4af02d278a84eca7115"
+    },
+    {
+     "reader": "r2",
+     "bytes": 704,
+     "sha256": "be9fb6932c5bdf72ee9d65d8ad7948580daca1ba74337d51cb0eade5d01b9d0f"
+    },
+    {
+     "reader": "r3",
+     "bytes": 124,
+     "sha256": "58729de41f853f87461a870aad44ec27927cd898b07e492b4352af4e6b91e232"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      112,
+      123
+     ],
+     "b": [
+      112,
+      123
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      603,
+      713
+     ],
+     "b": [
+      599,
+      697
+     ],
+     "answer": "text",
+     "text": "[?Dicky?] - Ch Propeller Lab Gen D.L. Putt - Engr Div. Col. [?Minty?] - ch Power Plant Lab Gen [?Brentnall?]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
