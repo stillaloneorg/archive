@@ -1,0 +1,112 @@
+{
+ "format": 1,
+ "document": "us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/d016",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p195",
+   "settled_at": 1798588081,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1150,
+     "sha256": "efd57754e47ef2f8cf7de14d3efe54c428781b1ecb396067c4a066a92af678df"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1173,
+     "sha256": "650bb131cf6f265a2f8208759cc4b4c880b210246fb469803733fdba77fd39f7"
+    },
+    {
+     "reader": "r3",
+     "bytes": 23,
+     "sha256": "d78a7efba3b827479e9c9da30b3dc446f9cab65780ba71c570a1d12ddd9905da"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      12
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      19,
+      19
+     ],
+     "b": [
+      7,
+      11
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      965,
+      976
+     ],
+     "b": [
+      968,
+      999
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p196",
+   "settled_at": 1798414253,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    },
+    {
+     "reader": "r2",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
