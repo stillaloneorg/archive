@@ -1,0 +1,314 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28921348/d044",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p045",
+   "settled_at": 1798636483,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1237,
+     "sha256": "e60c90ece0117643a5980d1f66e4721776030aa407305dc47996f36dda25ea42"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1528,
+     "sha256": "d5dfc4786785aef0de498363c60fa486272e83c4ce126d7816f5fbbed801cfcf"
+    },
+    {
+     "reader": "r3",
+     "bytes": 436,
+     "sha256": "ddecf89d0012de987c5b14e1c83b91cef5629101170ff86cea05661fa8e2911e"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      30,
+      31
+     ],
+     "b": [
+      30,
+      33
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      71,
+      71
+     ],
+     "b": [
+      73,
+      95
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      127,
+      127
+     ],
+     "b": [
+      151,
+      173
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      198,
+      198
+     ],
+     "b": [
+      244,
+      266
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      237,
+      255
+     ],
+     "b": [
+      305,
+      366
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      302,
+      302
+     ],
+     "b": [
+      413,
+      435
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      372,
+      372
+     ],
+     "b": [
+      505,
+      527
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      449,
+      449
+     ],
+     "b": [
+      604,
+      626
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      509,
+      509
+     ],
+     "b": [
+      686,
+      708
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      562,
+      562
+     ],
+     "b": [
+      761,
+      783
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      621,
+      621
+     ],
+     "b": [
+      842,
+      864
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      670,
+      670
+     ],
+     "b": [
+      913,
+      935
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      737,
+      737
+     ],
+     "b": [
+      1002,
+      1024
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      800,
+      800
+     ],
+     "b": [
+      1087,
+      1109
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      838,
+      838
+     ],
+     "b": [
+      1147,
+      1169
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      942,
+      943
+     ],
+     "b": [
+      1272,
+      1275
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      980,
+      981
+     ],
+     "b": [
+      1312,
+      1319
+     ],
+     "answer": "text",
+     "text": "[handwritten: [?1046?]] |",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1048,
+      1049
+     ],
+     "b": [
+      1386,
+      1439
+     ],
+     "answer": "text",
+     "text": "|",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1080,
+      1081
+     ],
+     "b": [
+      1470,
+      1494
+     ],
+     "answer": "text",
+     "text": "|",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1094,
+      1096
+     ],
+     "b": [
+      1508,
+      1512
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1109,
+      1235
+     ],
+     "b": [
+      1525,
+      1526
+     ],
+     "answer": "text",
+     "text": "NOT IN FILE \"",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
