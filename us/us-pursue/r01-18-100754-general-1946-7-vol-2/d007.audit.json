@@ -1,0 +1,134 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-18-100754-general-1946-7-vol-2/d007",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p015",
+   "settled_at": 1798626702,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1356,
+     "sha256": "0627d52db809ce2b58797ae0e63958a98a1e5c9334976aeaf66cfc657aeea4fb"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1361,
+     "sha256": "a44f5fc43f4454a813a0dbf1dd33b9b8670c6cffc8a00966eb7c57b00333a10b"
+    },
+    {
+     "reader": "r3",
+     "bytes": 30,
+     "sha256": "c73d70ea10106e63b7e06d0db196f269ec9d9f6faca68f8447b7ff8357ca8eff"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      1304,
+      1327
+     ],
+     "b": [
+      1304,
+      1333
+     ],
+     "answer": "text",
+     "text": "X452.1 Airplanes [?Misc?]]",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p016",
+   "settled_at": 1798626702,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1218,
+     "sha256": "be09de60ac4baec92814cdd8d7eab67eb0fe1c5306aa92484948c9bb0d9c0e33"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1214,
+     "sha256": "eb6204ec7dbca8dad4bd3f4dc42e9435a5bc11ce0bf7fe138df1ea0468ea9008"
+    },
+    {
+     "reader": "r3",
+     "bytes": 79,
+     "sha256": "915f9b07107005f025d179cca4a2c9445349de05b1456065590eccbbd7e675de"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      791,
+      806
+     ],
+     "b": [
+      791,
+      806
+     ],
+     "answer": "text",
+     "text": "[?F-SU-1110-?][?Nd?],",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1091,
+      1118
+     ],
+     "b": [
+      1091,
+      1117
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1191,
+      1217
+     ],
+     "b": [
+      1190,
+      1214
+     ],
+     "answer": "text",
+     "text": "[?19?] Dec 47 [?Goodwin?]]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
