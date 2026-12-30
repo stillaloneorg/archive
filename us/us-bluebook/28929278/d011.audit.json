@@ -1,0 +1,144 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929278/d011",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p005",
+   "settled_at": 1798635842,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1268,
+     "sha256": "4f662b91e6f2e301b6a31b436634ffff3442599a3827df61ffe856f838037b2b"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1251,
+     "sha256": "c43fcdbb0ac0ba8cbd5702f6093e1adeb6b768c1260be9ca6dbefe6d04a8fd64"
+    },
+    {
+     "reader": "r3",
+     "bytes": 39,
+     "sha256": "8f5a5a6dc766f6b17489bc4405731e11e0f8f5773db58903942bb3314e67fe60"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      13
+     ],
+     "answer": "text",
+     "text": "[folio: [?189?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      166,
+      175
+     ],
+     "b": [
+      178,
+      186
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1234,
+      1268
+     ],
+     "b": [
+      1241,
+      1251
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p006",
+   "settled_at": 1798635842,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1397,
+     "sha256": "c40a1da2e2e8723f6984edafffb23ef51400ea5b2fb12c76ea143536759a6f74"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1378,
+     "sha256": "864f2934c7a1d986d9a9c53b6a0e6bb19a5cbe8dec10bb76d0c3bfe032f95c5f"
+    },
+    {
+     "reader": "r3",
+     "bytes": 32,
+     "sha256": "17001e69156daae2a097ff80f93796415f63dd385b5792d6139f19fd2a5980c9"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      480,
+      495
+     ],
+     "b": [
+      480,
+      488
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1292,
+      1305
+     ],
+     "b": [
+      1285,
+      1286
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
