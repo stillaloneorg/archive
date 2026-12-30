@@ -1,0 +1,181 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929268/d006",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p006",
+   "settled_at": 1798635713,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1076,
+     "sha256": "548fb23c67f2e337078eea1529eb19df54884231534db47a8451be96a19b336a"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1086,
+     "sha256": "00077895107d9e6b1dabe3d3b148324cd1f3671b6ce53d5b132153f4d3d46232"
+    },
+    {
+     "reader": "r3",
+     "bytes": 60,
+     "sha256": "29770a0b16a00790c04cc335a7550a7ba871e13662171e8042e959f506501998"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      16
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      84,
+      106
+     ],
+     "b": [
+      100,
+      138
+     ],
+     "answer": "text",
+     "text": "1645 - [?4:45?] [illegible] P. M.",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      286,
+      291
+     ],
+     "b": [
+      314,
+      319
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1054,
+      1076
+     ],
+     "b": [
+      1086,
+      1086
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p007",
+   "settled_at": 1798635713,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 874,
+     "sha256": "5c84806f055bf9192bacdd9e3c8b8df27d6c8b320474bfd999a2e17ed8dac0f0"
+    },
+    {
+     "reader": "r2",
+     "bytes": 868,
+     "sha256": "76517700305d122b5da49d104f0f23afdbc0398ad98181ae6999b4d5c4a86e8f"
+    },
+    {
+     "reader": "r3",
+     "bytes": 119,
+     "sha256": "527cd909acbf215994e52d03d0845013f1b9289296ee45c1c5dcd86e44387e87"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      45
+     ],
+     "b": [
+      0,
+      61
+     ],
+     "answer": "text",
+     "text": "[folio: [?90?]]\nAbout 7 miles out of Clarion, Iowa, observer",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      146,
+      192
+     ],
+     "b": [
+      162,
+      208
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      253,
+      259
+     ],
+     "b": [
+      269,
+      275
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      852,
+      874
+     ],
+     "b": [
+      868,
+      868
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
