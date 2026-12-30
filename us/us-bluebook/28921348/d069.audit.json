@@ -1,0 +1,384 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28921348/d069",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p070",
+   "settled_at": 1798636935,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1859,
+     "sha256": "02eeb681a46114e14543dbf8df7655fa16611644eb9dbc1771cd51e2684c2b49"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2249,
+     "sha256": "ecb17845b10e5d2bb21c7c609b784e437f2c2da6c6b104c05f7731de3a3baad6"
+    },
+    {
+     "reader": "r3",
+     "bytes": 688,
+     "sha256": "2f1960af9fe382ba84aed1561b48aba753b070d0d1dcbb5b9a322f06885af594"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      23,
+      24
+     ],
+     "b": [
+      23,
+      26
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      64,
+      64
+     ],
+     "b": [
+      66,
+      88
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      122,
+      122
+     ],
+     "b": [
+      146,
+      168
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      178,
+      178
+     ],
+     "b": [
+      224,
+      246
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      219,
+      230
+     ],
+     "b": [
+      287,
+      323
+     ],
+     "answer": "text",
+     "text": "| BALLOON\n[handwritten: 1734] |",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      301,
+      301
+     ],
+     "b": [
+      394,
+      416
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      361,
+      361
+     ],
+     "b": [
+      476,
+      498
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      436,
+      436
+     ],
+     "b": [
+      573,
+      595
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      498,
+      498
+     ],
+     "b": [
+      657,
+      679
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      565,
+      565
+     ],
+     "b": [
+      746,
+      768
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      629,
+      629
+     ],
+     "b": [
+      832,
+      854
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      688,
+      688
+     ],
+     "b": [
+      913,
+      916
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      738,
+      738
+     ],
+     "b": [
+      967,
+      989
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      787,
+      787
+     ],
+     "b": [
+      1039,
+      1061
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      849,
+      849
+     ],
+     "b": [
+      1123,
+      1145
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      907,
+      907
+     ],
+     "b": [
+      1203,
+      1225
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      974,
+      974
+     ],
+     "b": [
+      1292,
+      1314
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      978,
+      1035
+     ],
+     "b": [
+      1318,
+      1397
+     ],
+     "answer": "text",
+     "text": "Mapo, California (CARD MISSING) | [redacted] | AIRCRAFT\n[handwritten: 1746] |",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1097,
+      1097
+     ],
+     "b": [
+      1459,
+      1481
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1146,
+      1146
+     ],
+     "b": [
+      1530,
+      1552
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1189,
+      1213
+     ],
+     "b": [
+      1595,
+      1669
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1276,
+      1276
+     ],
+     "b": [
+      1732,
+      1754
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1321,
+      1321
+     ],
+     "b": [
+      1801,
+      1823
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1391,
+      1391
+     ],
+     "b": [
+      1893,
+      1915
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1448,
+      1448
+     ],
+     "b": [
+      1973,
+      1995
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1506,
+      1506
+     ],
+     "b": [
+      2053,
+      2056
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1700,
+      1859
+     ],
+     "b": [
+      2248,
+      2248
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
