@@ -1,0 +1,155 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28921348/d141",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p145",
+   "settled_at": 1798638265,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 3627,
+     "sha256": "78561a934b52079f4efb55e29309d13105c9580afbb8269165dd53645c175f6a"
+    },
+    {
+     "reader": "r2",
+     "bytes": 3637,
+     "sha256": "fe453c9350fe478ee796409c8126b4e573ccd02e9d1fbaaa7ae6d9c711242079"
+    },
+    {
+     "reader": "r3",
+     "bytes": 97,
+     "sha256": "0e1a0b69645fd3cc77bb2296a6c0ecd31d31cddbfe58d5f177d7254125d6ed40"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      1779,
+      1791
+     ],
+     "b": [
+      1779,
+      1781
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3258,
+      3320
+     ],
+     "b": [
+      3248,
+      3312
+     ],
+     "answer": "text",
+     "text": "[handwritten: 4120]\nADDITIONAL REPORTED SIGHTINGS (NOT CASES)",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3358,
+      3358
+     ],
+     "b": [
+      3350,
+      3353
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3416,
+      3416
+     ],
+     "b": [
+      3411,
+      3414
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3460,
+      3460
+     ],
+     "b": [
+      3458,
+      3461
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3503,
+      3503
+     ],
+     "b": [
+      3504,
+      3507
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3547,
+      3547
+     ],
+     "b": [
+      3551,
+      3554
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3577,
+      3577
+     ],
+     "b": [
+      3584,
+      3587
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
