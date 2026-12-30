@@ -1,0 +1,84 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929268/d005",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p005",
+   "settled_at": 1798635676,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 947,
+     "sha256": "a6880bacd83406ac187e11a8be6618558320f66e7a9849c02b8db69fbe04ec6e"
+    },
+    {
+     "reader": "r2",
+     "bytes": 899,
+     "sha256": "5927e09abc47083dc6ed0b588b3bd5b3d0b0327eab541dce376a1747824e5ac6"
+    },
+    {
+     "reader": "r3",
+     "bytes": 71,
+     "sha256": "c46e0707f5912b7b8dfefc86539b141ee9405207d8348b8713967ae58002ae41"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      14
+     ],
+     "b": [
+      0,
+      30
+     ],
+     "answer": "text",
+     "text": "[folio: 40]\nIncident # 21",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      883,
+      947
+     ],
+     "b": [
+      899,
+      899
+     ],
+     "answer": "text",
+     "text": "[?UNCLASSIFIED?]\n[stamp: [illegible]]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
