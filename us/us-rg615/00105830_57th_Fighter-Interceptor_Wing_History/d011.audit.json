@@ -1,0 +1,211 @@
+{
+ "format": 1,
+ "document": "us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/d011",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p177",
+   "settled_at": 1798588040,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 3039,
+     "sha256": "abd1cdd9e0e08ba52f8003ca2f725b5b5d264cbd3705fd813f6585ad2329e089"
+    },
+    {
+     "reader": "r2",
+     "bytes": 3033,
+     "sha256": "607b3e300557f1363594c70b613faa38a7705cbccf957592e461483ae3609226"
+    },
+    {
+     "reader": "r3",
+     "bytes": 50,
+     "sha256": "6dd0310829fbec6b43d7d35f8c7c699769bf8d3bfb446233e75fb80df2c62889"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      7,
+      7
+     ],
+     "b": [
+      7,
+      48
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2920,
+      2970
+     ],
+     "b": [
+      2964,
+      2964
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p178",
+   "settled_at": 1798414134,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    },
+    {
+     "reader": "r2",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p179",
+   "settled_at": 1798588040,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 3549,
+     "sha256": "4c79a37ccbafaaad94fbc232677cae7393c4cabdb7a69f734c44c23308edd4ad"
+    },
+    {
+     "reader": "r2",
+     "bytes": 3553,
+     "sha256": "5d12aeac83c68fb7dd9963a66498179549b1a901b73df9fc7e4f2843f23da150"
+    },
+    {
+     "reader": "r3",
+     "bytes": 16,
+     "sha256": "ddcab8c61bf45dcad842204c56b0b4bac37a185f21717f1818c2646fb960c998"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      1966,
+      1979
+     ],
+     "b": [
+      1969,
+      1982
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p180",
+   "settled_at": 1798414134,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    },
+    {
+     "reader": "r2",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p181",
+   "settled_at": 1798588040,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1454,
+     "sha256": "0da2e9b2ddd617eb3083fa05b3bac01c835951126bc4bb343734396aad9f323b"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1482,
+     "sha256": "51bf67146513860d7b1a61c32d45b094caedfde5cfec074164374b258e5f7ba8"
+    },
+    {
+     "reader": "r3",
+     "bytes": 31,
+     "sha256": "2e3c965162a7b6d292398e457b620567f1c0983684de059ecec96faa9b3de366"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      1258,
+      1269
+     ],
+     "b": [
+      1266,
+      1297
+     ],
+     "answer": "text",
+     "text": "[handwritten: Orlean Twedt]",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p182",
+   "settled_at": 1798414134,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    },
+    {
+     "reader": "r2",
+     "bytes": 95,
+     "sha256": "272ea68fdf6ce7a184e7ec7c2c2fbfc57a8c8f800fe7d564922a781428df53cc"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
