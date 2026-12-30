@@ -1,0 +1,169 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-65-hs1-101634279-100-de-26505/d008",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "settled_at": 1798635178,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 833,
+     "sha256": "9e144994940b3b7701d0a47fb08d949be50b3e8e334b44180a725c172fea5628"
+    },
+    {
+     "reader": "r2",
+     "bytes": 722,
+     "sha256": "044f390f0f3f4188b4e7154b916fee982b1ff71982ec575991ffb530eafcea21"
+    },
+    {
+     "reader": "r3",
+     "bytes": 253,
+     "sha256": "6d635fa9f384cdd2b4bce6f1ece513efeb7167ac88b09012835c8b6a734264f7"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      50,
+      62
+     ],
+     "b": [
+      50,
+      50
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      114,
+      126
+     ],
+     "b": [
+      102,
+      102
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      136,
+      155
+     ],
+     "b": [
+      112,
+      146
+     ],
+     "answer": "text",
+     "text": "TIGATION",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      279,
+      305
+     ],
+     "b": [
+      270,
+      288
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      316,
+      329
+     ],
+     "b": [
+      299,
+      304
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      346,
+      363
+     ],
+     "b": [
+      321,
+      321
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      374,
+      625
+     ],
+     "b": [
+      332,
+      332
+     ],
+     "answer": "text",
+     "text": "[stamp: COPIED FOR FOIPA SERIALS [?REQUESTERS?] [?FULL?] [?NAME?] [?COMPUTER?] [?NUMBER?] [?DATE?] [?BY?]]\n[handwritten: All [?Charest?], [?Michael?] [?R?]. [?245,974?] [?5-31-85?] [?lee?]]\n[?See?] [?also?] [?Nos?].",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      803,
+      803
+     ],
+     "b": [
+      510,
+      637
+     ],
+     "answer": "text",
+     "text": "[?90290?]\n[?d:34714592?] [?Page?] [?1?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      832,
+      832
+     ],
+     "b": [
+      666,
+      722
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
