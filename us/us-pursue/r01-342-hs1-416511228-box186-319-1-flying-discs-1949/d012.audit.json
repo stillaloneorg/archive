@@ -1,0 +1,184 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-342-hs1-416511228-box186-319-1-flying-discs-1949/d012",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p037",
+   "settled_at": 1798634623,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 876,
+     "sha256": "afbb461d0bb4b193413554ac3d532a8f4e012751e51efe3d1b91564ad2c46e2f"
+    },
+    {
+     "reader": "r2",
+     "bytes": 876,
+     "sha256": "add1ca42d57b01f580e0bd7fbecaf625ea277922980a356e73808b76fa778ca2"
+    },
+    {
+     "reader": "r3",
+     "bytes": 32,
+     "sha256": "e18964c08fc15ae4c3a890b5bae5a46428e5a893838208dfc8f19fb132881c82"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      13
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      50,
+      50
+     ],
+     "b": [
+      37,
+      50
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      290,
+      299
+     ],
+     "b": [
+      290,
+      299
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p038",
+   "settled_at": 1798439853,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 860,
+     "sha256": "1f2283cbde4748611333da0ead82121b6fcf48f11156ebcfff725307a20a39d8"
+    },
+    {
+     "reader": "r2",
+     "bytes": 860,
+     "sha256": "55099f58a1b7bfd8d0b9d3413a14e3b6bce3b44ca10196de92adb704e610b12a"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p039",
+   "settled_at": 1798439853,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 762,
+     "sha256": "aeb0bb3785552b3fbba3997400cbc843f1468f6446ee508c4aba4e02b91a2c37"
+    },
+    {
+     "reader": "r2",
+     "bytes": 762,
+     "sha256": "3dcf90ddd2d25a804292cbf2b57897ccdcb76807dc0208dfaf4b603871460b6b"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p040",
+   "settled_at": 1798439853,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 851,
+     "sha256": "b3cbed657df3c369a803d51bb81eb1af892fb461afe4fd00d0ba71294c648f6f"
+    },
+    {
+     "reader": "r2",
+     "bytes": 851,
+     "sha256": "d0e2b9dcb98a57f85d3f40f23314ab3731125e7a3404b1928bba9fecbd649c6c"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p041",
+   "settled_at": 1798439853,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1044,
+     "sha256": "d5964b5adef4488d27c6809387f30551a41c7acf570b3100c015fae124d99fb2"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1044,
+     "sha256": "2959591bb8180b8d35ff456553c8d7de818ac0daa2f11268b3931c8a07258ab2"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p042",
+   "settled_at": 1798439853,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 122,
+     "sha256": "7a147338b17df78d335da4d89308453a10b62265e34565dc0c766123ab642e75"
+    },
+    {
+     "reader": "r2",
+     "bytes": 122,
+     "sha256": "7a147338b17df78d335da4d89308453a10b62265e34565dc0c766123ab642e75"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
