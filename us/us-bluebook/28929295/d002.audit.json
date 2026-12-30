@@ -1,0 +1,205 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929295/d002",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p002",
+   "settled_at": 1798635969,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 929,
+     "sha256": "c816abe8781eb2464f30329c7ba719421e20ffa165f1dbdc96c84147e4aed52d"
+    },
+    {
+     "reader": "r2",
+     "bytes": 940,
+     "sha256": "3c256bdbfc0e66e3cca8f5d0397b88683b6c495e4c5b46dd9660c8c63604a322"
+    },
+    {
+     "reader": "r3",
+     "bytes": 70,
+     "sha256": "7632d40907043eeaebc11def05dd1934da8b379e2cb48c18104a557f0e0e2b32"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      16
+     ],
+     "answer": "text",
+     "text": "[folio: [?43?]]\n[illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      51,
+      59
+     ],
+     "b": [
+      67,
+      75
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      88,
+      93
+     ],
+     "b": [
+      104,
+      109
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      328,
+      339
+     ],
+     "b": [
+      344,
+      349
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      451,
+      457
+     ],
+     "b": [
+      461,
+      467
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      619,
+      627
+     ],
+     "b": [
+      629,
+      638
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p003",
+   "settled_at": 1798635969,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 747,
+     "sha256": "32a623e885bb7d6fc94e30b07255a0be76ea6379b4eb1a2e8658114bc055c1b8"
+    },
+    {
+     "reader": "r2",
+     "bytes": 758,
+     "sha256": "3cad1297118ec94ecfd69fff4df86fbe95ba9d7b02924d4baa4f780c0d28ed3b"
+    },
+    {
+     "reader": "r3",
+     "bytes": 94,
+     "sha256": "2a869acc0b0370852557a97146612f12d8ad24fadfc05859c70389e06ae691ab"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      79,
+      129
+     ],
+     "b": [
+      83,
+      129
+     ],
+     "answer": "text",
+     "text": "5:45 PM and we (my wife and I) were traveling",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      320,
+      329
+     ],
+     "b": [
+      320,
+      330
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      569,
+      575
+     ],
+     "b": [
+      570,
+      576
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      734,
+      747
+     ],
+     "b": [
+      734,
+      758
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
