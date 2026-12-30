@@ -1,0 +1,371 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28921348/d095",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p096",
+   "settled_at": 1798637648,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1593,
+     "sha256": "7acd8907ef53a6da3609c57648b2ca1dfd208eb9508b53a2720092f5516178ce"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1978,
+     "sha256": "e9429c66de72a2ca20351c1f4ab3824d0ad4c9bdcd6da8bd129eaf626e25acd0"
+    },
+    {
+     "reader": "r3",
+     "bytes": 628,
+     "sha256": "10bc7badaddec92eb8b0d458717c45d22c13347642da1e85babb0f19d6d40ecc"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      29,
+      30
+     ],
+     "b": [
+      29,
+      32
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      70,
+      70
+     ],
+     "b": [
+      72,
+      94
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      169,
+      169
+     ],
+     "b": [
+      193,
+      215
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      233,
+      233
+     ],
+     "b": [
+      279,
+      301
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      288,
+      288
+     ],
+     "b": [
+      356,
+      378
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      332,
+      332
+     ],
+     "b": [
+      422,
+      444
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      372,
+      372
+     ],
+     "b": [
+      484,
+      506
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      425,
+      425
+     ],
+     "b": [
+      559,
+      581
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      479,
+      479
+     ],
+     "b": [
+      635,
+      657
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      531,
+      531
+     ],
+     "b": [
+      709,
+      731
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      600,
+      600
+     ],
+     "b": [
+      800,
+      822
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      648,
+      685
+     ],
+     "b": [
+      870,
+      929
+     ],
+     "answer": "text",
+     "text": "| Solar Phenomena \"[?Bishop's?] [?Ring?]\" |\n[handwritten: 2519] |",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      730,
+      730
+     ],
+     "b": [
+      974,
+      996
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      809,
+      810
+     ],
+     "b": [
+      1076,
+      1080
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      842,
+      865
+     ],
+     "b": [
+      1113,
+      1161
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      915,
+      915
+     ],
+     "b": [
+      1211,
+      1233
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      977,
+      977
+     ],
+     "b": [
+      1295,
+      1317
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1032,
+      1032
+     ],
+     "b": [
+      1372,
+      1394
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1089,
+      1089
+     ],
+     "b": [
+      1451,
+      1473
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1144,
+      1144
+     ],
+     "b": [
+      1528,
+      1550
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1196,
+      1196
+     ],
+     "b": [
+      1602,
+      1624
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1252,
+      1252
+     ],
+     "b": [
+      1680,
+      1702
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1309,
+      1309
+     ],
+     "b": [
+      1759,
+      1781
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1357,
+      1357
+     ],
+     "b": [
+      1829,
+      1851
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1420,
+      1420
+     ],
+     "b": [
+      1914,
+      1936
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1462,
+      1593
+     ],
+     "b": [
+      1978,
+      1978
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
