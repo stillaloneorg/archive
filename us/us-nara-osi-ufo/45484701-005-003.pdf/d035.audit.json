@@ -1,0 +1,82 @@
+{
+ "format": 1,
+ "document": "us-nara-osi-ufo/45484701-005-003.pdf/d035",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p134",
+   "settled_at": 1798613309,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 92,
+     "sha256": "880bbe0f9104c1b8fb1e2d2d442eadbbdea20f13923095de7d64dfc12d821fc9"
+    },
+    {
+     "reader": "r2",
+     "bytes": 77,
+     "sha256": "a139fc4cda983e653f1ed54b109c7f79b626e0bdb8c485f96b1da830f6f8d6b7"
+    },
+    {
+     "reader": "r3",
+     "bytes": 33,
+     "sha256": "a4f730c940df0f58018870132eb6b6bdeee36873a42f2413c22cf4e341ee2d79"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      13,
+      27
+     ],
+     "b": [
+      13,
+      26
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      28,
+      42
+     ],
+     "b": [
+      27,
+      27
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
