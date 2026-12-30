@@ -1,0 +1,206 @@
+{
+ "format": 1,
+ "document": "us-rg615/00423077_4602d_Air_Intelligence_Service_Squadron_History_Vol._1/d046",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p395",
+   "settled_at": 1798590591,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1489,
+     "sha256": "add766704752bd56f29b4be2dc915f350be9be3a45c47873cea0a12f3f2d7bb8"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1487,
+     "sha256": "b69929960f9cf9f0744e05695517ae159ee273c49c9f0db959f97076f288f684"
+    },
+    {
+     "reader": "r3",
+     "bytes": 109,
+     "sha256": "10eb4d1f0f584750d2f18ba100d137a70dbd86052ffeaf78a74d0f5c21300485"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      140,
+      149
+     ],
+     "b": [
+      140,
+      145
+     ],
+     "answer": "text",
+     "text": "[?AC004?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      150,
+      161
+     ],
+     "b": [
+      146,
+      153
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      162,
+      171
+     ],
+     "b": [
+      154,
+      164
+     ],
+     "answer": "text",
+     "text": "[?IQA020?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      200,
+      208
+     ],
+     "b": [
+      189,
+      197
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      971,
+      983
+     ],
+     "b": [
+      964,
+      972
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1048,
+      1061
+     ],
+     "b": [
+      1037,
+      1046
+     ],
+     "answer": "text",
+     "text": "[?11/1620Z?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1158,
+      1165
+     ],
+     "b": [
+      1143,
+      1146
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1166,
+      1177
+     ],
+     "b": [
+      1147,
+      1176
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1314,
+      1324
+     ],
+     "b": [
+      1313,
+      1323
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p396",
+   "settled_at": 1798590591,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 96,
+     "sha256": "7dfc3a7ac30bf15fc481e8ceee9179dec55749d6f78985dab4ee3e6139f575f9"
+    },
+    {
+     "reader": "r2",
+     "bytes": 107,
+     "sha256": "126293b7cc00a0b9ed915514bb6fe52d21d5fa96d7f15d1d4d0192c374dcd495"
+    },
+    {
+     "reader": "r3",
+     "bytes": 15,
+     "sha256": "1e30cd7ea7ce5630ad807052ca30539546312ed9d3f6f4d981467e12a6c05068"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      12
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
