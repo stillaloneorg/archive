@@ -1,0 +1,156 @@
+{
+ "format": 1,
+ "document": "us-nara-osi-ufo/45484701-002-006.pdf/d015",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p098",
+   "settled_at": 1798595778,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2279,
+     "sha256": "bd96d0974dfceabe5370448b72e979ee8ffda6fb571a7a297e6ae827bb262a2b"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2273,
+     "sha256": "9ec7dd63f8fc4f463eb1871e9cb38512cd5090fd8fce980b8a93bb9f74e47909"
+    },
+    {
+     "reader": "r3",
+     "bytes": 146,
+     "sha256": "cce690a4fc1fbc4147852afab32b1c3b03c65825119559c27a4937fce769aeb7"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      658,
+      670
+     ],
+     "b": [
+      652,
+      663
+     ],
+     "answer": "text",
+     "text": "[?YoungMens?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1582,
+      1592
+     ],
+     "b": [
+      1572,
+      1581
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1879,
+      1961
+     ],
+     "b": [
+      1864,
+      1937
+     ],
+     "answer": "text",
+     "text": "[?FORCE?] THE INSPECTOR [?GENERAL?] AUG 19 11 30 AM '49 OFFICE OF [?SPECIAL?] INVESTIGATION]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1975,
+      1978
+     ],
+     "b": [
+      1951,
+      1969
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2240,
+      2243
+     ],
+     "b": [
+      2235,
+      2238
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p099",
+   "settled_at": 1798425376,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 39,
+     "sha256": "3266838468a36aa83eefb05f740546a0aa380b6a837f8161a47cea2db66aca87"
+    },
+    {
+     "reader": "r2",
+     "bytes": 38,
+     "sha256": "39e2c5ef8bf9a7336732f87e1307c1c0b7dc10a6e80a6e6b5a431b361391f89e"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p100",
+   "settled_at": 1798425376,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 390,
+     "sha256": "8d0c3c60eede4dce3b6d0c1997e57c2099a956a5681cd3c07f99bdc0fd6681f7"
+    },
+    {
+     "reader": "r2",
+     "bytes": 386,
+     "sha256": "687db84e0d033a03fdb8449781bc5f2be387a435751cb88b16bd27ff4f23c25e"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
