@@ -1,0 +1,120 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929139/d005",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p005",
+   "settled_at": 1798634512,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1962,
+     "sha256": "ec0941d83a3efd654bab9e062747e359615eb31ec34924e6599ffb1594290443"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1964,
+     "sha256": "492308cea83adb755e3d6eaf2b2025d86bc1c48cbf324ec52cf33a145411c12c"
+    },
+    {
+     "reader": "r3",
+     "bytes": 26,
+     "sha256": "b497d9049a70617311ce9b3fdebd50d41790bfe7839751f60805fabe76700dcd"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      79,
+      98
+     ],
+     "b": [
+      79,
+      102
+     ],
+     "answer": "text",
+     "text": "[?MCIAXO-3/HWS/rm?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      110,
+      110
+     ],
+     "b": [
+      114,
+      116
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p006",
+   "settled_at": 1798634512,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 725,
+     "sha256": "4d95bf39f59f2c4289082e77a5ee6bdda51834e1167ba2a6e7f82633fae44c9b"
+    },
+    {
+     "reader": "r2",
+     "bytes": 717,
+     "sha256": "73c83b26141235eea956db018b46276523eaaac2b086af2f1d416460b176d62b"
+    },
+    {
+     "reader": "r3",
+     "bytes": 9,
+     "sha256": "58fa71431e5b0c44aeeabd648aba1dc0365f64e116883694b426244443d2ca3a"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      694,
+      701
+     ],
+     "b": [
+      690,
+      697
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
