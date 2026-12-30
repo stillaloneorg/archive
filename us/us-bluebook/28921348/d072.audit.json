@@ -1,0 +1,418 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28921348/d072",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p073",
+   "settled_at": 1798636984,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1821,
+     "sha256": "36bd8ff66bcc437d3361c9d4893d4baabecf4c5ec1be891acbf78f02a1dc75fb"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2273,
+     "sha256": "b3bbbb1d7c2c7479c4855e85ada31dbddf9f3c9196ba76a97784fd0056fc86aa"
+    },
+    {
+     "reader": "r3",
+     "bytes": 711,
+     "sha256": "c67c9dd327157c608d570c0c2690124c5f8aaedeef4f2a061347de54db1bd67b"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      28,
+      29
+     ],
+     "b": [
+      28,
+      31
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      69,
+      69
+     ],
+     "b": [
+      71,
+      93
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      108,
+      108
+     ],
+     "b": [
+      133,
+      155
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      159,
+      159
+     ],
+     "b": [
+      207,
+      229
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      208,
+      208
+     ],
+     "b": [
+      279,
+      301
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      267,
+      267
+     ],
+     "b": [
+      361,
+      383
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      301,
+      301
+     ],
+     "b": [
+      419,
+      441
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      349,
+      349
+     ],
+     "b": [
+      490,
+      512
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      417,
+      417
+     ],
+     "b": [
+      580,
+      602
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      469,
+      469
+     ],
+     "b": [
+      655,
+      677
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      525,
+      525
+     ],
+     "b": [
+      733,
+      755
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      606,
+      606
+     ],
+     "b": [
+      836,
+      858
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      657,
+      657
+     ],
+     "b": [
+      909,
+      931
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      719,
+      719
+     ],
+     "b": [
+      993,
+      1015
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      754,
+      754
+     ],
+     "b": [
+      1052,
+      1055
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      812,
+      812
+     ],
+     "b": [
+      1113,
+      1135
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      882,
+      882
+     ],
+     "b": [
+      1205,
+      1227
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      956,
+      956
+     ],
+     "b": [
+      1301,
+      1323
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1018,
+      1018
+     ],
+     "b": [
+      1385,
+      1388
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1088,
+      1088
+     ],
+     "b": [
+      1458,
+      1480
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1112,
+      1130
+     ],
+     "b": [
+      1504,
+      1573
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1169,
+      1169
+     ],
+     "b": [
+      1613,
+      1635
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1235,
+      1235
+     ],
+     "b": [
+      1701,
+      1723
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1294,
+      1294
+     ],
+     "b": [
+      1783,
+      1805
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1352,
+      1352
+     ],
+     "b": [
+      1864,
+      1886
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1403,
+      1403
+     ],
+     "b": [
+      1938,
+      1960
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1432,
+      1456
+     ],
+     "b": [
+      1989,
+      2037
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1528,
+      1528
+     ],
+     "b": [
+      2109,
+      2131
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1584,
+      1585
+     ],
+     "b": [
+      2187,
+      2210
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1647,
+      1821
+     ],
+     "b": [
+      2272,
+      2272
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
