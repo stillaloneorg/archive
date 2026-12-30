@@ -1,0 +1,75 @@
+{
+ "file": "us-pursue/r01-dow-uap-d16",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-pursue/r01-dow-uap-d16.yaml",
+  "commit": "4cbf1570ba3b241940912cf5a3d8f4a68cbf6669",
+  "blob": "f602cfcec24e3a68ec2db085d0a8e0743c77ab89"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-dow-uap-d16/p001",
+   "sha256": "cd798c75df868146ea17c9057ec7ced0f4b97ef7cc2f50e9e955641b06e4e6f6",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-dow-uap-d16/p002",
+   "sha256": "1871c4e7e85627151828a08f581a0f9e44d7d131f64dcbdb67a440b75b8267c9",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-dow-uap-d16/p003",
+   "sha256": "5a23797e976b3caaf3170a6001f61ebd91eaf049a804367c917ce38a83dc6352",
+   "text": "publish"
+  },
+  {
+   "page": "p004",
+   "position": 4,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-dow-uap-d16/p004",
+   "sha256": "3459e10f9953a6d69a2a15a41f4f97641561ed91cb124aabad6962b469117dcf",
+   "text": "publish"
+  },
+  {
+   "page": "p005",
+   "position": 5,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-dow-uap-d16/p005",
+   "sha256": "1d7202456e2d80b77fe8c0b1e56b1d631ee7d94cc4bfbb20a105eb1a648d6270",
+   "text": "publish"
+  },
+  {
+   "page": "p006",
+   "position": 6,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-dow-uap-d16/p006",
+   "sha256": "604470f8a374b1a80d6b478cd06da19c7b07533c3692756bc3105be4676cbc52",
+   "text": "publish"
+  },
+  {
+   "page": "p007",
+   "position": 7,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-dow-uap-d16/p007",
+   "sha256": "0952683021b68945a98a288fbe5891e6cdea980d62a3b3f979422b3f12a99743",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 7
+  }
+ ],
+ "retired": []
+}
