@@ -1,0 +1,299 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28921348/d148",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p154",
+   "settled_at": 1798638475,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 3426,
+     "sha256": "d9d568b7b82f3a9c7bbcdd66ec5494adbc5c36df0d92eae3afbc3ccb07269870"
+    },
+    {
+     "reader": "r2",
+     "bytes": 3469,
+     "sha256": "ea73e52754233a351cd552cf0213ba516e1d971062654b3bb6f126e221e66c83"
+    },
+    {
+     "reader": "r3",
+     "bytes": 169,
+     "sha256": "50ac3091e01ddd7ab69c3b8c025f7a5b02b310ecd43888a4a1079d9447f05cbd"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      1774,
+      1786
+     ],
+     "b": [
+      1774,
+      1776
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2311,
+      2335
+     ],
+     "b": [
+      2301,
+      2324
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2699,
+      2699
+     ],
+     "b": [
+      2688,
+      2691
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2737,
+      2737
+     ],
+     "b": [
+      2729,
+      2732
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2777,
+      2777
+     ],
+     "b": [
+      2772,
+      2775
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2821,
+      2821
+     ],
+     "b": [
+      2819,
+      2822
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2857,
+      2857
+     ],
+     "b": [
+      2858,
+      2861
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2902,
+      2902
+     ],
+     "b": [
+      2906,
+      2909
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2948,
+      2948
+     ],
+     "b": [
+      2955,
+      2977
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2986,
+      2986
+     ],
+     "b": [
+      3015,
+      3018
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3030,
+      3030
+     ],
+     "b": [
+      3062,
+      3065
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3070,
+      3070
+     ],
+     "b": [
+      3105,
+      3108
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3117,
+      3117
+     ],
+     "b": [
+      3155,
+      3158
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3153,
+      3153
+     ],
+     "b": [
+      3194,
+      3197
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3192,
+      3192
+     ],
+     "b": [
+      3236,
+      3239
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3232,
+      3232
+     ],
+     "b": [
+      3279,
+      3282
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3273,
+      3273
+     ],
+     "b": [
+      3323,
+      3326
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3277,
+      3317
+     ],
+     "b": [
+      3330,
+      3377
+     ],
+     "answer": "text",
+     "text": "Aburiri, New Zealand | Newsclipping |\n|",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3361,
+      3361
+     ],
+     "b": [
+      3421,
+      3424
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3405,
+      3426
+     ],
+     "b": [
+      3468,
+      3468
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
