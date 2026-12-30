@@ -1,0 +1,208 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-331-120752-numeric-files-1944-1945-37153-german-armament-equipment-documents/d007",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p007",
+   "settled_at": 1798634330,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1688,
+     "sha256": "0e47ca09f47893b5514aa4e6cfaef526882c9240a5ba6952063634c12129d2dc"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1682,
+     "sha256": "6c81b10764f40aa9845ecd85c25ce9b83a4f0c74af343c2b1adf302dc1c58fe4"
+    },
+    {
+     "reader": "r3",
+     "bytes": 104,
+     "sha256": "07fa753288d6ce58c737c5abe19b8b4ce8548f3e13f460365c76e2770a1c48b8"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      112,
+      133
+     ],
+     "b": [
+      112,
+      112
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      194,
+      198
+     ],
+     "b": [
+      173,
+      176
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      473,
+      478
+     ],
+     "b": [
+      451,
+      457
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1446,
+      1456
+     ],
+     "b": [
+      1421,
+      1430
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1636,
+      1688
+     ],
+     "b": [
+      1610,
+      1682
+     ],
+     "answer": "text",
+     "text": "[?724899?] Wt. 49887/03734 497,000 Pads 3/44 MP 51-8336",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p008",
+   "settled_at": 1798634330,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1103,
+     "sha256": "0774fa5570009a0e1fd88f7685fa09f07c612b42d0613d04f13881db5a933b83"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1089,
+     "sha256": "07f338345b62262dbb8c685cc3a3dd797e4b8e6f3bf23ff7e7fa6da954b09ebc"
+    },
+    {
+     "reader": "r3",
+     "bytes": 85,
+     "sha256": "e37f9302801c1d962707418dfc6cc5f6bba3a8d84e5ee812882e8b25a9bfce42"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      61,
+      78
+     ],
+     "b": [
+      57,
+      64
+     ],
+     "answer": "text",
+     "text": "[?Signal?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      611,
+      625
+     ],
+     "b": [
+      593,
+      611
+     ],
+     "answer": "text",
+     "text": "[illegible] [?Grierson?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      644,
+      657
+     ],
+     "b": [
+      630,
+      640
+     ],
+     "answer": "text",
+     "text": "[?Air?] [?Cdr?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      821,
+      831
+     ],
+     "b": [
+      804,
+      813
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1052,
+      1059
+     ],
+     "b": [
+      1038,
+      1045
+     ],
+     "answer": "text",
+     "text": "[?724899?]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
