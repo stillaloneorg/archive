@@ -1,0 +1,101 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-342-hs1-416511228-box186-319-1-flying-discs-1949/d038",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p130",
+   "settled_at": 1798635031,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2014,
+     "sha256": "922a0ff98a8c375384151c102a3a98fdff7b14f197a6af57d5a148f4729d52ce"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2014,
+     "sha256": "f967ef71b05d624368d942241a7abc923182391ad87beb87a5a0bbf4d836979f"
+    },
+    {
+     "reader": "r3",
+     "bytes": 18,
+     "sha256": "7ae0e67cc5cd0856a3a3a1dbd1c155dff1f0e2dfd17a313e69a39d9e8bd639f5"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      1972,
+      1980
+     ],
+     "b": [
+      1972,
+      1980
+     ],
+     "answer": "text",
+     "text": "[?12?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2008,
+      2014
+     ],
+     "b": [
+      2008,
+      2014
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p131",
+   "settled_at": 1798440633,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 467,
+     "sha256": "a1fcfe1f33ed0d351300011478955af9f41636af8bfbfe46ad0e5c457f82bafe"
+    },
+    {
+     "reader": "r2",
+     "bytes": 467,
+     "sha256": "a1fcfe1f33ed0d351300011478955af9f41636af8bfbfe46ad0e5c457f82bafe"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
