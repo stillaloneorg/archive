@@ -1,0 +1,113 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-342-hs1-416511228-box186-319-1-flying-discs-1949/d028",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p079",
+   "settled_at": 1798634909,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1169,
+     "sha256": "cb8bf23dbf4c2840cf6bf7bdf523dd7d53ca905397b4ec6b5dd2940f223e0950"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1170,
+     "sha256": "2648c3e117db3859cb563544b39c872bd79f4c807a698da9c18d81d41cd894e0"
+    },
+    {
+     "reader": "r3",
+     "bytes": 108,
+     "sha256": "c150e696a0c2c64e9f6f08dee11ae7b4df5ba606b0b67c9d45e7c71a12be984f"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      25,
+      109
+     ],
+     "b": [
+      21,
+      21
+     ],
+     "answer": "text",
+     "text": "[stamp: WRIGHT-PATTERSON FLIGHT SERVICE CENTER WRIGHT-PATTERSON AIR FORCE BASE DAYTON, OHIO]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      802,
+      810
+     ],
+     "b": [
+      710,
+      718
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1169,
+      1169
+     ],
+     "b": [
+      1077,
+      1170
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p080",
+   "settled_at": 1798440347,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 945,
+     "sha256": "0e3b751e2b7deee2c4eb050360d647672b7ce2f3377e7c003639c15c9b940fa3"
+    },
+    {
+     "reader": "r2",
+     "bytes": 945,
+     "sha256": "0e3b751e2b7deee2c4eb050360d647672b7ce2f3377e7c003639c15c9b940fa3"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
