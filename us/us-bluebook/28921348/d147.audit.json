@@ -1,0 +1,725 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28921348/d147",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p153",
+   "settled_at": 1798638424,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 3748,
+     "sha256": "f8375786e16bace9b92d908adca3a39d62ea8295c1e01c23bfe466680af05008"
+    },
+    {
+     "reader": "r2",
+     "bytes": 3681,
+     "sha256": "4aaf12bd1f778a2fa9aa0e1adf49cb0f895323b0e1dd220e46c63b6a7e18a702"
+    },
+    {
+     "reader": "r3",
+     "bytes": 1052,
+     "sha256": "3f1ad216750c988d37c8ce4244a4687053c5c9e8475445dd9c630a31ac0c6e88"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      30,
+      30
+     ],
+     "b": [
+      30,
+      33
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      89,
+      90
+     ],
+     "b": [
+      92,
+      95
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      166,
+      167
+     ],
+     "b": [
+      171,
+      174
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      240,
+      285
+     ],
+     "b": [
+      247,
+      284
+     ],
+     "answer": "text",
+     "text": "| 20 | New Boston, New Hampshire | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      319,
+      320
+     ],
+     "b": [
+      318,
+      321
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      398,
+      399
+     ],
+     "b": [
+      399,
+      402
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      464,
+      465
+     ],
+     "b": [
+      467,
+      470
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      535,
+      536
+     ],
+     "b": [
+      540,
+      543
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      604,
+      657
+     ],
+     "b": [
+      611,
+      656
+     ],
+     "answer": "text",
+     "text": "| 22 | Fountain, Colorado (CASE MISSING) | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      692,
+      728
+     ],
+     "b": [
+      691,
+      719
+     ],
+     "answer": "text",
+     "text": "| 22 | Atlanta, Georgia | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      758,
+      796
+     ],
+     "b": [
+      749,
+      778
+     ],
+     "answer": "text",
+     "text": "| 22 | Newburgh, New York | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      850,
+      933
+     ],
+     "b": [
+      832,
+      914
+     ],
+     "answer": "text",
+     "text": "| 22 | Bornholm, Denmark | Ground (RADAR) | Other ([handwritten: ANOMALOUS PRO]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      967,
+      968
+     ],
+     "b": [
+      948,
+      951
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1037,
+      1038
+     ],
+     "b": [
+      1020,
+      1023
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1126,
+      1161
+     ],
+     "b": [
+      1111,
+      1146
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1208,
+      1209
+     ],
+     "b": [
+      1193,
+      1196
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1275,
+      1276
+     ],
+     "b": [
+      1262,
+      1265
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1341,
+      1342
+     ],
+     "b": [
+      1330,
+      1333
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1424,
+      1425
+     ],
+     "b": [
+      1415,
+      1418
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1495,
+      1540
+     ],
+     "b": [
+      1488,
+      1525
+     ],
+     "answer": "text",
+     "text": "| 25 | Farmington, New Hampshire | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1579,
+      1612
+     ],
+     "b": [
+      1564,
+      1589
+     ],
+     "answer": "text",
+     "text": "| 25 | Bloom, Kansas | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1651,
+      1652
+     ],
+     "b": [
+      1628,
+      1631
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1729,
+      1730
+     ],
+     "b": [
+      1708,
+      1711
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1809,
+      1810
+     ],
+     "b": [
+      1790,
+      1793
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1906,
+      1907
+     ],
+     "b": [
+      1889,
+      1892
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2005,
+      2006
+     ],
+     "b": [
+      1990,
+      1993
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2080,
+      2081
+     ],
+     "b": [
+      2067,
+      2070
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2139,
+      2140
+     ],
+     "b": [
+      2128,
+      2131
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2205,
+      2246
+     ],
+     "b": [
+      2196,
+      2229
+     ],
+     "answer": "text",
+     "text": "| 27 | Juniata, Pennsylvania | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2280,
+      2312
+     ],
+     "b": [
+      2263,
+      2287
+     ],
+     "answer": "text",
+     "text": "| 27 | Dayton, Ohio | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2346,
+      2383
+     ],
+     "b": [
+      2321,
+      2351
+     ],
+     "answer": "text",
+     "text": "| 28 | Buffalo, New [?Yorkq?] | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2417,
+      2452
+     ],
+     "b": [
+      2385,
+      2412
+     ],
+     "answer": "text",
+     "text": "| 28 | Adona, Arkansas | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2487,
+      2532
+     ],
+     "b": [
+      2447,
+      2484
+     ],
+     "answer": "text",
+     "text": "| 28-30 | Colorado (2 Sightings) | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2566,
+      2605
+     ],
+     "b": [
+      2518,
+      2549
+     ],
+     "answer": "text",
+     "text": "| 29 | Montgomery, Alabama | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2639,
+      2687
+     ],
+     "b": [
+      2583,
+      2621
+     ],
+     "answer": "text",
+     "text": "| 29 | Dayton, Ohio (2 Sightings) | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2721,
+      2759
+     ],
+     "b": [
+      2655,
+      2685
+     ],
+     "answer": "text",
+     "text": "| 29 | Marshalltown, Iowa | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2793,
+      2834
+     ],
+     "b": [
+      2719,
+      2752
+     ],
+     "answer": "text",
+     "text": "| 29-31 | Fresno, California | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2875,
+      2919
+     ],
+     "b": [
+      2793,
+      2827
+     ],
+     "answer": "text",
+     "text": "| 30 | Dayton, Ohio (3 cases) | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2953,
+      2988
+     ],
+     "b": [
+      2861,
+      2888
+     ],
+     "answer": "text",
+     "text": "| 30 | Omaha, Nebraska | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3027,
+      3064
+     ],
+     "b": [
+      2927,
+      2956
+     ],
+     "answer": "text",
+     "text": "| 31 | Worthington, Ohio | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3126,
+      3146
+     ],
+     "b": [
+      3018,
+      3021
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3184,
+      3184
+     ],
+     "b": [
+      3059,
+      3062
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3228,
+      3228
+     ],
+     "b": [
+      3106,
+      3109
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3274,
+      3274
+     ],
+     "b": [
+      3155,
+      3158
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3321,
+      3321
+     ],
+     "b": [
+      3205,
+      3208
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3367,
+      3367
+     ],
+     "b": [
+      3254,
+      3276
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3411,
+      3411
+     ],
+     "b": [
+      3320,
+      3323
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3451,
+      3451
+     ],
+     "b": [
+      3363,
+      3366
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3494,
+      3494
+     ],
+     "b": [
+      3409,
+      3412
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3542,
+      3542
+     ],
+     "b": [
+      3460,
+      3463
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3584,
+      3584
+     ],
+     "b": [
+      3505,
+      3508
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3624,
+      3624
+     ],
+     "b": [
+      3548,
+      3551
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3670,
+      3670
+     ],
+     "b": [
+      3597,
+      3600
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3709,
+      3709
+     ],
+     "b": [
+      3639,
+      3642
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
