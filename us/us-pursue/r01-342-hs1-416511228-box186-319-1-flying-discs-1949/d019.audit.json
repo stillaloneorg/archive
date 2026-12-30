@@ -1,0 +1,168 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-342-hs1-416511228-box186-319-1-flying-discs-1949/d019",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p062",
+   "settled_at": 1798634835,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1369,
+     "sha256": "7a9f836e20d430b91c0dd02fbebb32863b57f8779af00432a389f62e74b4300b"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1382,
+     "sha256": "3584cb2a32f0a9c913bdfe89f01a6e1fe461eca1428478dd6d729cd39a06dfe2"
+    },
+    {
+     "reader": "r3",
+     "bytes": 104,
+     "sha256": "712be4df625d8c85f6282c66acfafd691b978d01b9215a2f9c2433c3bb157ddb"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      54,
+      83
+     ],
+     "b": [
+      54,
+      54
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      96,
+      96
+     ],
+     "b": [
+      67,
+      96
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      840,
+      850
+     ],
+     "b": [
+      840,
+      851
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      889,
+      896
+     ],
+     "b": [
+      890,
+      890
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      907,
+      907
+     ],
+     "b": [
+      901,
+      930
+     ],
+     "answer": "text",
+     "text": "[handwritten: X-0248]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1170,
+      1178
+     ],
+     "b": [
+      1193,
+      1202
+     ],
+     "answer": "text",
+     "text": "[?JH?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1258,
+      1263
+     ],
+     "b": [
+      1282,
+      1287
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1341,
+      1342
+     ],
+     "b": [
+      1365,
+      1378
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1346,
+      1368
+     ],
+     "b": [
+      1382,
+      1382
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
