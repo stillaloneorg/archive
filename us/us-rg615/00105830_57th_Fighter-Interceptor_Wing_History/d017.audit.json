@@ -1,0 +1,89 @@
+{
+ "format": 1,
+ "document": "us-rg615/00105830_57th_Fighter-Interceptor_Wing_History/d017",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p197",
+   "settled_at": 1798414279,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1292,
+     "sha256": "9ed55cf30358a28c0c0ae7dc23e98d67ceddf4ff70766aee61100df1fe7293cb"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1310,
+     "sha256": "636386ed7060bd1c376b5ae9658f804f9ed694def565c74ba9e02eac099e55b9"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p198",
+   "settled_at": 1798588090,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1371,
+     "sha256": "7763edc18779f9682b31a94d7cb51d87e708206be5784e3625e130b79357037e"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1404,
+     "sha256": "9559dbb401c5b9354fc18cd00be1bc522c365252e2ef9f641d8a43f56c159add"
+    },
+    {
+     "reader": "r3",
+     "bytes": 27,
+     "sha256": "040edee50036e1631ee203ab1c503e102fd881f603de8ebccc96594c68b839bc"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      1208,
+      1219
+     ],
+     "b": [
+      1227,
+      1251
+     ],
+     "answer": "text",
+     "text": "[handwritten: O. Twedt]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
