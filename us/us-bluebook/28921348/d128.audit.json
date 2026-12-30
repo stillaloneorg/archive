@@ -1,0 +1,132 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28921348/d128",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p131",
+   "settled_at": 1798638784,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 4345,
+     "sha256": "93c57b2c2fa9f839d824063cf0e003778cb01e878036d3645cd271f2420c22ea"
+    },
+    {
+     "reader": "r2",
+     "bytes": 4315,
+     "sha256": "45f4da017c1d05ab803e1d5eed955b3bea3ab73a41d76e23502046b65b1edaaf"
+    },
+    {
+     "reader": "r3",
+     "bytes": 184,
+     "sha256": "3c05a79fbc3a679506beace84fec3653076125cbdbe53eb9d255b3a2438d790a"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      65,
+      127
+     ],
+     "b": [
+      65,
+      124
+     ],
+     "answer": "text",
+     "text": "Late Jul- Early Aug | Mulberry Corners, Ohio | [redacted]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1822,
+      1823
+     ],
+     "b": [
+      1804,
+      1824
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1875,
+      1895
+     ],
+     "b": [
+      1876,
+      1877
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3391,
+      3399
+     ],
+     "b": [
+      3373,
+      3380
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      4122,
+      4166
+     ],
+     "b": [
+      4103,
+      4188
+     ],
+     "answer": "text",
+     "text": "[handwritten: in following folder] | [redacted] (PHOTO) | Other (HOAX/Emulsion Flaw)",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      4188,
+      4240
+     ],
+     "b": [
+      4210,
+      4210
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
