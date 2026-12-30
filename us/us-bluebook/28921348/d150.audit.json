@@ -1,0 +1,179 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28921348/d150",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p156",
+   "settled_at": 1798638441,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2700,
+     "sha256": "410de49921cf73cd3756a31ecd38abbfa2b3cd9f183d6754f1a407b5e11bb7b3"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2718,
+     "sha256": "54857828ec8a85c3822fe1d007abf96ac0b01c0708bc798b11fcf0ca40b8b94c"
+    },
+    {
+     "reader": "r3",
+     "bytes": 93,
+     "sha256": "7c8bde2aef54de07b2ef565b7401ac79ce49c7c3bb96c6ca52ede18acb3472fd"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      2291,
+      2291
+     ],
+     "b": [
+      2291,
+      2294
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2329,
+      2329
+     ],
+     "b": [
+      2332,
+      2335
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2371,
+      2371
+     ],
+     "b": [
+      2377,
+      2380
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2411,
+      2411
+     ],
+     "b": [
+      2420,
+      2423
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2458,
+      2458
+     ],
+     "b": [
+      2470,
+      2492
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2497,
+      2497
+     ],
+     "b": [
+      2531,
+      2534
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2549,
+      2549
+     ],
+     "b": [
+      2586,
+      2589
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2589,
+      2589
+     ],
+     "b": [
+      2629,
+      2632
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2596,
+      2605
+     ],
+     "b": [
+      2639,
+      2679
+     ],
+     "answer": "text",
+     "text": "Worange [handwritten: West Orange]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2643,
+      2700
+     ],
+     "b": [
+      2717,
+      2717
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
