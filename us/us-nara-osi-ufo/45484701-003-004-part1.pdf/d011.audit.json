@@ -1,0 +1,230 @@
+{
+ "format": 1,
+ "document": "us-nara-osi-ufo/45484701-003-004-part1.pdf/d011",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p022",
+   "settled_at": 1798608946,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 932,
+     "sha256": "57725e7d4fa08acbaeff67414df6ecfdf6347ba2951159198c37774b7e14ce15"
+    },
+    {
+     "reader": "r2",
+     "bytes": 926,
+     "sha256": "8b5eb366d13b0e0f17b847908c850e5ed53bc0208a86e9ef0a4aa077366961e4"
+    },
+    {
+     "reader": "r3",
+     "bytes": 171,
+     "sha256": "8171c8f79de1fc6ccaa252c5cc4a765d110bbd0120d0cfe676f4f3c4618d6c01"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      318,
+      328
+     ],
+     "b": [
+      318,
+      328
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      520,
+      529
+     ],
+     "b": [
+      520,
+      531
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      564,
+      564
+     ],
+     "b": [
+      566,
+      605
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      658,
+      758
+     ],
+     "b": [
+      699,
+      799
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      893,
+      932
+     ],
+     "b": [
+      926,
+      926
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p023",
+   "settled_at": 1798608946,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 193,
+     "sha256": "35214c6b3983072511904bde532a5afc821ef79d6093639a6294dd609ddfeedd"
+    },
+    {
+     "reader": "r2",
+     "bytes": 193,
+     "sha256": "725d6eeadc4313d1b519033623670c3a23ce49123b4b612c152bbce946e7f483"
+    },
+    {
+     "reader": "r3",
+     "bytes": 144,
+     "sha256": "54976d3d5aea8643f3c4eef2585c70f212c1431df6f7cf8181e2278ce0bc8c5b"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0,
+      39
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      54,
+      193
+     ],
+     "b": [
+      93,
+      193
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p024",
+   "settled_at": 1798608946,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1131,
+     "sha256": "1335365937db11cb85a07cdc6664efe544951d93cdabd2a7a7cca6771da63177"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1154,
+     "sha256": "91a08f7133b9c002227852e4571d7418ee418fbc6e316523bf1a3372e28ea5ec"
+    },
+    {
+     "reader": "r3",
+     "bytes": 112,
+     "sha256": "3705a15f1d2675f2823a67b3c8d87fb1d3b8903251e7001d9c9e7c74deb863c2"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      928,
+      928
+     ],
+     "b": [
+      928,
+      967
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      995,
+      1004
+     ],
+     "b": [
+      1034,
+      1066
+     ],
+     "answer": "text",
+     "text": "[?mR?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1034,
+      1131
+     ],
+     "b": [
+      1096,
+      1154
+     ],
+     "answer": "text",
+     "text": "1 2 3 4 5 6 7 8 9 10 11 12 FLORIDA HAGAN PARRISH Sheriff]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
