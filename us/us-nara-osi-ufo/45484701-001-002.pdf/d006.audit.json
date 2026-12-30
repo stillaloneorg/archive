@@ -1,0 +1,635 @@
+{
+ "format": 1,
+ "document": "us-nara-osi-ufo/45484701-001-002.pdf/d006",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p029",
+   "settled_at": 1798593283,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1494,
+     "sha256": "bf015e82bbf65201ccf97977c4e0bc88095ebb4549016b558fb89694bc1bc57e"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1547,
+     "sha256": "c8885e7984e605fb46f502a28da5aacd2915c545ebfe84cc4b7d89942f684168"
+    },
+    {
+     "reader": "r3",
+     "bytes": 200,
+     "sha256": "d9a89e2b4530a5810028c56a9bcd4e9887020ee3b9f84a8169ecea29033f8a17"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      854,
+      875
+     ],
+     "b": [
+      854,
+      854
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      897,
+      911
+     ],
+     "b": [
+      876,
+      876
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      932,
+      958
+     ],
+     "b": [
+      897,
+      897
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      968,
+      968
+     ],
+     "b": [
+      907,
+      968
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1329,
+      1426
+     ],
+     "b": [
+      1333,
+      1475
+     ],
+     "answer": "text",
+     "text": "BY AUTHORITY OF THE DIRECTOR OF SPEC INV BY KURT K. KUNZE, Capt, USAF Historian 3 DEC 1975 DATE]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1460,
+      1469
+     ],
+     "b": [
+      1509,
+      1518
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1481,
+      1494
+     ],
+     "b": [
+      1530,
+      1547
+     ],
+     "answer": "text",
+     "text": "[?20?] [?1949?]]",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p030",
+   "settled_at": 1798593283,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 215,
+     "sha256": "00b763f3e0ebe4e1276aaac90122285c0b54c5b59e6e39bac4120b53b59b3225"
+    },
+    {
+     "reader": "r2",
+     "bytes": 246,
+     "sha256": "d36ceacec5c4a9d767303c2d99fdff92d2216ab57eeadc6dfd318a7361e07910"
+    },
+    {
+     "reader": "r3",
+     "bytes": 38,
+     "sha256": "7b4dad17b7ee4e07000af04bbf94c37732a10cebc6130cae33c9effbc6e0439c"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      83,
+      97
+     ],
+     "b": [
+      83,
+      128
+     ],
+     "answer": "text",
+     "text": "1 2 3 4 5 6 7 8 9 10 11 12 JUN - 6",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p031",
+   "settled_at": 1798593283,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1332,
+     "sha256": "805977eefaa77c88df7d1d7e7a3b9d64daaf711a3276941ca590608884d5a505"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1396,
+     "sha256": "353caa837141078fbda2b6fa60783d51b99b3eb1099e99a3a86e22c6f1574e35"
+    },
+    {
+     "reader": "r3",
+     "bytes": 205,
+     "sha256": "529a3bda137b49f1fd7d9b88df6042ed9c58bb4932c81fd471a354ba40a8c722"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      770,
+      776
+     ],
+     "b": [
+      770,
+      777
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      919,
+      919
+     ],
+     "b": [
+      920,
+      944
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      928,
+      939
+     ],
+     "b": [
+      953,
+      971
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      953,
+      954
+     ],
+     "b": [
+      985,
+      1016
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1011,
+      1030
+     ],
+     "b": [
+      1073,
+      1073
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1031,
+      1055
+     ],
+     "b": [
+      1074,
+      1074
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1065,
+      1065
+     ],
+     "b": [
+      1084,
+      1086
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1076,
+      1078
+     ],
+     "b": [
+      1097,
+      1097
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1079,
+      1092
+     ],
+     "b": [
+      1098,
+      1098
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1138,
+      1138
+     ],
+     "b": [
+      1144,
+      1157
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1209,
+      1306
+     ],
+     "b": [
+      1228,
+      1370
+     ],
+     "answer": "text",
+     "text": "BY AUTHORITY OF THE DIRECTOR OF SPEC INV BY KURT K. KUNZE, Capt, USAF Historian 3 DEC 1975 DATE]",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p032",
+   "settled_at": 1798593283,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1720,
+     "sha256": "7f0aa96073e82f91fbde7e11eed168a1dffb4f518c1bd46117eef5a4422b7283"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1725,
+     "sha256": "a43ed599e4d313ebeae1069826b436f95601926c1345376d457c59a519308880"
+    },
+    {
+     "reader": "r3",
+     "bytes": 24,
+     "sha256": "204dcad01a0e8ae4f3dd9e825e6d698f97535257497681e952166e5a46060bb2"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      1030,
+      1043
+     ],
+     "b": [
+      1030,
+      1043
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1640,
+      1648
+     ],
+     "b": [
+      1640,
+      1653
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p033",
+   "settled_at": 1798593283,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2189,
+     "sha256": "61fe6ddc270f750ac86031c48cdd978b2414b7f25218891a06e7183c6d30d5d6"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2171,
+     "sha256": "44568cd89de6f639ff8d12bd546d18d08046d23d1b64e15f52f574f24d27bb09"
+    },
+    {
+     "reader": "r3",
+     "bytes": 19,
+     "sha256": "6aeb2d2543a478664d1b90644e88b80a53115bf73d5980c5337614bbeaf5fa8b"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      2035,
+      2059
+     ],
+     "b": [
+      2035,
+      2044
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2181,
+      2189
+     ],
+     "b": [
+      2166,
+      2171
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p034",
+   "settled_at": 1798593283,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2410,
+     "sha256": "72e2189aa1e1f2f777baf582b3af10de0a31b848a17a360dafc811c398fe93fb"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2395,
+     "sha256": "77e205186b60933dc28753cb9fddb2897088176a9f09d496b90d97e9824f78ff"
+    },
+    {
+     "reader": "r3",
+     "bytes": 25,
+     "sha256": "f960f03b4afa49a35c5b4af0101833a1100d4bae99eb99f78113b9685d33636f"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      1583,
+      1595
+     ],
+     "b": [
+      1583,
+      1595
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2285,
+      2309
+     ],
+     "b": [
+      2285,
+      2294
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p035",
+   "settled_at": 1798593283,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2072,
+     "sha256": "137ddd89e2d4bd6fbedc5abb0fdd99e942ed8fa27656d2c9c594587cccdc72fe"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2057,
+     "sha256": "36471aa8835383dc7923efb3bd1c2b5ce756a3629d09a39c7852058e0add64dc"
+    },
+    {
+     "reader": "r3",
+     "bytes": 12,
+     "sha256": "cff8290fd0f8813e88e1160838a4f8716d5b3fc98dc316767969aeca24ad553c"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      1947,
+      1971
+     ],
+     "b": [
+      1947,
+      1956
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p036",
+   "settled_at": 1798593283,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2072,
+     "sha256": "b371da78a903a501c1fa71db59a8855e46c2f4c11bf778df5c47e417d540d841"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2076,
+     "sha256": "1d88cff638f00514460c7dd2f4909a90e5876cfc29e49c5ea796ca0428bc1bb9"
+    },
+    {
+     "reader": "r3",
+     "bytes": 33,
+     "sha256": "b41d3764c5214941e36da0e8b77c13320bf311595f4a35ee7378605f5e613ebc"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      355,
+      356
+     ],
+     "b": [
+      355,
+      375
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1947,
+      1971
+     ],
+     "b": [
+      1966,
+      1975
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p037",
+   "settled_at": 1798593283,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 869,
+     "sha256": "2e14d4938e74e798767712f608fc5fcff500fd612ed2c9120501be35784841b9"
+    },
+    {
+     "reader": "r2",
+     "bytes": 863,
+     "sha256": "721f9cd821e67fa2d5f81382423f64f43cc35628f9a10c70fe632275f75f633b"
+    },
+    {
+     "reader": "r3",
+     "bytes": 53,
+     "sha256": "e10688bb1702ec48ddc4e98a266ecb57f7ecc6b3d2d089cab3f455993b7e6e38"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      619,
+      658
+     ],
+     "b": [
+      623,
+      661
+     ],
+     "answer": "text",
+     "text": "A Wilson] [handwritten: S/A, 5D-OSI",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      697,
+      700
+     ],
+     "b": [
+      700,
+      701
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      744,
+      768
+     ],
+     "b": [
+      745,
+      754
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
