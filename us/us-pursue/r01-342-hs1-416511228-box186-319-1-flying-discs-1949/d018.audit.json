@@ -1,0 +1,194 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-342-hs1-416511228-box186-319-1-flying-discs-1949/d018",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p060",
+   "settled_at": 1798634869,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1101,
+     "sha256": "9c67961d870c7ca3da5afe5c6a368c75ac407267f5b49fb059f34d857c515a54"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1078,
+     "sha256": "180ea44b3fea0313411fdaee8a58cb9d0d8d92db35b64d27b3a9f3c68dd9cb03"
+    },
+    {
+     "reader": "r3",
+     "bytes": 174,
+     "sha256": "c15cc641468a2b48e80ce94736883e99cd2a856744b2ce4a83521e4eb68ba6b9"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      54,
+      83
+     ],
+     "b": [
+      54,
+      54
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      96,
+      96
+     ],
+     "b": [
+      67,
+      96
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      330,
+      330
+     ],
+     "b": [
+      330,
+      380
+     ],
+     "answer": "text",
+     "text": "[handwritten: 1 2 2 7 2 1 1 9 3 ?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      414,
+      414
+     ],
+     "b": [
+      464,
+      481
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      711,
+      711
+     ],
+     "b": [
+      778,
+      800
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      747,
+      829
+     ],
+     "b": [
+      836,
+      836
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      993,
+      1051
+     ],
+     "b": [
+      1000,
+      1055
+     ],
+     "answer": "text",
+     "text": "[?51i?] and [?60a(4?]), AR 380-5, 15 August [?1946?].]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1069,
+      1100
+     ],
+     "b": [
+      1073,
+      1078
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p061",
+   "settled_at": 1798634869,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 103,
+     "sha256": "5968821075c4777fc21e6097f73c2f4bae8064ffa42a2398339088a4fc7df3bb"
+    },
+    {
+     "reader": "r2",
+     "bytes": 180,
+     "sha256": "24b78e752ff4ae623b9de49f7ae51c7bd8981425f3b5c4d5c7cee99aae438e7d"
+    },
+    {
+     "reader": "r3",
+     "bytes": 113,
+     "sha256": "464739e1627f8c16e515b6d3fadbc4b229cb5bcca7a42aa7e703e3b0896fd6a8"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      7,
+      102
+     ],
+     "b": [
+      7,
+      180
+     ],
+     "answer": "text",
+     "text": "RECEIVED\nMATS MESSAGE CENTER\n[?G?]. [?M?]. [?T?].\nMAR 26 12 [?44?] 1949\nU. S. A. F.\nMILITARY\nAIR TRANSPORT SERVICE]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
