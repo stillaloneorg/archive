@@ -1,0 +1,135 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929223/d006",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p008",
+   "settled_at": 1798634986,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2482,
+     "sha256": "6706df642c8f168ba5f2b1e4f68616fced1db18ad049a6fbc83b4d6a5928ffb9"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2382,
+     "sha256": "3d745df81aa293ce89118dcaab9f2047f67fa04386a9756c085bc80f7ead4a93"
+    },
+    {
+     "reader": "r3",
+     "bytes": 294,
+     "sha256": "785ee84bbea0ef1102400cd688a02e93bc525358a2de097655c16287566af632"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      273,
+      353
+     ],
+     "b": [
+      265,
+      337
+     ],
+     "answer": "text",
+     "text": "[?logical?] factors are taken into [?consideration?], all of [?these?] [?incidents?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      354,
+      433
+     ],
+     "b": [
+      338,
+      418
+     ],
+     "answer": "text",
+     "text": "[?can?] [?be?] [?explained?] [?rationally?], as [?pointed?] out by Rand [?Corporation?] [?and?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      498,
+      511
+     ],
+     "b": [
+      483,
+      494
+     ],
+     "answer": "text",
+     "text": "[illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      523,
+      528
+     ],
+     "b": [
+      506,
+      507
+     ],
+     "answer": "text",
+     "text": "[?and?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1663,
+      1674
+     ],
+     "b": [
+      1602,
+      1610
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2409,
+      2482
+     ],
+     "b": [
+      2317,
+      2382
+     ],
+     "answer": "text",
+     "text": "135, 151, 152, 154, 162, 168, 176, 183, 186, 193, 207, 215, [?236?].",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
