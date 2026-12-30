@@ -1,0 +1,328 @@
+{
+ "file": "us-pursue/r01-18-6369445-general-1948-vol-1",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-pursue/r01-18-6369445-general-1948-vol-1.yaml",
+  "commit": "a145bb6e5bc38591e9152ddc4ca45ad12198c343",
+  "blob": "810e9757563fcf8bec9e0be4fcbc5f04c7bb45bd"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p001",
+   "sha256": "2f681ec9e0b9dfbdf72e40d2ce7bbcb58aa7a187c0e0002c4e3335bb93e28654",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p002",
+   "sha256": "edaca046a952d274f2d86e22d1c1ede33ac9a308409e7c59f7e64d584bae43d6",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p003",
+   "sha256": "ccea372dc4cd3a777293a2acb366cf4cdb47238d2f0a204ee2ca13b136b3a150",
+   "text": "publish"
+  },
+  {
+   "page": "p004",
+   "position": 4,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p004",
+   "sha256": "c3912e76b3f1a319644cf476d7a8650f0b22fe945c2cc60e90b1c60e4eee7173",
+   "text": "publish"
+  },
+  {
+   "page": "p005",
+   "position": 5,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p005",
+   "sha256": "fa740bb88a8337ed2512f1bfcb38795c60f8236dedb103ec4170d56c46e29146",
+   "text": "publish"
+  },
+  {
+   "page": "p006",
+   "position": 6,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p006",
+   "sha256": "eb5349efd7d8dbc21fc951b076fb2a3555d2ca9dd4aa54fd830378ee7d43eca0",
+   "text": "publish"
+  },
+  {
+   "page": "p007",
+   "position": 7,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p007",
+   "sha256": "c8ada049cea7f0b425fbcfedfdcf414bb9c55f5fbf4f309ab0842daac3080308",
+   "text": "publish"
+  },
+  {
+   "page": "p008",
+   "position": 8,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p008",
+   "sha256": "c10ef2f8c463d13f625df8a2ecf1c3d0b3112cc2472bc8e0e5dae2a757357e0c",
+   "text": "publish"
+  },
+  {
+   "page": "p009",
+   "position": 9,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p009",
+   "sha256": "503f9ff3ea87d67d2884c6e6d5f301c63f2de8368661cf87b0f3419dcdc11a85",
+   "text": "publish"
+  },
+  {
+   "page": "p010",
+   "position": 10,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p010",
+   "sha256": "16ad8859f6351ec1a42fa2cc59d5c2387c4157c7c2a4a75e5fe31d50b1a08e0f",
+   "text": "publish"
+  },
+  {
+   "page": "p011",
+   "position": 11,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p011",
+   "sha256": "26ece5b63b2ebace4f34de6bf172080314f4d9d183988e9e40cf27419b335883",
+   "text": "publish"
+  },
+  {
+   "page": "p012",
+   "position": 12,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p012",
+   "sha256": "2566fbe3137db3239fe1638dd5987e06c6c0abd3a6c47bdeb61a550f98164e31",
+   "text": "publish"
+  },
+  {
+   "page": "p013",
+   "position": 13,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p013",
+   "sha256": "ff87cc575cefd07cbac7529bb27ed0c8b200b4ee6d14cf5d7fb551d72c363a55",
+   "text": "publish"
+  },
+  {
+   "page": "p014",
+   "position": 14,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p014",
+   "sha256": "0d04e3414c3de7e38af103067c6528a30056f81ea9dce64fb64bda35d2f677c0",
+   "text": "publish"
+  },
+  {
+   "page": "p015",
+   "position": 15,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p015",
+   "sha256": "1037f98544d42269cf679d6d8cd2c864f19eb90116ed239c91e70b2a1b5a75ed",
+   "text": "publish"
+  },
+  {
+   "page": "p016",
+   "position": 16,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p016",
+   "sha256": "097ed6664c1d6fccfec3cbfc8e2c4466cf31c927cc7a03fabb39781b06b0383a",
+   "text": "publish"
+  },
+  {
+   "page": "p017",
+   "position": 17,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p017",
+   "sha256": "b6edf644c9bafed151c39f6edd09b3d6da58160bdb46606861f90a2359dcecca",
+   "text": "publish"
+  },
+  {
+   "page": "p018",
+   "position": 18,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p018",
+   "sha256": "02fc21915bf3ac395b33ce0dc694523bff9ec4c7949372d685f851c47d7bb730",
+   "text": "publish"
+  },
+  {
+   "page": "p019",
+   "position": 19,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p019",
+   "sha256": "08077a22fdb630d176ab49df4cdacbc2e7d53f94c7e69fd8d118bda7e1c4ed4c",
+   "text": "publish"
+  },
+  {
+   "page": "p020",
+   "position": 20,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p020",
+   "sha256": "9c041550780c7f996402a45c069abbadac858cc43d918c04ad3b0011126e6d17",
+   "text": "publish"
+  },
+  {
+   "page": "p021",
+   "position": 21,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p021",
+   "sha256": "d13db561e852cfa67571839458207cbeb691748445d5790f418f1f2de5121462",
+   "text": "publish"
+  },
+  {
+   "page": "p022",
+   "position": 22,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p022",
+   "sha256": "028cc4ebd64364c9917133c4520519267bee639e24c430570d38b893142760b0",
+   "text": "publish"
+  },
+  {
+   "page": "p023",
+   "position": 23,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p023",
+   "sha256": "0da9d529a6c9c5eb9eb95edf532f95f8ac730bc7ca4982fa06db318e268d03f7",
+   "text": "publish"
+  },
+  {
+   "page": "p024",
+   "position": 24,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p024",
+   "sha256": "25b92e4398b32ab5c162269a2e6bd03123eac8ae242c140d34a01f3e0bcfd0dd",
+   "text": "publish"
+  },
+  {
+   "page": "p025",
+   "position": 25,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p025",
+   "sha256": "aa46ab54966d47a747c152d0792d1dd1174f03d79415ac709b7a4b8f696b1d80",
+   "text": "publish"
+  },
+  {
+   "page": "p026",
+   "position": 26,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p026",
+   "sha256": "30cc05ad8f381b1dbcc067ca1acd3a613f3b45acfa89d4de600b93e249d3ca00",
+   "text": "publish"
+  },
+  {
+   "page": "p027",
+   "position": 27,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p027",
+   "sha256": "b6aa32a65391bbc84ed670e92f9af414dffe9fde37b69e31a832f15c5bd1f20b",
+   "text": "publish"
+  },
+  {
+   "page": "p028",
+   "position": 28,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-18-6369445-general-1948-vol-1/p028",
+   "sha256": "7105407ad4738ae9c117a074739020985e085690622521ffe77420463698ba69",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 3
+  },
+  {
+   "document": "d002",
+   "first": 4,
+   "last": 6
+  },
+  {
+   "document": "d003",
+   "first": 7,
+   "last": 7
+  },
+  {
+   "document": "d004",
+   "first": 8,
+   "last": 8
+  },
+  {
+   "document": "d005",
+   "first": 9,
+   "last": 10
+  },
+  {
+   "document": "d006",
+   "first": 11,
+   "last": 11
+  },
+  {
+   "document": "d007",
+   "first": 12,
+   "last": 12
+  },
+  {
+   "document": "d008",
+   "first": 13,
+   "last": 14
+  },
+  {
+   "document": "d009",
+   "first": 15,
+   "last": 16
+  },
+  {
+   "document": "d010",
+   "first": 17,
+   "last": 17
+  },
+  {
+   "document": "d011",
+   "first": 18,
+   "last": 19
+  },
+  {
+   "document": "d012",
+   "first": 20,
+   "last": 21
+  },
+  {
+   "document": "d013",
+   "first": 22,
+   "last": 22
+  },
+  {
+   "document": "d014",
+   "first": 23,
+   "last": 23
+  },
+  {
+   "document": "d015",
+   "first": 24,
+   "last": 24
+  },
+  {
+   "document": "d016",
+   "first": 25,
+   "last": 25
+  },
+  {
+   "document": "d017",
+   "first": 26,
+   "last": 27
+  },
+  {
+   "document": "d018",
+   "first": 28,
+   "last": 28
+  }
+ ],
+ "retired": []
+}
