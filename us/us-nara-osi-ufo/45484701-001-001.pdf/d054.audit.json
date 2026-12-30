@@ -1,0 +1,233 @@
+{
+ "format": 1,
+ "document": "us-nara-osi-ufo/45484701-001-001.pdf/d054",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p121",
+   "settled_at": 1798591144,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1159,
+     "sha256": "81b96cccd1627a2f7cb5ca62fd4518a015de94bde56dfe01b5b3b2a049a2994b"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1197,
+     "sha256": "2db753d4d032149484a0178a6ca706cdddec1af8a038aec41efe77428e85f18b"
+    },
+    {
+     "reader": "r3",
+     "bytes": 92,
+     "sha256": "0eb15a54127e451693f9657ebe9db8184922baa7d372dc10393134f62e45f9d7"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      223,
+      249
+     ],
+     "b": [
+      223,
+      244
+     ],
+     "answer": "text",
+     "text": "[?906000-851000?] - [?Aprox?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      443,
+      450
+     ],
+     "b": [
+      446,
+      453
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      578,
+      578
+     ],
+     "b": [
+      581,
+      609
+     ],
+     "answer": "text",
+     "text": "[?Red?], [?Green?] [?White?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      744,
+      751
+     ],
+     "b": [
+      775,
+      786
+     ],
+     "answer": "text",
+     "text": "1600 ft",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      922,
+      931
+     ],
+     "b": [
+      961,
+      970
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      935,
+      939
+     ],
+     "b": [
+      974,
+      977
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p122",
+   "settled_at": 1798591144,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1294,
+     "sha256": "12e4813366681757a19c0992aff05536cd2b37d87cbc370772be1a2c5c114117"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1290,
+     "sha256": "eb89db6c167aac78bb054a08b46f17893e3a1a748598430337391c37afe2d132"
+    },
+    {
+     "reader": "r3",
+     "bytes": 145,
+     "sha256": "8f4d714a032361e1bb31d5591293a636d79ce51d4eff55712ef3dfec19fbb9e8"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      520,
+      587
+     ],
+     "b": [
+      520,
+      520
+     ],
+     "answer": "text",
+     "text": "Error of [?troangelation?] was Approx 100 yds\nthree stations reporting",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      621,
+      635
+     ],
+     "b": [
+      554,
+      569
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      668,
+      672
+     ],
+     "b": [
+      602,
+      606
+     ],
+     "answer": "text",
+     "text": "[?end?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      717,
+      717
+     ],
+     "b": [
+      651,
+      718
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      833,
+      881
+     ],
+     "b": [
+      834,
+      877
+     ],
+     "answer": "text",
+     "text": "Lt [?Mardell?] [?E?]. Ward Hq [?AFA?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1224,
+      1227
+     ],
+     "b": [
+      1220,
+      1223
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
