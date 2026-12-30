@@ -1,0 +1,312 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929268/d001",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "settled_at": 1798635618,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 641,
+     "sha256": "89264f6faa9898247730f4aa2a62ea9fa9d5438626305677489c701266e7b3d3"
+    },
+    {
+     "reader": "r2",
+     "bytes": 728,
+     "sha256": "3fb8a6fbd4a42e1709727d715927478909f8dbe3258f91f4c3e60f97c5fc1928"
+    },
+    {
+     "reader": "r3",
+     "bytes": 475,
+     "sha256": "345a363d95c60433cc78c7c453173a687e5c129ddd27914a85b8989681a54318"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      10
+     ],
+     "b": [
+      0,
+      11
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      11,
+      54
+     ],
+     "b": [
+      12,
+      42
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      71,
+      71
+     ],
+     "b": [
+      59,
+      72
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      80,
+      85
+     ],
+     "b": [
+      81,
+      98
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      86,
+      116
+     ],
+     "b": [
+      99,
+      99
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      123,
+      322
+     ],
+     "b": [
+      106,
+      107
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      338,
+      338
+     ],
+     "b": [
+      123,
+      148
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      361,
+      361
+     ],
+     "b": [
+      171,
+      200
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      381,
+      382
+     ],
+     "b": [
+      220,
+      254
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      393,
+      399
+     ],
+     "b": [
+      265,
+      309
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      417,
+      417
+     ],
+     "b": [
+      327,
+      349
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      431,
+      431
+     ],
+     "b": [
+      363,
+      367
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      441,
+      443
+     ],
+     "b": [
+      377,
+      377
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      452,
+      452
+     ],
+     "b": [
+      386,
+      406
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      466,
+      479
+     ],
+     "b": [
+      420,
+      433
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      480,
+      482
+     ],
+     "b": [
+      434,
+      434
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      491,
+      491
+     ],
+     "b": [
+      443,
+      462
+     ],
+     "answer": "text",
+     "text": "COURSE\n[?SSE-NWE?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      531,
+      531
+     ],
+     "b": [
+      502,
+      539
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      558,
+      558
+     ],
+     "b": [
+      566,
+      592
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      583,
+      583
+     ],
+     "b": [
+      617,
+      682
+     ],
+     "answer": "text",
+     "text": "PHOTOS\n[mark: no answer]\nSKETCHES\n[mark: no answer]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      618,
+      641
+     ],
+     "b": [
+      717,
+      728
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
