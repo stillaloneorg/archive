@@ -1,0 +1,131 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929303/d023",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p004",
+   "settled_at": 1798636161,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 745,
+     "sha256": "36b7c69f54305cacb4e461eeacd7e8ae2af21849cc4f6d71d177e401f560b03d"
+    },
+    {
+     "reader": "r2",
+     "bytes": 756,
+     "sha256": "6eedbcc8edb7032229d4c8ad902ea4fc04f7bb1a2987f0eb98141eab603bacd6"
+    },
+    {
+     "reader": "r3",
+     "bytes": 124,
+     "sha256": "5dacd46e470f543d356e7dbd82c874a307383e0e267b1a43fe0345e40659c017"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      52
+     ],
+     "b": [
+      0,
+      77
+     ],
+     "answer": "text",
+     "text": "[folio: [?167?]]\nOn 30 June 1947 at about 0910 MST, [redacted], [?P-80?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      125,
+      134
+     ],
+     "b": [
+      150,
+      158
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      284,
+      296
+     ],
+     "b": [
+      308,
+      320
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      445,
+      447
+     ],
+     "b": [
+      473,
+      475
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      552,
+      559
+     ],
+     "b": [
+      580,
+      587
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      709,
+      745
+     ],
+     "b": [
+      744,
+      756
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
