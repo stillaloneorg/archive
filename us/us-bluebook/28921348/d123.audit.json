@@ -1,0 +1,83 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28921348/d123",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p126",
+   "settled_at": 1798637811,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2032,
+     "sha256": "cadebe4952899ebd3283f714f47580f48aca1645c3181cd607dc6c6fe7f07177"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2042,
+     "sha256": "9e88394ebceba7482691f9c0eb9a9d1b2a37b6a77b66a997031c60c76c0891e1"
+    },
+    {
+     "reader": "r3",
+     "bytes": 118,
+     "sha256": "76b5c2898e15979733d6bb904e1e163d7f9cfe023b47b70eff7655eb2b2b6dd5"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      379,
+      382
+     ],
+     "b": [
+      379,
+      380
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      438,
+      554
+     ],
+     "b": [
+      436,
+      564
+     ],
+     "answer": "text",
+     "text": "(FOLDER) [handwritten: IN SEPARATE FOLLOWING] | [redacted] (PHYS S) [handwritten: MISSING] [handwritten: Photo]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
