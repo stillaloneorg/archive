@@ -1,0 +1,35 @@
+{
+ "file": "us-pursue/r01-59-64634-711-5612-7-2852",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-pursue/r01-59-64634-711-5612-7-2852.yaml",
+  "commit": "a145bb6e5bc38591e9152ddc4ca45ad12198c343",
+  "blob": "972ea99e77cce6d4a73700f1350c476a54710b3f"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-59-64634-711-5612-7-2852/p001",
+   "sha256": "e2c2420bc6e5d4f8f279c7b172089a9e2ec7d2cc861c478bfe0208271c2c2d38",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-pursue/r01-59-64634-711-5612-7-2852/p002",
+   "sha256": "98883570d1d662dfecfaabea9621ee03c749c3d5d1fd327e4214d1ffa43f3c45",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 2
+  }
+ ],
+ "retired": []
+}
