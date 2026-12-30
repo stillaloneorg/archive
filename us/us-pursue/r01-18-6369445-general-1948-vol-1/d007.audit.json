@@ -1,0 +1,143 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-18-6369445-general-1948-vol-1/d007",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p012",
+   "settled_at": 1798626863,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2364,
+     "sha256": "1bbd6700d0ad519e74dbe86dfea331c9d2457fc6e75553ccff0d5cec8c4de84b"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2350,
+     "sha256": "0db32d077ae8d644ac3397b44b7676d12aad45606f962fd2a6c41619c2df44ee"
+    },
+    {
+     "reader": "r3",
+     "bytes": 101,
+     "sha256": "56c9d3456870859e54c89a0b23602805d4360fb85fabdddd1aa16ff5df4355c7"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      88,
+      107
+     ],
+     "b": [
+      88,
+      98
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      605,
+      617
+     ],
+     "b": [
+      596,
+      596
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2194,
+      2194
+     ],
+     "b": [
+      2173,
+      2177
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2205,
+      2209
+     ],
+     "b": [
+      2188,
+      2188
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2246,
+      2269
+     ],
+     "b": [
+      2225,
+      2249
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2303,
+      2332
+     ],
+     "b": [
+      2283,
+      2294
+     ],
+     "answer": "text",
+     "text": "[?3-1-48?] [illegible]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2346,
+      2347
+     ],
+     "b": [
+      2308,
+      2334
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
