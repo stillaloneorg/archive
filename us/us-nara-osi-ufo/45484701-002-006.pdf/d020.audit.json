@@ -1,0 +1,280 @@
+{
+ "format": 1,
+ "document": "us-nara-osi-ufo/45484701-002-006.pdf/d020",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p117",
+   "settled_at": 1798595911,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1187,
+     "sha256": "c130720adcf869f6d8a9e59ded5081e19cf26222b097e0bba7a6425586fdebe4"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1133,
+     "sha256": "19b98ff16c4db0f2d36a0b04ed80a8ec70bb1fa9b6172d0018c36af0a949dcdf"
+    },
+    {
+     "reader": "r3",
+     "bytes": 280,
+     "sha256": "5952751c1c48d01fb3b465155f16abda865aabe1a9c65dc6251dd07b91168eb3"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      122,
+      122
+     ],
+     "b": [
+      122,
+      141
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      146,
+      165
+     ],
+     "b": [
+      165,
+      165
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      544,
+      544
+     ],
+     "b": [
+      541,
+      571
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      545,
+      545
+     ],
+     "b": [
+      572,
+      618
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      600,
+      679
+     ],
+     "b": [
+      673,
+      673
+     ],
+     "answer": "text",
+     "text": "EDWARD R. FORD\nMajor, USAF\nDistrict Commander",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      757,
+      770
+     ],
+     "b": [
+      751,
+      760
+     ],
+     "answer": "text",
+     "text": "[?Object?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      927,
+      930
+     ],
+     "b": [
+      917,
+      920
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      972,
+      1080
+     ],
+     "b": [
+      962,
+      1063
+     ],
+     "answer": "text",
+     "text": "185 203 UNITED STATES AIR [?FORCE?] [?THE?] INSPECTOR [?GENERAL?] AUG [?16?] 11 52 AM '49 OFFICE OF [?SPECIAL?] INVESTIGATION]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1088,
+      1130
+     ],
+     "b": [
+      1071,
+      1080
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1133,
+      1137
+     ],
+     "b": [
+      1083,
+      1084
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1150,
+      1158
+     ],
+     "b": [
+      1097,
+      1105
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p118",
+   "settled_at": 1798595911,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 80,
+     "sha256": "83292bc7db290d26b0980b2676721a9569c04893931cbad7fcac1bcd7038c23b"
+    },
+    {
+     "reader": "r2",
+     "bytes": 160,
+     "sha256": "50b7108bb3de8a9abca13d188fd6b68fd760060440d71173a745b78f6e44d87a"
+    },
+    {
+     "reader": "r3",
+     "bytes": 34,
+     "sha256": "48c67380b28b69b78fc1d47a9c6536d32ead5858f884b43e518fa5a382e00b82"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      52,
+      79
+     ],
+     "b": [
+      52,
+      160
+     ],
+     "answer": "text",
+     "text": "[?AUG?] 949 SECURITY DIV. OSI]",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p119",
+   "settled_at": 1798595911,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2172,
+     "sha256": "10edc3a03819d863552c830ceeb34ea115acc3f97e557c51e3f2f055687e301d"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2162,
+     "sha256": "242bb2352da931a42ab04d808ab70e102c4487b2b26ec56a751d56b513bdff20"
+    },
+    {
+     "reader": "r3",
+     "bytes": 25,
+     "sha256": "ab6b5e7aa856e379ee8eb53bc8f86eebed9ea100321d7834ff818ecdc2c04e14"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      127,
+      127
+     ],
+     "b": [
+      127,
+      146
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      151,
+      170
+     ],
+     "b": [
+      170,
+      170
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
