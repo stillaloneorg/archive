@@ -1,0 +1,269 @@
+{
+ "format": 1,
+ "document": "us-nara-osi-ufo/45484701-001-002.pdf/d013",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p077",
+   "settled_at": 1798593526,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1724,
+     "sha256": "d5b346c65a5e7006176e096f72c26b518bfaffe1757d69e324218524fd44d2fd"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1797,
+     "sha256": "e06c84d4fe94926856d6b0557e8cb8b4839788d3bd1de3ddc2ebec06a395f4df"
+    },
+    {
+     "reader": "r3",
+     "bytes": 246,
+     "sha256": "f3545b924eda1a5d03da3cc4ab86cbe9452411762cee377f7914a564afd45b8d"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      426,
+      434
+     ],
+     "b": [
+      426,
+      434
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      926,
+      933
+     ],
+     "b": [
+      926,
+      933
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1395,
+      1485
+     ],
+     "b": [
+      1395,
+      1395
+     ],
+     "answer": "text",
+     "text": "APPROVED\n[handwritten: [?Forwarded?] [illegible]]\n[handwritten: Doyle Rees]\nDOYLE REES\nLt Col, USAF\nDISTRICT COMMANDER",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1496,
+      1589
+     ],
+     "b": [
+      1406,
+      1665
+     ],
+     "answer": "text",
+     "text": "[stamp: 24 8 141 DISTRICT No. 17 OFFICE OF SPECIAL INVESTIGATION 7 JUN 1949 [?Rfc?] [illegible]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1612,
+      1612
+     ],
+     "b": [
+      1688,
+      1690
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1623,
+      1625
+     ],
+     "b": [
+      1701,
+      1701
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p078",
+   "settled_at": 1798593526,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2115,
+     "sha256": "b5ea72b045c2a4c661900573bab01d19d47a6335d92440ec8acc1595e00b7636"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2118,
+     "sha256": "4210cc293f9503e04c9889885ad280c257330a5b3abee69c0e642f1f0ecf44ed"
+    },
+    {
+     "reader": "r3",
+     "bytes": 44,
+     "sha256": "5cd4d9a9eb609e91bd25f519f044974f7412f2f35fcb16576dcbc6fafa3e0e27"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      70,
+      78
+     ],
+     "b": [
+      70,
+      78
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1164,
+      1171
+     ],
+     "b": [
+      1164,
+      1171
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1286,
+      1293
+     ],
+     "b": [
+      1286,
+      1293
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1349,
+      1365
+     ],
+     "b": [
+      1349,
+      1369
+     ],
+     "answer": "text",
+     "text": "2. Mr LES GEERY",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p079",
+   "settled_at": 1798593526,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 195,
+     "sha256": "245142869f1af95274b8d89622fd0a204489bfd17ab8fc676b89a36dd7567802"
+    },
+    {
+     "reader": "r2",
+     "bytes": 196,
+     "sha256": "27dd225a28d7b042e0bc1985d4d2434f5e20bc603da81503e5e62462868ad78a"
+    },
+    {
+     "reader": "r3",
+     "bytes": 35,
+     "sha256": "d94197ce13fa0f9854b7f0cf88fd5b12ff20a9e6e5aff7e587f9a71811cedbdd"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      26,
+      36
+     ],
+     "b": [
+      26,
+      37
+     ],
+     "answer": "text",
+     "text": "[?36°?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      50,
+      60
+     ],
+     "b": [
+      51,
+      57
+     ],
+     "answer": "text",
+     "text": "[?112°?] [?30?]']",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      74,
+      80
+     ],
+     "b": [
+      71,
+      82
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
