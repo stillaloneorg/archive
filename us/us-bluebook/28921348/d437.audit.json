@@ -1,0 +1,732 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28921348/d437",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p136",
+   "settled_at": 1798638059,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 3932,
+     "sha256": "143d56f98eca524d89cdd3fce99f1c094a7a5faf2462fa7d09c3edaf51317429"
+    },
+    {
+     "reader": "r2",
+     "bytes": 3954,
+     "sha256": "c17aec725498ba6e8ff566cb052cd890d584e65c26e712a999eaf544b213a582"
+    },
+    {
+     "reader": "r3",
+     "bytes": 601,
+     "sha256": "3835ce4fef23884494d63e9bb2257b0d50da42144fb40c045276ce53f2cc562e"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      36,
+      36
+     ],
+     "b": [
+      36,
+      39
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      95,
+      96
+     ],
+     "b": [
+      98,
+      101
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      163,
+      194
+     ],
+     "b": [
+      168,
+      191
+     ],
+     "answer": "text",
+     "text": "| 1 | Shelby, Iowa | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      223,
+      224
+     ],
+     "b": [
+      220,
+      223
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      262,
+      263
+     ],
+     "b": [
+      261,
+      265
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      298,
+      299
+     ],
+     "b": [
+      300,
+      304
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      353,
+      354
+     ],
+     "b": [
+      358,
+      361
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      430,
+      431
+     ],
+     "b": [
+      437,
+      440
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      501,
+      502
+     ],
+     "b": [
+      510,
+      513
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      578,
+      579
+     ],
+     "b": [
+      589,
+      592
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      650,
+      689
+     ],
+     "b": [
+      663,
+      694
+     ],
+     "answer": "text",
+     "text": "| 3 | Alexandria, Virginia | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      725,
+      764
+     ],
+     "b": [
+      730,
+      761
+     ],
+     "answer": "text",
+     "text": "| 3 | Oxford, Pennsylvania | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      793,
+      794
+     ],
+     "b": [
+      790,
+      793
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      863,
+      864
+     ],
+     "b": [
+      862,
+      865
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      934,
+      935
+     ],
+     "b": [
+      935,
+      938
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      996,
+      997
+     ],
+     "b": [
+      999,
+      1002
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1075,
+      1076
+     ],
+     "b": [
+      1080,
+      1083
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1139,
+      1150
+     ],
+     "b": [
+      1146,
+      1155
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1229,
+      1230
+     ],
+     "b": [
+      1234,
+      1237
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1299,
+      1300
+     ],
+     "b": [
+      1306,
+      1309
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1371,
+      1406
+     ],
+     "b": [
+      1380,
+      1408
+     ],
+     "answer": "text",
+     "text": "| 10 | Marshall, Texas | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1445,
+      1446
+     ],
+     "b": [
+      1447,
+      1450
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1518,
+      1519
+     ],
+     "b": [
+      1522,
+      1525
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1597,
+      1598
+     ],
+     "b": [
+      1603,
+      1606
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1674,
+      1675
+     ],
+     "b": [
+      1682,
+      1685
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1753,
+      1754
+     ],
+     "b": [
+      1763,
+      1766
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1819,
+      1820
+     ],
+     "b": [
+      1831,
+      1834
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1897,
+      1898
+     ],
+     "b": [
+      1911,
+      1914
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1966,
+      1977
+     ],
+     "b": [
+      1982,
+      1991
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2047,
+      2058
+     ],
+     "b": [
+      2061,
+      2070
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2133,
+      2144
+     ],
+     "b": [
+      2145,
+      2154
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2198,
+      2246
+     ],
+     "b": [
+      2208,
+      2242
+     ],
+     "answer": "text",
+     "text": "3818] | 18 | Winnipeg, Canada | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2284,
+      2285
+     ],
+     "b": [
+      2280,
+      2283
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2357,
+      2358
+     ],
+     "b": [
+      2355,
+      2358
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2435,
+      2436
+     ],
+     "b": [
+      2435,
+      2438
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2486,
+      2487
+     ],
+     "b": [
+      2488,
+      2492
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2538,
+      2607
+     ],
+     "b": [
+      2543,
+      2617
+     ],
+     "answer": "text",
+     "text": "| 22 | Cleveland, Ohio (Same Folder) | [redacted] | Insufficient Data",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2626,
+      2638
+     ],
+     "b": [
+      2636,
+      2638
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2668,
+      2669
+     ],
+     "b": [
+      2668,
+      2671
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2748,
+      2749
+     ],
+     "b": [
+      2750,
+      2753
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2846,
+      2847
+     ],
+     "b": [
+      2850,
+      2853
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2920,
+      2958
+     ],
+     "b": [
+      2926,
+      2956
+     ],
+     "answer": "text",
+     "text": "| 22 | Rialto, California | [illegible]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2963,
+      2964
+     ],
+     "b": [
+      2961,
+      2965
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3027,
+      3028
+     ],
+     "b": [
+      3028,
+      3031
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3099,
+      3100
+     ],
+     "b": [
+      3102,
+      3105
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3178,
+      3179
+     ],
+     "b": [
+      3183,
+      3186
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3245,
+      3246
+     ],
+     "b": [
+      3252,
+      3255
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3314,
+      3315
+     ],
+     "b": [
+      3323,
+      3326
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3400,
+      3439
+     ],
+     "b": [
+      3411,
+      3450
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3475,
+      3476
+     ],
+     "b": [
+      3486,
+      3489
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3568,
+      3569
+     ],
+     "b": [
+      3581,
+      3584
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3649,
+      3650
+     ],
+     "b": [
+      3664,
+      3667
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3730,
+      3760
+     ],
+     "b": [
+      3747,
+      3779
+     ],
+     "answer": "text",
+     "text": "| [handwritten: Elmendorf AFB,",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3839,
+      3840
+     ],
+     "b": [
+      3858,
+      3862
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p137",
+   "settled_at": 1798499941,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 525,
+     "sha256": "4658bcbae74057184c5112a29a9150858f8809d2b71cb2aa9d0dc593114da61d"
+    },
+    {
+     "reader": "r2",
+     "bytes": 525,
+     "sha256": "4658bcbae74057184c5112a29a9150858f8809d2b71cb2aa9d0dc593114da61d"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
