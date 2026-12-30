@@ -1,0 +1,133 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-342-hs1-416511228-box186-319-1-flying-discs-1949/d044",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p142",
+   "settled_at": 1798635103,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1347,
+     "sha256": "079a2a4af06580b6e8e3387a2238879846600015103cb4eed42ae059abaf76ae"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1298,
+     "sha256": "b4bcdb909a737342930ea6d27694e24f9cb6b4275997c97a6f8c3bc408c0c70e"
+    },
+    {
+     "reader": "r3",
+     "bytes": 66,
+     "sha256": "4e85d44f086077674a2a75e7450d4c36dc0025763d143c341bc9ff7c0c900a9a"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      1200,
+      1228
+     ],
+     "b": [
+      1200,
+      1217
+     ],
+     "answer": "text",
+     "text": "[?Int?] Comeback Cy]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1229,
+      1271
+     ],
+     "b": [
+      1218,
+      1218
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1284,
+      1318
+     ],
+     "b": [
+      1231,
+      1269
+     ],
+     "answer": "text",
+     "text": "Rescinded Per Ltr Hq [?USAF?] dtd 11",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p143",
+   "settled_at": 1798635103,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 88,
+     "sha256": "abff60b45d7f2f46619f5991aa151006599c2353e7dc5d9ffeb084e61cf5c2b0"
+    },
+    {
+     "reader": "r2",
+     "bytes": 83,
+     "sha256": "90f4bd803780aff8fa92d45a8d885f499daa9994954995f62d1b8f78f4897b27"
+    },
+    {
+     "reader": "r3",
+     "bytes": 10,
+     "sha256": "36876a1c368d0c0316cb4d908734ff01b67f42bb00da8439ffa8b3ad1e49516f"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      18,
+      31
+     ],
+     "b": [
+      18,
+      26
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
