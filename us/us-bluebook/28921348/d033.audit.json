@@ -1,0 +1,506 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28921348/d033",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p034",
+   "settled_at": 1798637270,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2235,
+     "sha256": "dbe91a16fd37e82c23c4dc0c068e208df4b07aa36570599c79aa38fe859b6620"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2751,
+     "sha256": "d1c2c8ed0803932766ecb8e676819425f2f7cbeec958b8d9447b3c4457c39ecc"
+    },
+    {
+     "reader": "r3",
+     "bytes": 965,
+     "sha256": "5ffd8bb25f053c4b56dc15874e0a80408ca303c1fe7a756f63433f4012e1dc2b"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      23,
+      63
+     ],
+     "b": [
+      23,
+      65
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      119,
+      119
+     ],
+     "b": [
+      121,
+      142
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      151,
+      157
+     ],
+     "b": [
+      174,
+      203
+     ],
+     "answer": "text",
+     "text": "| A/C | [handwritten: 620]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      210,
+      210
+     ],
+     "b": [
+      256,
+      277
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      232,
+      270
+     ],
+     "b": [
+      299,
+      359
+     ],
+     "answer": "text",
+     "text": "Mexico | [redacted] | Astro (CANOPUS) | [handwritten: 622]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      326,
+      326
+     ],
+     "b": [
+      415,
+      436
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      379,
+      379
+     ],
+     "b": [
+      489,
+      510
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      436,
+      436
+     ],
+     "b": [
+      567,
+      588
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      495,
+      495
+     ],
+     "b": [
+      647,
+      668
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      571,
+      571
+     ],
+     "b": [
+      744,
+      765
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      632,
+      632
+     ],
+     "b": [
+      826,
+      847
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      677,
+      677
+     ],
+     "b": [
+      892,
+      913
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      731,
+      731
+     ],
+     "b": [
+      967,
+      988
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      795,
+      795
+     ],
+     "b": [
+      1052,
+      1073
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      855,
+      855
+     ],
+     "b": [
+      1133,
+      1154
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      909,
+      909
+     ],
+     "b": [
+      1208,
+      1229
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      942,
+      1003
+     ],
+     "b": [
+      1262,
+      1344
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1029,
+      1069
+     ],
+     "b": [
+      1369,
+      1411
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1126,
+      1126
+     ],
+     "b": [
+      1468,
+      1489
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1190,
+      1190
+     ],
+     "b": [
+      1553,
+      1574
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1235,
+      1235
+     ],
+     "b": [
+      1619,
+      1622
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1285,
+      1285
+     ],
+     "b": [
+      1672,
+      1693
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1330,
+      1330
+     ],
+     "b": [
+      1738,
+      1741
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1374,
+      1374
+     ],
+     "b": [
+      1785,
+      1788
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1438,
+      1438
+     ],
+     "b": [
+      1852,
+      1873
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1481,
+      1481
+     ],
+     "b": [
+      1916,
+      1919
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1551,
+      1551
+     ],
+     "b": [
+      1989,
+      2010
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1610,
+      1610
+     ],
+     "b": [
+      2069,
+      2090
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1650,
+      1688
+     ],
+     "b": [
+      2130,
+      2188
+     ],
+     "answer": "text",
+     "text": "[redacted], [redacted] | Astro (VEGA) | [handwritten: 640]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1753,
+      1753
+     ],
+     "b": [
+      2253,
+      2274
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1822,
+      1822
+     ],
+     "b": [
+      2343,
+      2364
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1867,
+      1867
+     ],
+     "b": [
+      2409,
+      2430
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1883,
+      1927
+     ],
+     "b": [
+      2446,
+      2512
+     ],
+     "answer": "text",
+     "text": "Mexico | [redacted] (PHOTO) | Astro (COMET) | [handwritten: 644]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1987,
+      1987
+     ],
+     "b": [
+      2572,
+      2593
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2046,
+      2046
+     ],
+     "b": [
+      2652,
+      2673
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2103,
+      2105
+     ],
+     "b": [
+      2730,
+      2733
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2118,
+      2231
+     ],
+     "b": [
+      2746,
+      2747
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
