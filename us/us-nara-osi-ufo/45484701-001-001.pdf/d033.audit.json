@@ -1,0 +1,199 @@
+{
+ "format": 1,
+ "document": "us-nara-osi-ufo/45484701-001-001.pdf/d033",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p125",
+   "settled_at": 1798591171,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1760,
+     "sha256": "7c2683f3c15b3cbecb590d4e259819186aa646f29f5a4bfa159ff2a9173b2673"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1793,
+     "sha256": "9b79d3743b6c75c6d2241923bb16c7b56d6b46b72d9cb6c6b2ecfc00e8e82e70"
+    },
+    {
+     "reader": "r3",
+     "bytes": 195,
+     "sha256": "c8fa1ee22a6df8a282973cae817710fb31f5c5205e4137b64c85ea9c78338390"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      1406,
+      1406
+     ],
+     "b": [
+      1406,
+      1419
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1415,
+      1415
+     ],
+     "b": [
+      1428,
+      1447
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1465,
+      1497
+     ],
+     "b": [
+      1497,
+      1497
+     ],
+     "answer": "text",
+     "text": "DISTRICT COMMANDER",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1521,
+      1534
+     ],
+     "b": [
+      1521,
+      1521
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1580,
+      1580
+     ],
+     "b": [
+      1567,
+      1619
+     ],
+     "answer": "text",
+     "text": "Declassification Authority: NND 923007",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1612,
+      1707
+     ],
+     "b": [
+      1651,
+      1779
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1721,
+      1760
+     ],
+     "b": [
+      1793,
+      1793
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p126",
+   "settled_at": 1798591171,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2113,
+     "sha256": "8e661160c1ce806b4d09ff4579889313485075d1a92eb37dc21ebbf22e2d33ce"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2118,
+     "sha256": "4210cc293f9503e04c9889885ad280c257330a5b3abee69c0e642f1f0ecf44ed"
+    },
+    {
+     "reader": "r3",
+     "bytes": 14,
+     "sha256": "45e88372203048c7313311e4313a94295bdd49dbca0028b1c70a95bc23a45838"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      70,
+      81
+     ],
+     "b": [
+      70,
+      82
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p127",
+   "settled_at": 1798421281,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 181,
+     "sha256": "dfe1c61f1bcd4a2f80fc73d582051f7ad0dbdb8f6cd5c37e64f2c5ebc31738b5"
+    },
+    {
+     "reader": "r2",
+     "bytes": 181,
+     "sha256": "dfe1c61f1bcd4a2f80fc73d582051f7ad0dbdb8f6cd5c37e64f2c5ebc31738b5"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
