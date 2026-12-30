@@ -1,0 +1,224 @@
+{
+ "format": 1,
+ "document": "us-rg615/00423084_4602d_Air_Intelligence_Service_Squadron_History/d015",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p163",
+   "settled_at": 1798590863,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 589,
+     "sha256": "3a8c8be359edc26fa38bf11801de729536eac294d69a4574d654a1535ac36fdc"
+    },
+    {
+     "reader": "r2",
+     "bytes": 400,
+     "sha256": "88e7b488126faf470ebf1cffa6ce21272f82e3afabf6c791117f4a122e654043"
+    },
+    {
+     "reader": "r3",
+     "bytes": 333,
+     "sha256": "927976a3b1cb3eb873e37a88531a0a5139b3754d3a4506806ccc9b0c99f810a2"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      51
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "answer": "text",
+     "text": "[folio: 11]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      105,
+      190
+     ],
+     "b": [
+      50,
+      106
+     ],
+     "answer": "text",
+     "text": "[illegible] of [illegible] AISS [?Airmen?] [?Eligible?] | [?250?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      201,
+      281
+     ],
+     "b": [
+      117,
+      166
+     ],
+     "answer": "text",
+     "text": "of [?Target?] Base [?Airmen?] Eligible | [?123,390?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      292,
+      370
+     ],
+     "b": [
+      177,
+      213
+     ],
+     "answer": "text",
+     "text": "of [?Target?] Base Candidates | [?659?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      381,
+      452
+     ],
+     "b": [
+      224,
+      255
+     ],
+     "answer": "text",
+     "text": "of [?4602d?] AISS Candidates",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      457,
+      551
+     ],
+     "b": [
+      260,
+      313
+     ],
+     "answer": "text",
+     "text": "[?Number?] of [?4602d?] AISS AOM and [?RU-AOM?] | 12\n[stamp: [?THIS?] [?PAGE?] [?IS?] [?DECLASSIFIED?] [?IAW?] [?EO?] [?13526?]]\n[stamp:",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      583,
+      589
+     ],
+     "b": [
+      345,
+      400
+     ],
+     "answer": "text",
+     "text": "13526]",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p164",
+   "settled_at": 1798590863,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 103,
+     "sha256": "5f1a26796dc64339b65f3ddbd714d3c17fa7999180db6c195426dabfce16c82f"
+    },
+    {
+     "reader": "r2",
+     "bytes": 118,
+     "sha256": "2af74c15894151e0c13fb009e479a04fc1c3b00dc6db7be12c9147887ea73b94"
+    },
+    {
+     "reader": "r3",
+     "bytes": 67,
+     "sha256": "23c1dc0371d7e8ff744471e983e627b0eb7509f7d2f8f41a13b3467fa04b6097"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      11
+     ],
+     "b": [
+      0,
+      2
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      12,
+      26
+     ],
+     "b": [
+      3,
+      11
+     ],
+     "answer": "text",
+     "text": "[folio: 11-A]\n[stamp:",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      58,
+      65
+     ],
+     "b": [
+      43,
+      79
+     ],
+     "answer": "text",
+     "text": "13526]\n[stamp:",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      97,
+      103
+     ],
+     "b": [
+      111,
+      118
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
