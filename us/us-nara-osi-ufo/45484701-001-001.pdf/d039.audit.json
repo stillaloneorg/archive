@@ -1,0 +1,183 @@
+{
+ "format": 1,
+ "document": "us-nara-osi-ufo/45484701-001-001.pdf/d039",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p156",
+   "settled_at": 1798591243,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 868,
+     "sha256": "bc914fbbb1c63e6f14e5f7d21c229ec1c5a76e9b0b59ab376a4f014b20117383"
+    },
+    {
+     "reader": "r2",
+     "bytes": 872,
+     "sha256": "dfecd87432baa0d087e809f95247269efbe23300135a4263ef8ae23d1d48cdb7"
+    },
+    {
+     "reader": "r3",
+     "bytes": 91,
+     "sha256": "85ccf3a66db1a1fff6d848b452bd79d36b3d8799320b14a0439ad5dd7ce5616e"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      13,
+      35
+     ],
+     "b": [
+      13,
+      27
+     ],
+     "answer": "text",
+     "text": "[?5D-OSI/JEM/fmm?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      475,
+      488
+     ],
+     "b": [
+      471,
+      484
+     ],
+     "answer": "text",
+     "text": "T. [?HECKART?],",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      651,
+      663
+     ],
+     "b": [
+      647,
+      647
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      669,
+      689
+     ],
+     "b": [
+      653,
+      653
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      707,
+      721
+     ],
+     "b": [
+      671,
+      671
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      730,
+      731
+     ],
+     "b": [
+      680,
+      727
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p157",
+   "settled_at": 1798591243,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 240,
+     "sha256": "6f068d08d466a7ae94918da7d67f039533be4a31e5a34d2c780e4ecb8b4d5a2d"
+    },
+    {
+     "reader": "r2",
+     "bytes": 341,
+     "sha256": "df7471e90e34b6be46b36bb9ffe6c53e142ba81f5ad6e924d28dcbd11f38a129"
+    },
+    {
+     "reader": "r3",
+     "bytes": 168,
+     "sha256": "fe3f0ef3d1350381f5cb4221c67e77f6746a9791496c14613fd2f559a8e3235e"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      63,
+      177
+     ],
+     "b": [
+      63,
+      220
+     ],
+     "answer": "text",
+     "text": "24-185 135 UNITED STATES AIR [?FORCE?] [?THE?] INSPECTOR [?GENERAL?] JUN 8 8 39 PM '49 OFFICE OF [?SPECIAL?] [?INVESTIGATIONS?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      221,
+      235
+     ],
+     "b": [
+      264,
+      336
+     ],
+     "answer": "text",
+     "text": "1 2 3 4 5 6 7 8 9 10 11 12 JUN -7",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
