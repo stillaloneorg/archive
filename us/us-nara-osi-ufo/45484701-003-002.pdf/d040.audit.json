@@ -1,0 +1,303 @@
+{
+ "format": 1,
+ "document": "us-nara-osi-ufo/45484701-003-002.pdf/d040",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p107",
+   "settled_at": 1798608540,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2578,
+     "sha256": "e36fd37250f803819f53bf5cd0124400c9b39f863f5d962cc1f737a837247498"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2591,
+     "sha256": "125f8113e7b27d21ee695d8fcbfb0afb6ee3a9d752615425381d741981f66519"
+    },
+    {
+     "reader": "r3",
+     "bytes": 265,
+     "sha256": "a059204bf21dae68cdf093a6aed4dd949bbff8857f4a051c6fe402a2661294be"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      70,
+      76
+     ],
+     "b": [
+      70,
+      91
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      426,
+      442
+     ],
+     "b": [
+      441,
+      457
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1992,
+      1998
+     ],
+     "b": [
+      2008,
+      2029
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2012,
+      2086
+     ],
+     "b": [
+      2043,
+      2150
+     ],
+     "answer": "text",
+     "text": "16—55569-1 ☆ U. S. GOVERNMENT PRINTING OFFICE : 1950 O—918331",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2099,
+      2112
+     ],
+     "b": [
+      2163,
+      2167
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2133,
+      2143
+     ],
+     "b": [
+      2188,
+      2198
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2175,
+      2182
+     ],
+     "b": [
+      2230,
+      2243
+     ],
+     "answer": "text",
+     "text": "[?a?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2307,
+      2310
+     ],
+     "b": [
+      2368,
+      2371
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2338,
+      2351
+     ],
+     "b": [
+      2399,
+      2411
+     ],
+     "answer": "text",
+     "text": "[?24-?] 185 -309]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2428,
+      2461
+     ],
+     "b": [
+      2488,
+      2488
+     ],
+     "answer": "text",
+     "text": "[stamp: [illegible] [?20?] [?DEC?] 1951]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2514,
+      2539
+     ],
+     "b": [
+      2537,
+      2561
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2540,
+      2578
+     ],
+     "b": [
+      2562,
+      2591
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p108",
+   "settled_at": 1798608540,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 3303,
+     "sha256": "71c613bf7366cb9b283cdb757e956074ca84d5fd7ce86c30502b605b10a85ed4"
+    },
+    {
+     "reader": "r2",
+     "bytes": 3347,
+     "sha256": "c27498e4712c6d02897fc5092a69fb0fbc73defc87e61249fb3a91021aa93ed1"
+    },
+    {
+     "reader": "r3",
+     "bytes": 57,
+     "sha256": "508cf20486c7907c6a588c63d3ac47b2a17de93328e0fd977236508641616366"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      71,
+      77
+     ],
+     "b": [
+      71,
+      92
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      167,
+      168
+     ],
+     "b": [
+      182,
+      185
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      174,
+      175
+     ],
+     "b": [
+      191,
+      191
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3149,
+      3155
+     ],
+     "b": [
+      3176,
+      3197
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3239,
+      3265
+     ],
+     "b": [
+      3279,
+      3279
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3303,
+      3303
+     ],
+     "b": [
+      3317,
+      3347
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
