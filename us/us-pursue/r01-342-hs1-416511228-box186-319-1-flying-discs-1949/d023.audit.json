@@ -1,0 +1,88 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-342-hs1-416511228-box186-319-1-flying-discs-1949/d023",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p067",
+   "settled_at": 1798634886,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 703,
+     "sha256": "8a7aade593b74fe54ccdb7b76ffe0289ed6f30b4cc4e12979072acac4cd173ca"
+    },
+    {
+     "reader": "r2",
+     "bytes": 698,
+     "sha256": "0194f8b5b52663495fa2abd2771c69907fca2dbb3f25cbf22aa278929630efcd"
+    },
+    {
+     "reader": "r3",
+     "bytes": 43,
+     "sha256": "1b173e1f5e9e1c8fd4c1f5440358b1ba922cb618e11d896ce5d1adc689d2760c"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      155,
+      199
+     ],
+     "b": [
+      155,
+      195
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p068",
+   "settled_at": 1798440253,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 67,
+     "sha256": "67716e5cc4fd56208d1b560bb5cafb6dac7fb71033ae22eebed3fcf9e1efb3d6"
+    },
+    {
+     "reader": "r2",
+     "bytes": 66,
+     "sha256": "15fe5df883cecaefe3302f8306790eee5e73da55f203b620c953fe54901a478e"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
