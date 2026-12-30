@@ -1,0 +1,132 @@
+{
+ "format": 1,
+ "document": "us-nara-osi-ufo/45484701-003-002.pdf/d007",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p014",
+   "settled_at": 1798596261,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2688,
+     "sha256": "333732e90112726f7d8acbae7fcd23941f043793c4eade788b7b0d1e7cf1591e"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2747,
+     "sha256": "30201ee353fdd3c1ba44abbdf4e78f4459ece3312577915885867917486b390d"
+    },
+    {
+     "reader": "r3",
+     "bytes": 39,
+     "sha256": "29e9e95034dcb638994b6b8540bff704bd17de7b8cbb57aa1931bee2ada769af"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      2634,
+      2643
+     ],
+     "b": [
+      2633,
+      2641
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2657,
+      2664
+     ],
+     "b": [
+      2655,
+      2716
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2671,
+      2678
+     ],
+     "b": [
+      2723,
+      2738
+     ],
+     "answer": "text",
+     "text": "[illegible] [?4?]",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p015",
+   "settled_at": 1798596261,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 75,
+     "sha256": "b20a77bec8442499930c71193ad582b14a537bd5e90f7f479af1b53f0ecc2fcd"
+    },
+    {
+     "reader": "r2",
+     "bytes": 146,
+     "sha256": "3e5033aecd97b65c89c588b9ad9133a8aeb77edf51298020f261e3ad50cf43a5"
+    },
+    {
+     "reader": "r3",
+     "bytes": 80,
+     "sha256": "8211fd5dc6d33cbbb0c0611f04be8ad65a691c9c438527aea4bb27522a43a80b"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      69,
+      74
+     ],
+     "b": [
+      69,
+      146
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
