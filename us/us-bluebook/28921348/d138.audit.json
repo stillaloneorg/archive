@@ -1,0 +1,124 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28921348/d138",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p141",
+   "settled_at": 1798638092,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 3276,
+     "sha256": "30155f48acdbae28b013eaed121968b6fc3f572d302c05ba9f923cc82096ec11"
+    },
+    {
+     "reader": "r2",
+     "bytes": 3235,
+     "sha256": "a27758b2748309e90bda67fe6ede4b270ba77e66669bd42c7014e01b0d83b4ae"
+    },
+    {
+     "reader": "r3",
+     "bytes": 117,
+     "sha256": "83102fb671745e7f9a65e5f6c6e08600bb09fe2e4be68953e34dc3336128541d"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      1602,
+      1634
+     ],
+     "b": [
+      1602,
+      1603
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1676,
+      1686
+     ],
+     "b": [
+      1645,
+      1656
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1872,
+      1924
+     ],
+     "b": [
+      1842,
+      1843
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1941,
+      1961
+     ],
+     "b": [
+      1860,
+      1920
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p142",
+   "settled_at": 1798499962,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 864,
+     "sha256": "fdfc70ef936bb59c5d976e56c6a6ccd7b51740c5c1011a47052339a18a9592ad"
+    },
+    {
+     "reader": "r2",
+     "bytes": 864,
+     "sha256": "fdfc70ef936bb59c5d976e56c6a6ccd7b51740c5c1011a47052339a18a9592ad"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
