@@ -1,0 +1,590 @@
+{
+ "format": 1,
+ "document": "us-nara-osi-ufo/45484701-002-004.pdf/d005",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  },
+  "r2": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p017",
+   "settled_at": 1798595488,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1279,
+     "sha256": "635378c947f7b933b24b0b1ea8dcc610db130398f76d2b316f03406951e650e0"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1297,
+     "sha256": "13e32eff249689e5e1abbe5a1a262b975ab36b0a18695354d1a137462a927365"
+    },
+    {
+     "reader": "r3",
+     "bytes": 120,
+     "sha256": "28f3a093b139a4ed57ccab5a7f0c1559004773a53eb2f8680ffea55eb70b39a3"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      791,
+      812
+     ],
+     "b": [
+      791,
+      791
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      844,
+      844
+     ],
+     "b": [
+      823,
+      844
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      870,
+      870
+     ],
+     "b": [
+      870,
+      909
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1026,
+      1029
+     ],
+     "b": [
+      1065,
+      1068
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1075,
+      1121
+     ],
+     "b": [
+      1114,
+      1119
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1220,
+      1220
+     ],
+     "b": [
+      1218,
+      1273
+     ],
+     "answer": "text",
+     "text": "[handwritten: File [illegible]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1234,
+      1279
+     ],
+     "b": [
+      1287,
+      1297
+     ],
+     "answer": "text",
+     "text": "1949]",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p018",
+   "settled_at": 1798595488,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 81,
+     "sha256": "dee8d04a9ed948eae30abd72d2ecf8861a9a476f735b55f03809bf97158ce6bf"
+    },
+    {
+     "reader": "r2",
+     "bytes": 153,
+     "sha256": "71f250ecf5bca2ae6711ac66a5efa75c156f7a8564513fa9f6da6c07629d51fa"
+    },
+    {
+     "reader": "r3",
+     "bytes": 162,
+     "sha256": "f88b3a6b05f773a3ab71e66b963e0eae050c96c950f1c7be18ef64875b4157bf"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      81
+     ],
+     "b": [
+      0,
+      153
+     ],
+     "answer": "text",
+     "text": "Declassification Authority: NND 923007\n[stamp: OUT 10 [?AUG?] 1949 SECURITY DIV. OSI 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24]",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p019",
+   "settled_at": 1798595488,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2747,
+     "sha256": "eaef0b9e224803f1c53cda567fa3ee44a6a4bf550a1c6d9ab624d5fffb42137b"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2763,
+     "sha256": "a278a7491e7c01d7bb1cd8b93dd373754b0c97a12782c40931ca683e652fe0d6"
+    },
+    {
+     "reader": "r3",
+     "bytes": 117,
+     "sha256": "6ceaa6ba7887fc701cc6bea5e493693a8cb5c29752bd6fc1ef9f108ee87dbe6d"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      1399,
+      1406
+     ],
+     "b": [
+      1399,
+      1406
+     ],
+     "answer": "text",
+     "text": "[?Gamow?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2512,
+      2554
+     ],
+     "b": [
+      2512,
+      2562
+     ],
+     "answer": "text",
+     "text": "[?A.E.C?]. [?personnel?] who had seen these",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2567,
+      2567
+     ],
+     "b": [
+      2575,
+      2614
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2648,
+      2653
+     ],
+     "b": [
+      2695,
+      2708
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2708,
+      2747
+     ],
+     "b": [
+      2763,
+      2763
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p020",
+   "settled_at": 1798595488,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 3168,
+     "sha256": "afd7e7c9e9e7369777816b562dba20e12d51319ed56af99cac82cc36b18c1839"
+    },
+    {
+     "reader": "r2",
+     "bytes": 3177,
+     "sha256": "f8c105c3c7bf720c053d1d43d15392b5835a56d31d393e73defa7dcf0d520216"
+    },
+    {
+     "reader": "r3",
+     "bytes": 27,
+     "sha256": "5430e4ec8a3b5c08e263159a7011039bf0391a9c23d54301f1869b6d641afd08"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      1175,
+      1185
+     ],
+     "b": [
+      1175,
+      1185
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2442,
+      2446
+     ],
+     "b": [
+      2442,
+      2446
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2520,
+      2530
+     ],
+     "b": [
+      2520,
+      2526
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3130,
+      3130
+     ],
+     "b": [
+      3126,
+      3139
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p021",
+   "settled_at": 1798424839,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2484,
+     "sha256": "0cc08730cb020f323ef70213d773aa55c2c38fa54a467f25b238283d67c43fc2"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2484,
+     "sha256": "0cc08730cb020f323ef70213d773aa55c2c38fa54a467f25b238283d67c43fc2"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p022",
+   "settled_at": 1798595488,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 911,
+     "sha256": "348aa704d5041bb2862401f1f31f9cabefe82568e487e2556f900ff309f3ad9c"
+    },
+    {
+     "reader": "r2",
+     "bytes": 893,
+     "sha256": "55c5770d2d18ff2cb058662c33cd452e19ec1259d8fc450c441a1ee2113e4b53"
+    },
+    {
+     "reader": "r3",
+     "bytes": 168,
+     "sha256": "e0398835b6207910d04866c3206c9fac2a079dad5ce585558713968f676bd759"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      171,
+      204
+     ],
+     "b": [
+      171,
+      202
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      224,
+      227
+     ],
+     "b": [
+      222,
+      223
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      249,
+      252
+     ],
+     "b": [
+      245,
+      246
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      271,
+      274
+     ],
+     "b": [
+      265,
+      266
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      318,
+      353
+     ],
+     "b": [
+      310,
+      343
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      388,
+      411
+     ],
+     "b": [
+      378,
+      399
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      631,
+      638
+     ],
+     "b": [
+      619,
+      624
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      717,
+      756
+     ],
+     "b": [
+      703,
+      740
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      791,
+      815
+     ],
+     "b": [
+      775,
+      797
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p023",
+   "settled_at": 1798595488,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 632,
+     "sha256": "d5ceb20d790bbd4aa27aaee0c994d60f0e5c308f64bb00000f05b55e1a0433c9"
+    },
+    {
+     "reader": "r2",
+     "bytes": 616,
+     "sha256": "9866fc804e42e5aebf9181e6fcfdea3a7f24a7aebf246bef9eedc6fdd5afa0c8"
+    },
+    {
+     "reader": "r3",
+     "bytes": 177,
+     "sha256": "60b0f65ca1ac17aa953f7a18b3cd5f30960335ac49fa4b5bfdb41b31b9b00508"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      151,
+      161
+     ],
+     "b": [
+      151,
+      159
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      254,
+      257
+     ],
+     "b": [
+      252,
+      253
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      271,
+      349
+     ],
+     "b": [
+      267,
+      339
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      360,
+      376
+     ],
+     "b": [
+      350,
+      364
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      401,
+      450
+     ],
+     "b": [
+      389,
+      436
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      485,
+      508
+     ],
+     "b": [
+      471,
+      492
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
