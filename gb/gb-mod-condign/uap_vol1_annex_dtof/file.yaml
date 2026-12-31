@@ -1,0 +1,189 @@
+{
+ "file": "gb-mod-condign/uap_vol1_annex_dtof",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/gb-mod-condign/uap_vol1_annex_dtof.yaml",
+  "commit": "24ee59099a927065c2914d035013b22e5b99acc7",
+  "blob": "3b7d4e8d10865a8045cf72554ad0308666ce7151"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/gb-mod-condign/uap_vol1_annex_dtof/p001",
+   "sha256": "51c6e759475c9c1a3927fa049e2d5d69871d19cf67dc37d1f1164df929dff55c",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/gb-mod-condign/uap_vol1_annex_dtof/p002",
+   "sha256": "be37c100d6da67e5053cd42384e4536c060bfce46ebe364bf866adfa245ab26e",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/gb-mod-condign/uap_vol1_annex_dtof/p003",
+   "sha256": "90e3261d895dc5c72e38dfdee82bcf9655559c9f3f1650188b9df5dcf3728d54",
+   "text": "publish"
+  },
+  {
+   "page": "p004",
+   "position": 4,
+   "scan": "shown",
+   "address": "scans/gb-mod-condign/uap_vol1_annex_dtof/p004",
+   "sha256": "4e9e52bb4d973dcf265afee7b13f02ad58013aa2c5f9a1233c76ee53e39d4076",
+   "text": "publish"
+  },
+  {
+   "page": "p005",
+   "position": 5,
+   "scan": "shown",
+   "address": "scans/gb-mod-condign/uap_vol1_annex_dtof/p005",
+   "sha256": "a2c25e2a9b695b02680bb11a64ae720f8ef7ba68028ae23c6b42626db328d541",
+   "text": "publish"
+  },
+  {
+   "page": "p006",
+   "position": 6,
+   "scan": "shown",
+   "address": "scans/gb-mod-condign/uap_vol1_annex_dtof/p006",
+   "sha256": "ec843e05262e54d184c67f370736d8405b417163042a397c1e971e7dcdec1ea9",
+   "text": "publish"
+  },
+  {
+   "page": "p007",
+   "position": 7,
+   "scan": "shown",
+   "address": "scans/gb-mod-condign/uap_vol1_annex_dtof/p007",
+   "sha256": "c5f9f76cd9fd9223156bebdea565dbf9f1b63f4601cfa76195a5f927caa8fa69",
+   "text": "publish"
+  },
+  {
+   "page": "p008",
+   "position": 8,
+   "scan": "shown",
+   "address": "scans/gb-mod-condign/uap_vol1_annex_dtof/p008",
+   "sha256": "08bda0748cbb1c2d5a8382032135a26a43838be2d9989b757f0884a2da4dcbab",
+   "text": "publish"
+  },
+  {
+   "page": "p009",
+   "position": 9,
+   "scan": "shown",
+   "address": "scans/gb-mod-condign/uap_vol1_annex_dtof/p009",
+   "sha256": "7c81aceeb7acf87cc0e87345d8a062d76d4dd091688fe74d4ae950f6fcee0ed1",
+   "text": "publish"
+  },
+  {
+   "page": "p010",
+   "position": 10,
+   "scan": "shown",
+   "address": "scans/gb-mod-condign/uap_vol1_annex_dtof/p010",
+   "sha256": "829db0da006368aec14e27b80a8f9041f1725bdc8a4a7547e23f2053b39e3fb4",
+   "text": "publish"
+  },
+  {
+   "page": "p011",
+   "position": 11,
+   "scan": "shown",
+   "address": "scans/gb-mod-condign/uap_vol1_annex_dtof/p011",
+   "sha256": "5bf866e5d823e5dcd7b6dd25a807f6823f3870d9634c023aedb62a2ff8b41097",
+   "text": "publish"
+  },
+  {
+   "page": "p012",
+   "position": 12,
+   "scan": "shown",
+   "address": "scans/gb-mod-condign/uap_vol1_annex_dtof/p012",
+   "sha256": "f936b01f6059ddcb6f74440e9150e289a22ac43115664db0d0e2d295d9414ef6",
+   "text": "publish"
+  },
+  {
+   "page": "p013",
+   "position": 13,
+   "scan": "shown",
+   "address": "scans/gb-mod-condign/uap_vol1_annex_dtof/p013",
+   "sha256": "3620343dc109b1a4c7bccb77129897d191e31e2b4cd50701755f8630d2a57ce2",
+   "text": "publish"
+  },
+  {
+   "page": "p014",
+   "position": 14,
+   "scan": "shown",
+   "address": "scans/gb-mod-condign/uap_vol1_annex_dtof/p014",
+   "sha256": "fcd2c98109c1d5e789158b38f6eaf5ec0904ffc35fba319d7d98d4da53046e94",
+   "text": "publish"
+  },
+  {
+   "page": "p015",
+   "position": 15,
+   "scan": "shown",
+   "address": "scans/gb-mod-condign/uap_vol1_annex_dtof/p015",
+   "sha256": "874ecb027d663c924e0c1637bb48fb0cef6749cecb832742eb2fdbfbf5c49f81",
+   "text": "publish"
+  },
+  {
+   "page": "p016",
+   "position": 16,
+   "scan": "shown",
+   "address": "scans/gb-mod-condign/uap_vol1_annex_dtof/p016",
+   "sha256": "79af6521e854ff6061b9e6c5cfe581e297ebbda1da5a7c81f7449fe5e48fba22",
+   "text": "publish"
+  },
+  {
+   "page": "p017",
+   "position": 17,
+   "scan": "shown",
+   "address": "scans/gb-mod-condign/uap_vol1_annex_dtof/p017",
+   "sha256": "2cea3039ab604890421adc0e00854514e1560c01a3130539a72c88c3fc207295",
+   "text": "publish"
+  },
+  {
+   "page": "p018",
+   "position": 18,
+   "scan": "shown",
+   "address": "scans/gb-mod-condign/uap_vol1_annex_dtof/p018",
+   "sha256": "0a1a679fdd058eb5005edba24e13bff748287f45a5037335053673fa67f41182",
+   "text": "publish"
+  },
+  {
+   "page": "p019",
+   "position": 19,
+   "scan": "shown",
+   "address": "scans/gb-mod-condign/uap_vol1_annex_dtof/p019",
+   "sha256": "1f54952bd291cc2afb263877948d8b12402f73a8f0a379a434e726ad6b2e28cf",
+   "text": "publish"
+  },
+  {
+   "page": "p020",
+   "position": 20,
+   "scan": "shown",
+   "address": "scans/gb-mod-condign/uap_vol1_annex_dtof/p020",
+   "sha256": "e08d4c976c8ca6a497967926e998f8c0afe89aa12b498e4e2ca14cd8408ede24",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 16
+  },
+  {
+   "document": "d002",
+   "first": 17,
+   "last": 18
+  },
+  {
+   "document": "d003",
+   "first": 19,
+   "last": 20
+  }
+ ],
+ "retired": []
+}
