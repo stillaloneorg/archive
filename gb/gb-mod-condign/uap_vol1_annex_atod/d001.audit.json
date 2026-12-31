@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "document": "gb-mod-condign/uap_vol1_annex_atod/d001",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "settled_at": 1798714288,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1478,
+     "sha256": "e9606dfee6a5f7ae9c3b6c2e6b71b8c896259443869b7bbde2e98c9c41c05b19"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1478,
+     "sha256": "e9606dfee6a5f7ae9c3b6c2e6b71b8c896259443869b7bbde2e98c9c41c05b19"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
