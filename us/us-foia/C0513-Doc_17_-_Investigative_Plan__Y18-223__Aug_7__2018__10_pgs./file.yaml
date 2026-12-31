@@ -1,0 +1,134 @@
+{
+ "file": "us-foia/C0513-Doc_17_-_Investigative_Plan__Y18-223__Aug_7__2018__10_pgs.",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-foia/C0513-Doc_17_-_Investigative_Plan__Y18-223__Aug_7__2018__10_pgs..yaml",
+  "commit": "bc216b4c526b0ff30d8e177cecf2f23ab76d747a",
+  "blob": "d1181f46de5cb602e6dbfe135c215fff136454db"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_17_-_Investigative_Plan__Y18-223__Aug_7__2018__10_pgs./p001",
+   "sha256": "c40df545bcaedba00c4d4c23052473377444faa37ff5d6c65bce23890836d7d3",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_17_-_Investigative_Plan__Y18-223__Aug_7__2018__10_pgs./p002",
+   "sha256": "a99dc12d197ebd26f2703ca6f6dea4495e2164663d3614d341a8499eae4d2f04",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_17_-_Investigative_Plan__Y18-223__Aug_7__2018__10_pgs./p003",
+   "sha256": "2c2c5bfd2e7c8e7c199bd6e1171a528526d5f52eb2ee72a81eaf8763e77ec3da",
+   "text": "publish"
+  },
+  {
+   "page": "p004",
+   "position": 4,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_17_-_Investigative_Plan__Y18-223__Aug_7__2018__10_pgs./p004",
+   "sha256": "3cd2a953ee65afc52ab8d963e3efbb00613b03c35bffc6f7d901d0b7b50bf048",
+   "text": "publish"
+  },
+  {
+   "page": "p005",
+   "position": 5,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_17_-_Investigative_Plan__Y18-223__Aug_7__2018__10_pgs./p005",
+   "sha256": "38380b65e8e1e04686ab34c7e32d7e3b2fc952f6965c0094d731063bc656eb31",
+   "text": "publish"
+  },
+  {
+   "page": "p006",
+   "position": 6,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_17_-_Investigative_Plan__Y18-223__Aug_7__2018__10_pgs./p006",
+   "sha256": "4cce3acb5986723c2525e800c381d4bf8c642cd8433a19e6a650db8664d68ca9",
+   "text": "publish"
+  },
+  {
+   "page": "p007",
+   "position": 7,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_17_-_Investigative_Plan__Y18-223__Aug_7__2018__10_pgs./p007",
+   "sha256": "1a5a60d2755179d0e06eaff50205b7d250233159811ff622b0f84ea52370485a",
+   "text": "publish"
+  },
+  {
+   "page": "p008",
+   "position": 8,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_17_-_Investigative_Plan__Y18-223__Aug_7__2018__10_pgs./p008",
+   "sha256": "cdd03f0d16a6a1d79610e0641a8d6f76d1531a57eae170063f141097fe2e7480",
+   "text": "publish"
+  },
+  {
+   "page": "p009",
+   "position": 9,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_17_-_Investigative_Plan__Y18-223__Aug_7__2018__10_pgs./p009",
+   "sha256": "367e5095a48f5dcb83fc90a9a1b6111120c616b51a97b1b153bdc646f2a109ef",
+   "text": "publish"
+  },
+  {
+   "page": "p010",
+   "position": 10,
+   "scan": "shown",
+   "address": "scans/us-foia/C0513-Doc_17_-_Investigative_Plan__Y18-223__Aug_7__2018__10_pgs./p010",
+   "sha256": "0ed4f6aae30685f82752d9f1e4e20a91ef0d4b007d4bb34473de0bcd3292c016",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 1
+  },
+  {
+   "document": "d002",
+   "first": 2,
+   "last": 2
+  },
+  {
+   "document": "d003",
+   "first": 3,
+   "last": 4
+  },
+  {
+   "document": "d004",
+   "first": 5,
+   "last": 6
+  },
+  {
+   "document": "d005",
+   "first": 7,
+   "last": 7
+  },
+  {
+   "document": "d006",
+   "first": 8,
+   "last": 8
+  },
+  {
+   "document": "d007",
+   "first": 9,
+   "last": 9
+  },
+  {
+   "document": "d008",
+   "first": 10,
+   "last": 10
+  }
+ ],
+ "retired": []
+}
