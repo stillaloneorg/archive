@@ -1,0 +1,1458 @@
+{
+ "file": "us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf.yaml",
+  "commit": "d96f046599b9422b77e645f6942737aaa8af1472",
+  "blob": "5f1bddfa7c76e1498f8a8b4572845aab03c3654e"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p001",
+   "sha256": "d012426d6f6aeaebd782699adcb7fc6d71806acbfff5877b60be133f745ec2e8",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p002",
+   "sha256": "2b38ca8b57259391b5d8879193688d4a6f9d9cd19ca2c2a5020a08ca3468b845",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p003",
+   "sha256": "907897b038245956539c982c6edbc67276bab7c58171373138c4db6338c96641",
+   "text": "publish"
+  },
+  {
+   "page": "p004",
+   "position": 4,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p004",
+   "sha256": "0ff2ea1dd8616852e2b04ef8d87d86f691af4de68a82b218ced2e42e54b8db9b",
+   "text": "publish"
+  },
+  {
+   "page": "p005",
+   "position": 5,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p005",
+   "sha256": "c2c50bf900be9c24a3ed8deae587acad43ce79381dcd286da6efc6133d95829d",
+   "text": "publish"
+  },
+  {
+   "page": "p006",
+   "position": 6,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p006",
+   "sha256": "0bab8af3e9b7fea3b7f6edbd4d7524aa61bf5fe1b3e2c9e8bb10834ca9a03541",
+   "text": "publish"
+  },
+  {
+   "page": "p007",
+   "position": 7,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p007",
+   "sha256": "b180744daea6593063f7e7d59bd979f7ab19e6025685f72e393926f0bdcb1af8",
+   "text": "publish"
+  },
+  {
+   "page": "p008",
+   "position": 8,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p008",
+   "sha256": "01ac5722d5ee2fbd08c15860d44bceb5bcc93968ea1770f514260b82e0dc849e",
+   "text": "publish"
+  },
+  {
+   "page": "p009",
+   "position": 9,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p009",
+   "sha256": "193739565ca8db6b8fcbc26bd272b4c63fbb658773dd623075acf55b16e72d1b",
+   "text": "publish"
+  },
+  {
+   "page": "p010",
+   "position": 10,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p010",
+   "sha256": "87ed81fb899e6ed60ac5e230e1d5d61272695d4cb3b7ff5ccd9f2114f489e70c",
+   "text": "publish"
+  },
+  {
+   "page": "p011",
+   "position": 11,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p011",
+   "sha256": "6f4be1e4389aa83d16335eef3c76199b9063e457f92a39b92b3b8e0128570ee5",
+   "text": "publish"
+  },
+  {
+   "page": "p012",
+   "position": 12,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p012",
+   "sha256": "e351ebebb2ffaca7ceae77837ee571235979c040fd34ab4529ee4af7b22cff1f",
+   "text": "publish"
+  },
+  {
+   "page": "p013",
+   "position": 13,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p013",
+   "sha256": "6941084947df1713a076a94bb19883b2138814f4005295dc7bf5e11be288947b",
+   "text": "publish"
+  },
+  {
+   "page": "p014",
+   "position": 14,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p014",
+   "sha256": "6ebab6df9f4925a191246aa9bbab6210578302721f2c60e814aedcd1cedd4fb7",
+   "text": "publish"
+  },
+  {
+   "page": "p015",
+   "position": 15,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p015",
+   "sha256": "8cfd5a05da3f69054de23d0944c7d88ff4d8f11b909bc411ffb63d9fa67ab6e9",
+   "text": "publish"
+  },
+  {
+   "page": "p016",
+   "position": 16,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p016",
+   "sha256": "b94860e6019e01d8a7be68ce406891ea963eea2b5d79fbc1014cc1ba36649ecf",
+   "text": "publish"
+  },
+  {
+   "page": "p017",
+   "position": 17,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p017",
+   "sha256": "cd59e5dacdca29f0890f500219cf5f87d7341d0a4c97ccc01f7df7ecb6708049",
+   "text": "publish"
+  },
+  {
+   "page": "p018",
+   "position": 18,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p018",
+   "sha256": "ec8a87b68c684c6c05948dfb588ebf9721d257b15f40f921bcfafdf26b793e6f",
+   "text": "publish"
+  },
+  {
+   "page": "p019",
+   "position": 19,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p019",
+   "sha256": "22a2d1773360d2eb0054c800f170e07c1b870c25fe47bcdde4782d96d2f86fd8",
+   "text": "publish"
+  },
+  {
+   "page": "p020",
+   "position": 20,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p020",
+   "sha256": "f88f9df22b609b4bfeb68f5418a3b3e1b708a513e7b7f5f8e790ddcac7c90b4d",
+   "text": "publish"
+  },
+  {
+   "page": "p021",
+   "position": 21,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p021",
+   "sha256": "dc57f65b96ef14d97ca902dcbf1c1565cb0af6c305794665a3ec4385647eead0",
+   "text": "publish"
+  },
+  {
+   "page": "p022",
+   "position": 22,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p022",
+   "sha256": "b4971e4b34f70f1ba82902c99fb50f806c6586264ae425a4ead06470037b001c",
+   "text": "publish"
+  },
+  {
+   "page": "p023",
+   "position": 23,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p023",
+   "sha256": "b403d23558e7b215f576a4b9c2d82c1587ba1b0dd5360487972d6ff90ce732e2",
+   "text": "publish"
+  },
+  {
+   "page": "p024",
+   "position": 24,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p024",
+   "sha256": "54063a2054090d7ea43c23972763a3ab254900521a3fc4cec52c45d290a0ba64",
+   "text": "publish"
+  },
+  {
+   "page": "p025",
+   "position": 25,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p025",
+   "sha256": "943020dd6db573096fd7ede9bcc6b0401e035f82226654b6698ddd6b601564ee",
+   "text": "publish"
+  },
+  {
+   "page": "p026",
+   "position": 26,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p026",
+   "sha256": "af4537eb3ac97ce374b9b1270e38b7126facbffed0232cbdc5598a1c02a67bfb",
+   "text": "publish"
+  },
+  {
+   "page": "p027",
+   "position": 27,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p027",
+   "sha256": "562d2f5380f7620d8b8bc2343b5636783dc553d4dd803ec12a49b1d865c20054",
+   "text": "publish"
+  },
+  {
+   "page": "p028",
+   "position": 28,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p028",
+   "sha256": "4b4c8df285b99c6546fdbfbf5970a703dce43a70046a638d235ee1765a2d2fa1",
+   "text": "publish"
+  },
+  {
+   "page": "p029",
+   "position": 29,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p029",
+   "sha256": "6d734f5f5de0e63b33491cb98a1564133946c0c9c37c7fc8a0603baf48b03085",
+   "text": "publish"
+  },
+  {
+   "page": "p030",
+   "position": 30,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p030",
+   "sha256": "52e1de9b4ff261e3939fc1929f15e704b64ff8b2ab10373ed1e058b895fd439e",
+   "text": "publish"
+  },
+  {
+   "page": "p031",
+   "position": 31,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p031",
+   "sha256": "458647a4d08568ed0e24d34592bb2a2d4e206e43674b910d2d213de87971d7e0",
+   "text": "publish"
+  },
+  {
+   "page": "p032",
+   "position": 32,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p032",
+   "sha256": "f7f9641e04b47701f10a46291bfe15a7d977dd70b72532de8a5ec8ecdf624e3d",
+   "text": "publish"
+  },
+  {
+   "page": "p033",
+   "position": 33,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p033",
+   "sha256": "b4b01993632ef504654719c32bb3ff79a605a29ecfe84f16270a7397b3dbd118",
+   "text": "publish"
+  },
+  {
+   "page": "p034",
+   "position": 34,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p034",
+   "sha256": "e07424f0a200f57d79d35593e09b247586f59031de59657f1ad552bfcff1e2ef",
+   "text": "publish"
+  },
+  {
+   "page": "p035",
+   "position": 35,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p035",
+   "sha256": "4ef63bd9d6faf91cc0ec4a578e12e2738c2fe7db13c1db64c8ef598d97390550",
+   "text": "publish"
+  },
+  {
+   "page": "p036",
+   "position": 36,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p036",
+   "sha256": "49eaf7daef786a021eed2d706816603797f4444af09a335ae748bc4f91df331f",
+   "text": "publish"
+  },
+  {
+   "page": "p037",
+   "position": 37,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p037",
+   "sha256": "c67ece8ebfbaac3b0f27687e9453734f892b96c6e311a8db3395e8ee3d97fc36",
+   "text": "publish"
+  },
+  {
+   "page": "p038",
+   "position": 38,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p038",
+   "sha256": "31f5b7407d20a88fccba33ce8e756c28ade9d36d320952f619327c32c8505c18",
+   "text": "publish"
+  },
+  {
+   "page": "p039",
+   "position": 39,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p039",
+   "sha256": "43e2749d1469c4284b26472ff9c563c4383171a934609c35d92d74750c915386",
+   "text": "publish"
+  },
+  {
+   "page": "p040",
+   "position": 40,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p040",
+   "sha256": "c21b290aa0abe806f902d0b5eaf36ab2b092f5295fb99e4f223487de39c952fc",
+   "text": "publish"
+  },
+  {
+   "page": "p041",
+   "position": 41,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p041",
+   "sha256": "72e34432a5e2e494cb76223f200f116856f5f1097f8ee36ac1685ea7f98a13c1",
+   "text": "publish"
+  },
+  {
+   "page": "p042",
+   "position": 42,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p042",
+   "sha256": "2c61cf4d6b3c32618339458692e5d59271b887455a9af9c3de91610e25d6d843",
+   "text": "publish"
+  },
+  {
+   "page": "p043",
+   "position": 43,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p043",
+   "sha256": "5d330202f2fb063addf6158d250c23342a3d9f37554d16b3d25499e01e6f9a66",
+   "text": "publish"
+  },
+  {
+   "page": "p044",
+   "position": 44,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p044",
+   "sha256": "27a5ab50138ac975069952e085e22068a56dbc35be97d713192236ab463abe52",
+   "text": "publish"
+  },
+  {
+   "page": "p045",
+   "position": 45,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p045",
+   "sha256": "84fd642e18bfcde2dd2da284d3602cd2bd1cc1ffe37ca061cbfaf8edb4ccbddd",
+   "text": "publish"
+  },
+  {
+   "page": "p046",
+   "position": 46,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p046",
+   "sha256": "ad11c84525c8b2a656aacc5120b015597018d161dd379ee0e549953f93617920",
+   "text": "publish"
+  },
+  {
+   "page": "p047",
+   "position": 47,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p047",
+   "sha256": "4f06840d38cdd724388a9243fd017bfffecc80a42734fda44b24db2685728559",
+   "text": "publish"
+  },
+  {
+   "page": "p048",
+   "position": 48,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p048",
+   "sha256": "f2fbc78eff07f46c0fa4ad75e10abbf420fb4b84df7af897c5b1c9d08bcd9901",
+   "text": "publish"
+  },
+  {
+   "page": "p049",
+   "position": 49,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p049",
+   "sha256": "365ca83171c827717cac2ad52a086983952a3786fb1376ddf1fe71ca07765dc3",
+   "text": "publish"
+  },
+  {
+   "page": "p050",
+   "position": 50,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p050",
+   "sha256": "153a734791798f0c9e10e3e0effda1947d89ca4770f406fc6225bec9c7ebf0d1",
+   "text": "publish"
+  },
+  {
+   "page": "p051",
+   "position": 51,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p051",
+   "sha256": "e1b8cc49d7080068aaf4bffd5babc84b4bcaedba582d05a69c9d716cfd8bd9e6",
+   "text": "publish"
+  },
+  {
+   "page": "p052",
+   "position": 52,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p052",
+   "sha256": "84ed849bfe00b06d5e253473b077a2234c58f5e8f58154e67ae3fdb4d27660fb",
+   "text": "publish"
+  },
+  {
+   "page": "p053",
+   "position": 53,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p053",
+   "sha256": "2b2d88192b997ed4c6387c080948ebd03952c242d2cd7747d9541baae6a5e623",
+   "text": "publish"
+  },
+  {
+   "page": "p054",
+   "position": 54,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p054",
+   "sha256": "a669da7e42adb54db6228761db19c01a4d2c7f8974301fccb50f6daef8404641",
+   "text": "publish"
+  },
+  {
+   "page": "p055",
+   "position": 55,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p055",
+   "sha256": "c56d801005b929b5814444ca3d7494acde078713f6a8960631984041af3bfdf3",
+   "text": "publish"
+  },
+  {
+   "page": "p056",
+   "position": 56,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p056",
+   "sha256": "3e4d996b41e452db30bf9195969e6992793ad3473059dfc1ab3baf646dfcb838",
+   "text": "publish"
+  },
+  {
+   "page": "p057",
+   "position": 57,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p057",
+   "sha256": "a4429ec2df79426e4e10119637dc169a77eb07aed88706c952b80423d205f561",
+   "text": "publish"
+  },
+  {
+   "page": "p058",
+   "position": 58,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p058",
+   "sha256": "40a782dbc2dc6519229e8a1292d7d2c03c607a76958272b680c02086f3778105",
+   "text": "publish"
+  },
+  {
+   "page": "p059",
+   "position": 59,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p059",
+   "sha256": "34c35b96cd28ab831e26c3699cd0edd90a132a66ec2a660df4dd6541356a920c",
+   "text": "publish"
+  },
+  {
+   "page": "p060",
+   "position": 60,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p060",
+   "sha256": "26b64d59b9a254b7747a2bb1c2e87a59b6bdb5cec3e0bc55fb417fd63f3a28c5",
+   "text": "publish"
+  },
+  {
+   "page": "p061",
+   "position": 61,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p061",
+   "sha256": "f0b24f7bd2c4745634099a4b9eb0538a25f12a29ac6f8f1be28e2c4edde23fe5",
+   "text": "publish"
+  },
+  {
+   "page": "p062",
+   "position": 62,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p062",
+   "sha256": "79806f26d9fff79fa6d9d19e9386050d793e2b55b1f6fac2f1b7c97875c42895",
+   "text": "publish"
+  },
+  {
+   "page": "p063",
+   "position": 63,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p063",
+   "sha256": "549851b333da02eb630989ad40ac1618b0bf197954a2814fa08dff46fdce5be2",
+   "text": "publish"
+  },
+  {
+   "page": "p064",
+   "position": 64,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p064",
+   "sha256": "d06b9fa4409682e4944bad5c17ff1917f00e458ecc9af05ad873616e262e23d7",
+   "text": "publish"
+  },
+  {
+   "page": "p065",
+   "position": 65,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p065",
+   "sha256": "70c101a5402e23ba1925c197f7c37a23c2ab46712d646be7dda1216d343d82fc",
+   "text": "publish"
+  },
+  {
+   "page": "p066",
+   "position": 66,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p066",
+   "sha256": "1d3195f5f19fdd8773293dc4b77ab2e1804a3416fba6567bfd7328e1bad983b8",
+   "text": "publish"
+  },
+  {
+   "page": "p067",
+   "position": 67,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p067",
+   "sha256": "1071d09c009d6c779e6eccfa1be6b5b60101910da15ad61720bdd293883db6e5",
+   "text": "publish"
+  },
+  {
+   "page": "p068",
+   "position": 68,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p068",
+   "sha256": "0e4170857b4c524a1edfd9402948f1e372cd60d8e3fb1f8219ec77c8652ba399",
+   "text": "publish"
+  },
+  {
+   "page": "p069",
+   "position": 69,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p069",
+   "sha256": "267c7a7e046c4a2f1ef4c08d2b96b73a46b651afa9ca21604942d433a7616e6c",
+   "text": "publish"
+  },
+  {
+   "page": "p070",
+   "position": 70,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p070",
+   "sha256": "81f50d4f3375caa67f076cc58f6d2e0a0e1e902d910f758918fd9f69d61f18ef",
+   "text": "publish"
+  },
+  {
+   "page": "p071",
+   "position": 71,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p071",
+   "sha256": "a1da1a9e8fd4e9635a36527d09e87a33f4db3e18259b6261138e88e459c37d47",
+   "text": "publish"
+  },
+  {
+   "page": "p072",
+   "position": 72,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p072",
+   "sha256": "13ac04df4767ba0c62a8eeadbbb23eb155623385d80713bbc23d487a042f0888",
+   "text": "publish"
+  },
+  {
+   "page": "p073",
+   "position": 73,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p073",
+   "sha256": "e099a93d8fbae2c77eeaa929ffe66279b969cb06e56d5e001fb884bfaac073ed",
+   "text": "publish"
+  },
+  {
+   "page": "p074",
+   "position": 74,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p074",
+   "sha256": "77ef6324c9c6163a61f037b94d33f12ea85be2eb16d20aee4b141834191b98b8",
+   "text": "publish"
+  },
+  {
+   "page": "p075",
+   "position": 75,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p075",
+   "sha256": "eb83f1b67e19a5dbac74b718ab2122a84020ccf70b2bf868741f6ff592366003",
+   "text": "publish"
+  },
+  {
+   "page": "p076",
+   "position": 76,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p076",
+   "sha256": "f9a0791d54d94d0e7a19b56acbdc5c335ce64c820330782d5b4269b5579654b8",
+   "text": "publish"
+  },
+  {
+   "page": "p077",
+   "position": 77,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p077",
+   "sha256": "7bae6d3638368af3bebf1ee48126dc4203b5c5d733fdb7fae2241ed27dd71973",
+   "text": "publish"
+  },
+  {
+   "page": "p078",
+   "position": 78,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p078",
+   "sha256": "96dad0d871e93d3710ba81945904728d7b43c4712adfa961faef60f8fcc5281f",
+   "text": "publish"
+  },
+  {
+   "page": "p079",
+   "position": 79,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p079",
+   "sha256": "fa36905f63ae4c01cff1f6795eb82dfca41c0b3258ce95750d24fc54833a7918",
+   "text": "publish"
+  },
+  {
+   "page": "p080",
+   "position": 80,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p080",
+   "sha256": "94d9667053758105139ec77fee87f3d010323f4a9ea99941ce306f32f9092e0c",
+   "text": "publish"
+  },
+  {
+   "page": "p081",
+   "position": 81,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p081",
+   "sha256": "d93776e109049680c822bd88f5679d79917aadc8b3d58c828a0bac8ba60f50c7",
+   "text": "publish"
+  },
+  {
+   "page": "p082",
+   "position": 82,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p082",
+   "sha256": "ded606f2d3b90aebaa40ffbd9a00b44971e1086826a0364bf2de329c0ed3c974",
+   "text": "publish"
+  },
+  {
+   "page": "p083",
+   "position": 83,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p083",
+   "sha256": "22a63b1947754275be4037625b204b4a2ec40e27a9d9fcb46241ee4a0a8a4c5e",
+   "text": "publish"
+  },
+  {
+   "page": "p084",
+   "position": 84,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p084",
+   "sha256": "58a5f82b54bf4d107d3276549121b5547f24afbba60342180870cb9ea3fd8aed",
+   "text": "publish"
+  },
+  {
+   "page": "p085",
+   "position": 85,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p085",
+   "sha256": "fdbe980c872450341905b846c6b1c6827553225519e385879e6b2478069c1e18",
+   "text": "publish"
+  },
+  {
+   "page": "p086",
+   "position": 86,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p086",
+   "sha256": "f094e49fe810660e316c4c33a32e8f6edb8f60d5532abf49c05c2157d8bb0179",
+   "text": "publish"
+  },
+  {
+   "page": "p087",
+   "position": 87,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p087",
+   "sha256": "1bf8b3669b7a1ccea907184b397ddea374c55d89a3e0aaa41c7152f56076725f",
+   "text": "publish"
+  },
+  {
+   "page": "p088",
+   "position": 88,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p088",
+   "sha256": "e81a26295d36254b195c4337ad8def7e8d081dec1322f1d65501bbb9e9bd7b72",
+   "text": "publish"
+  },
+  {
+   "page": "p089",
+   "position": 89,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p089",
+   "sha256": "fbb9fc7df4f4adba926807885a4f9607255fb481711a442e02a3ad78dec82f8e",
+   "text": "publish"
+  },
+  {
+   "page": "p090",
+   "position": 90,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p090",
+   "sha256": "8c0268ccb0a3f570ef22b2aecaf112a92befc4789af10568af0c2f7485aa2b28",
+   "text": "publish"
+  },
+  {
+   "page": "p091",
+   "position": 91,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p091",
+   "sha256": "ba13c9cde46ad3692ac07cc0b23648d432ea219070062dd8cffdbda180598cc5",
+   "text": "publish"
+  },
+  {
+   "page": "p092",
+   "position": 92,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p092",
+   "sha256": "cb6057a55d51f1fb4cb8a1d49d6562ca64e795ea35582b9f6f20ad6f46efcad9",
+   "text": "publish"
+  },
+  {
+   "page": "p093",
+   "position": 93,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p093",
+   "sha256": "8218b9cace5d8c82d485dae93bdecd0aef913e657ca3ebcaf96b66cbbfad8406",
+   "text": "publish"
+  },
+  {
+   "page": "p094",
+   "position": 94,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p094",
+   "sha256": "ae445daf5335562e2d655627ecb20afaf1ed43ef5337947e27807c9391a188bf",
+   "text": "publish"
+  },
+  {
+   "page": "p095",
+   "position": 95,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p095",
+   "sha256": "c480dccbfca381c3b0becef79a1d5409a9fd280f9f904ade733b0de7c6c90b07",
+   "text": "publish"
+  },
+  {
+   "page": "p096",
+   "position": 96,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p096",
+   "sha256": "dc58aa6042f67edcedf5417e2123665fdf619675fe738b2143bae8bde79b31eb",
+   "text": "publish"
+  },
+  {
+   "page": "p097",
+   "position": 97,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p097",
+   "sha256": "021acb3b547c172385e739b202c321bdaeecf5a375433d69046897c1841f64ac",
+   "text": "publish"
+  },
+  {
+   "page": "p098",
+   "position": 98,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p098",
+   "sha256": "98e2af5e28e02ed963381f69854fc5f7fe2e898921835164d586a38115d14141",
+   "text": "publish"
+  },
+  {
+   "page": "p099",
+   "position": 99,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p099",
+   "sha256": "c344c6aa8dd5c74f0a588433f4a5a062d4115c3d1ba4d3a602ff67bcd40f460b",
+   "text": "publish"
+  },
+  {
+   "page": "p100",
+   "position": 100,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p100",
+   "sha256": "fe2cf50069bc17f50470e609392dce253cd5d1fcb7ae5bc210750ded10c91ba4",
+   "text": "publish"
+  },
+  {
+   "page": "p101",
+   "position": 101,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p101",
+   "sha256": "27687fc5dd105a5ee62a8f79f02e968236c427c78c455dcf2bffe5de5b1db102",
+   "text": "publish"
+  },
+  {
+   "page": "p102",
+   "position": 102,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p102",
+   "sha256": "0ed259d10e7441e9bec8da23b6dd66cb0bc17e0712388f1476dead7c9076f852",
+   "text": "publish"
+  },
+  {
+   "page": "p103",
+   "position": 103,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p103",
+   "sha256": "16cc31ab3cb917a960e16c931a5ba506070327cf5ae749c17eff7c05d2307275",
+   "text": "publish"
+  },
+  {
+   "page": "p104",
+   "position": 104,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p104",
+   "sha256": "15cb9710aff87297e9e11ff26303f9ca266f58719878c5a7dbb7acaf8231fa63",
+   "text": "publish"
+  },
+  {
+   "page": "p105",
+   "position": 105,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p105",
+   "sha256": "a88cf6a5a8f16262259931ab1ce229b3dd41cda3392d219a323e8538e93b37f2",
+   "text": "publish"
+  },
+  {
+   "page": "p106",
+   "position": 106,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p106",
+   "sha256": "62c56d7d5f65bf2e920f1ac5dbcd25b37c3217896bc2c2cb2b9b1d3e4797b21a",
+   "text": "publish"
+  },
+  {
+   "page": "p107",
+   "position": 107,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p107",
+   "sha256": "270dcb8e93b6211bded024be37d5cb3ab82680a11e1069b8a5f1d37ed83c39da",
+   "text": "publish"
+  },
+  {
+   "page": "p108",
+   "position": 108,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p108",
+   "sha256": "2e540112ca5fe545b32dc8ff8fa1db2036765ff6acd089bcf42d97cce082ab89",
+   "text": "publish"
+  },
+  {
+   "page": "p109",
+   "position": 109,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p109",
+   "sha256": "304c7d7b86637475583fd9e1ac49fc35478924513a4459f76a8d8d2d8f6efce1",
+   "text": "publish"
+  },
+  {
+   "page": "p110",
+   "position": 110,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p110",
+   "sha256": "c70ebc7706d50c79b2a1c2665c493336839b15899852f134bf21a06ddf7ffbf1",
+   "text": "publish"
+  },
+  {
+   "page": "p111",
+   "position": 111,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p111",
+   "sha256": "56459a3fa1b2812cbcee99e542bff0cde6d4b100aac395c01e8052d535a61c0d",
+   "text": "publish"
+  },
+  {
+   "page": "p112",
+   "position": 112,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p112",
+   "sha256": "96137010e06d7ad64f6f5f8f951fc829a6b1559e97d3c4ccdd618e83ce5c1aaf",
+   "text": "publish"
+  },
+  {
+   "page": "p113",
+   "position": 113,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p113",
+   "sha256": "0c5ccb8cc3da87d90c9c9f8fb3bd3fbf185556e90012eb0db0d3e03964813288",
+   "text": "publish"
+  },
+  {
+   "page": "p114",
+   "position": 114,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p114",
+   "sha256": "aefd5200485e418b5034bbb7dab5d95545cb9129d5b53865bacb11f40271b02b",
+   "text": "publish"
+  },
+  {
+   "page": "p115",
+   "position": 115,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p115",
+   "sha256": "dc80f6c6566a0d05a18f67de923c457a66f10dc09a7b510dffdf411b8a199eab",
+   "text": "publish"
+  },
+  {
+   "page": "p116",
+   "position": 116,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p116",
+   "sha256": "8a8f99487d1e91a17e9d4c633100182495c75352eead7061ddef9bc2efc1fdb4",
+   "text": "publish"
+  },
+  {
+   "page": "p117",
+   "position": 117,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p117",
+   "sha256": "c287dd8aa6432695da7287af63198517677a71115e6e956efdff2d5a9957a374",
+   "text": "publish"
+  },
+  {
+   "page": "p118",
+   "position": 118,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p118",
+   "sha256": "718eb5c6fdc961eed6a1930c891452bc23dcae445e78d917490c2e9165f17e83",
+   "text": "publish"
+  },
+  {
+   "page": "p119",
+   "position": 119,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p119",
+   "sha256": "7ac38507acb6ffc9a2401a5e0d49ecc5cf57aa8744287ee803160d8b9954e780",
+   "text": "publish"
+  },
+  {
+   "page": "p120",
+   "position": 120,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p120",
+   "sha256": "d3b05e2378f63769ee43d49a1bc5d21ce03837dfcb210bf615833a73a6b71234",
+   "text": "publish"
+  },
+  {
+   "page": "p121",
+   "position": 121,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p121",
+   "sha256": "b90b599a5b72ddc4b95d739ac082af8c529ac8e101e049e6adcb8b3f04da1c36",
+   "text": "publish"
+  },
+  {
+   "page": "p122",
+   "position": 122,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p122",
+   "sha256": "f0d27359bbe56671dd260be8c541d284be36a368bd26312585f5b8a2f9539ebb",
+   "text": "publish"
+  },
+  {
+   "page": "p123",
+   "position": 123,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p123",
+   "sha256": "16fd5d9172f4814ade652c656418a6e4449b4d1ac2cca4674b9e23960b67e964",
+   "text": "publish"
+  },
+  {
+   "page": "p124",
+   "position": 124,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p124",
+   "sha256": "717e7eb75c218d54080d774c1ed416989865f751b4ef35b6aeb8d622669a4a88",
+   "text": "publish"
+  },
+  {
+   "page": "p125",
+   "position": 125,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p125",
+   "sha256": "de48ea6b3b5c1bd46f7e579fed2758161b0c2dee38efda6022937bffd7505d56",
+   "text": "publish"
+  },
+  {
+   "page": "p126",
+   "position": 126,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p126",
+   "sha256": "aef51fd8dc6cef245cca8d9cb22aa2586a7e6d3e0636ffbc33ba640fea0c5cec",
+   "text": "publish"
+  },
+  {
+   "page": "p127",
+   "position": 127,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p127",
+   "sha256": "e4c823245a07929a57edff2b87ad81464a0db05a50106e8421f3fdc7e3deb90c",
+   "text": "publish"
+  },
+  {
+   "page": "p128",
+   "position": 128,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p128",
+   "sha256": "2c7be225bacc7a127213057deb45bc4720fecc63d5a016533418e5d41cf8a796",
+   "text": "publish"
+  },
+  {
+   "page": "p129",
+   "position": 129,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p129",
+   "sha256": "04710f6a86712ebb7cc226baf67524909e7ee160480b0c0e513e847dc75023f6",
+   "text": "publish"
+  },
+  {
+   "page": "p130",
+   "position": 130,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p130",
+   "sha256": "98f52a1a58d3482886e9575ced922f5ab1c4e6691fa9f4b8e45aeddcdb50a193",
+   "text": "publish"
+  },
+  {
+   "page": "p131",
+   "position": 131,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p131",
+   "sha256": "52bf4691ff182f795b9d0e89c5362b5873843bc30a8a14e5b55b2f0eb130da02",
+   "text": "publish"
+  },
+  {
+   "page": "p132",
+   "position": 132,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p132",
+   "sha256": "7901be0ae9dce8a197cc431c897cf326c1e40499ea5b8e5899cd0f15353cf9dc",
+   "text": "publish"
+  },
+  {
+   "page": "p133",
+   "position": 133,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p133",
+   "sha256": "4a1c11bece3b6a48bfede15b5301274853b3c8cb796274d840a4a332e8347d3b",
+   "text": "publish"
+  },
+  {
+   "page": "p134",
+   "position": 134,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p134",
+   "sha256": "98ccbfb873494521e37442112290ea1cbc4606718f2eaf62fc0838c1ef2d68f0",
+   "text": "publish"
+  },
+  {
+   "page": "p135",
+   "position": 135,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p135",
+   "sha256": "d1dd3fb3480f9321e4804835cecd361cc9432f94e18892cc038184dbd33d6d42",
+   "text": "publish"
+  },
+  {
+   "page": "p136",
+   "position": 136,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p136",
+   "sha256": "a4d63cf7a89be45ff7a117b253977c707629f77d545c11fe72f578dc80b2800b",
+   "text": "publish"
+  },
+  {
+   "page": "p137",
+   "position": 137,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p137",
+   "sha256": "c7142053b2f0fec8f4dbd2b6cf7b3152a2b4ac9213dbdd0d0058d5bbfdf65efe",
+   "text": "publish"
+  },
+  {
+   "page": "p138",
+   "position": 138,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p138",
+   "sha256": "6d6359b2e2b17ddcb85fc58c460fbd9eb0b5eb9ba915ce8e3d1819581021983d",
+   "text": "publish"
+  },
+  {
+   "page": "p139",
+   "position": 139,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p139",
+   "sha256": "c57f7a97c34636c7846e99f58bc756c30910e7889185fb68ffcfb0d7550cab4c",
+   "text": "publish"
+  },
+  {
+   "page": "p140",
+   "position": 140,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p140",
+   "sha256": "60ee43ade8f805dfda67eec2c83b53b6fafdad4ae84b838cd29575f24f277781",
+   "text": "publish"
+  },
+  {
+   "page": "p141",
+   "position": 141,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p141",
+   "sha256": "33db8b6d59d1d0e76d266f29beb0cb88b83cc2cd5e80aee50ab9a2ce72de688c",
+   "text": "publish"
+  },
+  {
+   "page": "p142",
+   "position": 142,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p142",
+   "sha256": "16f4031fb7a2c016dc4c105aeb29a210a1b6fc4544fae694f9420532f5adf580",
+   "text": "publish"
+  },
+  {
+   "page": "p143",
+   "position": 143,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p143",
+   "sha256": "00689b253d47a64a8cbbdd1ebdcaa037abe398ba88d1388bb544f05f534f95c0",
+   "text": "publish"
+  },
+  {
+   "page": "p144",
+   "position": 144,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p144",
+   "sha256": "40660d11dc69a1726bc6ddd96ad494f24aea610ffd58f75ae4d09c3912dfa0a7",
+   "text": "publish"
+  },
+  {
+   "page": "p145",
+   "position": 145,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p145",
+   "sha256": "d06c9abf05da824144e0110cb9c33064b6ac2e58d1c48b46db2ce7778e86aec8",
+   "text": "publish"
+  },
+  {
+   "page": "p146",
+   "position": 146,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p146",
+   "sha256": "92758032ab4271e95021b814c60c22b10c220cdaec2b14f037e3f23bd25c3030",
+   "text": "publish"
+  },
+  {
+   "page": "p147",
+   "position": 147,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p147",
+   "sha256": "2171a2fb209e77709600340149223ddcdf0df91b914b197ccfadb85964128e7d",
+   "text": "publish"
+  },
+  {
+   "page": "p148",
+   "position": 148,
+   "scan": "shown",
+   "address": "scans/us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/p148",
+   "sha256": "a135ae842ed4c3189c8381b70a40c2ed7698125758a17efb71689a9eb12d4a5b",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 1
+  },
+  {
+   "document": "d002",
+   "first": 2,
+   "last": 3
+  },
+  {
+   "document": "d003",
+   "first": 4,
+   "last": 4
+  },
+  {
+   "document": "d004",
+   "first": 5,
+   "last": 5
+  },
+  {
+   "document": "d005",
+   "first": 6,
+   "last": 7
+  },
+  {
+   "document": "d006",
+   "first": 8,
+   "last": 13
+  },
+  {
+   "document": "d007",
+   "first": 14,
+   "last": 15
+  },
+  {
+   "document": "d008",
+   "first": 16,
+   "last": 19
+  },
+  {
+   "document": "d009",
+   "first": 20,
+   "last": 24
+  },
+  {
+   "document": "d010",
+   "first": 25,
+   "last": 26
+  },
+  {
+   "document": "d011",
+   "first": 27,
+   "last": 29
+  },
+  {
+   "document": "d012",
+   "first": 30,
+   "last": 33
+  },
+  {
+   "document": "d013",
+   "first": 34,
+   "last": 36
+  },
+  {
+   "document": "d014",
+   "first": 37,
+   "last": 38
+  },
+  {
+   "document": "d015",
+   "first": 39,
+   "last": 40
+  },
+  {
+   "document": "d016",
+   "first": 41,
+   "last": 42
+  },
+  {
+   "document": "d017",
+   "first": 43,
+   "last": 43
+  },
+  {
+   "document": "d018",
+   "first": 44,
+   "last": 49
+  },
+  {
+   "document": "d019",
+   "first": 50,
+   "last": 51
+  },
+  {
+   "document": "d020",
+   "first": 52,
+   "last": 52
+  },
+  {
+   "document": "d021",
+   "first": 53,
+   "last": 53
+  },
+  {
+   "document": "d022",
+   "first": 54,
+   "last": 55
+  },
+  {
+   "document": "d023",
+   "first": 56,
+   "last": 56
+  },
+  {
+   "document": "d024",
+   "first": 57,
+   "last": 57
+  },
+  {
+   "document": "d025",
+   "first": 58,
+   "last": 61
+  },
+  {
+   "document": "d026",
+   "first": 62,
+   "last": 64
+  },
+  {
+   "document": "d027",
+   "first": 65,
+   "last": 65
+  },
+  {
+   "document": "d028",
+   "first": 66,
+   "last": 66
+  },
+  {
+   "document": "d029",
+   "first": 67,
+   "last": 67
+  },
+  {
+   "document": "d030",
+   "first": 68,
+   "last": 69
+  },
+  {
+   "document": "d031",
+   "first": 70,
+   "last": 72
+  },
+  {
+   "document": "d032",
+   "first": 73,
+   "last": 73
+  },
+  {
+   "document": "d033",
+   "first": 74,
+   "last": 75
+  },
+  {
+   "document": "d034",
+   "first": 76,
+   "last": 77
+  },
+  {
+   "document": "d035",
+   "first": 78,
+   "last": 83
+  },
+  {
+   "document": "d036",
+   "first": 84,
+   "last": 88
+  },
+  {
+   "document": "d037",
+   "first": 89,
+   "last": 89
+  },
+  {
+   "document": "d038",
+   "first": 90,
+   "last": 90
+  },
+  {
+   "document": "d039",
+   "first": 91,
+   "last": 102
+  },
+  {
+   "document": "d040",
+   "first": 103,
+   "last": 103
+  },
+  {
+   "document": "d041",
+   "first": 104,
+   "last": 105
+  },
+  {
+   "document": "d042",
+   "first": 106,
+   "last": 106
+  },
+  {
+   "document": "d043",
+   "first": 107,
+   "last": 111
+  },
+  {
+   "document": "d044",
+   "first": 112,
+   "last": 112
+  },
+  {
+   "document": "d045",
+   "first": 113,
+   "last": 125
+  },
+  {
+   "document": "d046",
+   "first": 126,
+   "last": 127
+  },
+  {
+   "document": "d047",
+   "first": 128,
+   "last": 130
+  },
+  {
+   "document": "d048",
+   "first": 131,
+   "last": 133
+  },
+  {
+   "document": "d049",
+   "first": 134,
+   "last": 143
+  },
+  {
+   "document": "d050",
+   "first": 144,
+   "last": 145
+  },
+  {
+   "document": "d051",
+   "first": 146,
+   "last": 146
+  },
+  {
+   "document": "d052",
+   "first": 147,
+   "last": 148
+  }
+ ],
+ "retired": []
+}

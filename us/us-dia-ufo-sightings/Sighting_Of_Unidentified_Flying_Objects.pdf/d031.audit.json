@@ -1,0 +1,80 @@
+{
+ "format": 1,
+ "document": "us-dia-ufo-sightings/Sighting_Of_Unidentified_Flying_Objects.pdf/d031",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p070",
+   "settled_at": 1798732408,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1274,
+     "sha256": "99e6b4e9245e94d01d5d004a93f093c612a33392e2b4e5afb4b8c8ce079aae1b"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1275,
+     "sha256": "c34afef40879f503a6d747ae72e940ed4b6985c9a4ed7eac200b046b5ae9713c"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p071",
+   "settled_at": 1798732408,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 358,
+     "sha256": "df06cd96a3b10b04ca0b92a5166c8571bf5b49d08089e41b00ee8d74ec11210b"
+    },
+    {
+     "reader": "r2",
+     "bytes": 359,
+     "sha256": "158b80d3f526fe3d6586015fd883012c4b2298bcc5569a28b6511eb099e16796"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p072",
+   "settled_at": 1798732408,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 193,
+     "sha256": "d94f0801f8a8c051c2985e8c12b3d2f5c414d1cdb6c80b5aac73efe40444dfb1"
+    },
+    {
+     "reader": "r2",
+     "bytes": 194,
+     "sha256": "22e31747ff8c475bc11e7e30e691bdebb9a8a826ace7299e123c05b2f191f1e2"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
