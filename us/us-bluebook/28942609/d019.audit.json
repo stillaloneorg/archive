@@ -1,0 +1,116 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28942609/d019",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p035",
+   "settled_at": 1798756238,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 98,
+     "sha256": "d7a4f06abaacd3d04b878a6b2dc5c308f41e534307f4b3a050e746b818efc1d7"
+    },
+    {
+     "reader": "r2",
+     "bytes": 99,
+     "sha256": "d97b2b57e0e36ec266444e78b1a3f928f1afac65cc123d3dd2d3c617e33f6bef"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p036",
+   "settled_at": 1798756238,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 19,
+     "sha256": "81d09d18c9d0a6daecfde5ad023e15fd4d24704d189329b67f3cfcdcbba36573"
+    },
+    {
+     "reader": "r2",
+     "bytes": 20,
+     "sha256": "fe119fec7f990eef7c15b7a6bdbba138fa01eeb2090f5e7bd76e398cc972fb07"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p037",
+   "settled_at": 1798756238,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 371,
+     "sha256": "6acc0c7b904782e80ffe4a79c4fbdec50136f720e89bb65b5cae240bdfc1ce01"
+    },
+    {
+     "reader": "r2",
+     "bytes": 370,
+     "sha256": "0a80cba83ab33b9dfd412d0db8dfab6db853f923b81ef2d1d0f638543ba77e21"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p038",
+   "settled_at": 1798756238,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 19,
+     "sha256": "81d09d18c9d0a6daecfde5ad023e15fd4d24704d189329b67f3cfcdcbba36573"
+    },
+    {
+     "reader": "r2",
+     "bytes": 20,
+     "sha256": "fe119fec7f990eef7c15b7a6bdbba138fa01eeb2090f5e7bd76e398cc972fb07"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p039",
+   "settled_at": 1798756238,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 309,
+     "sha256": "ef50a8a28313d35e3d79e0d7471db70bf9de0a0f3df29c670acb242cf662cbed"
+    },
+    {
+     "reader": "r2",
+     "bytes": 309,
+     "sha256": "9175cbc65d5376c7b09de7d7f3d2d80473ecdffb87d104199f81e2440ddf57ed"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
