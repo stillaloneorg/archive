@@ -1,0 +1,314 @@
+{
+ "file": "us-bluebook/28931509",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-bluebook/28931509.yaml",
+  "commit": "a5e35c31a07d41d62b89d1a173f549a4bdda6720",
+  "blob": "f4fabe3e2ead8c63ae13a6e8f58bbe00bd4d73aa"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p001",
+   "sha256": "1dfc28a69cf0e35cd9f8c2fb21729dac9ccfed14e0e5f2700a1967b3a527cd6f",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p002",
+   "sha256": "9dd9646468a7aad4aa27434eee6a59c0357830fc72b4d17fccffd8156af1fc61",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p003",
+   "sha256": "ab5ac5452abf9047ef5e04f83b9a154eb30e4553fbe192be5dde1575d9669348",
+   "text": "publish"
+  },
+  {
+   "page": "p004",
+   "position": 4,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p004",
+   "sha256": "97efb2b8cd731e365ca3265dedf647359163057606f97b08e2cf9329330ecf62",
+   "text": "publish"
+  },
+  {
+   "page": "p005",
+   "position": 5,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p005",
+   "sha256": "587d1c336bd7822c3e19966544c8e63c0b8c1e43e930a2105fc9a06949caf2ae",
+   "text": "publish"
+  },
+  {
+   "page": "p006",
+   "position": 6,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p006",
+   "sha256": "2cf0e4f657f2e639d9d490cd2246b1f88d45cef4d315fd08d4294b69e3652849",
+   "text": "publish"
+  },
+  {
+   "page": "p007",
+   "position": 7,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p007",
+   "sha256": "35e2b67ea9f222b84b7624549e8796b44b5e7ec54516672d4a3c9a8163764149",
+   "text": "publish"
+  },
+  {
+   "page": "p008",
+   "position": 8,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p008",
+   "sha256": "492a5dc28b9e7e8855c1f36dda460bf1f370d6c33a0f28873feaf81ddebc4ad6",
+   "text": "publish"
+  },
+  {
+   "page": "p009",
+   "position": 9,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p009",
+   "sha256": "af2a3f676d310f3f50d2784f0a5601c792cea3cfe67ed43dda4d25817293dd54",
+   "text": "publish"
+  },
+  {
+   "page": "p010",
+   "position": 10,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p010",
+   "sha256": "f9cf65b2e01ebeb5ea3524fcf70f84ae1486c00f652f92ab2c8b14919238921e",
+   "text": "publish"
+  },
+  {
+   "page": "p011",
+   "position": 11,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p011",
+   "sha256": "b140cea6afee06a0f46d6ce976ffa0a492726e2a93109ca6c1bfa43518281378",
+   "text": "publish"
+  },
+  {
+   "page": "p012",
+   "position": 12,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p012",
+   "sha256": "b06231da399b1305d175383138c2de5f72dbe91129a3e9e38857851d03fca94f",
+   "text": "publish"
+  },
+  {
+   "page": "p013",
+   "position": 13,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p013",
+   "sha256": "8ebc984d955f47bd340f7e3566085ad585c8c1a85859141f20ee87a1760fb269",
+   "text": "publish"
+  },
+  {
+   "page": "p014",
+   "position": 14,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p014",
+   "sha256": "7b1c6399929a5d33580561944eb708f7ba22ed575752863fd4aa422b60c46327",
+   "text": "publish"
+  },
+  {
+   "page": "p015",
+   "position": 15,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p015",
+   "sha256": "c02b8477aa7c9117e37bc3ad1591051b7d5dede9b2df483b637f24ab9b909700",
+   "text": "publish"
+  },
+  {
+   "page": "p016",
+   "position": 16,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p016",
+   "sha256": "2f1fabe242dec3830051ec59d13276ceccde4854149ac23a09dcf41cca6b606a",
+   "text": "publish"
+  },
+  {
+   "page": "p017",
+   "position": 17,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p017",
+   "sha256": "a2d853dd1fd5c30ca24062d9c366e6abee18696715bf9bfc9d2c1840e3aa072b",
+   "text": "publish"
+  },
+  {
+   "page": "p018",
+   "position": 18,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p018",
+   "sha256": "0ba50a7225a79c1eb59c6618bb9ff0d81d4e825c1b1fe907049acdd4effd057b",
+   "text": "publish"
+  },
+  {
+   "page": "p019",
+   "position": 19,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p019",
+   "sha256": "91f04af4a5a98439dded297edaf960046b05010a7f92d74c298e0925b2f7bbbf",
+   "text": "publish"
+  },
+  {
+   "page": "p020",
+   "position": 20,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p020",
+   "sha256": "59cceb60fca211433bfc87b67dd7bfdce1787f55b82eba8222fc0cc093ef9cd9",
+   "text": "publish"
+  },
+  {
+   "page": "p021",
+   "position": 21,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p021",
+   "sha256": "5eb3f48b7765404a089a8d74d04ac79a4453edc1d2a13905265c34bae6240faf",
+   "text": "publish"
+  },
+  {
+   "page": "p022",
+   "position": 22,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p022",
+   "sha256": "3d92459d4e700a6ee1bf744e6170539c02da59a917a1aac4dfcff002800433f4",
+   "text": "publish"
+  },
+  {
+   "page": "p023",
+   "position": 23,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p023",
+   "sha256": "e230caab8ddb055959a348e6a63a1e8c0a5f5bc557dfcf9d715da234019fa8cb",
+   "text": "publish"
+  },
+  {
+   "page": "p024",
+   "position": 24,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p024",
+   "sha256": "dda60da24a1479f2a4a67997374ea89d558074868d9320451ae377dd27310350",
+   "text": "publish"
+  },
+  {
+   "page": "p025",
+   "position": 25,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p025",
+   "sha256": "cb767e4458f6c90f33e81827277dfdc1f244ed61fba4f264cec3c8af812f1835",
+   "text": "publish"
+  },
+  {
+   "page": "p026",
+   "position": 26,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p026",
+   "sha256": "4476a3206f8bf2b536ff2bba4bca5a422827f20faf4eb3421812a7f275349e1b",
+   "text": "publish"
+  },
+  {
+   "page": "p027",
+   "position": 27,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p027",
+   "sha256": "44ff5e3a787d3071cf8c924446eddecb9e84e21421b3c0dab070dfb51a7cf0c9",
+   "text": "publish"
+  },
+  {
+   "page": "p028",
+   "position": 28,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p028",
+   "sha256": "bf9897112739b16ff4d9ef1c460e1a598412645941a7b98c426c78d9a072bb7c",
+   "text": "publish"
+  },
+  {
+   "page": "p029",
+   "position": 29,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p029",
+   "sha256": "56b56f99705bc6c4478270f10dd3bb0b1a2b27d4546c9f817cc03fcba2191a36",
+   "text": "publish"
+  },
+  {
+   "page": "p030",
+   "position": 30,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28931509/p030",
+   "sha256": "e8ee5bc885d0dd5578dca1a0a2f0253ec99a9fb46203f7f430d096f8c664e591",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 1
+  },
+  {
+   "document": "d002",
+   "first": 2,
+   "last": 2
+  },
+  {
+   "document": "d003",
+   "first": 3,
+   "last": 3
+  },
+  {
+   "document": "d004",
+   "first": 4,
+   "last": 4
+  },
+  {
+   "document": "d005",
+   "first": 5,
+   "last": 5
+  },
+  {
+   "document": "d006",
+   "first": 6,
+   "last": 6
+  },
+  {
+   "document": "d007",
+   "first": 7,
+   "last": 7
+  },
+  {
+   "document": "d008",
+   "first": 8,
+   "last": 8
+  },
+  {
+   "document": "d009",
+   "first": 9,
+   "last": 10
+  },
+  {
+   "document": "d010",
+   "first": 11,
+   "last": 11
+  },
+  {
+   "document": "d011",
+   "first": 12,
+   "last": 12
+  },
+  {
+   "document": "d012",
+   "first": 13,
+   "last": 30
+  }
+ ],
+ "retired": []
+}
