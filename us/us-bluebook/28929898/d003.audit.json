@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "document": "us-bluebook/28929898/d003",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p003",
+   "settled_at": 1798748388,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1001,
+     "sha256": "92bf86d3d03a7a60e8dbdbf093a12311a269f161f6f5539c6a685d0d922a9483"
+    },
+    {
+     "reader": "r2",
+     "bytes": 993,
+     "sha256": "138a582b815f086627e206da3140938f6f21049c1037452999469cac04e8cac9"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
