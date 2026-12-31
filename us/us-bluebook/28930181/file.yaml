@@ -1,0 +1,103 @@
+{
+ "file": "us-bluebook/28930181",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-bluebook/28930181.yaml",
+  "commit": "a5e35c31a07d41d62b89d1a173f549a4bdda6720",
+  "blob": "3a8cabaa78486b2e7df9eab9d5a7280634ebfc42"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28930181/p001",
+   "sha256": "aebf2980069bd767f5a3ac53985a605a7b18d4dcc032242d16aeb64ead3bdddc",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28930181/p002",
+   "sha256": "75f661802ee54faa4fe7191d7a7c8b51e6efd5ad6e31ac55705efa37ad51b2ac",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28930181/p003",
+   "sha256": "e7bc0f8a64ae70ef99e55e9378ccfa93756633d01c38a7469f3b3a5c1846dcb4",
+   "text": "publish"
+  },
+  {
+   "page": "p004",
+   "position": 4,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28930181/p004",
+   "sha256": "f300b9cfda7fc7ab202e23f4fd7634e8ec6037af8245921c307e9e8d1d163870",
+   "text": "publish"
+  },
+  {
+   "page": "p005",
+   "position": 5,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28930181/p005",
+   "sha256": "07283e236307bd42942bb3b86391ee11504d5b4285ec7a7efc6bb739f4a5faf3",
+   "text": "publish"
+  },
+  {
+   "page": "p006",
+   "position": 6,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28930181/p006",
+   "sha256": "360d3e02415638e6d6846032b4668f05b3f325fc013459775186521056a44652",
+   "text": "publish"
+  },
+  {
+   "page": "p007",
+   "position": 7,
+   "scan": "shown",
+   "address": "scans/us-bluebook/28930181/p007",
+   "sha256": "821ca2d2d0ee423d358c17c569e0e493b536ee419ceb02ae1c383e1108be1599",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 1
+  },
+  {
+   "document": "d002",
+   "first": 2,
+   "last": 2
+  },
+  {
+   "document": "d003",
+   "first": 3,
+   "last": 3
+  },
+  {
+   "document": "d004",
+   "first": 4,
+   "last": 4
+  },
+  {
+   "document": "d008",
+   "first": 5,
+   "last": 6
+  },
+  {
+   "document": "d007",
+   "first": 7,
+   "last": 7
+  }
+ ],
+ "retired": [
+  "d005",
+  "d006"
+ ]
+}
