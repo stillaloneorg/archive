@@ -1,0 +1,62 @@
+{
+ "format": 1,
+ "document": "us-foia/C0513-Doc_16_-_Investigative_Plan__Y18-169__Jun_23__2018__9_pgs./d003",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p003",
+   "settled_at": 1798713633,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2556,
+     "sha256": "ffd433155af6f6468df72719fd19b8615d2228c4ee6ec1178643c0cef4a7ab47"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2553,
+     "sha256": "7bc46ded27d6155e2f6253b7334d4ac7856c3348d4993852089bb10fcbb3ccaf"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p004",
+   "settled_at": 1798713633,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 371,
+     "sha256": "d67de2af98b6e314f524302940df13cc7f777f1bc225e3ad8c4a0a6e21087009"
+    },
+    {
+     "reader": "r2",
+     "bytes": 371,
+     "sha256": "d67de2af98b6e314f524302940df13cc7f777f1bc225e3ad8c4a0a6e21087009"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
