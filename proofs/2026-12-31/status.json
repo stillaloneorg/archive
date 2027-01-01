@@ -1,5 +1,5 @@
 {
-  "state": "pending",
+  "state": "confirmed",
   "manifest_sha256": "fc6e232722aa756722935d490984748a9c625450036b27d3560a5008571cef52",
   "submitted_at": 1798710450,
   "calendars": [
@@ -7,5 +7,9 @@
     "https://bob.btc.calendar.opentimestamps.org",
     "https://btc.calendar.catallaxy.com",
     "https://finney.calendar.eternitywall.com"
-  ]
+  ],
+  "height": 982428,
+  "block_time": 1798712455,
+  "block_time_source": "Blockstream Explorer",
+  "confirmed_at": 1798798015
 }
