@@ -1,0 +1,112 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-65-hs1-834228961-62-hq-83894-section-1/d102",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p177",
+   "settled_at": 1798810331,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1738,
+     "sha256": "c6f03f945df4eac46b53684592db93183919620d762873e2da926b8a7aa18a31"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1738,
+     "sha256": "199bda069310bdc65dc9bbe9fa1762183b234001c3f619ea6503e27450b414e8"
+    },
+    {
+     "reader": "r3",
+     "bytes": 29,
+     "sha256": "a234587f2e05821dd851e9e4c6af6a2d3d15fafd0c9e1cf6d01d7d173a550636"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      157,
+      163
+     ],
+     "b": [
+      159,
+      165
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      219,
+      231
+     ],
+     "b": [
+      221,
+      234
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1013,
+      1019
+     ],
+     "b": [
+      1018,
+      1024
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p178",
+   "settled_at": 1798444786,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2646,
+     "sha256": "638ad06c35a97930a15c9bcb28135fd6a62d33fdea038963924869c8762ec836"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2645,
+     "sha256": "6e5cff1412a58851a2ed4400c3461edb94cc7246631edf87b1a60373864ffd44"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
