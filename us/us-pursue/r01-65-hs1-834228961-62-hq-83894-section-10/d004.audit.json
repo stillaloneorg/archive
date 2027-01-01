@@ -1,0 +1,205 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-65-hs1-834228961-62-hq-83894-section-10/d004",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p018",
+   "settled_at": 1798809604,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2093,
+     "sha256": "0d072343528b1f7109a93341105627fbfb429cabe6f574baf737a44c96392096"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2168,
+     "sha256": "6b186eac8808af85d03dc4f7074bb32776a3db252129896126be19e15ebaf6f2"
+    },
+    {
+     "reader": "r3",
+     "bytes": 213,
+     "sha256": "c543c24c810fb74c022ac65ecb24935ef7504ca2615764d4735ebc73a7e00ad1"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      151,
+      185
+     ],
+     "b": [
+      143,
+      176
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1732,
+      1743
+     ],
+     "b": [
+      1723,
+      1751
+     ],
+     "answer": "text",
+     "text": "[handwritten: [illegible]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1757,
+      1774
+     ],
+     "b": [
+      1765,
+      1778
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1939,
+      1950
+     ],
+     "b": [
+      1943,
+      1969
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1960,
+      1974
+     ],
+     "b": [
+      1979,
+      2019
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1993,
+      2004
+     ],
+     "b": [
+      2038,
+      2064
+     ],
+     "answer": "text",
+     "text": "[handwritten: [illegible]]\n[stamp: [?CRIME?] [?RESEARCH?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2012,
+      2013
+     ],
+     "b": [
+      2072,
+      2097
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2041,
+      2066
+     ],
+     "b": [
+      2125,
+      2126
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2082,
+      2093
+     ],
+     "b": [
+      2142,
+      2168
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p019",
+   "settled_at": 1798809604,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 183,
+     "sha256": "3c97cd070e0d9aec53dd4578ee16d443e89894ee390bc38e26e5b27af378ffe9"
+    },
+    {
+     "reader": "r2",
+     "bytes": 176,
+     "sha256": "80cf8029ddab1d97e27f0f98f3b3076dcebfe961629bef2f278b2e88f685eb11"
+    },
+    {
+     "reader": "r3",
+     "bytes": 7,
+     "sha256": "e611c30651b25277468731b6753efaee20db33048b60fe351e0382465b1ed20a"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      21,
+      29
+     ],
+     "b": [
+      21,
+      26
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
