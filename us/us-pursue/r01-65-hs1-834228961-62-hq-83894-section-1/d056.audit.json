@@ -1,0 +1,139 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-65-hs1-834228961-62-hq-83894-section-1/d056",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p149",
+   "settled_at": 1798809220,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 920,
+     "sha256": "13b61c14e781e2ff82902f5a89771d0171fadc315f266570591d48717b0e8f95"
+    },
+    {
+     "reader": "r2",
+     "bytes": 945,
+     "sha256": "c9d5a1dfffd66b3395d3b75ee4992a7405da26abedf28a2ccd8dfe3ff5238daf"
+    },
+    {
+     "reader": "r3",
+     "bytes": 88,
+     "sha256": "8a009e1b49e600f1a1324d12f8751ab823bdd66bb18c295003250a209d78c280"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      650,
+      659
+     ],
+     "b": [
+      646,
+      654
+     ],
+     "answer": "text",
+     "text": "[?HR?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      673,
+      681
+     ],
+     "b": [
+      668,
+      681
+     ],
+     "answer": "text",
+     "text": "[?Reg?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      827,
+      839
+     ],
+     "b": [
+      827,
+      854
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      847,
+      858
+     ],
+     "b": [
+      862,
+      888
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      866,
+      890
+     ],
+     "b": [
+      896,
+      915
+     ],
+     "answer": "text",
+     "text": "[?58?] SEP [illegible]",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p150",
+   "settled_at": 1798442997,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 12,
+     "sha256": "41529043d4fa2f17ef85029014a2e125402a456aea21bcd9dd610089a9df06f5"
+    },
+    {
+     "reader": "r2",
+     "bytes": 12,
+     "sha256": "41529043d4fa2f17ef85029014a2e125402a456aea21bcd9dd610089a9df06f5"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
