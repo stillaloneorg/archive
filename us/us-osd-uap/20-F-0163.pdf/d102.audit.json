@@ -1,0 +1,210 @@
+{
+ "format": 1,
+ "document": "us-osd-uap/20-F-0163.pdf/d102",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p312",
+   "settled_at": 1798811465,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2366,
+     "sha256": "48776d82adb6ffe2093e45a7807d857062c172982a52e77a742e00aa8a565d31"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2400,
+     "sha256": "1d74e3f124d2ad655373adeb533c6af038e74fc25e56a2676b58ecd43b4a885a"
+    },
+    {
+     "reader": "r3",
+     "bytes": 49,
+     "sha256": "feb726d436863d78ee0e4a40cd13488759f53b62547ef27855340701efb1acf5"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      1852,
+      1852
+     ],
+     "b": [
+      1852,
+      1871
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1853,
+      1855
+     ],
+     "b": [
+      1872,
+      1872
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2214,
+      2214
+     ],
+     "b": [
+      2231,
+      2250
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2215,
+      2217
+     ],
+     "b": [
+      2251,
+      2251
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p313",
+   "settled_at": 1798811465,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1129,
+     "sha256": "656ae843e2060015d870e89b6be6e0421ff1fcfc9c00e4375b1693dde3cddb64"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1146,
+     "sha256": "71f7ea4a7e863e8fee4111b0e3f54c355218dfde706942664ee83a5a72c44d2e"
+    },
+    {
+     "reader": "r3",
+     "bytes": 25,
+     "sha256": "0f347b941ca863d0a3350613fcacfc92677f6b8ec48e880151cd591f57457be0"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      624,
+      624
+     ],
+     "b": [
+      624,
+      643
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      625,
+      627
+     ],
+     "b": [
+      644,
+      644
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p314",
+   "settled_at": 1798451020,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2384,
+     "sha256": "cf738c4f26f198312ed470d8fd0f60b0af9a91da4558ca51f0f36d3dd2c2555b"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2384,
+     "sha256": "cf738c4f26f198312ed470d8fd0f60b0af9a91da4558ca51f0f36d3dd2c2555b"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p315",
+   "settled_at": 1798811465,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1293,
+     "sha256": "2f4fee0e3585af084489704a48550d6e663e8f470e3d81ba975e843575e80bb0"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1293,
+     "sha256": "3347c6af505cfcb07a9536e476edcc33a6cf513bce31b4bd3411e86c1cb6d791"
+    },
+    {
+     "reader": "r3",
+     "bytes": 11,
+     "sha256": "372a59e56e6feb14a9a25e77f3702031416df13568ec4fffe79c9691ba6d112e"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      541,
+      549
+     ],
+     "b": [
+      541,
+      549
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
