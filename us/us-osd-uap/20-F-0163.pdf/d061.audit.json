@@ -1,0 +1,106 @@
+{
+ "format": 1,
+ "document": "us-osd-uap/20-F-0163.pdf/d061",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p190",
+   "settled_at": 1798811305,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 971,
+     "sha256": "31d336f94308d0f2e6d6046ff19b76745a171f1c2a8dd2c22f35d110b4b8165d"
+    },
+    {
+     "reader": "r2",
+     "bytes": 976,
+     "sha256": "96a4731fb8a7643d2700b943e8c8876ec1fb98dab796c313a91419515ee70691"
+    },
+    {
+     "reader": "r3",
+     "bytes": 97,
+     "sha256": "25e5efb45c29199235d2823d305f0cd7965f3144387406bbbd3a06edfe4e6ed2"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      781,
+      873
+     ],
+     "b": [
+      783,
+      876
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p191",
+   "settled_at": 1798449915,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 3623,
+     "sha256": "7bea776ae4eedb59fe617193e14eace79ce42b2d93005eb20aab1f899acfba2d"
+    },
+    {
+     "reader": "r2",
+     "bytes": 3630,
+     "sha256": "59a370fc9cfd15189fe0b0e138a8bf10a7599418667fa9cd09c667c835926ef1"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p192",
+   "settled_at": 1798449915,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2841,
+     "sha256": "a3d67b7f71b37330ee7c6f6a3374dcd582833e4459994dbe2291695086e76ce9"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2847,
+     "sha256": "3bd615325c362bfc3269f436579209401b8d2a66a9dee77317de988c16fdb7d4"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
