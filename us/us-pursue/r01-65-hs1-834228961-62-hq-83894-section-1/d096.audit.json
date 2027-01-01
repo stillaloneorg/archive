@@ -1,0 +1,164 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-65-hs1-834228961-62-hq-83894-section-1/d096",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p130",
+   "settled_at": 1798444604,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 160,
+     "sha256": "f451c82670239342a8d71c817ba1f6eba2366f4f03d33e3ebb59414aabb74d98"
+    },
+    {
+     "reader": "r2",
+     "bytes": 164,
+     "sha256": "b22a4c2a4e584a274bd62825ea3f83dcc125754a3123c67e2d07ad8c770babbd"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p131",
+   "settled_at": 1798810287,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 3640,
+     "sha256": "8c37041b6e7d68c9412dc073f889623d34c80a9d5704ccd6d579709669520000"
+    },
+    {
+     "reader": "r2",
+     "bytes": 3686,
+     "sha256": "6fb48176ac453003181382e27970d54034d35b0a05d29c5550450bd920bddb8d"
+    },
+    {
+     "reader": "r3",
+     "bytes": 293,
+     "sha256": "287a36ff55c35e6e1bae6d08857b3300b4254517fd850730627426afb7f54a3b"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      139,
+      139
+     ],
+     "b": [
+      139,
+      351
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3157,
+      3168
+     ],
+     "b": [
+      3372,
+      3372
+     ],
+     "answer": "text",
+     "text": "[?SWR:rhr?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3169,
+      3179
+     ],
+     "b": [
+      3373,
+      3380
+     ],
+     "answer": "text",
+     "text": "Mr. Tolson\n[?Mr?]. [?E?]. [?A?]. [?Tamm?]\n[?Mr?]. [?Clegg?]\n[?Mr?]. [?Coffey?]\n[?Mr?]. [?Glavin?]\n[?Mr?]. [?Ladd?]\n[?Mr?]. [?Nichols?]\n[?Mr?]. [?Rosen?]\n[?Mr?]. [?Tracy?]\n[?Mr?]. [?Mohr?]\n[?Mr?]. [?Carson?]\n[?Mr?]. [?Hendon?]\n[?Mr?]. [?Mumford?]\n[?Mr?]. [?Jones?]\n[?Mr?]. [?Quinn?] [?Tamm?]\n[?Tele?]. [?Room?]\n[?Mr?]. [?Nease?]\n[?Miss?] [?Beahm?]\n[?Miss?] [?Gandy?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3180,
+      3379
+     ],
+     "b": [
+      3381,
+      3381
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3416,
+      3424
+     ],
+     "b": [
+      3418,
+      3421
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3425,
+      3437
+     ],
+     "b": [
+      3422,
+      3470
+     ],
+     "answer": "text",
+     "text": "[handwritten: [illegible]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      3502,
+      3507
+     ],
+     "b": [
+      3535,
+      3553
+     ],
+     "answer": "text",
+     "text": "F B I\n[?16?]",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
