@@ -1,0 +1,170 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-65-hs1-834228961-62-hq-83894-section-10/d023",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p061",
+   "settled_at": 1798809986,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1027,
+     "sha256": "f59dfcdea17693f42aa2219af4daf6ddbfec69380f35342e467e7c5eb81338d8"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1038,
+     "sha256": "bcd75b810bc27c3354fc454b78bb0ce02c7a3933301bf439cabe0699083aa59d"
+    },
+    {
+     "reader": "r3",
+     "bytes": 139,
+     "sha256": "f723f69ba240ace12531ec6455645b3d2e7ffc70f9a7b79ddd15fef4400bd006"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      204,
+      209
+     ],
+     "b": [
+      204,
+      214
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      220,
+      226
+     ],
+     "b": [
+      225,
+      226
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      688,
+      699
+     ],
+     "b": [
+      688,
+      709
+     ],
+     "answer": "text",
+     "text": "[handwritten: [illegible]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      813,
+      847
+     ],
+     "b": [
+      823,
+      840
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      850,
+      873
+     ],
+     "b": [
+      843,
+      866
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      890,
+      921
+     ],
+     "b": [
+      883,
+      907
+     ],
+     "answer": "text",
+     "text": "Julian J a [illegible]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      940,
+      945
+     ],
+     "b": [
+      926,
+      935
+     ],
+     "answer": "text",
+     "text": "[?SI?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      948,
+      958
+     ],
+     "b": [
+      938,
+      948
+     ],
+     "answer": "text",
+     "text": "NW# : 90986",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1027,
+      1027
+     ],
+     "b": [
+      1017,
+      1038
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
