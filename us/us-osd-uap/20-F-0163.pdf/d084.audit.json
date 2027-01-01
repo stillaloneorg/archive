@@ -1,0 +1,137 @@
+{
+ "format": 1,
+ "document": "us-osd-uap/20-F-0163.pdf/d084",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p283",
+   "settled_at": 1798450827,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 4028,
+     "sha256": "1e44339c1174531813b179e809ceeba54de3262f9cbf7c6dc97ff925bae9bd3a"
+    },
+    {
+     "reader": "r2",
+     "bytes": 4027,
+     "sha256": "e2fda1c30b15d7c1c7a3cfa3d589bd4976f2ef1c13758812dac5103a32cc2486"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p284",
+   "settled_at": 1798811410,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 3828,
+     "sha256": "dca84c278a48310982dac36fb2f14e790405477170f6583e32edef8e364feb50"
+    },
+    {
+     "reader": "r2",
+     "bytes": 3827,
+     "sha256": "f4d69234fd43d2cc15b8ee5a0bd63665c6f475452723184727f8b5072b1f3b2e"
+    },
+    {
+     "reader": "r3",
+     "bytes": 6,
+     "sha256": "4e0dabbf45539e514b23e8a1068e7889092fd4839e709c9ee4a0fc9e03ca648a"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      1539,
+      1543
+     ],
+     "b": [
+      1538,
+      1541
+     ],
+     "answer": "a",
+     "reader": "r3"
+    }
+   ]
+  },
+  {
+   "page": "p285",
+   "settled_at": 1798811410,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 2397,
+     "sha256": "170b2325c411527cace099e7c705d6bb3f3ab3d5933fac63b39c5d6213283cf3"
+    },
+    {
+     "reader": "r2",
+     "bytes": 2399,
+     "sha256": "2ecc40cc2c6daea557f5325be4df3eb16b2ed74ef2dcdb18f9dbe76997219e93"
+    },
+    {
+     "reader": "r3",
+     "bytes": 14,
+     "sha256": "7642e7abe4f2a40f005d274e256408a309a547fe499683b52ebc98901a2a7210"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      600,
+      604
+     ],
+     "b": [
+      600,
+      605
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      2179,
+      2184
+     ],
+     "b": [
+      2180,
+      2186
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
