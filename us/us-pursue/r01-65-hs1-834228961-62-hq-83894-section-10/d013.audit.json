@@ -1,0 +1,157 @@
+{
+ "format": 1,
+ "document": "us-pursue/r01-65-hs1-834228961-62-hq-83894-section-10/d013",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": true
+  },
+  "r3": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-fable-5-2",
+   "effort": "medium",
+   "project": false
+  }
+ },
+ "pages": [
+  {
+   "page": "p041",
+   "settled_at": 1798809793,
+   "rule": "layout-5",
+   "look": "look-2",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1801,
+     "sha256": "ed09f002ba0ef28ecc8b9796959b0a38759b4761bcd767673145317c3c2bd4fa"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1827,
+     "sha256": "ef9f9ee420b33a9f14f4058a18fcabf9f872b1655701a961a5df322ffdee3965"
+    },
+    {
+     "reader": "r3",
+     "bytes": 106,
+     "sha256": "498a8d87ab75c4f46096c707985d4a87fcfa937a7ee4aa40b9af6ba2e3f11663"
+    }
+   ],
+   "choices": [
+    {
+     "a": [
+      0,
+      22
+     ],
+     "b": [
+      0,
+      0
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      71,
+      78
+     ],
+     "b": [
+      49,
+      56
+     ],
+     "answer": "b",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1626,
+      1629
+     ],
+     "b": [
+      1604,
+      1605
+     ],
+     "answer": "text",
+     "text": "[?0?]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1662,
+      1662
+     ],
+     "b": [
+      1638,
+      1666
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1694,
+      1706
+     ],
+     "b": [
+      1698,
+      1698
+     ],
+     "answer": "text",
+     "text": "[handwritten: [?62-83894-454?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1743,
+      1744
+     ],
+     "b": [
+      1735,
+      1755
+     ],
+     "answer": "a",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1766,
+      1778
+     ],
+     "b": [
+      1777,
+      1777
+     ],
+     "answer": "text",
+     "text": "[handwritten: [?dcl?]]",
+     "reader": "r3"
+    },
+    {
+     "a": [
+      1801,
+      1801
+     ],
+     "b": [
+      1800,
+      1827
+     ],
+     "answer": "b",
+     "reader": "r3"
+    }
+   ]
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
