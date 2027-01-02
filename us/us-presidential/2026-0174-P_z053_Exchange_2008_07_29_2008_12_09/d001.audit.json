@@ -1,0 +1,116 @@
+{
+ "format": 1,
+ "document": "us-presidential/2026-0174-P_z053_Exchange_2008_07_29_2008_12_09/d001",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "settled_at": 1798898718,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 192,
+     "sha256": "3ca76a1a5b0ef01973552704f52b7885301093d8deaa56beb115f9a029094355"
+    },
+    {
+     "reader": "r2",
+     "bytes": 192,
+     "sha256": "3ca76a1a5b0ef01973552704f52b7885301093d8deaa56beb115f9a029094355"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p002",
+   "settled_at": 1798898718,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1256,
+     "sha256": "8a53bba4b1d29e4c19eb5b60308ca1bb8df23e17ddbc800c5de73ce74a9d4263"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1256,
+     "sha256": "8a53bba4b1d29e4c19eb5b60308ca1bb8df23e17ddbc800c5de73ce74a9d4263"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p003",
+   "settled_at": 1798898718,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 367,
+     "sha256": "0a21f57dabac5170ba632e955cbb224d88175f74a088efb864df350e106dfa4f"
+    },
+    {
+     "reader": "r2",
+     "bytes": 367,
+     "sha256": "0a21f57dabac5170ba632e955cbb224d88175f74a088efb864df350e106dfa4f"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p004",
+   "settled_at": 1798898718,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1249,
+     "sha256": "d3d587260c28a9c9525c30cf451efc5262611bb40086d6dfdd639090bc7a0405"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1249,
+     "sha256": "d3d587260c28a9c9525c30cf451efc5262611bb40086d6dfdd639090bc7a0405"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p005",
+   "settled_at": 1798898718,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 587,
+     "sha256": "96bd60aa4f3f92c7aa94e7a8e6ec00895634ab290594ec5a5d919355155b7743"
+    },
+    {
+     "reader": "r2",
+     "bytes": 587,
+     "sha256": "96bd60aa4f3f92c7aa94e7a8e6ec00895634ab290594ec5a5d919355155b7743"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
