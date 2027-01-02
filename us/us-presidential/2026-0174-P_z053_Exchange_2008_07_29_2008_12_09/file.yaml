@@ -1,0 +1,59 @@
+{
+ "file": "us-presidential/2026-0174-P_z053_Exchange_2008_07_29_2008_12_09",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-presidential/2026-0174-P_z053_Exchange_2008_07_29_2008_12_09.yaml",
+  "commit": "ff351973ad5caacede1af2da8b42e8895dc89b68",
+  "blob": "cb8b0d8f46e55ff765ebc527383ad304ba86a0ff"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_z053_Exchange_2008_07_29_2008_12_09/p001",
+   "sha256": "a0d60fd6d14d51ea3e3a015d2ba6d93d25ccdaa9d06e979bbe6662ddd39447b1",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_z053_Exchange_2008_07_29_2008_12_09/p002",
+   "sha256": "11c4399afc98cd6b0d0a5b10b899c328502680b29fcbde6dd907257ae33b1c61",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_z053_Exchange_2008_07_29_2008_12_09/p003",
+   "sha256": "85350c3733631c8ee38173bea9fde26ee143f76adce6c0bd05ea3a6976b5f05c",
+   "text": "publish"
+  },
+  {
+   "page": "p004",
+   "position": 4,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_z053_Exchange_2008_07_29_2008_12_09/p004",
+   "sha256": "cfdbef2ab6a706d7b8c0fc75314420fc6d83c4be1d5b2ca61f5e78c1226c9813",
+   "text": "publish"
+  },
+  {
+   "page": "p005",
+   "position": 5,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_z053_Exchange_2008_07_29_2008_12_09/p005",
+   "sha256": "bc03e61a8ce30df2005ac3d65e15ebd750b56c625bb3849f26786b532cff33cc",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 5
+  }
+ ],
+ "retired": []
+}
