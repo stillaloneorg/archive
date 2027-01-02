@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "document": "us-foia/C0666-Records_pertaining_to_Unidentified_Aerial_Phenomenon/d423",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p224",
+   "settled_at": 1798899017,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 28,
+     "sha256": "c2914f81fdb33e20d18d37a09d50bc660495ab171f64dec9f8f05124f1655fed"
+    },
+    {
+     "reader": "r2",
+     "bytes": 28,
+     "sha256": "c2914f81fdb33e20d18d37a09d50bc660495ab171f64dec9f8f05124f1655fed"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
