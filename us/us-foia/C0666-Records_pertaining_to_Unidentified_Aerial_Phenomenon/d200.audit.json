@@ -1,0 +1,62 @@
+{
+ "format": 1,
+ "document": "us-foia/C0666-Records_pertaining_to_Unidentified_Aerial_Phenomenon/d200",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p245",
+   "settled_at": 1798898706,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1062,
+     "sha256": "308662af76fb48dfb4c6f2905b4a388a654f2da198e536f3e3c02af29abd38d9"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1052,
+     "sha256": "e2d1a4e9791c187b35ee287c0ee2530a97352c54ca3e19f4d65d79a689652375"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p246",
+   "settled_at": 1798898706,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 79,
+     "sha256": "dbc100f2883ecf428233d4c3a81c26751fd93009b37d7df80ff29be84b979632"
+    },
+    {
+     "reader": "r2",
+     "bytes": 78,
+     "sha256": "54b6e618720a1e4b7601afefafe910372b57e2baf0ef54354696c992ca768c5f"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
