@@ -1,0 +1,1235 @@
+{
+ "file": "us-presidential/2026-0174-P_b17",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-presidential/2026-0174-P_b17.yaml",
+  "commit": "f5d570fc2a8ebf71229897c8e82e3f9b12e5ce6d",
+  "blob": "48bb6f0f294e7f235e8b337c7aa4ff1da2837323"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p001",
+   "sha256": "7092384c222128a45d3cc3c8206dabc91aeae10f297471be4ddc959cdd286eec",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p002",
+   "sha256": "aec535dc673c1d4f9fa5454e368f7ec6ab2a7a6eb146e51c18cadb0fa4a9b164",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p003",
+   "sha256": "a3f43afac89beecda6740a2139942c3f3ec7402fa9f77e3042239d6a780066b7",
+   "text": "publish"
+  },
+  {
+   "page": "p004",
+   "position": 4,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p004",
+   "sha256": "01e661ebeb3be0eed25949417dc659a7f3b85bad916f6892726057cf5dbaf5b8",
+   "text": "publish"
+  },
+  {
+   "page": "p005",
+   "position": 5,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p005",
+   "sha256": "73728406702aa83b5c07ea8dd6f7e07b83114da418edf1fc4c66f325056198ab",
+   "text": "publish"
+  },
+  {
+   "page": "p006",
+   "position": 6,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p006",
+   "sha256": "04e6f150ad440f294e344ee6428c456e7c5fd03c70dbac35fa7ad3102b475219",
+   "text": "publish"
+  },
+  {
+   "page": "p007",
+   "position": 7,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p007",
+   "sha256": "9420c8471c23defb851d5be3a60aa0fa822a2a7a3bc6930b07cf2d66454128da",
+   "text": "publish"
+  },
+  {
+   "page": "p008",
+   "position": 8,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p008",
+   "sha256": "4d043d39833fae2a1a16e5ae9ffb3974708db9c2e17209bfc0be9dc1bf4ab1fa",
+   "text": "publish"
+  },
+  {
+   "page": "p009",
+   "position": 9,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p009",
+   "sha256": "6f5f434f16bdea329207ba1c378a7b18d72d04d60ee2c03a448eeb2831b29545",
+   "text": "publish"
+  },
+  {
+   "page": "p010",
+   "position": 10,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p010",
+   "sha256": "f3a67cbfe1fccb8b92b4676de10f3a95febe05388f94f4a72fabbe33dad7f78e",
+   "text": "publish"
+  },
+  {
+   "page": "p011",
+   "position": 11,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p011",
+   "sha256": "35c14c84532012ad04c2004bd338e2d940aaa95085502d15c86ade0fe39af0cc",
+   "text": "publish"
+  },
+  {
+   "page": "p012",
+   "position": 12,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p012",
+   "sha256": "c1f8800dc8e9aecbdc037d6b4072223118b6629e7d119c0c2bfce925af2a672c",
+   "text": "publish"
+  },
+  {
+   "page": "p013",
+   "position": 13,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p014",
+   "position": 14,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p015",
+   "position": 15,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p016",
+   "position": 16,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p017",
+   "position": 17,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p017",
+   "sha256": "3631753ac632b94e06addf70a35b81516cba910771c5d6b01801d08ff77178cd",
+   "text": "publish"
+  },
+  {
+   "page": "p018",
+   "position": 18,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p018",
+   "sha256": "1d86cdc70c0d9da845ff7ef8e47e0b43a1254c675be894b41000137361c90e74",
+   "text": "publish"
+  },
+  {
+   "page": "p019",
+   "position": 19,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p019",
+   "sha256": "a13c26de870c77dc8d35d15fbe3f8cc4834495aeeb90430d499a70d9e0277736",
+   "text": "publish"
+  },
+  {
+   "page": "p020",
+   "position": 20,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p020",
+   "sha256": "0867397372add7bb8db728ad71f174632ca5eec49219bf4f3c54a91d344fc044",
+   "text": "publish"
+  },
+  {
+   "page": "p021",
+   "position": 21,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p021",
+   "sha256": "4ed1ea1f5de00e9f8ae6b85b21d77e31f3f5c38e5163a83f0f6a04982e4a3f0e",
+   "text": "publish"
+  },
+  {
+   "page": "p022",
+   "position": 22,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p022",
+   "sha256": "80d3370c9341769d55cdb9068729be43caf6491447f7002a541d9ad2b36196d1",
+   "text": "publish"
+  },
+  {
+   "page": "p023",
+   "position": 23,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p023",
+   "sha256": "87330750578293415af6eecd7cfa586eac8f723a7f1ee7bdfd162858dbcef509",
+   "text": "publish"
+  },
+  {
+   "page": "p024",
+   "position": 24,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p024",
+   "sha256": "c0fadcbbfab1356a99640573cc0c0996ebedc5eb310b1a75470e89a141978f26",
+   "text": "publish"
+  },
+  {
+   "page": "p025",
+   "position": 25,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p025",
+   "sha256": "72ab929b5f60852c05a5a0c068dfda9d52312df770824fa2a41c0a68ac3790c9",
+   "text": "publish"
+  },
+  {
+   "page": "p026",
+   "position": 26,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p026",
+   "sha256": "ad8aa918acb527dbacc6f95fa2da7383e704847042cc23a5a9a17281aee8ded7",
+   "text": "publish"
+  },
+  {
+   "page": "p027",
+   "position": 27,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p027",
+   "sha256": "276855f8d6ec8dfca9d0375650d2bddda8a8bf71a924cdde138612e0fd99f669",
+   "text": "publish"
+  },
+  {
+   "page": "p028",
+   "position": 28,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p028",
+   "sha256": "44c6131d072f57c7f9400233da3d60a299adb8013ceb2d9bbf5e78c871beb3b3",
+   "text": "publish"
+  },
+  {
+   "page": "p029",
+   "position": 29,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p029",
+   "sha256": "7a6b818b2c1cb537e3ef04b9c3c7e6beffe25eececed6e862d9521bae32dcc35",
+   "text": "publish"
+  },
+  {
+   "page": "p030",
+   "position": 30,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p030",
+   "sha256": "5549eee05c4c14014ab7c75ef36b98e58eafb88a248a4c68cd91707c0cf38117",
+   "text": "publish"
+  },
+  {
+   "page": "p031",
+   "position": 31,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p031",
+   "sha256": "df39f4e25e36d7318f6f7c1dfd7ce8cd149beabde96ae5d6e0ad1f32de8e7929",
+   "text": "publish"
+  },
+  {
+   "page": "p032",
+   "position": 32,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p032",
+   "sha256": "d7d2b6fc0232225564c498b97378ce39d9ebe06897e4554dbba3fdb1335a07d5",
+   "text": "publish"
+  },
+  {
+   "page": "p033",
+   "position": 33,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p033",
+   "sha256": "4f9dca05c50fcbec1f65a8dafe179dafa5e08fc9ea4a22b3cb0559b7e439321e",
+   "text": "publish"
+  },
+  {
+   "page": "p034",
+   "position": 34,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p034",
+   "sha256": "520e71131983bf9bd4c0746917e3c169781d1caaef4226176313d314e1d05c79",
+   "text": "publish"
+  },
+  {
+   "page": "p035",
+   "position": 35,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p035",
+   "sha256": "b02915d82b1c93b74ebef0305b88c1f2e5da331d906fec1a6bba6d8e6c85caa0",
+   "text": "publish"
+  },
+  {
+   "page": "p036",
+   "position": 36,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p036",
+   "sha256": "7c1262dc51789c298ad4031d0abd3ec71fd04eb322ec23fdc0291067a62d218c",
+   "text": "publish"
+  },
+  {
+   "page": "p037",
+   "position": 37,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p037",
+   "sha256": "44ba2d1276e35b7d452527e4459686d9b3e49db6b192f8596ff00277307096d4",
+   "text": "publish"
+  },
+  {
+   "page": "p038",
+   "position": 38,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p038",
+   "sha256": "b3e5f778590ac086f7a82a0b3032ccd70401f7751eb6f5c3d084dd31993d210d",
+   "text": "publish"
+  },
+  {
+   "page": "p039",
+   "position": 39,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p039",
+   "sha256": "51fff67c9ad213b9684e686bab152737d13a7f4c212a44d7c54b5ad56b579f7e",
+   "text": "publish"
+  },
+  {
+   "page": "p040",
+   "position": 40,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p040",
+   "sha256": "843420c03a482ac2a7a6fdd0d217398ad54ff4c1450cfd52781ab9cfcbc33d14",
+   "text": "publish"
+  },
+  {
+   "page": "p041",
+   "position": 41,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p041",
+   "sha256": "4739db17080543fca5a3e0400b1ec27469aa2f6db3c6be15c4d1cc0d6ac1af6c",
+   "text": "publish"
+  },
+  {
+   "page": "p042",
+   "position": 42,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p042",
+   "sha256": "2c2706c08af8bd6a3a576716befd0b48d1b5731e72f055a799ff9ed578b2c481",
+   "text": "publish"
+  },
+  {
+   "page": "p043",
+   "position": 43,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p043",
+   "sha256": "e9108c02cd4964556ba9f900551816939306f84840ecd5ddf471cc1aa32e21af",
+   "text": "publish"
+  },
+  {
+   "page": "p044",
+   "position": 44,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p044",
+   "sha256": "daab1b1ea9eb764487dd3702637f195f069566e67e5d23e4c3d5f7252d80ecc3",
+   "text": "publish"
+  },
+  {
+   "page": "p045",
+   "position": 45,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p045",
+   "sha256": "25e6875eb92b2467809528787690173d3c9336fde551b40238828d051aa0186d",
+   "text": "publish"
+  },
+  {
+   "page": "p046",
+   "position": 46,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p046",
+   "sha256": "1f0b4ca9f47f7b57663f23758175ff866e9ac62efd902cbc2f4e1c55cdbac081",
+   "text": "publish"
+  },
+  {
+   "page": "p047",
+   "position": 47,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p047",
+   "sha256": "67bca288eb407b4e42c078452aaf155e3d94fbf3e55e0c545ec89e147c449f6f",
+   "text": "publish"
+  },
+  {
+   "page": "p048",
+   "position": 48,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p048",
+   "sha256": "4813ffe6fa4aa727143a32ac8cfd4b147784a16f02499634fb9b56b362cfa009",
+   "text": "publish"
+  },
+  {
+   "page": "p049",
+   "position": 49,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p049",
+   "sha256": "b1110d83272d566679472a0fadc025fa257401067eb4064bc3bb19f2da7a98ea",
+   "text": "publish"
+  },
+  {
+   "page": "p050",
+   "position": 50,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p050",
+   "sha256": "9c0839298863cd0c0448d1b3f82e6d5da7e905d88ad5d8f042013eb00ec56d1b",
+   "text": "publish"
+  },
+  {
+   "page": "p051",
+   "position": 51,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p051",
+   "sha256": "c8892eaf76795d1700c2e2c20054b91d5ef7bf9c1e1b1682dc50b65e4fcbae5c",
+   "text": "publish"
+  },
+  {
+   "page": "p052",
+   "position": 52,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p052",
+   "sha256": "18b979e36e6316891783798803ad0a37befa26184fa1acce3fd3db3d9eefd08a",
+   "text": "publish"
+  },
+  {
+   "page": "p053",
+   "position": 53,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p053",
+   "sha256": "8b92462b38de82404cc1b5ce2bff46e29ab64fbebeabf3b0b25e57007e912444",
+   "text": "publish"
+  },
+  {
+   "page": "p054",
+   "position": 54,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p054",
+   "sha256": "e07d92c450d637453fc0d00be9c8b4bb13a6e2a3643509504d5a6842ba116ca7",
+   "text": "publish"
+  },
+  {
+   "page": "p055",
+   "position": 55,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p055",
+   "sha256": "4d8dfe57f0a1f8031576aab0f3be2fb13f91fe8c3b8584786e98aed2d2746eff",
+   "text": "publish"
+  },
+  {
+   "page": "p056",
+   "position": 56,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p056",
+   "sha256": "d6616a8937effa61ce481018238630bed4a7f09214c333e49d838a1df0a4362e",
+   "text": "publish"
+  },
+  {
+   "page": "p057",
+   "position": 57,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p057",
+   "sha256": "49433f0a9ce0015ef09d3841dbea849205df00c1643ee6effcd3dd242ef0ddc0",
+   "text": "publish"
+  },
+  {
+   "page": "p058",
+   "position": 58,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p058",
+   "sha256": "6273741437b8ae182e5a36c3af4103ac3365cc2889329a9106e65fcc27e6c3fc",
+   "text": "publish"
+  },
+  {
+   "page": "p059",
+   "position": 59,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p060",
+   "position": 60,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p061",
+   "position": 61,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p062",
+   "position": 62,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p062",
+   "sha256": "bac9367e96a29aae89e7c1250486ac7bf72e80fb18162ceb9e919c4b41bcdd60",
+   "text": "publish"
+  },
+  {
+   "page": "p063",
+   "position": 63,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p063",
+   "sha256": "f4592421bc6cfd7f971af4fd8fb9e8baf3e62583c24e2bf5f59233bfcdbea4cc",
+   "text": "publish"
+  },
+  {
+   "page": "p064",
+   "position": 64,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p065",
+   "position": 65,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p066",
+   "position": 66,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p067",
+   "position": 67,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p068",
+   "position": 68,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p069",
+   "position": 69,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p070",
+   "position": 70,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p071",
+   "position": 71,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p072",
+   "position": 72,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p073",
+   "position": 73,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p074",
+   "position": 74,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p075",
+   "position": 75,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p076",
+   "position": 76,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p077",
+   "position": 77,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p078",
+   "position": 78,
+   "scan": "none",
+   "address": null,
+   "sha256": null,
+   "text": "held"
+  },
+  {
+   "page": "p079",
+   "position": 79,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p079",
+   "sha256": "a86fa7f12cee3e6a344e9b1a038ec6cce67759d071237ef2becf17c8c066c46d",
+   "text": "publish"
+  },
+  {
+   "page": "p080",
+   "position": 80,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p080",
+   "sha256": "087bc13aeac2fce0d8d0bcd3650b502f961e64a8ed13a6bf73af0215ba0ff40e",
+   "text": "publish"
+  },
+  {
+   "page": "p081",
+   "position": 81,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p081",
+   "sha256": "b48c9dcaded5200b71efe6e54bb039a75931657a59509809a3604c0733dc88a6",
+   "text": "publish"
+  },
+  {
+   "page": "p082",
+   "position": 82,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p082",
+   "sha256": "2334685c54c46dfcff30c767972083fb975580ebf62d48e5628cad562c90c6b2",
+   "text": "publish"
+  },
+  {
+   "page": "p083",
+   "position": 83,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p083",
+   "sha256": "c20debfab2d35156ca7fb9637fa12b1587a98a32e6992559a2e7470c36f6d107",
+   "text": "publish"
+  },
+  {
+   "page": "p084",
+   "position": 84,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p084",
+   "sha256": "a4176299f4bf170017f37b5732cfab06f1ef480e01bcb8860dd23b992b15ccde",
+   "text": "publish"
+  },
+  {
+   "page": "p085",
+   "position": 85,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p085",
+   "sha256": "2f71aebcc31772969767064aa5677365d8dc76fed0370e79ce83c2087e582f9c",
+   "text": "publish"
+  },
+  {
+   "page": "p086",
+   "position": 86,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p086",
+   "sha256": "922f8596f115cd41deb16bf116d5e655dee8530d343801cdbea5da6cef527efc",
+   "text": "publish"
+  },
+  {
+   "page": "p087",
+   "position": 87,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p087",
+   "sha256": "a0cf1b9a3c26ed96767eb13295e3e87bb00fa4253c63fc8a3c1892e7956e6f7c",
+   "text": "publish"
+  },
+  {
+   "page": "p088",
+   "position": 88,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p088",
+   "sha256": "7fa07d717498de0491c3c3cd4eb93567cf5ab8730ebdd8e1312fe00f822f12be",
+   "text": "publish"
+  },
+  {
+   "page": "p089",
+   "position": 89,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p089",
+   "sha256": "78d843936ee155071ef5cf3cdbca225bb0ba08ae1f8c86758a0e53ae9e9395a9",
+   "text": "publish"
+  },
+  {
+   "page": "p090",
+   "position": 90,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p090",
+   "sha256": "3e7afe2b15fbe9acd8ba5305ab15c2141909a841d1b9e303ca328eb2e0e8439e",
+   "text": "publish"
+  },
+  {
+   "page": "p091",
+   "position": 91,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p091",
+   "sha256": "127a85e4f4187e71dc4208b6b508ff2b0150019916e1ca718c64db148003f168",
+   "text": "publish"
+  },
+  {
+   "page": "p092",
+   "position": 92,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p092",
+   "sha256": "cbed9b6608622639eb33f05b53d4878ffd2c88b9a4d12c5b79451b18cf0d17d8",
+   "text": "publish"
+  },
+  {
+   "page": "p093",
+   "position": 93,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p093",
+   "sha256": "9c55dd8e59ca61ae61ae7f10f81d5ef71f22492d43a090c2c1a7de28bb8d0da2",
+   "text": "publish"
+  },
+  {
+   "page": "p094",
+   "position": 94,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p094",
+   "sha256": "11c024d11c76b9381a27190e4a750e1a68a75261454e53846d489ada5f2c1b99",
+   "text": "publish"
+  },
+  {
+   "page": "p095",
+   "position": 95,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p095",
+   "sha256": "febfed642dcecbbfd4619eac626eb1b5080e90aad4c1418ba0d488268775ddda",
+   "text": "publish"
+  },
+  {
+   "page": "p096",
+   "position": 96,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p096",
+   "sha256": "842f6c43bdc290ee9e19a353d3b896aa06e94c924bdcc81caefbd5bae93fa1af",
+   "text": "publish"
+  },
+  {
+   "page": "p097",
+   "position": 97,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p097",
+   "sha256": "fb8b203bf0aa8a669acbedffd0fe234ca6edf63bb676137e104cee66856def60",
+   "text": "publish"
+  },
+  {
+   "page": "p098",
+   "position": 98,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p098",
+   "sha256": "0eddce8dda516640a39f6be137ae0aca113c669893b0ea862c209f1abaed6cc2",
+   "text": "publish"
+  },
+  {
+   "page": "p099",
+   "position": 99,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p099",
+   "sha256": "ba20b2c8cbcebcb74ef34b1107041709593dc188c175c9b185cbed2e45f7aa92",
+   "text": "publish"
+  },
+  {
+   "page": "p100",
+   "position": 100,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p100",
+   "sha256": "ced2a6e85311afe2fdff527ef5f4c9398c6f66b34fe21f1583b54c32fc422634",
+   "text": "publish"
+  },
+  {
+   "page": "p101",
+   "position": 101,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p101",
+   "sha256": "4dd29b12fcb8f2096322058f11227d6a3f3d27b9d24c109175c78fa0a0a9e294",
+   "text": "publish"
+  },
+  {
+   "page": "p102",
+   "position": 102,
+   "scan": "shown",
+   "address": "scans/us-presidential/2026-0174-P_b17/p102",
+   "sha256": "9d6689f2e0c05023193ae3fe960fd46628b7036daba447f7a078fbcb59a2b1ae",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 2
+  },
+  {
+   "document": "d002",
+   "first": 3,
+   "last": 3
+  },
+  {
+   "document": "d003",
+   "first": 4,
+   "last": 5
+  },
+  {
+   "document": "d004",
+   "first": 6,
+   "last": 6
+  },
+  {
+   "document": "d005",
+   "first": 7,
+   "last": 7
+  },
+  {
+   "document": "d006",
+   "first": 8,
+   "last": 8
+  },
+  {
+   "document": "d007",
+   "first": 9,
+   "last": 9
+  },
+  {
+   "document": "d008",
+   "first": 10,
+   "last": 11
+  },
+  {
+   "document": "d009",
+   "first": 12,
+   "last": 12
+  },
+  {
+   "document": "d010",
+   "first": 13,
+   "last": 13
+  },
+  {
+   "document": "d011",
+   "first": 14,
+   "last": 14
+  },
+  {
+   "document": "d012",
+   "first": 15,
+   "last": 15
+  },
+  {
+   "document": "d013",
+   "first": 16,
+   "last": 16
+  },
+  {
+   "document": "d014",
+   "first": 17,
+   "last": 17
+  },
+  {
+   "document": "d015",
+   "first": 18,
+   "last": 18
+  },
+  {
+   "document": "d016",
+   "first": 19,
+   "last": 19
+  },
+  {
+   "document": "d017",
+   "first": 20,
+   "last": 21
+  },
+  {
+   "document": "d018",
+   "first": 22,
+   "last": 22
+  },
+  {
+   "document": "d019",
+   "first": 23,
+   "last": 24
+  },
+  {
+   "document": "d020",
+   "first": 25,
+   "last": 25
+  },
+  {
+   "document": "d021",
+   "first": 26,
+   "last": 27
+  },
+  {
+   "document": "d022",
+   "first": 28,
+   "last": 29
+  },
+  {
+   "document": "d023",
+   "first": 30,
+   "last": 30
+  },
+  {
+   "document": "d024",
+   "first": 31,
+   "last": 31
+  },
+  {
+   "document": "d025",
+   "first": 32,
+   "last": 36
+  },
+  {
+   "document": "d026",
+   "first": 37,
+   "last": 37
+  },
+  {
+   "document": "d027",
+   "first": 38,
+   "last": 38
+  },
+  {
+   "document": "d028",
+   "first": 39,
+   "last": 39
+  },
+  {
+   "document": "d029",
+   "first": 40,
+   "last": 40
+  },
+  {
+   "document": "d030",
+   "first": 41,
+   "last": 41
+  },
+  {
+   "document": "d031",
+   "first": 42,
+   "last": 42
+  },
+  {
+   "document": "d032",
+   "first": 43,
+   "last": 43
+  },
+  {
+   "document": "d033",
+   "first": 44,
+   "last": 46
+  },
+  {
+   "document": "d034",
+   "first": 47,
+   "last": 47
+  },
+  {
+   "document": "d035",
+   "first": 48,
+   "last": 48
+  },
+  {
+   "document": "d036",
+   "first": 49,
+   "last": 49
+  },
+  {
+   "document": "d037",
+   "first": 50,
+   "last": 50
+  },
+  {
+   "document": "d038",
+   "first": 51,
+   "last": 51
+  },
+  {
+   "document": "d039",
+   "first": 52,
+   "last": 53
+  },
+  {
+   "document": "d040",
+   "first": 54,
+   "last": 54
+  },
+  {
+   "document": "d041",
+   "first": 55,
+   "last": 55
+  },
+  {
+   "document": "d042",
+   "first": 56,
+   "last": 56
+  },
+  {
+   "document": "d043",
+   "first": 57,
+   "last": 57
+  },
+  {
+   "document": "d044",
+   "first": 58,
+   "last": 58
+  },
+  {
+   "document": "d045",
+   "first": 59,
+   "last": 59
+  },
+  {
+   "document": "d046",
+   "first": 60,
+   "last": 60
+  },
+  {
+   "document": "d047",
+   "first": 61,
+   "last": 61
+  },
+  {
+   "document": "d048",
+   "first": 62,
+   "last": 63
+  },
+  {
+   "document": "d049",
+   "first": 64,
+   "last": 64
+  },
+  {
+   "document": "d050",
+   "first": 65,
+   "last": 65
+  },
+  {
+   "document": "d051",
+   "first": 66,
+   "last": 66
+  },
+  {
+   "document": "d052",
+   "first": 67,
+   "last": 67
+  },
+  {
+   "document": "d053",
+   "first": 68,
+   "last": 68
+  },
+  {
+   "document": "d054",
+   "first": 69,
+   "last": 69
+  },
+  {
+   "document": "d055",
+   "first": 70,
+   "last": 70
+  },
+  {
+   "document": "d056",
+   "first": 71,
+   "last": 71
+  },
+  {
+   "document": "d057",
+   "first": 72,
+   "last": 72
+  },
+  {
+   "document": "d058",
+   "first": 73,
+   "last": 73
+  },
+  {
+   "document": "d059",
+   "first": 74,
+   "last": 74
+  },
+  {
+   "document": "d060",
+   "first": 75,
+   "last": 75
+  },
+  {
+   "document": "d061",
+   "first": 76,
+   "last": 76
+  },
+  {
+   "document": "d062",
+   "first": 77,
+   "last": 77
+  },
+  {
+   "document": "d063",
+   "first": 78,
+   "last": 78
+  },
+  {
+   "document": "d064",
+   "first": 79,
+   "last": 79
+  },
+  {
+   "document": "d065",
+   "first": 80,
+   "last": 81
+  },
+  {
+   "document": "d066",
+   "first": 82,
+   "last": 82
+  },
+  {
+   "document": "d067",
+   "first": 83,
+   "last": 84
+  },
+  {
+   "document": "d068",
+   "first": 85,
+   "last": 85
+  },
+  {
+   "document": "d069",
+   "first": 86,
+   "last": 87
+  },
+  {
+   "document": "d070",
+   "first": 88,
+   "last": 88
+  },
+  {
+   "document": "d071",
+   "first": 89,
+   "last": 89
+  },
+  {
+   "document": "d072",
+   "first": 90,
+   "last": 90
+  },
+  {
+   "document": "d073",
+   "first": 91,
+   "last": 92
+  },
+  {
+   "document": "d074",
+   "first": 93,
+   "last": 93
+  },
+  {
+   "document": "d075",
+   "first": 94,
+   "last": 94
+  },
+  {
+   "document": "d076",
+   "first": 95,
+   "last": 96
+  },
+  {
+   "document": "d077",
+   "first": 97,
+   "last": 97
+  },
+  {
+   "document": "d078",
+   "first": 98,
+   "last": 99
+  },
+  {
+   "document": "d079",
+   "first": 100,
+   "last": 100
+  },
+  {
+   "document": "d080",
+   "first": 101,
+   "last": 101
+  },
+  {
+   "document": "d081",
+   "first": 102,
+   "last": 102
+  }
+ ],
+ "retired": []
+}
