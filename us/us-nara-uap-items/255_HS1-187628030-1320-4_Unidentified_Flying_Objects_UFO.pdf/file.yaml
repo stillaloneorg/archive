@@ -1,0 +1,887 @@
+{
+ "file": "us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf.yaml",
+  "commit": "80f6fba557f1b9e5a3b0554daa37cf3890d3eb4d",
+  "blob": "3bef33ebe3a9c0530f83a2263e88cc3673536e42"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p001",
+   "sha256": "d2348d994bced9dbd15fc2d14d0e19615bc379e4f9679df81e932f14004f516b",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p002",
+   "sha256": "1ddee923548e42fe9bf856a2c324d627315be352a1a8f8c0935952a1bdab1902",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p003",
+   "sha256": "36cf6006dca79bc4bea93036e36fddab1506f144f76f846ba6d7463c2a99e9cb",
+   "text": "publish"
+  },
+  {
+   "page": "p004",
+   "position": 4,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p004",
+   "sha256": "abaeba6d1c6e0f9c540ef08144d32f09af94485c05dd07dbebbf5d9ff2b2ab48",
+   "text": "publish"
+  },
+  {
+   "page": "p005",
+   "position": 5,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p005",
+   "sha256": "a77c680f120d90c498cc657e428e55be5d852bc6683ed2f299fd1757784a17f6",
+   "text": "publish"
+  },
+  {
+   "page": "p006",
+   "position": 6,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p006",
+   "sha256": "3049af305d74a1c2c22c33584efa2d6cf5c915a2615904d90d0ace99b0010ea9",
+   "text": "publish"
+  },
+  {
+   "page": "p007",
+   "position": 7,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p007",
+   "sha256": "5df04b61f85b39ef7404ccb5d382d883d6c7251abdab8054cc9acb37fcc20e01",
+   "text": "publish"
+  },
+  {
+   "page": "p008",
+   "position": 8,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p008",
+   "sha256": "a91b255977676cdebaaf67b239a19d9d278670ae39fc1b16c1087d489b8f1c03",
+   "text": "publish"
+  },
+  {
+   "page": "p009",
+   "position": 9,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p009",
+   "sha256": "52af2406bb91ec9390d68d1b9ca9c67763106740d28c7bc831c717292cb929db",
+   "text": "publish"
+  },
+  {
+   "page": "p010",
+   "position": 10,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p010",
+   "sha256": "24ac8efa805db0eb117ea668b97c9ca46bacc8ee5c14df73d16a4c36608905a2",
+   "text": "publish"
+  },
+  {
+   "page": "p011",
+   "position": 11,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p011",
+   "sha256": "3433102438e9445797e2fff8f488deadc57f6d11d6bee91a76264ae9435458c4",
+   "text": "publish"
+  },
+  {
+   "page": "p012",
+   "position": 12,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p012",
+   "sha256": "e90e8fdc143bcd16f2fffcd9c8878ee93ac9510280cbe12b3f609494e3b33fac",
+   "text": "publish"
+  },
+  {
+   "page": "p013",
+   "position": 13,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p013",
+   "sha256": "dfeec4ccf5d8ac0bfd4ad5cc1dc46ca94ed6a10de758daf57bf0dd355c0e98bd",
+   "text": "publish"
+  },
+  {
+   "page": "p014",
+   "position": 14,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p014",
+   "sha256": "7dc9c73e27face0dc82c91e87270dde1654ed97732f5df1f5f4ce520da86bf52",
+   "text": "publish"
+  },
+  {
+   "page": "p015",
+   "position": 15,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p015",
+   "sha256": "6395a6cc657caf31d37140dde1527d9c74115ef32b9a499bdc16f51486ce5dd5",
+   "text": "publish"
+  },
+  {
+   "page": "p016",
+   "position": 16,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p016",
+   "sha256": "0777322303735f60f750952e0c3e4c9e38bc0e787f20aaad501b1238c139a3df",
+   "text": "publish"
+  },
+  {
+   "page": "p017",
+   "position": 17,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p017",
+   "sha256": "c483f72e54cb9cf1f9f4228bd6be41aaa5d983bfede95681a9ca5b784327172f",
+   "text": "publish"
+  },
+  {
+   "page": "p018",
+   "position": 18,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p018",
+   "sha256": "91b96ed5e80cc757d4332ced26589bb2a9cd1fec24137e17763ec30c57f8d79f",
+   "text": "publish"
+  },
+  {
+   "page": "p019",
+   "position": 19,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p019",
+   "sha256": "bef72b00cef046fdbbef7785540e70b34f927d413b313c6d39ca3f5b841dc137",
+   "text": "publish"
+  },
+  {
+   "page": "p020",
+   "position": 20,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p020",
+   "sha256": "a2f8d51db60498efa92f985cd0e78af096dca64a1526d16a8dfbbec8c7d85d71",
+   "text": "publish"
+  },
+  {
+   "page": "p021",
+   "position": 21,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p021",
+   "sha256": "1827cb2b7b4671abe6f3b088866d2e2a73b6f5ea59f2807ecb2a483d1d2b545d",
+   "text": "publish"
+  },
+  {
+   "page": "p022",
+   "position": 22,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p022",
+   "sha256": "dcb077310359f0b8a1e66bba964fb6d27b39bd5c97b16505bd09521326738f26",
+   "text": "publish"
+  },
+  {
+   "page": "p023",
+   "position": 23,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p023",
+   "sha256": "1fb0c0a90b7b292ba3501dec10aaed24565ef40b93c326221338c7e8836e50b4",
+   "text": "publish"
+  },
+  {
+   "page": "p024",
+   "position": 24,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p024",
+   "sha256": "922043bc69be973b4e383d3d51ed04008926e487129e5ddde3a83e1e941ff0d4",
+   "text": "publish"
+  },
+  {
+   "page": "p025",
+   "position": 25,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p025",
+   "sha256": "c71d917aafb19ca8dc02c052f271ad550c2771da4bf65708c36192251b977aab",
+   "text": "publish"
+  },
+  {
+   "page": "p026",
+   "position": 26,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p026",
+   "sha256": "14bbb8b14d8ce65361938edb6310655b1b9c30f74b92e47d5b34f96e929ea6ea",
+   "text": "publish"
+  },
+  {
+   "page": "p027",
+   "position": 27,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p027",
+   "sha256": "83df6f1ae097e5bab850dd950ec0ce8b2b313612fb8accc46284fdfb40f52cce",
+   "text": "publish"
+  },
+  {
+   "page": "p028",
+   "position": 28,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p028",
+   "sha256": "c54620d5daf90702f1905a4ac3a390e625a9c5ecfdeeb28a6ad64cbcb199b0a6",
+   "text": "publish"
+  },
+  {
+   "page": "p029",
+   "position": 29,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p029",
+   "sha256": "12be69b87530d6e3928ca3360eefceac181787177d46de6eced8580351e95ed9",
+   "text": "publish"
+  },
+  {
+   "page": "p030",
+   "position": 30,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p030",
+   "sha256": "305529feea4242989d864c36bcb67cbd5c8aae82a48cab6a3f66be65ab34ce2d",
+   "text": "publish"
+  },
+  {
+   "page": "p031",
+   "position": 31,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p031",
+   "sha256": "d59d8c53606a338ddff2aae7106156f3a5f18ef38c5788bfd583d92740b55b3a",
+   "text": "publish"
+  },
+  {
+   "page": "p032",
+   "position": 32,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p032",
+   "sha256": "df5a946a4230fbc007a64fa0de2ddbdd2ad5703abf3204b39d1d30ba59a1fc07",
+   "text": "publish"
+  },
+  {
+   "page": "p033",
+   "position": 33,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p033",
+   "sha256": "627e91574c69a7badb8506d1721a476d494f611c4c1a0219619170753d4011d1",
+   "text": "publish"
+  },
+  {
+   "page": "p034",
+   "position": 34,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p034",
+   "sha256": "383d8aa97f4507b6cb2c603eed7d881d367189d43eb444a74604961151cb8460",
+   "text": "publish"
+  },
+  {
+   "page": "p035",
+   "position": 35,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p035",
+   "sha256": "829a031658e7ff3018a9d81a916eb1aac967462fdba465edcc5eb41325acd10c",
+   "text": "publish"
+  },
+  {
+   "page": "p036",
+   "position": 36,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p036",
+   "sha256": "6c3cf779adbb6cd1dd3269d1a639d6ee5fd3b2233cea99af7e652e5b147ec4d9",
+   "text": "publish"
+  },
+  {
+   "page": "p037",
+   "position": 37,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p037",
+   "sha256": "aa3a6b4f6afdb6ff5c069a3c6646e04f43f2e4f61026f8ea6d053d2478c4cc6c",
+   "text": "publish"
+  },
+  {
+   "page": "p038",
+   "position": 38,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p038",
+   "sha256": "7324f622775aee45f354fc463c16812e88b6172823e15341d2c57a96cf05ed6d",
+   "text": "publish"
+  },
+  {
+   "page": "p039",
+   "position": 39,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p039",
+   "sha256": "77b620f323c19d92759eaaf436a8692a03f0deb0de98a10f8880d6faac918034",
+   "text": "publish"
+  },
+  {
+   "page": "p040",
+   "position": 40,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p040",
+   "sha256": "bc3dbcfa65e185c671e1fbe79659e2388095ed1ec5ea65f5a3abf6615242d714",
+   "text": "publish"
+  },
+  {
+   "page": "p041",
+   "position": 41,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p041",
+   "sha256": "a16a14cea03cfdf4c61204e4522c4ed288d4a9a02039f850916344405f4b69f3",
+   "text": "publish"
+  },
+  {
+   "page": "p042",
+   "position": 42,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p042",
+   "sha256": "de1758e3968ada6ef778830c93cd6e4c47526e545b72896da622e2be49bca3b2",
+   "text": "publish"
+  },
+  {
+   "page": "p043",
+   "position": 43,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p043",
+   "sha256": "9b2bc1d63c0aa18ddcc68211e18052bff784e24e66930e211947eb92a0b70bc2",
+   "text": "publish"
+  },
+  {
+   "page": "p044",
+   "position": 44,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p044",
+   "sha256": "ff071b69b3ad86f34667a04f177a97100bac1b1e7ad9b7ff0c7a08607d08c2b0",
+   "text": "publish"
+  },
+  {
+   "page": "p045",
+   "position": 45,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p045",
+   "sha256": "8ac1156a2d3878d82a808a84b55baf091d415821ad280475764397233be2077c",
+   "text": "publish"
+  },
+  {
+   "page": "p046",
+   "position": 46,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p046",
+   "sha256": "bdf65af513011445f20d52c3984960fd3e7b7444a082b01f5630de38a72d29b1",
+   "text": "publish"
+  },
+  {
+   "page": "p047",
+   "position": 47,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p047",
+   "sha256": "1d2da02b0a7a90fe556913452c0bf3fe3ac1cd3ddb8e3a059f8d17dee0944e88",
+   "text": "publish"
+  },
+  {
+   "page": "p048",
+   "position": 48,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p048",
+   "sha256": "52399342b9acde5d28563418a53745d4330171dbc4c32b0d417046bb5288e099",
+   "text": "publish"
+  },
+  {
+   "page": "p049",
+   "position": 49,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p049",
+   "sha256": "993c34cec9e6b237b376520b3f12ff1515c2f8b24daf20ac522e2b4d1ddb0725",
+   "text": "publish"
+  },
+  {
+   "page": "p050",
+   "position": 50,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p050",
+   "sha256": "444f1ec8738099d142c00fda093b8456f14f41150f9f15483700c5a67ea43b80",
+   "text": "publish"
+  },
+  {
+   "page": "p051",
+   "position": 51,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p051",
+   "sha256": "3a43f3b1f3d936294a56e93262a9ae4bf65d4bde1326c79ae52af6126af8fcbb",
+   "text": "publish"
+  },
+  {
+   "page": "p052",
+   "position": 52,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p052",
+   "sha256": "c1d0213efbbf56d8bd3058edae88e1a48bf72c63104c4f898712980567f864d8",
+   "text": "publish"
+  },
+  {
+   "page": "p053",
+   "position": 53,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p053",
+   "sha256": "cc7263d50318711042884af87c0d7b8b7838f518f286b814901fb63cb2d7bac1",
+   "text": "publish"
+  },
+  {
+   "page": "p054",
+   "position": 54,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p054",
+   "sha256": "ad6590fdb62bc63a9ce494526e6cd5180645e97b1d6f1dfb65795d0a36105a5c",
+   "text": "publish"
+  },
+  {
+   "page": "p055",
+   "position": 55,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p055",
+   "sha256": "64c281b56355dfb52047bfd8f0d2bdaeb2ef11ca4174c4a7b6c535c58ef5a7b4",
+   "text": "publish"
+  },
+  {
+   "page": "p056",
+   "position": 56,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p056",
+   "sha256": "51869dc5483cf0a9aba67fb6455a75a760d2c825b2c186ea2842d6d09b76534d",
+   "text": "publish"
+  },
+  {
+   "page": "p057",
+   "position": 57,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p057",
+   "sha256": "ba894b5a300e114efcf31500ed0c4b821142b60a7cd3e35b0ed141e97cdde92f",
+   "text": "publish"
+  },
+  {
+   "page": "p058",
+   "position": 58,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p058",
+   "sha256": "69be7f4ae9b5e5eedef4d742190c7116c61792a8cf57771132c71b14ae565a5c",
+   "text": "publish"
+  },
+  {
+   "page": "p059",
+   "position": 59,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p059",
+   "sha256": "8c657411fd403c07551f516d3b48dc0dfcda541d69cd8e835aa6c64f7ea5a921",
+   "text": "publish"
+  },
+  {
+   "page": "p060",
+   "position": 60,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p060",
+   "sha256": "eb6a3f068a4c15dfdb10878d3c247d487a45c5b7a6bb6dc36b378d6efdc4bb21",
+   "text": "publish"
+  },
+  {
+   "page": "p061",
+   "position": 61,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p061",
+   "sha256": "8f9125b45901e581ee2b150b90157a246170621d23c33e67bb673d9b54b47225",
+   "text": "publish"
+  },
+  {
+   "page": "p062",
+   "position": 62,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p062",
+   "sha256": "90aeb202f6c6a6296e7f78e644b9da82073beb25987e46aada8accc9cddac61f",
+   "text": "publish"
+  },
+  {
+   "page": "p063",
+   "position": 63,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p063",
+   "sha256": "7402f92d0d095115cb1b891a36db312a3b551026a9b333b6eda87f243743e52e",
+   "text": "publish"
+  },
+  {
+   "page": "p064",
+   "position": 64,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p064",
+   "sha256": "96caf40bc338583bec527a157ad87bb1dd520b82ac1792cfa3a73bba5afcd04e",
+   "text": "publish"
+  },
+  {
+   "page": "p065",
+   "position": 65,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p065",
+   "sha256": "b66c9bd3d4c1a39d3c8929898d3cbffd53a30db3bbd80a29eaee42ceda100b50",
+   "text": "publish"
+  },
+  {
+   "page": "p066",
+   "position": 66,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p066",
+   "sha256": "4a3b75effe87d91807474f0aca27190855460416264b93f8ba1c64bd0d37439a",
+   "text": "publish"
+  },
+  {
+   "page": "p067",
+   "position": 67,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p067",
+   "sha256": "dd73975679abbecfdc7d2be8514cc5d9550d6e91e350324a87028a5c72f46eb5",
+   "text": "publish"
+  },
+  {
+   "page": "p068",
+   "position": 68,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p068",
+   "sha256": "41271a7c6f5e6affb8638b67ceafd197672eab7f82245a7b418899b2f1974196",
+   "text": "publish"
+  },
+  {
+   "page": "p069",
+   "position": 69,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p069",
+   "sha256": "c011bd565b1b2257de92a5164cc98beed405ffed6160448f6c829b6b2b5323fc",
+   "text": "publish"
+  },
+  {
+   "page": "p070",
+   "position": 70,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p070",
+   "sha256": "c43d4e66036e6b0bb5e7a38eca2e3ec1fdd498963cde3b59dc0ddd83dac656a2",
+   "text": "publish"
+  },
+  {
+   "page": "p071",
+   "position": 71,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p071",
+   "sha256": "df3ab6ffe87c162b312b9341c3464de7925023e0bdb129e9a45316bbf1bf51c1",
+   "text": "publish"
+  },
+  {
+   "page": "p072",
+   "position": 72,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p072",
+   "sha256": "1f0b2075f7cfc02c902d21412912dd45850a04ad591223987f8c1d9dc6ead650",
+   "text": "publish"
+  },
+  {
+   "page": "p073",
+   "position": 73,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p073",
+   "sha256": "eefd51fb42852bdce283833fce609c81188815d2e8c735baf7d6f87b2045d548",
+   "text": "publish"
+  },
+  {
+   "page": "p074",
+   "position": 74,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p074",
+   "sha256": "86e4af4a27ed20dd5c0b492c57f610522064a3c8c5b78ae70d13ce8a2124e077",
+   "text": "publish"
+  },
+  {
+   "page": "p075",
+   "position": 75,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p075",
+   "sha256": "5e5e416987f399264ce4aa66151a233bdb049ef5a72f5c69aae8442b8e2162f6",
+   "text": "publish"
+  },
+  {
+   "page": "p076",
+   "position": 76,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p076",
+   "sha256": "604bbcc2fc655009a5bb193a761130bdc1692325bfa83bd7391b0cd0303ddb5c",
+   "text": "publish"
+  },
+  {
+   "page": "p077",
+   "position": 77,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p077",
+   "sha256": "05ad3ce1a7eea8d4d4a217ab6f92874eda7a804590112293826e32038d20353a",
+   "text": "publish"
+  },
+  {
+   "page": "p078",
+   "position": 78,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p078",
+   "sha256": "2fefb6e36b9ddfb3f681f03c7a3151581c27bfc2448e6ac7007950ea86b3d0c3",
+   "text": "publish"
+  },
+  {
+   "page": "p079",
+   "position": 79,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p079",
+   "sha256": "80309dfde1199c7e9b520fa9b2cf9e16ec069c3dbe224bf33c6f1539b45a2fe6",
+   "text": "publish"
+  },
+  {
+   "page": "p080",
+   "position": 80,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p080",
+   "sha256": "1328ba58aaed10b218163b3dfbba26e04953607418fc827f911dc3d6a4966d57",
+   "text": "publish"
+  },
+  {
+   "page": "p081",
+   "position": 81,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p081",
+   "sha256": "0d3f6cc06afa7d66f861a4e089262b42dfe9b92b34488ab63b23570105ebfebb",
+   "text": "publish"
+  },
+  {
+   "page": "p082",
+   "position": 82,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p082",
+   "sha256": "9bfac5de7e2031e24928195cd847b8cea800443aee213b2109d9fe666d0deb37",
+   "text": "publish"
+  },
+  {
+   "page": "p083",
+   "position": 83,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p083",
+   "sha256": "07a064020e51067664527addc16dabffc68e44144a8b76e551ecce430f868585",
+   "text": "publish"
+  },
+  {
+   "page": "p084",
+   "position": 84,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p084",
+   "sha256": "7b4d7c8dbbac37114afbcaf33ed5447ce45c98a0f31f435306506c9a9528c516",
+   "text": "publish"
+  },
+  {
+   "page": "p085",
+   "position": 85,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p085",
+   "sha256": "54153dc5cba8f0bda51f4578fede7dfbbd025d6618a34ec2ed7c2814a891b27a",
+   "text": "publish"
+  },
+  {
+   "page": "p086",
+   "position": 86,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/p086",
+   "sha256": "7e298836cebf90d4ccd1be84cad13faf9d7c3b74d67ceb3f92dabe2fd33a7b3b",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 1
+  },
+  {
+   "document": "d002",
+   "first": 2,
+   "last": 2
+  },
+  {
+   "document": "d003",
+   "first": 3,
+   "last": 3
+  },
+  {
+   "document": "d004",
+   "first": 4,
+   "last": 31
+  },
+  {
+   "document": "d005",
+   "first": 32,
+   "last": 40
+  },
+  {
+   "document": "d006",
+   "first": 41,
+   "last": 41
+  },
+  {
+   "document": "d007",
+   "first": 42,
+   "last": 42
+  },
+  {
+   "document": "d008",
+   "first": 43,
+   "last": 44
+  },
+  {
+   "document": "d009",
+   "first": 45,
+   "last": 45
+  },
+  {
+   "document": "d010",
+   "first": 46,
+   "last": 46
+  },
+  {
+   "document": "d011",
+   "first": 47,
+   "last": 47
+  },
+  {
+   "document": "d012",
+   "first": 48,
+   "last": 49
+  },
+  {
+   "document": "d013",
+   "first": 50,
+   "last": 50
+  },
+  {
+   "document": "d014",
+   "first": 51,
+   "last": 51
+  },
+  {
+   "document": "d015",
+   "first": 52,
+   "last": 54
+  },
+  {
+   "document": "d016",
+   "first": 55,
+   "last": 56
+  },
+  {
+   "document": "d017",
+   "first": 57,
+   "last": 57
+  },
+  {
+   "document": "d018",
+   "first": 58,
+   "last": 58
+  },
+  {
+   "document": "d019",
+   "first": 59,
+   "last": 59
+  },
+  {
+   "document": "d020",
+   "first": 60,
+   "last": 60
+  },
+  {
+   "document": "d021",
+   "first": 61,
+   "last": 61
+  },
+  {
+   "document": "d022",
+   "first": 62,
+   "last": 62
+  },
+  {
+   "document": "d023",
+   "first": 63,
+   "last": 63
+  },
+  {
+   "document": "d024",
+   "first": 64,
+   "last": 64
+  },
+  {
+   "document": "d025",
+   "first": 65,
+   "last": 67
+  },
+  {
+   "document": "d026",
+   "first": 68,
+   "last": 69
+  },
+  {
+   "document": "d027",
+   "first": 70,
+   "last": 70
+  },
+  {
+   "document": "d028",
+   "first": 71,
+   "last": 71
+  },
+  {
+   "document": "d029",
+   "first": 72,
+   "last": 72
+  },
+  {
+   "document": "d030",
+   "first": 73,
+   "last": 73
+  },
+  {
+   "document": "d031",
+   "first": 74,
+   "last": 76
+  },
+  {
+   "document": "d032",
+   "first": 77,
+   "last": 77
+  },
+  {
+   "document": "d033",
+   "first": 78,
+   "last": 78
+  },
+  {
+   "document": "d034",
+   "first": 79,
+   "last": 81
+  },
+  {
+   "document": "d035",
+   "first": 82,
+   "last": 83
+  },
+  {
+   "document": "d036",
+   "first": 84,
+   "last": 85
+  },
+  {
+   "document": "d037",
+   "first": 86,
+   "last": 86
+  }
+ ],
+ "retired": []
+}
