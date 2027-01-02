@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "document": "us-nara-uap-items/38_143685_box6_Incident_Summaries_1-100.pdf/d121",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p225",
+   "settled_at": 1798899023,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 33,
+     "sha256": "af190d7136f663ba69c5152463c01676a5878ae689400b0adf8e545461216908"
+    },
+    {
+     "reader": "r2",
+     "bytes": 33,
+     "sha256": "af190d7136f663ba69c5152463c01676a5878ae689400b0adf8e545461216908"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
