@@ -1,0 +1,1546 @@
+{
+ "file": "us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf",
+ "registry": {
+  "repository": "stillaloneorg/index",
+  "path": "projects/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf.yaml",
+  "commit": "80f6fba557f1b9e5a3b0554daa37cf3890d3eb4d",
+  "blob": "e10b9b3c70e0db1d4bc65b7284100ffd82e18138"
+ },
+ "pages": [
+  {
+   "page": "p001",
+   "position": 1,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p001",
+   "sha256": "1bdafb8a071104a55e242fb08d8b5f0179044c805ded93f81e7056327bcd1c86",
+   "text": "publish"
+  },
+  {
+   "page": "p002",
+   "position": 2,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p002",
+   "sha256": "5417334f4e6e45caef8a6baa13ddba23949205fb379cc89ce23dd92add14da42",
+   "text": "publish"
+  },
+  {
+   "page": "p003",
+   "position": 3,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p003",
+   "sha256": "b8ac43eb51bfd378c11466145adabd8dee5fb525a1f1be8154316f81545c2c44",
+   "text": "publish"
+  },
+  {
+   "page": "p004",
+   "position": 4,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p004",
+   "sha256": "228d2e6051e31963da5740c4358607d11ce36a77f751e6c2b40c2368186d310b",
+   "text": "publish"
+  },
+  {
+   "page": "p005",
+   "position": 5,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p005",
+   "sha256": "ca6a9ec2c07346019385388d6e65750f096fc64f8fc00764144e30204a908aed",
+   "text": "publish"
+  },
+  {
+   "page": "p006",
+   "position": 6,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p006",
+   "sha256": "137dedb80520db09c131c7ddd1a581740c33a26accea08342344018a86e068e3",
+   "text": "publish"
+  },
+  {
+   "page": "p007",
+   "position": 7,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p007",
+   "sha256": "10ee1c5f29e5f123fbe98b9292905eb1041aed35b39945a55d03f7135c509135",
+   "text": "publish"
+  },
+  {
+   "page": "p008",
+   "position": 8,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p008",
+   "sha256": "2ecf5056a6a8ed59c42e71a359c2ed2c2a2a948cc4e99063b7e58952e5f9a9c0",
+   "text": "publish"
+  },
+  {
+   "page": "p009",
+   "position": 9,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p009",
+   "sha256": "5a939bd161f2864162bb6d2bc6006667719cc7c6e8a5423827709628395cc337",
+   "text": "publish"
+  },
+  {
+   "page": "p010",
+   "position": 10,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p010",
+   "sha256": "abe10c7bef9ff82becc61a16e00609de7e764266bf1cc53fcf3d92e20f2afbeb",
+   "text": "publish"
+  },
+  {
+   "page": "p011",
+   "position": 11,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p011",
+   "sha256": "02192d194ebd668bffd203ced7d41cedc2ce07f106bec6775bb5f448f5c9f2d3",
+   "text": "publish"
+  },
+  {
+   "page": "p012",
+   "position": 12,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p012",
+   "sha256": "e938074e2d41c52065f7ee91958f080c9c35fb088f05a238803bd185a7cf3d22",
+   "text": "publish"
+  },
+  {
+   "page": "p013",
+   "position": 13,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p013",
+   "sha256": "77f3a8d796b097a349453b15648c145e7fae2ae3d06c5450331dd9415333cfda",
+   "text": "publish"
+  },
+  {
+   "page": "p014",
+   "position": 14,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p014",
+   "sha256": "e140a53f7cc191f5c0615e262ed7677e9c531eca7dac61c5f0823dd07ffbb115",
+   "text": "publish"
+  },
+  {
+   "page": "p015",
+   "position": 15,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p015",
+   "sha256": "c59f1202a5302625102756ce5e6828ac8e9c3133b128ecdb0a1463386056582d",
+   "text": "publish"
+  },
+  {
+   "page": "p016",
+   "position": 16,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p016",
+   "sha256": "cc4930a4190c5b92fdcb5cefd88a55cd65e16f7cc65bd67441b982c6546b91de",
+   "text": "publish"
+  },
+  {
+   "page": "p017",
+   "position": 17,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p017",
+   "sha256": "e72d64aa63bad34b07ea98fa77d0c3d71bcb0875aa2f664f2a0664451628c86c",
+   "text": "publish"
+  },
+  {
+   "page": "p018",
+   "position": 18,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p018",
+   "sha256": "fbeac1cd78e2eae91c1fecb4d8f9710f6333a2a9fb1b60f2fdd97f93f79d1d9d",
+   "text": "publish"
+  },
+  {
+   "page": "p019",
+   "position": 19,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p019",
+   "sha256": "22a2582be79b66cc397d058cf85b5ec81c23d746a269b58dbd67be1c0c16146f",
+   "text": "publish"
+  },
+  {
+   "page": "p020",
+   "position": 20,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p020",
+   "sha256": "f98c6c0cc7710c1f51311628a4d9f5a106ecf34e42a68e7f362bb6c96d4eae44",
+   "text": "publish"
+  },
+  {
+   "page": "p021",
+   "position": 21,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p021",
+   "sha256": "ba652e36a27e9daab6b91dc1c6c9d280573e073baaab5a917bc032f6a74a5a87",
+   "text": "publish"
+  },
+  {
+   "page": "p022",
+   "position": 22,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p022",
+   "sha256": "a62f1a421434dbe55ebc3e325d9ec106592ab59ef294c7b6e30c621050eb8275",
+   "text": "publish"
+  },
+  {
+   "page": "p023",
+   "position": 23,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p023",
+   "sha256": "0c9fba95d2bdbd72ab73aa281362dc31a8dba1dba29d494c6bdef74a09ad4277",
+   "text": "publish"
+  },
+  {
+   "page": "p024",
+   "position": 24,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p024",
+   "sha256": "bcdb0b72603303344a65ae14f69b845b978e30f50f6bb6f6a17eef9ae95d9a37",
+   "text": "publish"
+  },
+  {
+   "page": "p025",
+   "position": 25,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p025",
+   "sha256": "706fde1279b4cf0072d0557c321b2f0209d68a14813f136d5e91566e19ab4bc2",
+   "text": "publish"
+  },
+  {
+   "page": "p026",
+   "position": 26,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p026",
+   "sha256": "032d07a6f117e6d0dcff392227c75df1ffb875dea02cb06d1bf54747331aa50d",
+   "text": "publish"
+  },
+  {
+   "page": "p027",
+   "position": 27,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p027",
+   "sha256": "d0918f628986103f1dcfd8e63a7bee0f391d25815e2fee9590d3d0f07a5db10a",
+   "text": "publish"
+  },
+  {
+   "page": "p028",
+   "position": 28,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p028",
+   "sha256": "a5a741c44a59ab58bcc2290be432cb1829605be30802a2cde59da195e2fc665e",
+   "text": "publish"
+  },
+  {
+   "page": "p029",
+   "position": 29,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p029",
+   "sha256": "f0837fed17c65966fdc6bb206b46b6169e45378b6d725150a153f14c4f28a7c7",
+   "text": "publish"
+  },
+  {
+   "page": "p030",
+   "position": 30,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p030",
+   "sha256": "350cb9c1862a7af2bbb8f301d90e3d4ea68580b5619a8fd17d6652748cb8c0f2",
+   "text": "publish"
+  },
+  {
+   "page": "p031",
+   "position": 31,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p031",
+   "sha256": "e47fbe8ec798e433fd2d125409ae38e10fe9123624d8c92fa87900b702101ed3",
+   "text": "publish"
+  },
+  {
+   "page": "p032",
+   "position": 32,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p032",
+   "sha256": "14d94eca4cc8362bc8dfa67a48f9067c13a00c730a932dbb3148c92106989dda",
+   "text": "publish"
+  },
+  {
+   "page": "p033",
+   "position": 33,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p033",
+   "sha256": "0df7d501be4c8f492362dfa6166682ae8a6a5bc21f489128a938567e62cf761e",
+   "text": "publish"
+  },
+  {
+   "page": "p034",
+   "position": 34,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p034",
+   "sha256": "ee580a95575c7265bfe128e00e0add2160851442accb32aa3113db6f0d670fd5",
+   "text": "publish"
+  },
+  {
+   "page": "p035",
+   "position": 35,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p035",
+   "sha256": "1aac27631d40ad6c11c30f9b3a9cdbac61c09ad9240d9cfa5367373fded2ca19",
+   "text": "publish"
+  },
+  {
+   "page": "p036",
+   "position": 36,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p036",
+   "sha256": "102280fa3cd21c64c7b8f5db5086ae79bcd8acafda5b08720595501e87713d25",
+   "text": "publish"
+  },
+  {
+   "page": "p037",
+   "position": 37,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p037",
+   "sha256": "6f5a5d3b4c95e1b87fe15c1de154203569ffc48467a26f7e0d2ac5dfdbd51a54",
+   "text": "publish"
+  },
+  {
+   "page": "p038",
+   "position": 38,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p038",
+   "sha256": "95dffd68b7e227a86bfc57816ced71cb1e0c2a470dbe0e75f27c3fe9a4f73729",
+   "text": "publish"
+  },
+  {
+   "page": "p039",
+   "position": 39,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p039",
+   "sha256": "f7655fef39fdea1be7bc6d7c681b4d2c4c1eac7f8c199ade6050f2597841020e",
+   "text": "publish"
+  },
+  {
+   "page": "p040",
+   "position": 40,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p040",
+   "sha256": "ef1e02f845b359ff2cf0de519fb3ab45bc54e56d97ef39deaf1ab92296aed3db",
+   "text": "publish"
+  },
+  {
+   "page": "p041",
+   "position": 41,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p041",
+   "sha256": "e5b4f445882e7b40b5f2810924aa861bf9614a1d61df1ea68f0a64084ba67061",
+   "text": "publish"
+  },
+  {
+   "page": "p042",
+   "position": 42,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p042",
+   "sha256": "3e98777be879ae79c44e415917053eb6a1f15350c903bb97803731085081ea0a",
+   "text": "publish"
+  },
+  {
+   "page": "p043",
+   "position": 43,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p043",
+   "sha256": "b5990f74588633def04d2ccfbf5176b718c6457f5617f15e7fd18e8b52b322ef",
+   "text": "publish"
+  },
+  {
+   "page": "p044",
+   "position": 44,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p044",
+   "sha256": "46410a5f86f063c460aad0ac6bc7fdeb7f7e4073353b74e56c573809a903a46b",
+   "text": "publish"
+  },
+  {
+   "page": "p045",
+   "position": 45,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p045",
+   "sha256": "9a793edc73ebf1bbb0d925acecbc308cccca7c93c3c6ff1abee4e00ba3862a99",
+   "text": "publish"
+  },
+  {
+   "page": "p046",
+   "position": 46,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p046",
+   "sha256": "7b4cd709ebbf155d6b330b887c219da6f4cacd624c887750d1768a07ce8601f0",
+   "text": "publish"
+  },
+  {
+   "page": "p047",
+   "position": 47,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p047",
+   "sha256": "9096dedf95f36f689f166367a01607cd00cebad34c1143f1076cfa9034e20a64",
+   "text": "publish"
+  },
+  {
+   "page": "p048",
+   "position": 48,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p048",
+   "sha256": "9d83a125900d360daa10be32eb33ae64f0d240e39f834351464b1b90ecdcabc1",
+   "text": "publish"
+  },
+  {
+   "page": "p049",
+   "position": 49,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p049",
+   "sha256": "0d700eeda911e64c8e0fd4cc4f92f5c33bbbea4abb937f182569672d0d945b9f",
+   "text": "publish"
+  },
+  {
+   "page": "p050",
+   "position": 50,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p050",
+   "sha256": "544ec29c6fe26d73f6cb2fd2deded710aca3dd6c40c96bd514f5692b26408b47",
+   "text": "publish"
+  },
+  {
+   "page": "p051",
+   "position": 51,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p051",
+   "sha256": "aea7f7933b0610c28a5cc04bf23409c128da9e82621e0bfe32cb7cee3c659fd2",
+   "text": "publish"
+  },
+  {
+   "page": "p052",
+   "position": 52,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p052",
+   "sha256": "8ba4dc422347eab8390c3a031b5de5b78017a11a2d5aa040d92d9172cf711eff",
+   "text": "publish"
+  },
+  {
+   "page": "p053",
+   "position": 53,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p053",
+   "sha256": "3d759b8d4b5c6c5d3c1f53b2c043804ccb4afa61306e655641a8eea478b5fa59",
+   "text": "publish"
+  },
+  {
+   "page": "p054",
+   "position": 54,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p054",
+   "sha256": "da999df5e80a3e5bd1d087f7bb75efd125076db8729183506916b7ef8635ca92",
+   "text": "publish"
+  },
+  {
+   "page": "p055",
+   "position": 55,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p055",
+   "sha256": "2ab02e3b1fb6fad69f07a68f3c3a31de00ec96267ded2fba4bf2b78eea2d2fe1",
+   "text": "publish"
+  },
+  {
+   "page": "p056",
+   "position": 56,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p056",
+   "sha256": "5d04b889ca27ca7644ef0a864686b5cd17342284b683a360996bec6bfb4ce431",
+   "text": "publish"
+  },
+  {
+   "page": "p057",
+   "position": 57,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p057",
+   "sha256": "274a03862f6df033ad802847b3b39f4d2b40819efbb38901df8f3447e4b00d50",
+   "text": "publish"
+  },
+  {
+   "page": "p058",
+   "position": 58,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p058",
+   "sha256": "a95b446b8a4a4686b3a74ccb1870d8ca7ee0a01be26771072c454972d32cc893",
+   "text": "publish"
+  },
+  {
+   "page": "p059",
+   "position": 59,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p059",
+   "sha256": "2da1f2c3d4cdf8dbbbed9c7e961ad4d2684050f3da5367404263237e6ab88ba0",
+   "text": "publish"
+  },
+  {
+   "page": "p060",
+   "position": 60,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p060",
+   "sha256": "827bda3b4eb212595b7bc91e0c3ccbd5dff72c2b6c65b8fbeb087472ca6c7c16",
+   "text": "publish"
+  },
+  {
+   "page": "p061",
+   "position": 61,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p061",
+   "sha256": "c2837fbb26af3133f23ebdc940a063dde5be26f59a67638fa0dd971fc44f24e2",
+   "text": "publish"
+  },
+  {
+   "page": "p062",
+   "position": 62,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p062",
+   "sha256": "b8594925c03b98d003c9ea406b3be6b3c915d72fb62473934ffdc757b4335b8b",
+   "text": "publish"
+  },
+  {
+   "page": "p063",
+   "position": 63,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p063",
+   "sha256": "7b2b01f1de87814b486ca7ee1cae4398e767c58c8bf288bda6fb3ff3bc189c0f",
+   "text": "publish"
+  },
+  {
+   "page": "p064",
+   "position": 64,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p064",
+   "sha256": "e330d2a66edb31f6dda7ef197de460c6a6559e6478717e24bf314038ba5dc554",
+   "text": "publish"
+  },
+  {
+   "page": "p065",
+   "position": 65,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p065",
+   "sha256": "92fea7f2b8e16908abbfd1849c0a879996195663a0865d41e340577f3a9e05f5",
+   "text": "publish"
+  },
+  {
+   "page": "p066",
+   "position": 66,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p066",
+   "sha256": "f280649ac87128b6df3f308ee972ba2ef263ffc777a6dc7e02d84cdc7e91f7ec",
+   "text": "publish"
+  },
+  {
+   "page": "p067",
+   "position": 67,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p067",
+   "sha256": "7452bcde48735085c0010ba6ae052606774f95537ba119ed0dfddd566899b587",
+   "text": "publish"
+  },
+  {
+   "page": "p068",
+   "position": 68,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p068",
+   "sha256": "f33a2c34d64538f680e21ffc234d4f51b15b3b50dd5245328ce0f41eea6daaf3",
+   "text": "publish"
+  },
+  {
+   "page": "p069",
+   "position": 69,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p069",
+   "sha256": "ef5d10a8c1aeb88cfae2ff230de8480839a8b0c90530f75156e3d06e32562615",
+   "text": "publish"
+  },
+  {
+   "page": "p070",
+   "position": 70,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p070",
+   "sha256": "c497176d99b15806626629ddb1109c9f7eb0af2558cd748329c85ae245eeec55",
+   "text": "publish"
+  },
+  {
+   "page": "p071",
+   "position": 71,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p071",
+   "sha256": "51169f81f46f844f3a712681133c1466d6611bb2f2a09cc9a6bc626c1cc3579b",
+   "text": "publish"
+  },
+  {
+   "page": "p072",
+   "position": 72,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p072",
+   "sha256": "95326d8698e1017a93fd736bbd50004b3e2ce11237d7c9a4c40063f17d8d8492",
+   "text": "publish"
+  },
+  {
+   "page": "p073",
+   "position": 73,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p073",
+   "sha256": "c3ccf26d4f7977b43a1ef5ebbdc68b87fa9569871138195eae3981dc51be38ed",
+   "text": "publish"
+  },
+  {
+   "page": "p074",
+   "position": 74,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p074",
+   "sha256": "239111ffe797b51342797c277caac328821240c9c094f5a742e126ca9060012a",
+   "text": "publish"
+  },
+  {
+   "page": "p075",
+   "position": 75,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p075",
+   "sha256": "24bb9e6a3b8e861e03f3417c07f8c37c793d59d41884ad23879a91b10c327c19",
+   "text": "publish"
+  },
+  {
+   "page": "p076",
+   "position": 76,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p076",
+   "sha256": "dabaaf09716e4e03ef3ce899ec4104782c51c98a21b5d1733b63f0af5fcea3e8",
+   "text": "publish"
+  },
+  {
+   "page": "p077",
+   "position": 77,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p077",
+   "sha256": "33839318768c0306b19707edb314358b06b1996aeb963626af23a68996de4201",
+   "text": "publish"
+  },
+  {
+   "page": "p078",
+   "position": 78,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p078",
+   "sha256": "3510fa70de945bbfa5f533f3856cb63bc0ae0fa122e55ed50163b1b2249e4451",
+   "text": "publish"
+  },
+  {
+   "page": "p079",
+   "position": 79,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p079",
+   "sha256": "44f756b4154b295dd430d337283396ca71963ea721079e6591dbce334fa1b46d",
+   "text": "publish"
+  },
+  {
+   "page": "p080",
+   "position": 80,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p080",
+   "sha256": "e5ddd7ba29e527908f9131bb3965c2c25505c4c8521d072ebcc84453f53f73ee",
+   "text": "publish"
+  },
+  {
+   "page": "p081",
+   "position": 81,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p081",
+   "sha256": "708a9d66ecfaccd97e2daa7297832941535fadf102f1fe828b66bccef245df7c",
+   "text": "publish"
+  },
+  {
+   "page": "p082",
+   "position": 82,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p082",
+   "sha256": "8c572352748284e994c0548dfda959a9def9aa246a61eaff7405b9ea291c658c",
+   "text": "publish"
+  },
+  {
+   "page": "p083",
+   "position": 83,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p083",
+   "sha256": "d349d7434ad30459157ec957b57a48651162d6fa186713152840d2e7c4c04506",
+   "text": "publish"
+  },
+  {
+   "page": "p084",
+   "position": 84,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p084",
+   "sha256": "ee73d21ab110fa1b01ddcdd472e9ef8742565ebc5d556f8e8b856543e63dfbda",
+   "text": "publish"
+  },
+  {
+   "page": "p085",
+   "position": 85,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p085",
+   "sha256": "afea3beaf023385cdb5b0dc17fd23595f161d8ccd44b1b57876fe2e73292c56e",
+   "text": "publish"
+  },
+  {
+   "page": "p086",
+   "position": 86,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p086",
+   "sha256": "cadb06b47a7f9ee05cb9b2693bf00a2cd80086c6803732f7960f3c38b91d864c",
+   "text": "publish"
+  },
+  {
+   "page": "p087",
+   "position": 87,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p087",
+   "sha256": "1bbf23ee623807fab8435f71de77e7eed585cd47ea532b4d42bd126fd777a961",
+   "text": "publish"
+  },
+  {
+   "page": "p088",
+   "position": 88,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p088",
+   "sha256": "2377095484b3d39ff15b20741455c46e20d08926a6cb5cb883b5ab4ba80fdf30",
+   "text": "publish"
+  },
+  {
+   "page": "p089",
+   "position": 89,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p089",
+   "sha256": "ba2b1ff42768fdc5084dcd71e770118ce05235d908b8e3525846b10e5b26c6f2",
+   "text": "publish"
+  },
+  {
+   "page": "p090",
+   "position": 90,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p090",
+   "sha256": "804442966b09ef5116532b68806726d7b2346222da6f101ae31b6b80ec497567",
+   "text": "publish"
+  },
+  {
+   "page": "p091",
+   "position": 91,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p091",
+   "sha256": "cafbb9b853426e80af044345a9b7e9d3dfe4cf9eb6da1ef3e846457d5e82c63e",
+   "text": "publish"
+  },
+  {
+   "page": "p092",
+   "position": 92,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p092",
+   "sha256": "829aaa65853b1b9ff25bc9c5eb7d2062200f9da867fe9d2330a6845b2c0a0928",
+   "text": "publish"
+  },
+  {
+   "page": "p093",
+   "position": 93,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p093",
+   "sha256": "3415b6842d90910a79052f09b9c4d146233fb5a3ac272513c09f00e132303c48",
+   "text": "publish"
+  },
+  {
+   "page": "p094",
+   "position": 94,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p094",
+   "sha256": "0076d1a3db4a68ab5f235a2fe882683ee1346ae5d39c26b8be582e7dc1a124f4",
+   "text": "publish"
+  },
+  {
+   "page": "p095",
+   "position": 95,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p095",
+   "sha256": "6b035fddbf1674a5c61fe65c438de665b1269aa2e504ea286a4d1dbe2f19a452",
+   "text": "publish"
+  },
+  {
+   "page": "p096",
+   "position": 96,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p096",
+   "sha256": "adb2ecade8ec069c78638a40e571a0c6cf10650fed01776e5e46784467972b9f",
+   "text": "publish"
+  },
+  {
+   "page": "p097",
+   "position": 97,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p097",
+   "sha256": "307726f3f14fee7faf3650aae5c85e12e92980e5628a4b9cbf16a86815bd891c",
+   "text": "publish"
+  },
+  {
+   "page": "p098",
+   "position": 98,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p098",
+   "sha256": "6556772dc63c8f5f77010a9975a7f21a107d8842ec2c760ae00bded99d18feb2",
+   "text": "publish"
+  },
+  {
+   "page": "p099",
+   "position": 99,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p099",
+   "sha256": "91520c142ddf94a08549a416d045b05cbc075ee7875787f2555f09d4d0b6f901",
+   "text": "publish"
+  },
+  {
+   "page": "p100",
+   "position": 100,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p100",
+   "sha256": "a7aa94af1f6f7ae2333d255f41d3d469bcc7860b5234e6ab9aa98bed87892ba3",
+   "text": "publish"
+  },
+  {
+   "page": "p101",
+   "position": 101,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p101",
+   "sha256": "89913d6717846a1da773b07df3471cbefd5c279b151099d55f46bda0a70ea9fc",
+   "text": "publish"
+  },
+  {
+   "page": "p102",
+   "position": 102,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p102",
+   "sha256": "218082aa8cf72d110bbcbe26b24abaa7a1602cd208518d82b242c2e3be2ebc56",
+   "text": "publish"
+  },
+  {
+   "page": "p103",
+   "position": 103,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p103",
+   "sha256": "8bfea9e48aa801998b140ed5f2c185b490c2e3ec8257e1e4d576d9b829f6be37",
+   "text": "publish"
+  },
+  {
+   "page": "p104",
+   "position": 104,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p104",
+   "sha256": "9871c1401bd286edfec71872741575799f87db1c01eb26ac19b2983fa95ff85c",
+   "text": "publish"
+  },
+  {
+   "page": "p105",
+   "position": 105,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p105",
+   "sha256": "242c4894437e37bc8f7c6effd2a64de495414f7941dff12829d1c64e51ccec25",
+   "text": "publish"
+  },
+  {
+   "page": "p106",
+   "position": 106,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p106",
+   "sha256": "52847ebf561705d816e39aa7a7c63198bcaecb514dc8718011dbfc34da660df5",
+   "text": "publish"
+  },
+  {
+   "page": "p107",
+   "position": 107,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p107",
+   "sha256": "a3ac06a7170b64b85704cdbe941e98a0321df7d5c76d24bafb4b894d84be3ace",
+   "text": "publish"
+  },
+  {
+   "page": "p108",
+   "position": 108,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p108",
+   "sha256": "9edb01047341ce2219306d63228f0f49a7f855f4447546ec7df84ec56afe9d75",
+   "text": "publish"
+  },
+  {
+   "page": "p109",
+   "position": 109,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p109",
+   "sha256": "a12cf8c9c04d674dfe88bad7c03794bbd7088b502802262f6e1c194afcd52a93",
+   "text": "publish"
+  },
+  {
+   "page": "p110",
+   "position": 110,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p110",
+   "sha256": "1cc560fcf74e8cfc3276ee5d557950d08ff0cd32a263e8314318ebf414112c66",
+   "text": "publish"
+  },
+  {
+   "page": "p111",
+   "position": 111,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p111",
+   "sha256": "298714cbd28590842f8120c7b4037f8c290ba80ecae9b34ded51d7b5dc887bbc",
+   "text": "publish"
+  },
+  {
+   "page": "p112",
+   "position": 112,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p112",
+   "sha256": "9abcd4c7563cae924f326123ce69875d83ca959f74770fb9b6f161bf89d74445",
+   "text": "publish"
+  },
+  {
+   "page": "p113",
+   "position": 113,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p113",
+   "sha256": "11c4df5fde0cf2778271abb029f07f47fde2edac28945913a63ba7c81572f575",
+   "text": "publish"
+  },
+  {
+   "page": "p114",
+   "position": 114,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p114",
+   "sha256": "4534c46993ef6318388ce34d0b56ed447db280dc0c4133b667122f35db0602d6",
+   "text": "publish"
+  },
+  {
+   "page": "p115",
+   "position": 115,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p115",
+   "sha256": "dd2508989e295a070448d3eb2bcc88bec568f791331f8665355ead98a8082d7a",
+   "text": "publish"
+  },
+  {
+   "page": "p116",
+   "position": 116,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p116",
+   "sha256": "887dea543b719471b29ba3d4c35e8eb9b201a08eeb0ecbb26d558f0408e77323",
+   "text": "publish"
+  },
+  {
+   "page": "p117",
+   "position": 117,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p117",
+   "sha256": "19370aca5b7cbee05838e2d7bcd8a4a8e3759c69d0f0a7213f523374dc23d3ec",
+   "text": "publish"
+  },
+  {
+   "page": "p118",
+   "position": 118,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p118",
+   "sha256": "82886491f38c504a86ec602d89caa15018e37f7f61ed2d1c896930380a2f18e6",
+   "text": "publish"
+  },
+  {
+   "page": "p119",
+   "position": 119,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p119",
+   "sha256": "d6a3fb6a37bbec0e8d1fda4ffd93de321a272f4d9aa47d040ea0383f83070e43",
+   "text": "publish"
+  },
+  {
+   "page": "p120",
+   "position": 120,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p120",
+   "sha256": "4fdcfdcb44fac17cfcaaacd51dead93a0fe4170cfc73e567e7647b741d0234ae",
+   "text": "publish"
+  },
+  {
+   "page": "p121",
+   "position": 121,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p121",
+   "sha256": "9514c1e1c5216d75fa7df56ad29e16f6a0b4b68e640f176d3e584ae7b693c380",
+   "text": "publish"
+  },
+  {
+   "page": "p122",
+   "position": 122,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p122",
+   "sha256": "b9fd34e2686d0b57a8d84a5cfee457fea618c5cedf646c7811d73cf5c4735df9",
+   "text": "publish"
+  },
+  {
+   "page": "p123",
+   "position": 123,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p123",
+   "sha256": "65c0109f6ac467d5636eee3cbdf031a8256d5fb9e1253a3411698eef64927d73",
+   "text": "publish"
+  },
+  {
+   "page": "p124",
+   "position": 124,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p124",
+   "sha256": "45d85d5cde470e99a1674fda28b43d443bc9590b67c747eee550dcd573a2f0a0",
+   "text": "publish"
+  },
+  {
+   "page": "p125",
+   "position": 125,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p125",
+   "sha256": "b61211892064483b97f7681070f677d34dac8176ea412384c1b05b067c0ef5d5",
+   "text": "publish"
+  },
+  {
+   "page": "p126",
+   "position": 126,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p126",
+   "sha256": "2d70add5e19f6d832aa8de44a5795067f6aa761e8b6bf0676950d63fc5122333",
+   "text": "publish"
+  },
+  {
+   "page": "p127",
+   "position": 127,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p127",
+   "sha256": "a9613314093fc6fc7f114aaab5cee948331fea1ff7c5dedc18e71039db26e75b",
+   "text": "publish"
+  },
+  {
+   "page": "p128",
+   "position": 128,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p128",
+   "sha256": "ff1925f46da4ae9b955fe58ed3c86522ef856a1c075c620d9c9d1cb67688815b",
+   "text": "publish"
+  },
+  {
+   "page": "p129",
+   "position": 129,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p129",
+   "sha256": "1df34b76e316ce1b5652b06b8f1cadd0a28faf5a5761638b1f91669e531be03b",
+   "text": "publish"
+  },
+  {
+   "page": "p130",
+   "position": 130,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p130",
+   "sha256": "7333d7714d12655ffaa60c6443f5e991512aa73f212b5e43cbb57bc9d1ff280c",
+   "text": "publish"
+  },
+  {
+   "page": "p131",
+   "position": 131,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p131",
+   "sha256": "1a69fe2229d9f2f47004f524b2f632ecf459a53b84ee71763db541286a7f755d",
+   "text": "publish"
+  },
+  {
+   "page": "p132",
+   "position": 132,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p132",
+   "sha256": "8a28778d996b32e7c269eec7056e655d5a4441c0148d906a529db39a23154533",
+   "text": "publish"
+  },
+  {
+   "page": "p133",
+   "position": 133,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p133",
+   "sha256": "af2599b7477c12cdfb3ae79cdef879f5ba7a844b4e31b4537921e000cf307a08",
+   "text": "publish"
+  },
+  {
+   "page": "p134",
+   "position": 134,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p134",
+   "sha256": "b09bce8233ad0eaf98196c051648278d0f2115c3256c856d56ddb0cacfeb6dca",
+   "text": "publish"
+  },
+  {
+   "page": "p135",
+   "position": 135,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p135",
+   "sha256": "a0a42e966347765af762c4a6bbd8018b3a8df8c9bd36e804946bbcdad70f0560",
+   "text": "publish"
+  },
+  {
+   "page": "p136",
+   "position": 136,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p136",
+   "sha256": "8ab6b5123174118b71b990e0111837c14ccf84db7843130d908c1be2edb67344",
+   "text": "publish"
+  },
+  {
+   "page": "p137",
+   "position": 137,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p137",
+   "sha256": "2d1c82521cd7a33363891bb64f1a4c52433b3753e3a36dfc5dc2c34c9db710b1",
+   "text": "publish"
+  },
+  {
+   "page": "p138",
+   "position": 138,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p138",
+   "sha256": "ac31529085883d8a058f99af73edcb7f496111edb8fcdcdc9e83326ec1b08a00",
+   "text": "publish"
+  },
+  {
+   "page": "p139",
+   "position": 139,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p139",
+   "sha256": "1336fe2cf1ce97d75bade52145ad102bbb06b7ead5c24f1c23a8fcdb5c746fdb",
+   "text": "publish"
+  },
+  {
+   "page": "p140",
+   "position": 140,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p140",
+   "sha256": "66252e8746e0a4d1956ac3cba2f16008ddd63a9570b706938b2d7f33d8f2c234",
+   "text": "publish"
+  },
+  {
+   "page": "p141",
+   "position": 141,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p141",
+   "sha256": "692f5e4a77c8163b51e147ea33015b9f07f3fb714a201bb28b2dbfa642e97539",
+   "text": "publish"
+  },
+  {
+   "page": "p142",
+   "position": 142,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p142",
+   "sha256": "c3296046c3b2257894ca1781d89160fed8481bc7afa4d02882ed5a4ed02fc8c9",
+   "text": "publish"
+  },
+  {
+   "page": "p143",
+   "position": 143,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p143",
+   "sha256": "04102aa2ef09c83f48c4d3eac4d9b2b1ce0966a01c4e9caf0d7b917b2a3bff52",
+   "text": "publish"
+  },
+  {
+   "page": "p144",
+   "position": 144,
+   "scan": "shown",
+   "address": "scans/us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/p144",
+   "sha256": "433b9821c8ad83909b7bea131b0c249113270fb1f58036d2565ddef705368f57",
+   "text": "publish"
+  }
+ ],
+ "cut": [
+  {
+   "document": "d001",
+   "first": 1,
+   "last": 1
+  },
+  {
+   "document": "d002",
+   "first": 2,
+   "last": 2
+  },
+  {
+   "document": "d003",
+   "first": 3,
+   "last": 5
+  },
+  {
+   "document": "d004",
+   "first": 6,
+   "last": 7
+  },
+  {
+   "document": "d005",
+   "first": 8,
+   "last": 9
+  },
+  {
+   "document": "d006",
+   "first": 10,
+   "last": 11
+  },
+  {
+   "document": "d007",
+   "first": 12,
+   "last": 13
+  },
+  {
+   "document": "d008",
+   "first": 14,
+   "last": 15
+  },
+  {
+   "document": "d009",
+   "first": 16,
+   "last": 17
+  },
+  {
+   "document": "d010",
+   "first": 18,
+   "last": 19
+  },
+  {
+   "document": "d011",
+   "first": 20,
+   "last": 20
+  },
+  {
+   "document": "d012",
+   "first": 21,
+   "last": 22
+  },
+  {
+   "document": "d013",
+   "first": 23,
+   "last": 24
+  },
+  {
+   "document": "d014",
+   "first": 25,
+   "last": 26
+  },
+  {
+   "document": "d015",
+   "first": 27,
+   "last": 28
+  },
+  {
+   "document": "d016",
+   "first": 29,
+   "last": 30
+  },
+  {
+   "document": "d017",
+   "first": 31,
+   "last": 32
+  },
+  {
+   "document": "d018",
+   "first": 33,
+   "last": 34
+  },
+  {
+   "document": "d019",
+   "first": 35,
+   "last": 36
+  },
+  {
+   "document": "d020",
+   "first": 37,
+   "last": 38
+  },
+  {
+   "document": "d021",
+   "first": 39,
+   "last": 40
+  },
+  {
+   "document": "d022",
+   "first": 41,
+   "last": 42
+  },
+  {
+   "document": "d023",
+   "first": 43,
+   "last": 44
+  },
+  {
+   "document": "d024",
+   "first": 45,
+   "last": 46
+  },
+  {
+   "document": "d025",
+   "first": 47,
+   "last": 48
+  },
+  {
+   "document": "d026",
+   "first": 49,
+   "last": 50
+  },
+  {
+   "document": "d027",
+   "first": 51,
+   "last": 52
+  },
+  {
+   "document": "d028",
+   "first": 53,
+   "last": 54
+  },
+  {
+   "document": "d029",
+   "first": 55,
+   "last": 56
+  },
+  {
+   "document": "d030",
+   "first": 57,
+   "last": 58
+  },
+  {
+   "document": "d031",
+   "first": 59,
+   "last": 60
+  },
+  {
+   "document": "d032",
+   "first": 61,
+   "last": 62
+  },
+  {
+   "document": "d033",
+   "first": 63,
+   "last": 64
+  },
+  {
+   "document": "d034",
+   "first": 65,
+   "last": 66
+  },
+  {
+   "document": "d035",
+   "first": 67,
+   "last": 68
+  },
+  {
+   "document": "d036",
+   "first": 69,
+   "last": 70
+  },
+  {
+   "document": "d037",
+   "first": 71,
+   "last": 72
+  },
+  {
+   "document": "d038",
+   "first": 73,
+   "last": 73
+  },
+  {
+   "document": "d039",
+   "first": 74,
+   "last": 75
+  },
+  {
+   "document": "d040",
+   "first": 76,
+   "last": 76
+  },
+  {
+   "document": "d041",
+   "first": 77,
+   "last": 78
+  },
+  {
+   "document": "d042",
+   "first": 79,
+   "last": 80
+  },
+  {
+   "document": "d043",
+   "first": 81,
+   "last": 82
+  },
+  {
+   "document": "d044",
+   "first": 83,
+   "last": 84
+  },
+  {
+   "document": "d045",
+   "first": 85,
+   "last": 86
+  },
+  {
+   "document": "d046",
+   "first": 87,
+   "last": 88
+  },
+  {
+   "document": "d047",
+   "first": 89,
+   "last": 90
+  },
+  {
+   "document": "d048",
+   "first": 91,
+   "last": 92
+  },
+  {
+   "document": "d049",
+   "first": 93,
+   "last": 93
+  },
+  {
+   "document": "d050",
+   "first": 94,
+   "last": 94
+  },
+  {
+   "document": "d051",
+   "first": 95,
+   "last": 96
+  },
+  {
+   "document": "d052",
+   "first": 97,
+   "last": 98
+  },
+  {
+   "document": "d053",
+   "first": 99,
+   "last": 99
+  },
+  {
+   "document": "d054",
+   "first": 100,
+   "last": 101
+  },
+  {
+   "document": "d055",
+   "first": 102,
+   "last": 103
+  },
+  {
+   "document": "d056",
+   "first": 104,
+   "last": 105
+  },
+  {
+   "document": "d057",
+   "first": 106,
+   "last": 107
+  },
+  {
+   "document": "d058",
+   "first": 108,
+   "last": 109
+  },
+  {
+   "document": "d059",
+   "first": 110,
+   "last": 111
+  },
+  {
+   "document": "d060",
+   "first": 112,
+   "last": 113
+  },
+  {
+   "document": "d061",
+   "first": 114,
+   "last": 115
+  },
+  {
+   "document": "d062",
+   "first": 116,
+   "last": 117
+  },
+  {
+   "document": "d063",
+   "first": 118,
+   "last": 119
+  },
+  {
+   "document": "d064",
+   "first": 120,
+   "last": 121
+  },
+  {
+   "document": "d065",
+   "first": 122,
+   "last": 123
+  },
+  {
+   "document": "d066",
+   "first": 124,
+   "last": 125
+  },
+  {
+   "document": "d067",
+   "first": 126,
+   "last": 129
+  },
+  {
+   "document": "d068",
+   "first": 130,
+   "last": 130
+  },
+  {
+   "document": "d069",
+   "first": 131,
+   "last": 131
+  },
+  {
+   "document": "d070",
+   "first": 132,
+   "last": 132
+  },
+  {
+   "document": "d071",
+   "first": 133,
+   "last": 134
+  },
+  {
+   "document": "d072",
+   "first": 135,
+   "last": 136
+  },
+  {
+   "document": "d073",
+   "first": 137,
+   "last": 137
+  },
+  {
+   "document": "d074",
+   "first": 138,
+   "last": 139
+  },
+  {
+   "document": "d075",
+   "first": 140,
+   "last": 143
+  },
+  {
+   "document": "d076",
+   "first": 144,
+   "last": 144
+  }
+ ],
+ "retired": []
+}
