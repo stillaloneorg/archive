@@ -1,0 +1,62 @@
+{
+ "format": 1,
+ "document": "us-nara-uap-items/255_HS1-187628030-1320-4_Unidentified_Flying_Objects_UFO.pdf/d008",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p043",
+   "settled_at": 1798898854,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1153,
+     "sha256": "5017fa36b62b321176c610d9a3ff0416f731abb0c1a3e80d3e083ffc9ce9c8ab"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1157,
+     "sha256": "b63417114108b6946259a5176c30f0acc8f867af967ef60e4e724d91a076958d"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p044",
+   "settled_at": 1798898854,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1153,
+     "sha256": "5017fa36b62b321176c610d9a3ff0416f731abb0c1a3e80d3e083ffc9ce9c8ab"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1157,
+     "sha256": "b63417114108b6946259a5176c30f0acc8f867af967ef60e4e724d91a076958d"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
