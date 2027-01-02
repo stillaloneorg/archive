@@ -1,0 +1,62 @@
+{
+ "format": 1,
+ "document": "us-nara-uap-items/38_143685_box7_Incident_Summaries_173-233.pdf/d007",
+ "revision": 1,
+ "language": "en",
+ "readers": {
+  "r1": {
+   "owner": "fredestante",
+   "family": "claude",
+   "model": "claude-opus-5-6",
+   "effort": "medium",
+   "project": false
+  },
+  "r2": {
+   "owner": "stillalone",
+   "family": "gpt",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "project": true
+  }
+ },
+ "pages": [
+  {
+   "page": "p012",
+   "settled_at": 1798899132,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1548,
+     "sha256": "1b0a07b73bf984b151745e5b0942aecc3e3dcb0c3d602dff324b83a7b0d89e5b"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1552,
+     "sha256": "cdb031487ea32372b04e87b9a0687e6d15610d78601c99af3baa50fe3c3b6da4"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "page": "p013",
+   "settled_at": 1798899132,
+   "rule": "layout-5",
+   "raw": [
+    {
+     "reader": "r1",
+     "bytes": 1244,
+     "sha256": "425397ae1d663a2837d0b02c0a55bd104cd984070da4725823c15031e6549a3b"
+    },
+    {
+     "reader": "r2",
+     "bytes": 1248,
+     "sha256": "d7e25790339a28d541b2e24b707f4c92fc66e9c5fea032202a6f7aaab3f64b05"
+    }
+   ],
+   "choices": []
+  }
+ ],
+ "settlers": [],
+ "deciders": []
+}
